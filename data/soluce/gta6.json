@@ -462,9 +462,83 @@
     "d": "Rip out three ATMs with a winch, about $30,000 to $40,000 in marked bills.",
     "h": ""
    }
+  },
+  {
+   "id": "gta6-s-tail-the-security-van",
+   "game": "gta6",
+   "type": "side",
+   "order": null,
+   "chapter": null,
+   "nom": "Tail the Security Van",
+   "trophee": null,
+   "spoiler": 1,
+   "missable": false,
+   "steps": [
+    "Payer 10 000 $ à Yasmani pour le tuyau (après Payday Loan Jobs et That's Where the Money Is…).",
+    "Suivre le fourgon blindé à distance jusqu'à la banque.",
+    "Attendre l'arrêt devant la banque, laisser le garde entrer, entrer après lui.",
+    "Ramasser les billets marqués dans la chambre forte, semer la police, vendre à Yasmani."
+   ],
+   "tips": [
+    "Si le fourgon vous repère, il ne s'arrête pas à la banque : recommencer."
+   ],
+   "sources": [
+    "https://www.powerpyx.com/gta-6-yasmani-tail-the-security-van-walkthrough/",
+    "https://www.gtabase.com/gta-6/strangers/tail-the-security-van"
+   ],
+   "verifie": true,
+   "updated": "2026-11-28",
+   "fr": {
+    "t": "Tail the Security Van",
+    "d": "Mission secondaire de Yasmani : suivre le fourgon blindé jusqu'à une banque et voler la chambre forte.",
+    "h": ""
+   },
+   "en": {
+    "t": "Tail the Security Van",
+    "d": "Yasmani side mission: follow the armored van to a bank and rob the vault.",
+    "h": ""
+   }
+  },
+  {
+   "id": "gta6-s-steal-the-gold-blammer",
+   "game": "gta6",
+   "type": "side",
+   "order": null,
+   "chapter": null,
+   "nom": "Steal the Gold Blammer",
+   "trophee": null,
+   "spoiler": 1,
+   "missable": true,
+   "steps": [
+    "Demander un nouveau tuyau à Yasmani après une mission Payday Loan Jobs.",
+    "Chercher le collier dans les magasins de Rockridge ; souvent chez Vice City Gun & Pawn.",
+    "Neutraliser les vigiles, voler le collier dans la boîte verrouillée de l'arrière-boutique.",
+    "Vendre le collier à Yasmani."
+   ],
+   "tips": [
+    "Récompense 15 000 $ selon PowerPyx seul (non confirmée)."
+   ],
+   "sources": [
+    "https://www.powerpyx.com/gta-6-yasmani-steal-the-gold-blammer-walkthrough/",
+    "https://www.gtabase.com/gta-6/strangers/steal-the-gold-blammer"
+   ],
+   "verifie": true,
+   "updated": "2026-11-28",
+   "fr": {
+    "t": "Steal the Gold Blammer",
+    "d": "Mission secondaire de Yasmani : retrouver et voler le collier Gold Blammer dans un magasin de Rockridge.",
+    "h": ""
+   },
+   "en": {
+    "t": "Steal the Gold Blammer",
+    "d": "Yasmani side mission: find and steal the Gold Blammer necklace in a Rockridge shop.",
+    "h": ""
+   }
   }
  ],
  "hub_articles": [
+  "2026-11-28-yasmani-tail-the-security-van-gta6",
+  "2026-11-28-yasmani-steal-the-gold-blammer-gta6",
   "2026-11-28-catching-a-whale-papa-audacity-gta6",
   "2026-11-28-yasmani-atm-jobs-gta6",
   "2026-11-27-under-the-bridge-202-gta6",
