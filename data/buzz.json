@@ -1,8 +1,27 @@
 {
  "title": "Le buzz GTA6",
- "updated_at": "2026-11-29T12:13:10+01:00",
+ "updated_at": "2026-11-29T14:13:00+01:00",
  "schedule": "Veille toutes les 2 h, de 8 h à minuit",
  "items": [
+  {
+    "id": "x-story-done-playstationsize-2026-11-29",
+    "title": "GTA 6 : un joueur de PlaystationSize annonce l’histoire terminée, post à 20 000 vues sur X",
+    "summary": "@PlaystationSize publie « Grand Theft Auto VI - Story Done ✅ », sans détail ni preuve visible. Affirmation d’un seul compte, non vérifiée par la veille.",
+    "url": "https://x.com/PlaystationSize/status/2126855208755966047",
+    "platform": "X",
+    "author": "@PlaystationSize",
+    "status": "Rumeur",
+    "published_at": "2026-11-29T01:46:11.000Z",
+    "checked_at": "2026-11-29T14:13:00+01:00",
+    "evidence": "Vues relevées le 29/11 dans data/x_alertes.json (maj 29/11 12 h 18 UTC) : 20 039 vues, 858 j’aime, 20 republications, 34 signets, 26 réponses. Aucun autre compte relevé.",
+    "visual": "Story Done",
+    "image": "https://pbs.twimg.com/media/HYQbeM7XoAE6-QE?format=jpg&name=small",
+    "image_alt": "Image du post de @PlaystationSize : « Grand Theft Auto VI - Story Done »",
+    "image_credit": "@PlaystationSize sur X",
+    "embed_type": "x",
+    "cta": "Ouvrir la publication sur X",
+    "post_text": "Grand Theft Auto VI - Story Done ✅ I'm Back X"
+  },
   {
    "id": "x-sabii-garcia-couverture-gtavi-countdown-2026-11-29",
    "title": "GTA 6 : Sabii Garcia serait la modèle de la jaquette, selon @GTAVI_Countdown",
@@ -8059,6 +8078,11 @@
    "at": "2026-11-29T12:13:10+01:00",
    "label": "Passage Claude Haiku (Matière X, veille 2 h)",
    "summary": "0 sujet ajouté. x_alertes.json (maj 10 h 15 UTC) : 6 posts ; aucun au seuil de 20 000 vues ni repris par 2 comptes. Le plus fort (Sabii Garcia, @GTAVI_Countdown, 75 164 vues) est déjà publié (passage de 08 h 13). Non retenus : PlaystationSize « Story Done » (18 224 vues, un seul compte) ; GTAlphaintel PS5 qui s’éteint (19 915 vues, un seul compte) ; GTAlphaintel République dominicaine (14 880 vues) ; GTAlphaintel femme en travail (6 815 vues) ; gta6hubfr PC (1 731 vues)."
+  },
+  {
+    "at": "2026-11-29T14:13:00+01:00",
+    "label": "Passage Claude Haiku (Matière X, veille 2 h)",
+    "summary": "1 sujet ajouté (PlaystationSize, Story Done, 20 039 vues). x_alertes.json (maj 12 h 18 UTC) : 5 posts ; Sabii Garcia (87 019 vues) déjà publié ; les autres sous le seuil de 20 000 vues et sans reprise par 2 comptes."
   }
  ],
  "coverage": {
