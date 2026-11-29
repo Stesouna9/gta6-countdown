@@ -1,26 +1,26 @@
 {
  "title": "Le buzz GTA6",
- "updated_at": "2026-11-29T14:13:00+01:00",
+ "updated_at": "2026-11-29T16:13:12+01:00",
  "schedule": "Veille toutes les 2 h, de 8 h à minuit",
  "items": [
   {
-    "id": "x-story-done-playstationsize-2026-11-29",
-    "title": "GTA 6 : un joueur de PlaystationSize annonce l’histoire terminée, post à 20 000 vues sur X",
-    "summary": "@PlaystationSize publie « Grand Theft Auto VI - Story Done ✅ », sans détail ni preuve visible. Affirmation d’un seul compte, non vérifiée par la veille.",
-    "url": "https://x.com/PlaystationSize/status/2126855208755966047",
-    "platform": "X",
-    "author": "@PlaystationSize",
-    "status": "Rumeur",
-    "published_at": "2026-11-29T01:46:11.000Z",
-    "checked_at": "2026-11-29T14:13:00+01:00",
-    "evidence": "Vues relevées le 29/11 dans data/x_alertes.json (maj 29/11 12 h 18 UTC) : 20 039 vues, 858 j’aime, 20 republications, 34 signets, 26 réponses. Aucun autre compte relevé.",
-    "visual": "Story Done",
-    "image": "https://pbs.twimg.com/media/HYQbeM7XoAE6-QE?format=jpg&name=small",
-    "image_alt": "Image du post de @PlaystationSize : « Grand Theft Auto VI - Story Done »",
-    "image_credit": "@PlaystationSize sur X",
-    "embed_type": "x",
-    "cta": "Ouvrir la publication sur X",
-    "post_text": "Grand Theft Auto VI - Story Done ✅ I'm Back X"
+   "id": "x-story-done-playstationsize-2026-11-29",
+   "title": "GTA 6 : un joueur de PlaystationSize annonce l’histoire terminée, post à 20 000 vues sur X",
+   "summary": "@PlaystationSize publie « Grand Theft Auto VI - Story Done ✅ », sans détail ni preuve visible. Affirmation d’un seul compte, non vérifiée par la veille.",
+   "url": "https://x.com/PlaystationSize/status/2126855208755966047",
+   "platform": "X",
+   "author": "@PlaystationSize",
+   "status": "Rumeur",
+   "published_at": "2026-11-29T01:46:11.000Z",
+   "checked_at": "2026-11-29T14:13:00+01:00",
+   "evidence": "Vues relevées le 29/11 dans data/x_alertes.json (maj 29/11 12 h 18 UTC) : 20 039 vues, 858 j’aime, 20 republications, 34 signets, 26 réponses. Aucun autre compte relevé.",
+   "visual": "Story Done",
+   "image": "https://pbs.twimg.com/media/HYQbeM7XoAE6-QE?format=jpg&name=small",
+   "image_alt": "Image du post de @PlaystationSize : « Grand Theft Auto VI - Story Done »",
+   "image_credit": "@PlaystationSize sur X",
+   "embed_type": "x",
+   "cta": "Ouvrir la publication sur X",
+   "post_text": "Grand Theft Auto VI - Story Done ✅ I'm Back X"
   },
   {
    "id": "x-sabii-garcia-couverture-gtavi-countdown-2026-11-29",
@@ -40,6 +40,25 @@
    "embed_type": "x",
    "cta": "Ouvrir la publication sur X",
    "post_text": "Sabii Garcia, the real model Rockstar hired for GTA 6’s iconic cover girl posing in front of a mural featuring her character in New York."
+  },
+  {
+   "id": "x-sam-houser-dj-pooh-photo-gtavi-countdown-2026-11-28",
+   "title": "GTA 6 : Sam Houser et DJ Pooh photographiés ensemble, selon @GTAVI_Countdown",
+   "summary": "@GTAVI_Countdown publie une photo de Sam Houser, présenté comme cofondateur et président de Rockstar, avec DJ Pooh, présenté comme producteur et directeur de l'écriture de la radio et de la TV de GTA 6. Le post attribue aussi à DJ Pooh un rôle dans le casting de Young Maylay (CJ) et de Shawn Fonteno (Franklin). Aucune source officielle ni reprise de presse n'a été trouvée dans data/presse.json.",
+   "url": "https://x.com/GTAVI_Countdown/status/2126719024197206411",
+   "platform": "X",
+   "author": "@GTAVI_Countdown",
+   "status": "Rumeur",
+   "published_at": "2026-11-28T16:45:02.000Z",
+   "checked_at": "2026-11-29T16:13:12+01:00",
+   "evidence": "Vues relevées dans data/x_alertes.json (relevé du 28/11, 19 h 16 UTC) : 23 738 vues, 1 059 j'aime, 68 reprises, 97 signets, 19 réponses. Un seul compte relève l'information.",
+   "visual": "Sam Houser",
+   "image": "https://pbs.twimg.com/media/HYOffGGXsAAkLWf?format=jpg&name=small",
+   "image_alt": "Image du post de @GTAVI_Countdown sur Sam Houser et DJ Pooh",
+   "image_credit": "@GTAVI_Countdown sur X",
+   "embed_type": "x",
+   "cta": "Ouvrir la publication sur X",
+   "post_text": "Two legends in one picture: Sam Houser (Rockstar co-founder and president) and DJ Pooh (producer and GTA 6 TV/Radio writing director)."
   },
   {
    "id": "x-lucia-valentina-photo-gtavi-countdown-2026-11-28",
@@ -8080,9 +8099,14 @@
    "summary": "0 sujet ajouté. x_alertes.json (maj 10 h 15 UTC) : 6 posts ; aucun au seuil de 20 000 vues ni repris par 2 comptes. Le plus fort (Sabii Garcia, @GTAVI_Countdown, 75 164 vues) est déjà publié (passage de 08 h 13). Non retenus : PlaystationSize « Story Done » (18 224 vues, un seul compte) ; GTAlphaintel PS5 qui s’éteint (19 915 vues, un seul compte) ; GTAlphaintel République dominicaine (14 880 vues) ; GTAlphaintel femme en travail (6 815 vues) ; gta6hubfr PC (1 731 vues)."
   },
   {
-    "at": "2026-11-29T14:13:00+01:00",
-    "label": "Passage Claude Haiku (Matière X, veille 2 h)",
-    "summary": "1 sujet ajouté (PlaystationSize, Story Done, 20 039 vues). x_alertes.json (maj 12 h 18 UTC) : 5 posts ; Sabii Garcia (87 019 vues) déjà publié ; les autres sous le seuil de 20 000 vues et sans reprise par 2 comptes."
+   "at": "2026-11-29T14:13:00+01:00",
+   "label": "Passage Claude Haiku (Matière X, veille 2 h)",
+   "summary": "1 sujet ajouté (PlaystationSize, Story Done, 20 039 vues). x_alertes.json (maj 12 h 18 UTC) : 5 posts ; Sabii Garcia (87 019 vues) déjà publié ; les autres sous le seuil de 20 000 vues et sans reprise par 2 comptes."
+  },
+  {
+   "at": "2026-11-29T16:13:12+01:00",
+   "label": "Passage Claude Haiku (Matière X, veille 2 h)",
+   "summary": "1 sujet ajouté (Sam Houser et DJ Pooh, 23 738 vues, data/x_alertes.json relevé 28/11). Autres posts sous 20 000 vues et sans reprise par 2 comptes."
   }
  ],
  "coverage": {
