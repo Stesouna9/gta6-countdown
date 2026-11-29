@@ -1,8 +1,27 @@
 {
  "title": "Le buzz GTA6",
- "updated_at": "2026-11-29T16:13:12+01:00",
+ "updated_at": "2026-11-29T18:12:46+01:00",
  "schedule": "Veille toutes les 2 h, de 8 h à minuit",
  "items": [
+  {
+   "id": "x-chapitre-1-gtavi-countdown-2026-11-29",
+   "title": "GTA 6 : qui est encore au chapitre 1, selon @GTAVI_Countdown",
+   "summary": "@GTAVI_Countdown interroge les joueurs encore au chapitre 1 de GTA 6, à explorer chaque recoin entre les missions, et répond que le rythme n'a rien d'anormal : la communauté a attendu dix ans, elle ne va pas finir le jeu en une semaine.",
+   "url": "https://x.com/GTAVI_Countdown/status/2127056243923775726",
+   "platform": "X",
+   "author": "@GTAVI_Countdown",
+   "status": "Création de fan",
+   "published_at": "2026-11-29T15:05:02.000Z",
+   "checked_at": "2026-11-29T18:12:46+01:00",
+   "evidence": "Vues relevées le 29/11 dans data/x_alertes.json (maj 29/11 17 h 04 UTC) : 29 988 vues, 921 likes, 32 reposts, 91 réponses.",
+   "visual": "Chapitre 1",
+   "image": "https://pbs.twimg.com/media/HYTR_ndXIAE-lJS?format=jpg&name=small",
+   "image_alt": "Image du post de @GTAVI_Countdown sur le premier chapitre de GTA 6",
+   "image_credit": "@GTAVI_Countdown sur X",
+   "embed_type": "x",
+   "cta": "Ouvrir la publication sur X",
+   "post_text": "Who else is still in Chapter 1 in GTA 6, exploring every inch of the first area between missions? We didn't wait a decade just to finish the game in one week, especially when the next Rockstar title is probably years away."
+  },
   {
    "id": "x-story-done-playstationsize-2026-11-29",
    "title": "GTA 6 : un joueur de PlaystationSize annonce l’histoire terminée, post à 20 000 vues sur X",
@@ -8107,6 +8126,11 @@
    "at": "2026-11-29T16:13:12+01:00",
    "label": "Passage Claude Haiku (Matière X, veille 2 h)",
    "summary": "1 sujet ajouté (Sam Houser et DJ Pooh, 23 738 vues, data/x_alertes.json relevé 28/11). Autres posts sous 20 000 vues et sans reprise par 2 comptes."
+  },
+  {
+   "at": "2026-11-29T18:12:46+01:00",
+   "label": "Passage Claude Haiku (Matière X, veille 2 h)",
+   "summary": "1 sujet ajouté (chapitre 1, @GTAVI_Countdown, 29 988 vues, data/x_alertes.json maj 17 h 04 UTC). Autres posts relevés sous le seuil de 20 000 vues et sans reprise par 2 comptes (dont GTAlphaintel, 19 974 vues)."
   }
  ],
  "coverage": {
