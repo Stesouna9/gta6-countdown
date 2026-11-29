@@ -1,8 +1,46 @@
 {
  "title": "Le buzz GTA6",
- "updated_at": "2026-11-29T18:12:46+01:00",
+ "updated_at": "2026-11-29T20:13:10+01:00",
  "schedule": "Veille toutes les 2 h, de 8 h à minuit",
  "items": [
+  {
+   "id": "x-semer-police-braquage-gtavi-countdown-2026-11-29",
+   "title": "GTA 6 : une méthode pour semer la police après un braquage, selon @GTAVI_Countdown",
+   "summary": "@GTAVI_Countdown relaie une méthode pour semer la police après un braquage, inspirée du film The Place Beyond the Pines, dans une vidéo partagée par u/AuthenticWeeb sur Reddit. Le post ne dit pas si la méthode fait partie du jeu tel que Rockstar le prévoit.",
+   "url": "https://x.com/GTAVI_Countdown/status/2127097786118414482",
+   "platform": "X",
+   "author": "@GTAVI_Countdown",
+   "status": "Création de fan",
+   "published_at": "2026-11-29T17:50:06.000Z",
+   "checked_at": "2026-11-29T20:13:10+01:00",
+   "evidence": "Vues relevées le 29/11 19 h 07 UTC dans data/x_alertes.json : 108 102 vues, 3 519 likes, 165 reposts, 1 140 signets. Clip d'un joueur repris de Reddit, crédité dans le post.",
+   "visual": "Semer la police",
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2127096716499259392/img/rw1MJRFjFqFar1sC.jpg",
+   "image_alt": "Image du post de @GTAVI_Countdown sur une méthode pour semer la police dans GTA 6",
+   "image_credit": "@GTAVI_Countdown sur X",
+   "embed_type": "x",
+   "cta": "Ouvrir la publication sur X",
+   "post_text": "A new method to lose the cops after a robbery in GTA 6, inspired by The Place Beyond the Pines. (u/AuthenticWeeb)"
+  },
+  {
+   "id": "x-reglage-ps5-graphismes-gtalphaintel-2026-11-29",
+   "title": "GTA 6 : un réglage PS5 rétablirait les graphismes d'origine, selon @GTAlphaintel",
+   "summary": "Des joueurs affirment qu'un réglage PS5 a rétabli la qualité graphique d'origine après un premier correctif qui faisait varier le rendu avec la pluie : désactiver le HDR, passer en 1080p, redémarrer la console, puis rétablir les deux réglages avant de lancer le jeu. Rockstar n'a pas confirmé.",
+   "url": "https://x.com/GTAlphaintel/status/2127088438004650058",
+   "platform": "X",
+   "author": "@GTAlphaintel",
+   "status": "Rumeur",
+   "published_at": "2026-11-29T17:12:57.000Z",
+   "checked_at": "2026-11-29T20:13:10+01:00",
+   "evidence": "Vues relevées le 29/11 19 h 07 UTC dans data/x_alertes.json : 22 328 vues, 342 likes, 165 signets. Relayé par un seul compte, sans source officielle.",
+   "visual": "Réglage PS5",
+   "image": "https://pbs.twimg.com/media/HYTvL7baMAAqdpw?format=jpg&name=360x360",
+   "image_alt": "Image du post de @GTAlphaintel sur les réglages graphiques de GTA 6 sur PS5",
+   "image_credit": "@GTAlphaintel sur X",
+   "embed_type": "x",
+   "cta": "Ouvrir la publication sur X",
+   "post_text": "GTA 6 fans say a PS5 settings trick restored the game's original graphics after the first patch made rainfall affect the quality."
+  },
   {
    "id": "x-chapitre-1-gtavi-countdown-2026-11-29",
    "title": "GTA 6 : qui est encore au chapitre 1, selon @GTAVI_Countdown",
@@ -21,6 +59,25 @@
    "embed_type": "x",
    "cta": "Ouvrir la publication sur X",
    "post_text": "Who else is still in Chapter 1 in GTA 6, exploring every inch of the first area between missions? We didn't wait a decade just to finish the game in one week, especially when the next Rockstar title is probably years away."
+  },
+  {
+   "id": "x-joueur-accouchement-compagne-gtalphaintel-2026-11-29",
+   "title": "GTA 6 : un joueur critiqué pour avoir joué pendant l'accouchement de sa compagne, selon @GTAlphaintel",
+   "summary": "@GTAlphaintel relaie l'histoire d'un joueur critiqué en ligne pour avoir joué à GTA 6 pendant que sa compagne accouchait. Il avait publié un message sur le choix de Lucia plutôt que la sortie de couple. Histoire rapportée par un seul compte, non vérifiée.",
+   "url": "https://x.com/GTAlphaintel/status/2126957862064980413",
+   "platform": "X",
+   "author": "@GTAlphaintel",
+   "status": "Rumeur",
+   "published_at": "2026-11-29T08:34:05.000Z",
+   "checked_at": "2026-11-29T20:13:10+01:00",
+   "evidence": "Vues relevées le 29/11 19 h 07 UTC dans data/x_alertes.json : 21 949 vues, 51 likes, 3 signets. Relayé par un seul compte, sans source directe.",
+   "visual": "Joueur critiqué",
+   "image": "https://pbs.twimg.com/media/HYR45U5bsAA4FYW?format=jpg&name=360x360",
+   "image_alt": "Image du post de @GTAlphaintel sur un joueur critiqué pour avoir joué à GTA 6",
+   "image_credit": "@GTAlphaintel sur X",
+   "embed_type": "x",
+   "cta": "Ouvrir la publication sur X",
+   "post_text": "A man faced online backlash after playing GTA VI while his wife was in labor. \"When your girl is about to give birth but Lucia wants to go on a date,\" he proudly posted."
   },
   {
    "id": "x-story-done-playstationsize-2026-11-29",
@@ -8131,6 +8188,11 @@
    "at": "2026-11-29T18:12:46+01:00",
    "label": "Passage Claude Haiku (Matière X, veille 2 h)",
    "summary": "1 sujet ajouté (chapitre 1, @GTAVI_Countdown, 29 988 vues, data/x_alertes.json maj 17 h 04 UTC). Autres posts relevés sous le seuil de 20 000 vues et sans reprise par 2 comptes (dont GTAlphaintel, 19 974 vues)."
+  },
+  {
+   "at": "2026-11-29T20:13:10+01:00",
+   "label": "Passage Claude Haiku (Matière X, veille 2 h)",
+   "summary": "3 sujets ajoutés, tous relevés dans data/x_alertes.json (maj 29/11 19 h 07 UTC) : méthode pour semer la police (108 102 vues), réglage PS5 (22 328 vues), joueur pendant un accouchement (21 949 vues). Un seul compte pour les deux derniers, statut Rumeur. Autres posts sous le seuil de 20 000 vues ou sans reprise."
   }
  ],
  "coverage": {
