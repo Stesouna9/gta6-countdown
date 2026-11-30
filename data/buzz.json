@@ -1,8 +1,46 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-11-30T22:13:26+01:00",
+  "updated_at": "2026-12-01T00:13:11+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
+    {
+      "id": "x-2127533181519696089-players-voice-game-awards-rockstar",
+      "title": "GTA 6 : en lice pour le Players' Voice des Game Awards, le vote ouvert jusqu'au 1er décembre",
+      "summary": "Rockstar remercie la communauté et annonce que GTA VI est nominé au Players' Voice des Game Awards. Le vote du premier tour est ouvert jusqu'à 21 h (heure de New York) le 1er décembre, sur le site des Game Awards.",
+      "url": "https://x.com/RockstarGames/status/2127533181519696089",
+      "platform": "X",
+      "author": "@RockstarGames",
+      "status": "Officiel",
+      "published_at": "2026-11-30T22:40:12.000Z",
+      "checked_at": "2026-12-01T00:13:11+01:00",
+      "evidence": "Vues relevées dans data/x_alertes.json (maj du 30/11 à 23 h 04 UTC) : 231 411 vues ; 605 replies, 1 296 reposts, 13 213 likes, 527 bookmarks.",
+      "visual": "Rockstar Game Awards",
+      "image": "https://pbs.twimg.com/media/HYaEJmsX0AA0pON?format=jpg&name=small",
+      "image_alt": "Post officiel de @RockstarGames annonçant la nomination de GTA VI au Players' Voice",
+      "image_credit": "@RockstarGames sur X",
+      "embed_type": "x",
+      "cta": "Ouvrir la publication sur X",
+      "post_text": "Thank you to the community for all the tremendous support for Grand Theft Auto VI. We're honored to be up for the Players' Voice award at @thegameawards."
+    },
+    {
+      "id": "x-2127485900548645195-heures-playstation-compteur-gta6hubfr",
+      "title": "GTA 6 : les heures PlayStation ne correspondent pas forcément au compteur du jeu, selon @gta6hubfr",
+      "summary": "Le compte @gta6hubfr signale que le temps affiché par PlayStation peut différer du temps enregistré dans la partie. Pour le vérifier, il indique Progression, puis Statistiques, dans le jeu. Un seul compte relaie l'information : la manipulation n'a pas été vérifiée par la veille.",
+      "url": "https://x.com/gta6hubfr/status/2127485900548645195",
+      "platform": "X",
+      "author": "@gta6hubfr",
+      "status": "Rumeur",
+      "published_at": "2026-11-30T19:32:20.000Z",
+      "checked_at": "2026-12-01T00:13:11+01:00",
+      "evidence": "Vues relevées dans data/x_alertes.json (maj du 30/11 à 23 h 04 UTC) : 32 335 vues ; 6 replies, 1 repost, 104 likes, 28 bookmarks.",
+      "visual": "Heures PlayStation",
+      "image": "https://pbs.twimg.com/media/HYZY4vkWEAA72eR?format=jpg&name=small",
+      "image_alt": "Post de @gta6hubfr sur les heures PlayStation et le compteur de GTA VI",
+      "image_credit": "@gta6hubfr sur X",
+      "embed_type": "x",
+      "cta": "Ouvrir la publication sur X",
+      "post_text": "Petite info : les heures affichées par PlayStation ne correspondent pas forcément au compteur de GTA VI. Pour voir le temps enregistré dans votre partie : Progression, puis Statistiques."
+    },
     {
       "id": "x-2127478215392604452",
       "title": "GTA 6 : Marcus Thuram dédie sa célébration à Lucia, selon @GTAlphaintel",
@@ -8490,6 +8528,11 @@
       "at": "2026-11-30T22:13:26+01:00",
       "label": "Passage Claude Haiku (Matière X, veille 2 h)",
       "summary": "3 sujets ajoutés : @GTAlphaintel (25 673 vues vues) ; @GTAVI_Countdown (34 232 vues vues) ; @GTAVI_Countdown (28 309 vues vues). Seuil de 20 000 vues atteint, un seul compte relaie chacun : statut Rumeur. Écarté : Edwina Rai (déjà publié le 30/11 à 15 h 32)."
+    },
+    {
+      "at": "2026-12-01T00:13:11+01:00",
+      "label": "Passage Claude Haiku (Matière X, veille 2 h)",
+      "summary": "2 sujets ajoutés : @RockstarGames (231 411 vues, Officiel) ; @gta6hubfr (32 335 vues, Rumeur, un seul compte). Écartés : posts sous 20 000 vues sans reprise (Xbox 60 fps, Billboard, Manni Perez) ; « The perfect GTA transition » (contenu non identifiable)."
     }
   ],
   "coverage": {
