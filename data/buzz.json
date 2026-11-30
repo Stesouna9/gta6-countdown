@@ -1,8 +1,27 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-11-30T18:12:00+01:00",
+  "updated_at": "2026-11-30T20:13:10+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
+    {
+      "id": "x-anthropic-claude-recompilation-gtalphaintel-2026-11-30",
+      "title": "GTA 6 : Anthropic restreint Claude pour le reverse engineering des jeux, après une recompilation en sept jours",
+      "summary": "@GTAlphaintel relaie que Anthropic aurait empêché Claude d'aider à la rétro-ingénierie de jeux vidéo, après une recompilation de GTA 6 en sept jours. Le sujet est repris par plusieurs médias (MP1st, TweakTown, Frandroid) qui décrivent des ports PC non officiels bloqués par Claude. Recompilation partielle, sans code source fuité : le relais vient d'un seul compte sur X.",
+      "url": "https://x.com/GTAlphaintel/status/2127463923251290490",
+      "platform": "X",
+      "author": "@GTAlphaintel",
+      "status": "Rapporté",
+      "published_at": "2026-11-30T18:05:00.000Z",
+      "checked_at": "2026-11-30T20:13:10+01:00",
+      "evidence": "Vues relevées dans data/x_alertes.json (maj du 30/11, 18 h 17 UTC) : 4 094 vues, 8 j'aime, 2 republications, 4 réponses. Corroboration presse dans data/presse.json : MP1st (29/11), TweakTown et Frandroid (30/11).",
+      "visual": "Claude IA",
+      "image": "https://pbs.twimg.com/media/HYY3mGdasAAM7fd?format=jpg&name=360x360",
+      "image_alt": "Image du post de @GTAlphaintel sur Claude et la recompilation de GTA 6",
+      "image_credit": "@GTAlphaintel sur X",
+      "embed_type": "x",
+      "cta": "Ouvrir la publication sur X",
+      "post_text": "Anthropic blocked Claude from reverse-engineering video games after GTA 6 was recompiled in just seven days"
+    },
     {
       "id": "x-edwina-rai-kat-video-2026-11-30",
       "title": "GTA 6 : l'actrice de Kat, Edwina Rai, confirme son rôle dans une nouvelle vidéo",
@@ -8404,6 +8423,11 @@
       "at": "2026-11-30T18:12:00+01:00",
       "label": "Passage Claude Haiku (Matière X, veille 2 h)",
       "summary": "1 sujet ajouté : relais par @GTAVI_Countdown (27 032 vues) de la vidéo d'Edwina Rai, actrice de Kat. Déjà couverts, ignorés : notes, taille et déploiement de la mise à jour (@gtasix_), et le retrait de la première personne (même sujet que les notes)."
+    },
+    {
+      "at": "2026-11-30T20:13:10+01:00",
+      "label": "Passage Claude Haiku (Matière X, veille 2 h)",
+      "summary": "1 sujet ajouté : Anthropic et Claude face à la recompilation de GTA 6 (@GTAlphaintel, 4 094 vues, repris par MP1st, TweakTown, Frandroid). Seuil de 20 000 vues ou 2 relais non atteint côté X ; retenu car la presse le corrobore. Écartés, déjà couverts : notes et déploiement de la mise à jour 930.087.001 (@GTAlphaintel, @gta6hubfr), Manni Perez remerciant ses abonnés (même sujet que le 26/11). Autres posts sous le seuil : « hype is dead », chapitre 1 (@GTAVI_Countdown, 9 447 et 15 909 vues, un seul compte)."
     }
   ],
   "coverage": {
