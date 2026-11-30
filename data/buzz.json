@@ -1,8 +1,27 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-11-30T08:13:00+01:00",
+  "updated_at": "2026-11-30T10:13:25+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
+    {
+      "id": "x-police-gta5-gta6-video-gtavi_countdown-2026-11-30",
+      "title": "GTA 6 : une vidéo compare la police de GTA 5 à celle de GTA 6, @GTAVI_Countdown",
+      "summary": "@GTAVI_Countdown publie une vidéo qui oppose une scène de police dans GTA 5 (« on l'a perdu, toutes les unités retournent en patrouille ») à la suite « pendant ce temps dans GTA 6 ». C'est un montage de fan, sans information officielle sur le jeu.",
+      "url": "https://x.com/GTAVI_Countdown/status/2127237725829128452",
+      "platform": "X",
+      "author": "@GTAVI_Countdown",
+      "status": "Création de fan",
+      "published_at": "2026-11-30T03:06:10.000Z",
+      "checked_at": "2026-11-30T10:13:25+01:00",
+      "evidence": "Vues relevées dans data/x_alertes.json (maj du 30/11, 09 h 04 UTC) : 286 927 vues, 12 080 j'aime, 547 republications, 1 251 signets, 73 réponses. Aucun autre compte relevé.",
+      "visual": "Police GTA 5",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2127237542479081472/img/xChiApSbSrcNC1PB.jpg",
+      "image_alt": "Image de la vidéo de @GTAVI_Countdown : une scène de police",
+      "image_credit": "@GTAVI_Countdown sur X",
+      "embed_type": "x",
+      "cta": "Ouvrir la publication sur X",
+      "post_text": "Cops in GTA 5: “We lost him, all units return to patrol” Meanwhile in GTA 6:"
+    },
     {
       "id": "x-jason-a-l-armee-gtavi_countdown-2026-11-30",
       "title": "GTA 6 : des photos rares de Jason à l'armée, selon @GTAVI_Countdown",
@@ -8265,6 +8284,11 @@
       "at": "2026-11-30T08:13:00+01:00",
       "label": "Passage Claude Haiku (Matière X, veille 2 h)",
       "summary": "3 sujets ajoutés depuis x_alertes.json (maj 07 h 01 UTC) : photos de Jason à l'armée (774 802 vues), casting pour le lancement (333 115), mod vignette PS5 (101 138). Non retenus pour ce passage, limite de 3 atteinte : Cops/GTA 6 en vidéo (193 761 vues, vidéo) et Mandy dans la maison (29 615 vues, un compte) ; à reprendre au passage suivant si encore relevés."
+    },
+    {
+      "at": "2026-11-30T10:13:25+01:00",
+      "label": "Passage Claude Haiku (Matière X, veille 2 h)",
+      "summary": "1 sujet ajouté depuis x_alertes.json (maj 09 h 04 UTC) : vidéo police GTA 5 / GTA 6 (286 927 vues, @GTAVI_Countdown). Déjà présents, non ajoutés : photos de Jason, casting du lancement, mod vignette (passage de 08 h 13). Non retenus : Billboard n°1 @gtasix_ (16 716 vues, un compte) ; 29 ans de la franchise @GTAVI_Countdown (14 362 vues) ; rupture de stock PS5 @GTAlphaintel (15 825 vues) : sous le seuil de 20 000 vues et un seul compte."
     }
   ],
   "coverage": {
