@@ -1,8 +1,65 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-11-30T00:12:58+01:00",
+  "updated_at": "2026-11-30T08:13:00+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
+    {
+      "id": "x-jason-a-l-armee-gtavi_countdown-2026-11-30",
+      "title": "GTA 6 : des photos rares de Jason à l'armée, selon @GTAVI_Countdown",
+      "summary": "@GTAVI_Countdown publie des photos rares de Jason pendant son passage dans l'armée, dans l'univers de GTA 6. Le compte ne précise pas la source des images. Un seul compte les relaie dans les relevés de la veille.",
+      "url": "https://x.com/GTAVI_Countdown/status/2127214522830115024",
+      "platform": "X",
+      "author": "@GTAVI_Countdown",
+      "status": "Rumeur",
+      "published_at": "2026-11-30T01:33:58.000Z",
+      "checked_at": "2026-11-30T08:13:00+01:00",
+      "evidence": "Vues relevées dans data/x_alertes.json (maj du 30/11, 07 h 01 UTC) : 774 802 vues, 13 819 j'aime, 720 republications, 1 786 signets, 84 réponses. Aucun autre compte relevé.",
+      "visual": "Jason à l'armée",
+      "image": "https://pbs.twimg.com/media/HYViME6W8AARay2?format=jpg&name=small",
+      "image_alt": "Image du post de @GTAVI_Countdown : photos de Jason à l'armée",
+      "image_credit": "@GTAVI_Countdown sur X",
+      "embed_type": "x",
+      "cta": "Ouvrir la publication sur X",
+      "post_text": "Rare pictures of Jason during his time in the army in GTA 6."
+    },
+    {
+      "id": "x-casting-du-lancement-gtasix_-2026-11-30",
+      "title": "GTA 6 : le casting photographié pour fêter le lancement, selon @gtasix_",
+      "summary": "@gtasix_ relaie une image du casting de GTA 6 réunie pour fêter le lancement du jeu, créditée à @GameRoll_. Le post ne donne ni le lieu ni la date de la photo. Un seul compte la relaie dans les relevés.",
+      "url": "https://x.com/gtasix_/status/2127226343645462758",
+      "platform": "X",
+      "author": "@gtasix_",
+      "status": "Rumeur",
+      "published_at": "2026-11-30T02:20:56.000Z",
+      "checked_at": "2026-11-30T08:13:00+01:00",
+      "evidence": "Vues relevées dans data/x_alertes.json (maj du 30/11, 07 h 01 UTC) : 333 115 vues, 12 584 j'aime, 639 republications, 1 006 signets, 71 réponses. Source créditée : @GameRoll_ (non relevée dans les alertes).",
+      "visual": "Casting du lancement",
+      "image": "https://pbs.twimg.com/media/HYVtFIyXwAA5hNa?format=jpg&name=small",
+      "image_alt": "Image du post de @gtasix_ : le casting de GTA 6 pour le lancement",
+      "image_credit": "@gtasix_ sur X (photo @GameRoll_)",
+      "embed_type": "x",
+      "cta": "Ouvrir la publication sur X",
+      "post_text": "The GTA 6 cast celebrating the game’s launch.\n\n(Via \n@GameRoll_\n)"
+    },
+    {
+      "id": "x-mod-vignette-ps5-gtavi_countdown-2026-11-30",
+      "title": "GTA 6 : un mod supprime l'effet de vignette sur PS5 jailbreakée",
+      "summary": "@GTAVI_Countdown signale un mod qui retire complètement l'effet de vignette du jeu sur les PS5 jailbreakées. Le post espère que Rockstar ajoutera une option pour le désactiver. Mod non vérifié par la veille ; un seul compte le relaie dans les relevés.",
+      "url": "https://x.com/GTAVI_Countdown/status/2127179546323738752",
+      "platform": "X",
+      "author": "@GTAVI_Countdown",
+      "status": "Rumeur",
+      "published_at": "2026-11-29T23:14:59.000Z",
+      "checked_at": "2026-11-30T08:13:00+01:00",
+      "evidence": "Vues relevées dans data/x_alertes.json (maj du 30/11, 07 h 01 UTC) : 101 138 vues, 3 415 j'aime, 97 republications, 401 signets, 68 réponses. Aucun autre compte relevé.",
+      "visual": "Mod vignette PS5",
+      "image": "https://pbs.twimg.com/media/HYVCV22XAAAye3F?format=jpg&name=small",
+      "image_alt": "Image du post de @GTAVI_Countdown : mod GTA 6 sur PS5 jailbreakée",
+      "image_credit": "@GTAVI_Countdown sur X",
+      "embed_type": "x",
+      "cta": "Ouvrir la publication sur X",
+      "post_text": "A new GTA 6 mod completely removes the vignette effect on jailbroken PS5 consoles.\n\nHopefully Rockstar adds an option to toggle it off."
+    },
     {
       "id": "x-semer-police-braquage-gtavi-countdown-2026-11-29",
       "title": "GTA 6 : une méthode pour semer la police après un braquage, selon @GTAVI_Countdown",
@@ -8203,6 +8260,11 @@
       "at": "2026-11-30T00:12:58+01:00",
       "label": "Passage Claude Haiku (Matière X, veille 2 h)",
       "summary": "0 sujet ajouté. data/x_alertes.json (maj 29/11 23 h UTC) : 9 posts GTA6. Les 3 au-dessus de 20 000 vues déjà publiés. Mandy/glitch (GTAlphaintel, 16 840 vues) et album Billboard (gtasix_, 9 561 vues) sous le seuil, sans second compte ni corroboration presse dans data/presse.json. Reste (3 828 et moins) sous le seuil."
+    },
+    {
+      "at": "2026-11-30T08:13:00+01:00",
+      "label": "Passage Claude Haiku (Matière X, veille 2 h)",
+      "summary": "3 sujets ajoutés depuis x_alertes.json (maj 07 h 01 UTC) : photos de Jason à l'armée (774 802 vues), casting pour le lancement (333 115), mod vignette PS5 (101 138). Non retenus pour ce passage, limite de 3 atteinte : Cops/GTA 6 en vidéo (193 761 vues, vidéo) et Mandy dans la maison (29 615 vues, un compte) ; à reprendre au passage suivant si encore relevés."
     }
   ],
   "coverage": {
