@@ -1,8 +1,65 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-11-30T20:13:10+01:00",
+  "updated_at": "2026-11-30T22:13:26+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
+    {
+      "id": "x-2127478215392604452",
+      "title": "GTA 6 : Marcus Thuram dédie sa célébration à Lucia, selon @GTAlphaintel",
+      "summary": "L'attaquant de l'Inter Milan Marcus Thuram a dédié sa célébration de but à Lucia Caminos, personnage de GTA 6, selon un post de @GTAlphaintel. Un seul compte relaie l'information à ce stade : la vidéo du match n'a pas été vérifiée par la veille.",
+      "url": "https://x.com/GTAlphaintel/status/2127478215392604452",
+      "platform": "X",
+      "author": "@GTAlphaintel",
+      "status": "Rumeur",
+      "published_at": "2026-11-30T19:01:47.000Z",
+      "checked_at": "2026-11-30T22:13:26+01:00",
+      "evidence": "Vues relevées dans data/x_alertes.json (maj du 30/11  21 h 01 UTC) : 25 673 vues ; 5 replies  3 reposts  175 likes  9 bookmarks  25673 views.",
+      "visual": "Thuram Lucia",
+      "image": "https://pbs.twimg.com/media/HYZSFd_aoAA1AAd?format=jpg&name=360x360",
+      "image_alt": "Post de @GTAlphaintel : Marcus Thuram et la célébration dédiée à Lucia",
+      "image_credit": "@GTAlphaintel sur X",
+      "embed_type": "x",
+      "cta": "Ouvrir la publication sur X",
+      "post_text": "Inter Milan striker Marcus Thuram dedicated his goal celebration to GTA 6's Lucia Caminos"
+    },
+    {
+      "id": "x-2127461254952300698",
+      "title": "GTA 6 : « Le hype est mort », un post de @GTAVI_Countdown fait 34 000 vues",
+      "summary": "Le compte @GTAVI_Countdown publie « The GTA 6 hype is dead » : une opinion, pas une information. Le post fait 1 853 j'aime et 114 republications, et suscite 46 réponses.",
+      "url": "https://x.com/GTAVI_Countdown/status/2127461254952300698",
+      "platform": "X",
+      "author": "@GTAVI_Countdown",
+      "status": "Rumeur",
+      "published_at": "2026-11-30T17:54:24.000Z",
+      "checked_at": "2026-11-30T22:13:26+01:00",
+      "evidence": "Vues relevées dans data/x_alertes.json (maj du 30/11  21 h 01 UTC) : 34 232 vues ; 46 replies  114 reposts  1853 likes  70 bookmarks  34232 views.",
+      "visual": "Hype GTA 6",
+      "image": "https://pbs.twimg.com/media/HYZCJm_W8AAdwyb?format=jpg&name=small",
+      "image_alt": "Post de @GTAVI_Countdown : « The GTA 6 hype is dead »",
+      "image_credit": "@GTAVI_Countdown sur X",
+      "embed_type": "x",
+      "cta": "Ouvrir la publication sur X",
+      "post_text": "“The GTA 6 hype is dead”"
+    },
+    {
+      "id": "x-2127448435808977146",
+      "title": "GTA 6 : après le chapitre 1, un joueur juge le jeu « le meilleur jamais fait »",
+      "summary": "Un post de @GTAVI_Countdown affirme avoir terminé le chapitre 1 de GTA 6 et le juge « le meilleur jeu jamais fait ». C'est le témoignage d'un joueur, non vérifiable, relayé par un seul compte.",
+      "url": "https://x.com/GTAVI_Countdown/status/2127448435808977146",
+      "platform": "X",
+      "author": "@GTAVI_Countdown",
+      "status": "Rumeur",
+      "published_at": "2026-11-30T17:03:27.000Z",
+      "checked_at": "2026-11-30T22:13:26+01:00",
+      "evidence": "Vues relevées dans data/x_alertes.json (maj du 30/11  21 h 01 UTC) : 28 309 vues ; 34 replies  76 reposts  1650 likes  65 bookmarks  28309 views.",
+      "visual": "Chapitre 1",
+      "image": "https://pbs.twimg.com/media/HYY28xOWgAAUwF_?format=jpg&name=small",
+      "image_alt": "Post de @GTAVI_Countdown : le chapitre 1 de GTA 6 jugé « le meilleur jeu »",
+      "image_credit": "@GTAVI_Countdown sur X",
+      "embed_type": "x",
+      "cta": "Ouvrir la publication sur X",
+      "post_text": "After completing chapter 1 in GTA 6, can confidently say this is the greatest game ever made."
+    },
     {
       "id": "x-anthropic-claude-recompilation-gtalphaintel-2026-11-30",
       "title": "GTA 6 : Anthropic restreint Claude pour le reverse engineering des jeux, après une recompilation en sept jours",
@@ -8428,6 +8485,11 @@
       "at": "2026-11-30T20:13:10+01:00",
       "label": "Passage Claude Haiku (Matière X, veille 2 h)",
       "summary": "1 sujet ajouté : Anthropic et Claude face à la recompilation de GTA 6 (@GTAlphaintel, 4 094 vues, repris par MP1st, TweakTown, Frandroid). Seuil de 20 000 vues ou 2 relais non atteint côté X ; retenu car la presse le corrobore. Écartés, déjà couverts : notes et déploiement de la mise à jour 930.087.001 (@GTAlphaintel, @gta6hubfr), Manni Perez remerciant ses abonnés (même sujet que le 26/11). Autres posts sous le seuil : « hype is dead », chapitre 1 (@GTAVI_Countdown, 9 447 et 15 909 vues, un seul compte)."
+    },
+    {
+      "at": "2026-11-30T22:13:26+01:00",
+      "label": "Passage Claude Haiku (Matière X, veille 2 h)",
+      "summary": "3 sujets ajoutés : @GTAlphaintel (25 673 vues vues) ; @GTAVI_Countdown (34 232 vues vues) ; @GTAVI_Countdown (28 309 vues vues). Seuil de 20 000 vues atteint, un seul compte relaie chacun : statut Rumeur. Écarté : Edwina Rai (déjà publié le 30/11 à 15 h 32)."
     }
   ],
   "coverage": {
