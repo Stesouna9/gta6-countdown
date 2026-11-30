@@ -1,8 +1,27 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-11-30T16:12:00+01:00",
+  "updated_at": "2026-11-30T18:12:00+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
+    {
+      "id": "x-edwina-rai-kat-video-2026-11-30",
+      "title": "GTA 6 : l'actrice de Kat, Edwina Rai, confirme son rôle dans une nouvelle vidéo",
+      "summary": "@GTAVI_Countdown relaie une vidéo d'Edwina Rai, actrice du personnage de Kat, qui confirme sa participation à GTA 6. Elle dit aussi être enceinte, comme son personnage dans le jeu. Vidéo non vérifiée par la veille : le relais vient d'un seul compte.",
+      "url": "https://x.com/GTAVI_Countdown/status/2127425539522670764",
+      "platform": "X",
+      "author": "@GTAVI_Countdown",
+      "status": "Rapporté",
+      "published_at": "2026-11-30T15:32:28.000Z",
+      "checked_at": "2026-11-30T18:12:00+01:00",
+      "evidence": "Vues relevées dans data/x_alertes.json (maj du 30/11, 14 h 12 UTC) : 27 032 vues, 1 326 j'aime, 84 republications, 140 signets, 17 réponses. Publication de la veille (30/11) ; pas de reprise recoupée par un autre compte dans le relevé.",
+      "visual": "Actrice de Kat",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2127425236773617664/img/1mjq_4YC7oFkJKim.jpg",
+      "image_alt": "Image de la vidéo publiée par @GTAVI_Countdown sur Edwina Rai",
+      "image_credit": "@GTAVI_Countdown sur X",
+      "embed_type": "x",
+      "cta": "Ouvrir la publication sur X",
+      "post_text": "Kat's actress, Edwina Rai shares a new video confirming her role in GTA 6."
+    },
     {
       "id": "x-notes-maj-gtasix-2026-11-30",
       "title": "GTA 6 : les notes de la mise à jour du matin, missions bloquées et plantages corrigés",
@@ -8380,6 +8399,11 @@
       "at": "2026-11-30T16:12:00+01:00",
       "label": "Passage Claude Haiku (Matière X, veille 2 h)",
       "summary": "2 sujets ajoutés. x_alertes.json (maj 14 h 12 UTC) : posts ≥ 20 000 vues sur la mise à jour du 30/11 (notes, taille, déploiement). Déjà publiés par un autre passage (ignorés ici) : x-deploiement-maj-playstationsize-2026-11-30. Non retenus : première personne retirée @GTAVI_Countdown (41 981 vues, un seul compte) ; cops GTA 5 @GTAVI_Countdown (516 873 vues, humour, pas une info) ; cast fêtant le lancement @gtasix_ (645 317 vues, image sans fait nouveau) ; anniversaire de la franchise @GTAVI_Countdown (24 544 vues, hors GTA 6) ; armes les plus puissantes @GTAlphaintel (9 677 vues) ; bonus de précommande @GTAlphaintel (10 333 vues, un seul compte). Notes : les numéros de version diffèrent selon les comptes."
+    },
+    {
+      "at": "2026-11-30T18:12:00+01:00",
+      "label": "Passage Claude Haiku (Matière X, veille 2 h)",
+      "summary": "1 sujet ajouté : relais par @GTAVI_Countdown (27 032 vues) de la vidéo d'Edwina Rai, actrice de Kat. Déjà couverts, ignorés : notes, taille et déploiement de la mise à jour (@gtasix_), et le retrait de la première personne (même sujet que les notes)."
     }
   ],
   "coverage": {
