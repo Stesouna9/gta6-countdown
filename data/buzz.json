@@ -1,8 +1,46 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-11-30T14:13:00+01:00",
+  "updated_at": "2026-11-30T16:12:00+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
+    {
+      "id": "x-notes-maj-gtasix-2026-11-30",
+      "title": "GTA 6 : les notes de la mise à jour du matin, missions bloquées et plantages corrigés",
+      "summary": "@gtasix_ publie les notes de mise à jour de GTA 6 sur PS5 et Xbox Series X|S : blocages de missions dans tous les chapitres, météo bloquée, plantages, écrans noirs, problèmes audio et faux avertissements de sauvegarde automatique corrigés, ainsi qu'un bug de fréquence d'image sur Xbox après reprise du jeu. Notes relayées par ce compte, non vérifiées sur le site de Rockstar par la veille.",
+      "url": "https://x.com/gtasix_/status/2127349950686142949",
+      "platform": "X",
+      "author": "@gtasix_",
+      "status": "Rapporté",
+      "published_at": "2026-11-30T10:32:07.000Z",
+      "checked_at": "2026-11-30T16:12:00+01:00",
+      "evidence": "Vues relevées dans data/x_alertes.json (maj du 30/11, 14 h 12 UTC) : 735 970 vues, 9 331 j'aime, 518 republications, 1 269 signets, 345 réponses. Repris le même matin par @GTAVI_Countdown (fonctionnalité de première personne retirée, météo corrigée) et @PlaystationSize. Les numéros de version diffèrent selon les comptes (930.087.001 chez @gta6hubfr, 01.003.000 chez @PlaystationSize) : non tranché.",
+      "visual": "Notes de mise à jour",
+      "image": "https://pbs.twimg.com/media/HYXdaxKXQAAPEH8?format=jpg&name=360x360",
+      "image_alt": "Image du post de @gtasix_ annonçant les notes de la mise à jour GTA 6",
+      "image_credit": "@gtasix_ sur X",
+      "embed_type": "x",
+      "cta": "Ouvrir la publication sur X",
+      "post_text": "Rockstar Games has released the patch notes for today’s GTA 6 update."
+    },
+    {
+      "id": "x-taille-maj-ps5-xbox-gtasix-2026-11-30",
+      "title": "GTA 6 : la mise à jour pèse 1,18 Go sur PS5 et 2,34 Go sur Xbox Series",
+      "summary": "@gtasix_ annonce la mise à jour de GTA 6 disponible sur PS5 et Xbox Series X|S, avec une taille de 1,178 Go sur PS5 et de 2,34 Go sur Xbox Series X|S. Le chiffre vient d'un seul compte ; la veille ne l'a pas recoupé avec une source officielle.",
+      "url": "https://x.com/gtasix_/status/2127344765532307702",
+      "platform": "X",
+      "author": "@gtasix_",
+      "status": "Rapporté",
+      "published_at": "2026-11-30T10:11:30.000Z",
+      "checked_at": "2026-11-30T16:12:00+01:00",
+      "evidence": "Vues relevées dans data/x_alertes.json (maj du 30/11, 14 h 12 UTC) : 232 359 vues, 4 735 j'aime, 198 republications, 224 signets, 115 réponses. Le déploiement est aussi signalé par @PlaystationSize (246 640 vues) et @gta6hubfr.",
+      "visual": "Taille du téléchargement",
+      "image": "https://pbs.twimg.com/media/HYXYyaBWkAAdH8H?format=jpg&name=360x360",
+      "image_alt": "Image du post de @gtasix_ annonçant la mise à jour GTA 6 et sa taille",
+      "image_credit": "@gtasix_ sur X",
+      "embed_type": "x",
+      "cta": "Ouvrir la publication sur X",
+      "post_text": "A new GTA 6 update is now live on PS5 and Xbox Series X|S. PS5: 1.178 GB Xbox Series X|S: 2.34 GB"
+    },
     {
       "id": "x-update-01003000-playstationsize-2026-11-30",
       "title": "GTA 6 : la mise à jour 01.003.000 est déployée sur PS5 et Xbox, selon @PlaystationSize",
@@ -8337,6 +8375,11 @@
       "at": "2026-11-30T14:13:00+01:00",
       "label": "Passage Claude Haiku (Matière X, veille 2 h)",
       "summary": "1 sujet ajouté depuis x_alertes.json (maj 13 h 10 UTC) : PS5 et PS5 Pro en rupture (GTAlphaintel, 21 498 vues, un compte, statut Rumeur). Les 3 autres posts ≥ 20 000 vues (mise à jour, casting, Jason, police) étaient déjà publiés. Non retenus : vignette/patch notes sous seuil ; guide des armes 7 587 vues ; pré-commandes 9 036 vues ; franchise 29 ans (22 868 vues, sujet hors GTA 6). Presse : pas de corroboration trouvée."
+    },
+    {
+      "at": "2026-11-30T16:12:00+01:00",
+      "label": "Passage Claude Haiku (Matière X, veille 2 h)",
+      "summary": "2 sujets ajoutés. x_alertes.json (maj 14 h 12 UTC) : posts ≥ 20 000 vues sur la mise à jour du 30/11 (notes, taille, déploiement). Déjà publiés par un autre passage (ignorés ici) : x-deploiement-maj-playstationsize-2026-11-30. Non retenus : première personne retirée @GTAVI_Countdown (41 981 vues, un seul compte) ; cops GTA 5 @GTAVI_Countdown (516 873 vues, humour, pas une info) ; cast fêtant le lancement @gtasix_ (645 317 vues, image sans fait nouveau) ; anniversaire de la franchise @GTAVI_Countdown (24 544 vues, hors GTA 6) ; armes les plus puissantes @GTAlphaintel (9 677 vues) ; bonus de précommande @GTAlphaintel (10 333 vues, un seul compte). Notes : les numéros de version diffèrent selon les comptes."
     }
   ],
   "coverage": {
