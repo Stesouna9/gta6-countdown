@@ -1,8 +1,46 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-01T10:13:00+01:00",
+  "updated_at": "2026-12-01T12:12:55+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
+    {
+      "id": "x-avis-sans-spoiler-rockstarnewsfra-2026-12-01",
+      "title": "GTA 6 : l'avis sans spoiler de @RockstarNewsFRA, entre histoire marquante et ventre mou",
+      "summary": "@RockstarNewsFRA publie un avis sans spoiler sur GTA 6 : une histoire stressante et touchante, mais un ventre mou sur 2 ou 3 passages, et des personnages (Raul, Cal, Dre Quan, Real Dimez) jugés très bien écrits. Vidéo et post du compte, qui ne cite aucune source externe.",
+      "url": "https://x.com/RockstarNewsFRA/status/2127674060893196328",
+      "author": "@RockstarNewsFRA",
+      "status": "Création de fan",
+      "published_at": "2026-12-01T08:00:01.000Z",
+      "checked_at": "2026-12-01T12:12:55+01:00",
+      "evidence": "Vues relevées dans data/x_alertes.json (maj du 01/12 à 11 h 01 UTC) : 62 873 vues, 467 j'aime, 17 republications, 92 signets, 20 réponses. Un seul compte dans les relevés.",
+      "visual": "Avis joueurs",
+      "image": "https://pbs.twimg.com/media/HYbivs3WwAAQdgN?format=jpg&name=small",
+      "image_alt": "Visuel du post « Mon avis sur GTA 6 sans spoiler » de @RockstarNewsFRA",
+      "image_credit": "@RockstarNewsFRA sur X",
+      "post_text": "Mon avis sur GTA 6 SANS SPOILER ! Les plus : l'histoire, très stressante et touchante, mais passionnante malgré 2/3 ventres mou.",
+      "platform": "X",
+      "embed_type": "x",
+      "cta": "Ouvrir la publication sur X"
+    },
+    {
+      "id": "x-relation-fin-jason-lucia-gtalphaintel-2026-12-01",
+      "title": "GTA 6 : le statut de relation avec Lucia et Jason dépendrait de la fin, selon @GTAlphaintel",
+      "summary": "@GTAlphaintel affirme que le statut de relation de Jason et Lucia dépend de la fin choisie. Le lien entre les deux personnages a bien un effet, mais d'autres facteurs entrent aussi dans la fin de partie. Le post ne détaille pas la mécanique.",
+      "url": "https://x.com/GTAlphaintel/status/2127553273548951575",
+      "author": "@GTAlphaintel",
+      "status": "Rumeur",
+      "published_at": "2026-12-01T00:00:03.000Z",
+      "checked_at": "2026-12-01T12:12:55+01:00",
+      "evidence": "Vues relevées dans data/x_alertes.json (maj du 01/12 à 11 h 01 UTC) : 21 410 vues, 226 j'aime, 7 republications, 12 signets, 4 réponses. Un seul compte dans les relevés ; mécanique non vérifiée.",
+      "visual": "Fin relation",
+      "image": "https://pbs.twimg.com/media/HYZhPqrbUAAi8Xl?format=jpg&name=360x360",
+      "image_alt": "Visuel du post de @GTAlphaintel sur la relation de Jason et Lucia selon la fin",
+      "image_credit": "@GTAlphaintel sur X",
+      "post_text": "Your GTA 6 relationship status is tied to your ending. Jason and Lucia's bond has an impact, but other factors also affect your endgame.",
+      "platform": "X",
+      "embed_type": "x",
+      "cta": "Ouvrir la publication sur X"
+    },
     {
       "id": "x-casting-photo-groupe-personnages-gtavi-countdown-2026-12-01",
       "title": "GTA 6 : photo de groupe du casting et des personnages qu'ils incarnent, selon @GTAVI_Countdown",
@@ -8619,6 +8657,11 @@
       "at": "2026-12-01T10:13:00+01:00",
       "label": "Passage Claude Haiku (Matière X, veille 2 h)",
       "summary": "1 sujet ajouté : photo de groupe du casting (75 958 vues, Rumeur, un seul compte). Écartés : première personne et dialogue de Cal (déjà publiés), astuce première personne de @gtasix_ (103 596 vues, même sujet que la fiche existante), posts sous 20 000 vues."
+    },
+    {
+      "at": "2026-12-01T12:12:55+01:00",
+      "label": "Passage Claude Haiku (Matière X, veille 2 h)",
+      "summary": "2 sujets ajoutés : avis sans spoiler de @RockstarNewsFRA (62 873 vues, Création de fan) ; statut de relation selon la fin, @GTAlphaintel (21 410 vues, Rumeur, un seul compte). Écartés : sous 20 000 vues sans reprise (arrestation d'un faux Jason, 15 282 vues, corroborée par Xboxygen ; carte à long terme, 16 744 ; PNJ et plomberie) ; déjà publiés (photo casting, première personne, Cal)."
     }
   ],
   "coverage": {
