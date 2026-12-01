@@ -1,8 +1,27 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-01T18:12:53+01:00",
+  "updated_at": "2026-12-01T20:12:58+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
+    {
+      "id": "x-cast-gta5-gta6-gtavi-countdown-2026-12-01",
+      "title": "GTA 6 : le casting de GTA 5 (2013) comparé à celui de GTA 6 (2026), selon @GTAVI_Countdown",
+      "summary": "@GTAVI_Countdown publie un comparatif des casts de GTA 5 (2013) et de GTA 6 (2026). Le post dépasse 80 000 vues ; un seul compte le relève dans les relevés et aucun article de presse ne le corrobore. Ce n'est pas la photo de groupe publiée plus haut : c'est une comparaison entre les deux jeux.",
+      "url": "https://x.com/GTAVI_Countdown/status/2127786298781954388",
+      "author": "@GTAVI_Countdown",
+      "status": "Rumeur",
+      "published_at": "2026-12-01T15:26:00.000Z",
+      "checked_at": "2026-12-01T20:12:58+01:00",
+      "evidence": "Vues relevées dans data/x_alertes.json (maj du 01/12 à 18 h 13 Paris) : 80 348 vues, 3 236 j'aime, 131 republications, 193 signets, 21 réponses. Un seul compte dans les relevés ; aucun article de presse corroborant dans data/presse.json.",
+      "visual": "Casts comparés",
+      "image": "https://pbs.twimg.com/media/HYdqK0cWwAA3Akf?format=jpg&name=small",
+      "image_alt": "Visuel du post « GTA 5 cast (2013) / GTA 6 cast (2026) » de @GTAVI_Countdown",
+      "image_credit": "@GTAVI_Countdown sur X",
+      "post_text": "GTA 5 cast (2013) / GTA 6 cast (2026)",
+      "platform": "X",
+      "embed_type": "x",
+      "cta": "Ouvrir la publication sur X"
+    },
     {
       "id": "x-missions-annexes-gtalphaintel-2026-12-01",
       "title": "GTA 6 : sept missions annexes à ne pas manquer, selon @GTAlphaintel",
@@ -8715,6 +8734,11 @@
       "at": "2026-12-01T18:12:53+01:00",
       "label": "Passage Claude Haiku (Matière X, veille 2 h)",
       "summary": "1 sujet ajouté : sept missions annexes (@GTAlphaintel, 24 884 vues à 15 h UTC, un seul compte). Écarté : photo casting GTA 5 / GTA 6 (@GTAVI_Countdown, 53 476 vues), même sujet que la photo de groupe du casting déjà publiée. Autres posts sous 20 000 vues et sans second compte. Presse : rien qui corrobore."
+    },
+    {
+      "at": "2026-12-01T20:12:58+01:00",
+      "label": "Passage Claude Haiku (Matière X, veille 2 h)",
+      "summary": "1 sujet ajouté : comparatif casts GTA 5 (2013) / GTA 6 (2026) (@GTAVI_Countdown, 80 348 vues à 15 h 26 UTC, un seul compte). Presse : rien qui corrobore. Autres posts sous 20 000 vues ou sans second compte."
     }
   ],
   "coverage": {
