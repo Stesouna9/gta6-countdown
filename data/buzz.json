@@ -1,8 +1,65 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-01T22:14:00+01:00",
+  "updated_at": "2026-12-02T00:13:04+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
+    {
+      "id": "x-manni-perez-1-million-gtavi-countdown-2026-12-01",
+      "title": "GTA 6 : Manni Perez, interprète de Lucia, atteint 1 million d'abonnés sur Instagram",
+      "summary": "@GTAVI_Countdown annonce que Manni Perez, qui joue Lucia, dépasse 1 million d'abonnés sur Instagram moins de deux semaines après la sortie du jeu. @gtasix_ relaie la même information. Ce n'est pas une annonce de Rockstar : le chiffre vient des comptes qui le relayent.",
+      "url": "https://x.com/GTAVI_Countdown/status/2127890424392040646",
+      "author": "@GTAVI_Countdown",
+      "status": "Rapporté",
+      "published_at": "2026-12-01T22:19:46.000Z",
+      "checked_at": "2026-12-02T00:13:04+01:00",
+      "evidence": "Vues relevées dans data/x_alertes.json (maj du 01/12 à 23 h 01 UTC) : 18 453 vues, 1 345 j’aime, 81 republications pour @GTAVI_Countdown ; 13 911 vues pour @gtasix_ (publication du 01/12 à 22 h 23 UTC). Deux comptes reprennent l’information.",
+      "visual": "Lucia, 1 M",
+      "image": "https://pbs.twimg.com/media/HYfI36jW0AAP8qy?format=jpg&name=360x360",
+      "image_alt": "Publication de @GTAVI_Countdown annonçant que Manni Perez atteint 1 million d’abonnés",
+      "image_credit": "@GTAVI_Countdown sur X",
+      "post_text": "Manni Perez (Lucia’s actress) is the first GTA 6 protagonist to reach 1 million followers within 2 weeks of launch.",
+      "platform": "X",
+      "embed_type": "x",
+      "cta": "Ouvrir la publication sur X"
+    },
+    {
+      "id": "x-ps-portal-cloud-gta6-gtavi-countdown-2026-12-01",
+      "title": "GTA 6 sur PS Portal sans PS5 : @GTAVI_Countdown annonce le streaming cloud",
+      "summary": "@GTAVI_Countdown affirme qu’on peut jouer à GTA 6 sur PS Portal, sans posséder de PS5, grâce au streaming cloud. Le post renvoie vers une page de vente PlayStation Direct. L’information n’est pas vérifiée ici sur le site de Sony : elle reste une affirmation d’un seul compte.",
+      "url": "https://x.com/GTAVI_Countdown/status/2127846175160078422",
+      "author": "@GTAVI_Countdown",
+      "status": "Rumeur",
+      "published_at": "2026-12-01T19:23:56.000Z",
+      "checked_at": "2026-12-02T00:13:04+01:00",
+      "evidence": "Vues relevées dans data/x_alertes.json (maj du 01/12 à 23 h 01 UTC) : 21 822 vues, 295 j’aime, 25 republications, 67 signets, 10 réponses. Un seul compte dans les relevés. Le lien du post est un lien de vente : il n’est pas repris ici.",
+      "visual": "PS Portal cloud",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2127845858435592192/img/Geky3XngJ4vqXCCf.jpg",
+      "image_alt": "Vignette de la vidéo publiée par @GTAVI_Countdown sur le streaming cloud de GTA 6",
+      "image_credit": "@GTAVI_Countdown sur X",
+      "post_text": "You can now play GTA 6 on PS Portal without even owning a PS5 via cloud streaming.",
+      "platform": "X",
+      "embed_type": "x",
+      "cta": "Ouvrir la publication sur X"
+    },
+    {
+      "id": "x-influence-red-dead-redemption-2-gtalphaintel-2026-12-01",
+      "title": "GTA 6 : une forte influence de Red Dead Redemption 2, selon @GTAlphaintel",
+      "summary": "@GTAlphaintel affirme que GTA 6 doit beaucoup à Red Dead Redemption 2. Le post est une analyse d’un compte d’information, pas une déclaration de Rockstar. Il dépasse 170 000 vues, ce qui en fait le post GTA 6 le plus vu de la journée dans les relevés.",
+      "url": "https://x.com/GTAlphaintel/status/2127840162629792192",
+      "author": "@GTAlphaintel",
+      "status": "Rumeur",
+      "published_at": "2026-12-01T19:00:02.000Z",
+      "checked_at": "2026-12-02T00:13:04+01:00",
+      "evidence": "Vues relevées dans data/x_alertes.json (maj du 01/12 à 23 h 01 UTC) : 174 689 vues, 2 085 j’aime, 63 republications, 668 signets, 8 réponses. Un seul compte dans les relevés.",
+      "visual": "RDR2 → GTA 6",
+      "image": "https://pbs.twimg.com/media/HYdeJjbaUAEZjfC?format=jpg&name=360x360",
+      "image_alt": "Visuel du post de @GTAlphaintel sur l’influence de Red Dead Redemption 2 sur GTA 6",
+      "image_credit": "@GTAlphaintel sur X",
+      "post_text": "GTA 6 has a lot of influence from Red Dead Redemption 2",
+      "platform": "X",
+      "embed_type": "x",
+      "cta": "Ouvrir la publication sur X"
+    },
     {
       "id": "x-prediction-gta6-online-2027-gtasix-2026-12-01",
       "title": "GTA 6 Online : @gtasix_ prédit une sortie début 2027",
@@ -8763,6 +8820,11 @@
       "at": "2026-12-01T22:14:00+01:00",
       "label": "Passage Claude Haiku (Matière X, veille 2 h)",
       "summary": "1 sujet ajouté : prédiction GTA 6 Online début 2027 (@gtasix_, 100 765 vues à 17 h 15 UTC, un seul compte ; presse Sortir à Paris et VICE sur le même thème le 1er décembre). Autres posts de x_alertes.json sous 20 000 vues ou sans second compte."
+    },
+    {
+      "at": "2026-12-02T00:13:04+01:00",
+      "label": "Passage Claude Haiku (Matière X, veille 2 h)",
+      "summary": "3 sujets ajoutés : Manni Perez 1 M d’abonnés (2 comptes, 18 453 et 13 911 vues), PS Portal sans PS5 (@GTAVI_Countdown, 21 822 vues, un seul compte), influence de RDR2 (@GTAlphaintel, 174 689 vues, un seul compte). Écartés : Times Square (même sujet que le casting du 1er déc.), Alinea 13e (8 003 vues), go-kart (17 038 vues, un compte), darts, cartes, psychologue (sous le seuil)."
     }
   ],
   "coverage": {
