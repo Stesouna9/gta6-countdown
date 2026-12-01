@@ -1,8 +1,46 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-01T00:13:11+01:00",
+  "updated_at": "2026-12-01T08:13:00+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
+    {
+      "id": "x-premiere-personne-astuce-gtavi-countdown-2026-12-01",
+      "title": "GTA 6 : des joueurs retrouvent la première personne par une astuce après le correctif",
+      "summary": "Après le correctif qui a retiré la première personne, des joueurs décrivent une nouvelle méthode pour la retrouver : rentrer dans un garage avec un véhicule personnel, monter dans un véhicule déjà garé, sortir le téléphone puis repartir. Le contenu vient de @GTAVI_Countdown (95 001 vues) et de @gtasix_ (87 948 vues), qui décrit les étapes ; @GTAlphaintel (7 709 vues) relaie le débat sur un mode officiel. Rockstar n'a rien annoncé de tel.",
+      "url": "https://x.com/GTAVI_Countdown/status/2127566868731072948",
+      "author": "@GTAVI_Countdown",
+      "status": "Rapporté",
+      "published_at": "2026-12-01T00:54:04.000Z",
+      "checked_at": "2026-12-01T08:13:00+01:00",
+      "evidence": "Vues relevées dans data/x_alertes.json (maj du 01/12 à 06 h 14 UTC) : 95 001 vues, 2 873 j'aime, 128 republications, 1 200 signets ; reprise par @gtasix_ (87 948 vues, 30/11 à 23 h 50 UTC) et @GTAlphaintel (7 709 vues).",
+      "visual": "Première personne",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2127550543492968448/img/wdg4GIDc80ESFF-m.jpg",
+      "image_alt": "Vignette vidéo de @gtasix_ expliquant la méthode pour jouer à la première personne dans GTA 6",
+      "image_credit": "@gtasix_ sur X",
+      "post_text": "GTA 6 players have discovered a new method to play in first-person mode after Rockstar patched the previous one.",
+      "platform": "X",
+      "embed_type": "x",
+      "cta": "Ouvrir la publication sur X"
+    },
+    {
+      "id": "x-cal-dialogue-cache-gtavi-countdown-2026-11-30",
+      "title": "GTA 6 : un dialogue caché avec Cal, absent de l'Extended Look, selon @GTAVI_Countdown",
+      "summary": "Le compte @GTAVI_Countdown affirme qu'un dialogue complet avec Cal, issu de l'Extended Look, n'est pas signalé par Rockstar : il faudrait rendre visite à Cal en monde ouvert juste après la mission Recalibrage. Le contenu n'est pas vérifié par la veille et aucune autre source ne le reprend à ce stade.",
+      "url": "https://x.com/GTAVI_Countdown/status/2127551382420848836",
+      "author": "@GTAVI_Countdown",
+      "status": "Rumeur",
+      "published_at": "2026-11-30T23:52:32.000Z",
+      "checked_at": "2026-12-01T08:13:00+01:00",
+      "evidence": "Vues relevées dans data/x_alertes.json (maj du 01/12 à 06 h 14 UTC) : 89 980 vues, 4 523 j'aime, 263 republications, 1 208 signets ; un seul compte.",
+      "visual": "Dialogue Cal",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2127550066017595392/img/af1vgdHtV9iph9b1.jpg",
+      "image_alt": "Vignette vidéo de @GTAVI_Countdown sur le dialogue caché de Cal dans GTA 6",
+      "image_credit": "@GTAVI_Countdown sur X",
+      "post_text": "Cal's full hidden dialogue from the Extended Look that Rockstar doesn't even tell you about in GTA 6.",
+      "platform": "X",
+      "embed_type": "x",
+      "cta": "Ouvrir la publication sur X"
+    },
     {
       "id": "x-2127533181519696089-players-voice-game-awards-rockstar",
       "title": "GTA 6 : en lice pour le Players' Voice des Game Awards, le vote ouvert jusqu'au 1er décembre",
@@ -21,6 +59,25 @@
       "embed_type": "x",
       "cta": "Ouvrir la publication sur X",
       "post_text": "Thank you to the community for all the tremendous support for Grand Theft Auto VI. We're honored to be up for the Players' Voice award at @thegameawards."
+    },
+    {
+      "id": "x-xbox-60fps-correctif-gtalphaintel-2026-11-30",
+      "title": "GTA 6 : Rockstar aurait corrigé le glitch qui permettait 60 fps sur Xbox Series X|S",
+      "summary": "Selon @GTAlphaintel, Rockstar a corrigé le glitch qui permettait aux joueurs Xbox Series X|S de jouer à 60 images par seconde. Le post (228 901 vues) est un seul compte ; la veille n'a pas trouvé de confirmation officielle.",
+      "url": "https://x.com/GTAlphaintel/status/2127515513408696474",
+      "author": "@GTAlphaintel",
+      "status": "Rumeur",
+      "published_at": "2026-11-30T21:30:00.000Z",
+      "checked_at": "2026-12-01T08:13:00+01:00",
+      "evidence": "Vues relevées dans data/x_alertes.json (maj du 01/12 à 06 h 14 UTC) : 228 901 vues, 3 452 j'aime, 111 republications, 233 signets, 101 réponses ; un seul compte relevé.",
+      "visual": "Xbox 60 fps",
+      "image": "https://pbs.twimg.com/media/HYZfpXnaoAA42Km?format=jpg&name=360x360",
+      "image_alt": "Publication de @GTAlphaintel sur le correctif du 60 fps sur Xbox dans GTA 6",
+      "image_credit": "@GTAlphaintel sur X",
+      "post_text": "Rockstar has patched the glitch that allowed XBOX X|S users to play at 60fps",
+      "platform": "X",
+      "embed_type": "x",
+      "cta": "Ouvrir la publication sur X"
     },
     {
       "id": "x-2127485900548645195-heures-playstation-compteur-gta6hubfr",
@@ -8533,6 +8590,11 @@
       "at": "2026-12-01T00:13:11+01:00",
       "label": "Passage Claude Haiku (Matière X, veille 2 h)",
       "summary": "2 sujets ajoutés : @RockstarGames (231 411 vues, Officiel) ; @gta6hubfr (32 335 vues, Rumeur, un seul compte). Écartés : posts sous 20 000 vues sans reprise (Xbox 60 fps, Billboard, Manni Perez) ; « The perfect GTA transition » (contenu non identifiable)."
+    },
+    {
+      "at": "2026-12-01T08:13:00+01:00",
+      "label": "Passage Claude Haiku (Matière X, veille 2 h)",
+      "summary": "3 sujets ajoutés : première personne retrouvée après correctif (95 001 vues, Rapporté, 2 comptes) ; dialogue caché de Cal (89 980 vues, Rumeur, un seul compte) ; correctif 60 fps Xbox (228 901 vues, Rumeur, un seul compte). Écartés : « The perfect GTA transition » (contenu non identifiable), Billboard et Asmongold (sous 20 000 vues, un seul compte), récap « story in a nutshell » (12 004 vues)."
     }
   ],
   "coverage": {
