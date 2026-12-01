@@ -1,8 +1,27 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-01T08:13:00+01:00",
+  "updated_at": "2026-12-01T10:13:00+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
+    {
+      "id": "x-casting-photo-groupe-personnages-gtavi-countdown-2026-12-01",
+      "title": "GTA 6 : photo de groupe du casting et des personnages qu'ils incarnent, selon @GTAVI_Countdown",
+      "summary": "@GTAVI_Countdown publie une photo de groupe du casting de GTA 6, avec le personnage joué par chacun. Le post dépasse 75 000 vues ; un seul compte le relève dans les relevés. Ce n'est pas l'image du casting du lancement relayée par @gtasix_ le 30 novembre.",
+      "url": "https://x.com/GTAVI_Countdown/status/2127642310515077241",
+      "author": "@GTAVI_Countdown",
+      "status": "Rumeur",
+      "published_at": "2026-12-01T05:53:51.000Z",
+      "checked_at": "2026-12-01T10:13:00+01:00",
+      "evidence": "Vues relevées dans data/x_alertes.json (maj du 01/12 à 08 h 17 UTC) : 75 958 vues, 1 731 j'aime, 60 republications, 247 signets, 20 réponses. Un seul compte dans les relevés.",
+      "visual": "Photo casting",
+      "image": "https://pbs.twimg.com/media/HYbnPmuXsAAIek3?format=jpg&name=small",
+      "image_alt": "Photo de groupe du casting de GTA 6 publiée par @GTAVI_Countdown",
+      "image_credit": "@GTAVI_Countdown sur X",
+      "post_text": "Group picture of the GTA 6 cast, and the characters they play.",
+      "platform": "X",
+      "embed_type": "x",
+      "cta": "Ouvrir la publication sur X"
+    },
     {
       "id": "x-premiere-personne-astuce-gtavi-countdown-2026-12-01",
       "title": "GTA 6 : des joueurs retrouvent la première personne par une astuce après le correctif",
@@ -8595,6 +8614,11 @@
       "at": "2026-12-01T08:13:00+01:00",
       "label": "Passage Claude Haiku (Matière X, veille 2 h)",
       "summary": "3 sujets ajoutés : première personne retrouvée après correctif (95 001 vues, Rapporté, 2 comptes) ; dialogue caché de Cal (89 980 vues, Rumeur, un seul compte) ; correctif 60 fps Xbox (228 901 vues, Rumeur, un seul compte). Écartés : « The perfect GTA transition » (contenu non identifiable), Billboard et Asmongold (sous 20 000 vues, un seul compte), récap « story in a nutshell » (12 004 vues)."
+    },
+    {
+      "at": "2026-12-01T10:13:00+01:00",
+      "label": "Passage Claude Haiku (Matière X, veille 2 h)",
+      "summary": "1 sujet ajouté : photo de groupe du casting (75 958 vues, Rumeur, un seul compte). Écartés : première personne et dialogue de Cal (déjà publiés), astuce première personne de @gtasix_ (103 596 vues, même sujet que la fiche existante), posts sous 20 000 vues."
     }
   ],
   "coverage": {
