@@ -1,8 +1,27 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-02T14:12:27+01:00",
+  "updated_at": "2026-12-02T16:12:46+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
+    {
+      "id": "x-60-millions-ventes-gtavi-countdown-2026-12-02",
+      "title": "GTA 6 : 60 millions d'exemplaires vendus, selon une estimation PS Store DB",
+      "summary": "@GTAVI_Countdown et @gtasix_ relaient une estimation de PS Store DB : GTA 6 aurait dépassé 60 millions d'exemplaires vendus dans le monde fin novembre, toutes plateformes confondues, et il en faudrait 5 millions de plus pour entrer dans le top 10 des jeux les plus vendus. @gtasix_ avance aussi jusqu'à 5,3 milliards de dollars de recettes brutes. Chiffre non confirmé par Rockstar ou Take-Two.",
+      "url": "https://x.com/GTAVI_Countdown/status/2128128675703115889",
+      "author": "@GTAVI_Countdown",
+      "status": "Rapporté",
+      "published_at": "2026-12-02T14:06:29.000Z",
+      "checked_at": "2026-12-02T16:12:46+01:00",
+      "evidence": "Vues relevées dans data/x_alertes.json (maj du 02/12 à 15 h 08 UTC) : 18 058 vues, 400 j'aime, 34 republications, 36 signets. Reprise par @gtasix_ (12 423 vues, 994 j'aime, 77 republications, post de 14 h 18 UTC, cite @ps_store_db). Aucune reprise presse relevée dans data/presse.json.",
+      "visual": "Ventes 60 millions",
+      "image": "https://pbs.twimg.com/media/HYhxILXaUAAl_Q7?format=jpg&name=small",
+      "image_alt": "Vignette de la publication de @GTAVI_Countdown sur les ventes de GTA 6",
+      "image_credit": "@GTAVI_Countdown sur X",
+      "post_text": "GTA 6 is estimated to have sold 60 million copies by late November across all platforms and regions, according to PS Store DB. It only needs 5 million more copies sold to break into the top 10 best-selling games of all time.",
+      "platform": "X",
+      "embed_type": "x",
+      "cta": "Ouvrir la publication sur X"
+    },
     {
       "id": "x-ecrans-chargement-37-gtavi-countdown-2026-12-02",
       "title": "GTA 6 : les 37 écrans de chargement du jeu, selon @GTAVI_Countdown",
@@ -8921,6 +8940,11 @@
       "at": "2026-12-02T14:12:27+01:00",
       "label": "Passage Claude Haiku (Matière X, veille 2 h)",
       "summary": "Aucun sujet ajouté : data/x_alertes.json (maj 13:04 UTC) ne contient aucun sujet GTA6 neuf à 20 000 vues ou plus, ni repris par 2 comptes. Écartés : portage PC pirate retiré par Take-Two (@GTAlphaintel, 4 979 vues, un compte, corroboré seulement par la presse) ; deux stars de GTA 6 (@GTAlphaintel, 3 569) ; TheGTABase (3 555) ; 5 fonctionnalités coupées (@GTAlphaintel, 1 153, deux posts du même compte) ; vidéo de 40 détails (265)."
+    },
+    {
+      "at": "2026-12-02T16:12:46+01:00",
+      "label": "Passage Claude Haiku (Matière X, veille 2 h)",
+      "summary": "1 sujet ajouté : estimation de 60 millions de ventes (@GTAVI_Countdown 18 058 vues, repris par @gtasix_ 12 423 vues : 2 comptes). Écartés, sous le seuil de 20 000 vues et un seul compte : portage PC retiré par Take-Two (@GTAlphaintel, 9 829 vues), deux stars de GTA 6 (@GTAlphaintel, 14 499), 7 mystères (7 310), 5 fonctionnalités coupées (même compte, 2 posts)."
     }
   ],
   "coverage": {
