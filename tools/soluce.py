@@ -360,7 +360,15 @@ def main():
             trh += "</div></section>"
         trh += '<p class="ct-etat"><span data-i18n="sl_sources_t">Sources</span> : ' + " · ".join(f'<a href="{e(u)}" target="_blank" rel="noopener nofollow">{e(u.split("/")[2].replace("www.", ""))}</a>' for u in G6.get("triches_sources", [])) + "</p>"
     # --- articles soluce (titres dans les 17 langues depuis data/articles.json)
-    ARTS = {a["id"]: a for a in json.load(open("data/articles.json", encoding="utf-8"))}
+    # data/articles.json ne garde que les 80 derniers articles : les articles soluce du hub
+    # sont conservés dans data/soluce/articles_hub.json (complété à chaque passage).
+    HUB_F = "data/soluce/articles_hub.json"
+    try: ARTS = {a["id"]: a for a in json.load(open(HUB_F, encoding="utf-8"))}
+    except Exception: ARTS = {}
+    ARTS.update({a["id"]: a for a in json.load(open("data/articles.json", encoding="utf-8"))})
+    _garde = [ARTS[i] for i in sorted(set(G6.get("hub_articles", [])) & set(ARTS))]
+    if _garde:
+        json.dump(_garde, open(HUB_F, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     arts = []
     for i, aid in enumerate(G6.get("hub_articles", [])):
         a = ARTS.get(aid)
