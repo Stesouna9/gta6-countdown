@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-02T10:13:02+01:00",
+  "updated_at": "2026-12-02T12:12:34+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -37,6 +37,25 @@
       "image_alt": "Vignette de la publication de @GTAVI_Countdown sur l'acteur d'Andres de Leon",
       "image_credit": "@GTAVI_Countdown sur X",
       "post_text": "Andres de Leon's actor, Eddie Martinez told his son, who's a GTA 6 fan that he plays the character for the first time after 5 years of working on the game, once his NDA finally expired.",
+      "platform": "X",
+      "embed_type": "x",
+      "cta": "Ouvrir la publication sur X"
+    },
+    {
+      "id": "x-parc-a-theme-coupe-gtalphaintel-2026-12-02",
+      "title": "GTA 6 : le parc à thème a été coupé du jeu, selon @GTAlphaintel",
+      "summary": "@GTAlphaintel rapporte que Rockstar a envisagé un parc à thème dans GTA 6, puis l'a abandonné faute de raison narrative assez forte. Post en anglais, repris par aucun autre compte dans les relevés.",
+      "url": "https://x.com/GTAlphaintel/status/2127930756370673707",
+      "author": "@GTAlphaintel",
+      "status": "Rumeur",
+      "published_at": "2026-12-02T01:00:02.000Z",
+      "checked_at": "2026-12-02T12:12:34+01:00",
+      "evidence": "Vues relevées dans data/x_alertes.json (maj du 02/12 à 11 h 01 UTC) : 20 529 vues, 483 j'aime, 12 republications, 26 signets, 10 réponses. Un seul compte dans les relevés.",
+      "visual": "Parc à thème",
+      "image": "https://pbs.twimg.com/media/HYdgQDDaUAAGt01?format=jpg&name=360x360",
+      "image_alt": "Image de la publication de @GTAlphaintel sur le parc à thème coupé de GTA 6",
+      "image_credit": "@GTAlphaintel sur X",
+      "post_text": "Grand Theft Auto 6's theme park was cut. Rockstar considered the idea but decided it lacked a strong narrative reason.",
       "platform": "X",
       "embed_type": "x",
       "cta": "Ouvrir la publication sur X"
@@ -8892,6 +8911,11 @@
       "at": "2026-12-02T10:13:02+01:00",
       "label": "Passage Claude Haiku (Matière X, veille 2 h)",
       "summary": "3 sujets ajoutés : écrans de chargement (@GTAVI_Countdown, 21 037 vues), acteur d'Andres de Leon et NDA (@GTAVI_Countdown, 141 071 vues), 13e jeu le plus vendu selon Alinea (@GTAlphaintel, 21 751 vues). Écartés : Times Square (même sujet que le casting du 1er déc.), Manni Perez gtasix (déjà publié), parc à thème (16 335 vues), psychologue (15 332), go-kart et autres sous 20 000 vues sans second compte."
+    },
+    {
+      "at": "2026-12-02T12:12:34+01:00",
+      "label": "Passage Claude Haiku (Matière X, veille 2 h)",
+      "summary": "1 sujet ajouté : parc à thème coupé (@GTAlphaintel, 20 529 vues). Reste écarté : sous 20 000 vues sans second compte (psychologue, go-kart, animations de Lucia, 5 fonctionnalités coupées)."
     }
   ],
   "coverage": {
