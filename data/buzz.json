@@ -1,8 +1,27 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-02T18:12:45+01:00",
+  "updated_at": "2026-12-02T20:12:42+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
+    {
+      "id": "x-mouvements-combat-jason-lucia-gtavi-countdown-2026-12-02",
+      "title": "GTA 6 : de nouveaux mouvements de combat pour Jason et Lucia, selon @GTAVI_Countdown",
+      "summary": "@GTAVI_Countdown relaie une vidéo de Muaxh03 (YouTube) qui montre de nouveaux mouvements de combat pour Jason et Lucia dans GTA 6, des techniques que le jeu n'explique pas. Publication à 16 h 20 UTC, plus de 49 000 vues. Information non confirmée par Rockstar ou Take-Two.",
+      "url": "https://x.com/GTAVI_Countdown/status/2128162498050228671",
+      "author": "@GTAVI_Countdown",
+      "status": "Rapporté",
+      "published_at": "2026-12-02T16:20:53.000Z",
+      "checked_at": "2026-12-02T20:12:42+01:00",
+      "evidence": "Vues relevées dans data/x_alertes.json (maj du 02/12 à 18 h 14 UTC) : 49 631 vues, 1 777 j'aime, 1 094 signets, 125 republications, 24 réponses. Source citée : vidéo de Muaxh03 (YouTube). Aucune reprise presse relevée dans data/presse.json.",
+      "visual": "Combat Jason Lucia",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2128161698833907712/img/i7u9hnulHMP3eUhA.jpg",
+      "image_alt": "Vignette de la publication de @GTAVI_Countdown sur les mouvements de combat de GTA 6",
+      "image_credit": "@GTAVI_Countdown sur X",
+      "post_text": "New fighting moves for Jason and Lucia in GTA 6 that the game doesn’t tell you about.\n\n(Muaxh03/YT)",
+      "platform": "X",
+      "embed_type": "x",
+      "cta": "Ouvrir la publication sur X"
+    },
     {
       "id": "x-60-millions-ventes-gtavi-countdown-2026-12-02",
       "title": "GTA 6 : 60 millions d'exemplaires vendus, selon une estimation PS Store DB",
@@ -8950,6 +8969,11 @@
       "at": "2026-12-02T18:12:45+01:00",
       "label": "Passage Claude Haiku (Matière X, veille 2 h)",
       "summary": "0 sujet ajouté. Écartés, sous le seuil (20 000 vues ou 2 comptes) : retrait de 7 900 dépôts GitHub de portages PC (@GTAlphaintel, 12 908 vues, presse corroborante) ; Jason/Lucia et techniques de combat (@GTAVI_Countdown, 18 063 vues, 1 compte) ; mystères GTA 6 (@GTAlphaintel, 11 253 vues) ; photos de Jason (8 160 vues). Les 60 millions (@gtasix_, 60 979 vues) sont déjà couverts par l’entrée du 2 décembre."
+    },
+    {
+      "at": "2026-12-02T20:12:42+01:00",
+      "label": "Passage Claude Haiku (Matière X, veille 2 h)",
+      "summary": "1 sujet ajouté : mouvements de combat Jason/Lucia (@GTAVI_Countdown, 49 631 vues, passé le seuil de 20 000 vues depuis le passage de 18 h 12). Écarté : mystères GTA 6 (@GTAlphaintel, 12 424 vues, 1 compte) ; photos de Jason (9 345 vues) ; 60 millions déjà couverts."
     }
   ],
   "coverage": {
