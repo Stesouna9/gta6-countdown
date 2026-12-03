@@ -1,8 +1,46 @@
 {
  "title": "Le buzz GTA6",
- "updated_at": "2026-12-03T22:00:00+01:00",
+ "updated_at": "2026-12-04T00:12:41+01:00",
  "schedule": "Veille toutes les 2 h, de 8 h à minuit",
  "items": [
+  {
+   "id": "x-2128591922537132456-game-awards",
+   "title": "GTA 6 : le jeu passe au deuxième tour des Players' Voice des Game Awards",
+   "summary": "Rockstar annonce sur X que Grand Theft Auto VI est passé au deuxième tour du prix Players' Voice des Game Awards, un vote du public. Le post, très relayé, remercie les joueurs.",
+   "url": "https://x.com/RockstarGames/status/2128591922537132456",
+   "platform": "X",
+   "author": "@RockstarGames",
+   "status": "Officiel",
+   "published_at": "2026-12-03T20:47:16",
+   "checked_at": "2026-12-04T00:12:41+01:00",
+   "evidence": "Vues relevées dans data/x_alertes.json (maj du 03/12 à 23 h 01 UTC) : 399789 vues ; 551 replies, 957 reposts, 14047 likes, 442 bookmarks, 399789 views. Post officiel. Pas d'article de presse associé dans data/presse.json à cette heure.",
+   "visual": "Game Awards",
+   "image": "https://pbs.twimg.com/media/HYaEJmsX0AA0pON?format=jpg&name=small",
+   "image_alt": "Post officiel de @RockstarGames annonçant le passage de GTA VI au deuxième tour des Game Awards",
+   "image_credit": "@RockstarGames sur X",
+   "embed_type": "x",
+   "cta": "Ouvrir la publication sur X",
+   "post_text": "Grand Theft Auto VI has advanced to Round 2 of The Game Awards Players' Voice award. Thank you so much for the support."
+  },
+  {
+   "id": "x-2128578372158812375-cinematiques-gtavi-countdown",
+   "title": "GTA 6 : les cinématiques en temps réel, « toujours invaincues », selon un fan",
+   "summary": "Un compte de fans GTA VI, GTAVI_Countdown, affirme que les cinématiques en temps réel du jeu restent sans équivalent. C'est une opinion de fan, non une annonce de Rockstar.",
+   "url": "https://x.com/GTAVI_Countdown/status/2128578372158812375",
+   "platform": "X",
+   "author": "@GTAVI_Countdown",
+   "status": "Création de fan",
+   "published_at": "2026-12-03T19:53:25",
+   "checked_at": "2026-12-04T00:12:41+01:00",
+   "evidence": "Vues relevées dans data/x_alertes.json (maj du 03/12 à 23 h 01 UTC) : 281866 vues ; 51 replies, 267 reposts, 8027 likes, Liked, 1089 bookmarks, 281866 views. Compte de fans, non officiel ; une seule publication relevée à ce jour.",
+   "visual": "Cinématiques",
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2128577782246486016/img/cMkT-vqJtBRfOIZp.jpg",
+   "image_alt": "Publication de fan sur les cinématiques en temps réel de GTA 6",
+   "image_credit": "@GTAVI_Countdown sur X",
+   "embed_type": "x",
+   "cta": "Ouvrir la publication sur X",
+   "post_text": "GTA 6's real-time cutscenes stay undefeated."
+  },
   {
    "id": "x-2128539837795828059-collection-rockstar-store-gtavi",
    "title": "GTA 6 : Rockstar ajoute à sa boutique des articles de la collection GTA VI (Manatees, I Heart VC, Baddie Tee)",
@@ -9159,6 +9197,11 @@
    "at": "2026-12-03T22:00:00+01:00",
    "label": "Passage Claude Haiku (Matière X, veille 2 h)",
    "summary": "Aucun sujet ajouté. Matière X relevée dans data/x_alertes.json (maj 20 h 17 UTC, 9 posts) : aucun sujet GTA 6 neuf n'atteint 20 000 vues ni n'est repris par 2 comptes. Écartés : GTAlphaintel 12 908 vues (trois protagonistes, 1 compte, relais d'un article Notebookcheck daté 16 h 57 UTC) ; GTAVI_Countdown 10 030 vues (cutscenes, 1 compte) ; GTAlphaintel 10 972 vues (voitures rares, lien promo) ; GTAlphaintel 10 007 vues (Paul Walker, 1 compte) ; GTAlphaintel 3 897 vues ; gta6hubfr 916 et 938 vues et 167 vues (1 compte). RockstarGames 737 211 vues déjà présent dans items."
+  },
+  {
+   "at": "2026-12-04T00:12:41+01:00",
+   "label": "Passage Claude Haiku (Matière X, veille 2 h)",
+   "summary": "2 sujets ajoutés depuis data/x_alertes.json (maj 23 h 01 UTC) : post officiel Rockstar sur les Game Awards (399 789 vues) et post de fan sur les cinématiques (281 866 vues, compte non officiel). Écartés : sous 20 000 vues et un seul compte (soundtrack, secrets, voitures, trois protagonistes, Leonida)."
   }
  ],
  "coverage": {
