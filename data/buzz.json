@@ -1,8 +1,46 @@
 {
  "title": "Le buzz GTA6",
- "updated_at": "2026-12-03T00:14:00+01:00",
+ "updated_at": "2026-12-03T08:13:00+01:00",
  "schedule": "Veille toutes les 2 h, de 8 h à minuit",
  "items": [
+  {
+   "id": "x-recap-extensions-histoire-gtavi-countdown-2026-12-03",
+   "title": "GTA 6 : Rockstar prévoirait des extensions d'histoire avec le mode en ligne, selon @GTAVI_Countdown",
+   "summary": "Récapitulatif publié par @GTAVI_Countdown : Rockstar prévoirait des extensions de l'histoire en parallèle du nouveau mode en ligne, le jeu étant conçu pour durer. Le post affirme aussi que quelques zones de la carte restent inexplorées et qu'un troisième protagoniste a été trouvé dans le jeu. Le compte ne cite aucune source pour ces points.",
+   "url": "https://x.com/GTAVI_Countdown/status/2128375386815766800",
+   "platform": "X",
+   "author": "@GTAVI_Countdown",
+   "status": "Rumeur",
+   "published_at": "2026-12-03T06:26:50.000Z",
+   "checked_at": "2026-12-03T08:13:00+01:00",
+   "evidence": "Vues relevées dans data/x_alertes.json (maj du 03/12, 07 h 12 UTC) : 25 005 vues, 854 j'aime, 49 republications, 257 signets, 18 réponses. Aucune autre reprise relevée.",
+   "visual": "Récapitulatif GTA 6",
+   "image": "https://pbs.twimg.com/media/HYmBFp9WgAAYb75?format=jpg&name=small",
+   "image_alt": "Image du post de @GTAVI_Countdown : récapitulatif GTA 6",
+   "image_credit": "@GTAVI_Countdown sur X",
+   "embed_type": "x",
+   "cta": "Ouvrir la publication sur X",
+   "post_text": "GTA 6 news recap: Rockstar is planning story expansions alongside the new Online mode; a few areas of the map haven't been explored yet; a third protagonist was found in the game."
+  },
+  {
+   "id": "x-actrice-mandy-bubblegum-gtavi-countdown-2026-12-02",
+   "title": "GTA 6 : l'actrice de Mandy rejoue sa réplique et raconte son casting, selon @GTAVI_Countdown",
+   "summary": "L'actrice de Mandy rejoue une réplique de GTA 6 et raconte comment elle a passé l'audition, le projet étant alors désigné sous le nom de code « Bubblegum » pour éviter les fuites. Vidéo relayée par @GTAVI_Countdown depuis h00pifyshow (Instagram), source créditée dans le post.",
+   "url": "https://x.com/GTAVI_Countdown/status/2128247430609355050",
+   "platform": "X",
+   "author": "@GTAVI_Countdown",
+   "status": "Rapporté",
+   "published_at": "2026-12-02T21:58:23.000Z",
+   "checked_at": "2026-12-03T08:13:00+01:00",
+   "evidence": "Vues relevées dans data/x_alertes.json (maj du 03/12, 07 h 12 UTC) : 203 122 vues, 3 320 j'aime, 188 republications, 1 106 signets, 57 réponses. Source citée : h00pifyshow (IG).",
+   "visual": "Actrice de Mandy",
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2128246957483118593/img/HRaBvLCN_dz7WZNj.jpg",
+   "image_alt": "Image de la vidéo publiée par @GTAVI_Countdown : l'actrice de Mandy",
+   "image_credit": "@GTAVI_Countdown sur X",
+   "embed_type": "x",
+   "cta": "Ouvrir la publication sur X",
+   "post_text": "Mandy's actress recreates her line from GTA 6 and explains how she auditioned for the game, which was codenamed Bubblegum to avoid leaks. (h00pifyshow/IG)"
+  },
   {
    "id": "x-speedboat-sunset-justice-gtasix-2026-12-02",
    "title": "GTA 6 : un nouveau morceau original de Justice, « Speedboat Sunset », selon @gtasix_",
@@ -21,6 +59,25 @@
    "embed_type": "x",
    "cta": "Ouvrir la publication sur X",
    "post_text": "New GTA 6 original score track “Speedboat Sunset” by Justice."
+  },
+  {
+   "id": "x-bobby-lee-gta7-gtalphaintel-2026-12-02",
+   "title": "GTA 6 : Bobby Lee évoque une extension du jeu plutôt qu'un GTA 7, selon @GTAlphaintel",
+   "summary": "Bobby Lee a déclaré que Rockstar pourrait continuer d'étendre GTA 6 au lieu de sortir un GTA 7. Il a ensuite présenté l'idée comme « juste une rumeur ». Information relayée par @GTAlphaintel, sans autre reprise relevée.",
+   "url": "https://x.com/GTAlphaintel/status/2128219468526678204",
+   "platform": "X",
+   "author": "@GTAlphaintel",
+   "status": "Rumeur",
+   "published_at": "2026-12-02T20:07:16.000Z",
+   "checked_at": "2026-12-03T08:13:00+01:00",
+   "evidence": "Vues relevées dans data/x_alertes.json (maj du 03/12, 07 h 12 UTC) : 24 340 vues, 402 j'aime, 10 republications, 12 signets, 11 réponses. Aucune autre reprise relevée.",
+   "visual": "Bobby Lee",
+   "image": "https://pbs.twimg.com/media/HYj0McYaAAAPYMi?format=jpg&name=360x360",
+   "image_alt": "Image du post de @GTAlphaintel : Bobby Lee et GTA 6",
+   "image_credit": "@GTAlphaintel sur X",
+   "embed_type": "x",
+   "cta": "Ouvrir la publication sur X",
+   "post_text": "Bobby Lee said Rockstar could keep expanding GTA 6 instead of ever making GTA 7. He later brushed off the idea as \"just a rumour\""
   },
   {
    "id": "x-viper-actrice-remercie-fans-dlc-gtalphaintel-2026-12-02",
@@ -9022,6 +9079,11 @@
    "at": "2026-12-03T00:14:00+01:00",
    "label": "Passage Claude Haiku (Matière X, veille 2 h)",
    "summary": "2 sujets ajoutés : morceau « Speedboat Sunset » de Justice (@gtasix_, 26 420 vues) et actrice de Viper remerciant les fans (@GTAlphaintel, 25 482 vues), tous deux au-dessus du seuil de 20 000 vues, 1 compte chacun. Écarté : Mandy recréant sa réplique (14 023 vues), Bobby Lee sur GTA 7 (11 286), parodies de marques (11 803), photos de Jason Duval (15 860), Xbox Helix / GTA 6 PC (3 429). Mouvements de combat Jason/Lucia déjà publiés."
+  },
+  {
+   "at": "2026-12-03T08:13:00+01:00",
+   "label": "Passage Claude Haiku (Matière X, veille 2 h)",
+   "summary": "3 sujets ajoutés : extensions d'histoire et troisième protagoniste selon @GTAVI_Countdown (25 005 vues, 1 compte), actrice de Mandy rejouant sa réplique (203 122 vues, relayé de h00pifyshow), Bobby Lee sur une extension plutôt qu'un GTA 7 (24 340 vues, 1 compte). Écarté : extrait Lamar et fan (481 794 vues) car il parle de GTA 5, pas de GTA 6 ; Xbox Helix / GTA 6 PC (4 332 vues) ; Tenue tactique, vérification d'âge et sniper de @GTA6France1 (moins de 60 vues). Mouvements de combat Jason/Lucia et morceau Justice déjà publiés."
   }
  ],
  "coverage": {
