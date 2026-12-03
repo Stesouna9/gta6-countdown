@@ -1,8 +1,28 @@
 {
  "title": "Le buzz GTA6",
- "updated_at": "2026-12-03T12:12:47+01:00",
+ "updated_at": "2026-12-03T14:12:58+01:00",
  "schedule": "Veille toutes les 2 h, de 8 h à minuit",
  "items": [
+  {
+   "id": "x-33000-pnj-batiments-bars-gtasix-2026-12-03",
+   "title": "GTA 6 : plus de 33 000 PNJ uniques et 1 000 bâtiments, selon @gtasix_",
+   "summary": "@gtasix_ publie les chiffres de développement de GTA 6 attribués à Rockstar : plus de 33 000 PNJ uniques capables de lancer une interaction avec le joueur, plus de 1 000 bâtiments accessibles et plus de 100 bars uniques. Le compte ajoute que Rockstar a cessé d'ajouter des lieux environ un an avant la sortie. Insider Gaming traite le même sujet.",
+   "url": "https://x.com/gtasix_/status/2128454747908649113",
+   "platform": "X",
+   "author": "@gtasix_",
+   "status": "Rapporté",
+   "published_at": "2026-12-03T11:42:11.000Z",
+   "checked_at": "2026-12-03T14:12:58+01:00",
+   "evidence": "Vues relevées dans data/x_alertes.json (maj du 03/12, 13 h 02 UTC) : 104 475 vues, 1 650 j'aime, 93 republications, 301 signets, 33 réponses. Reprise presse : Insider Gaming.",
+   "visual": "33 000 PNJ",
+   "image": "https://pbs.twimg.com/media/HYnKTwwWUAAAGe8?format=jpg&name=360x360",
+   "image_alt": "Image du post de @gtasix_ sur les PNJ de GTA 6",
+   "image_credit": "@gtasix_ sur X",
+   "embed_type": "x",
+   "cta": "Ouvrir la publication sur X",
+   "post_text": "Rockstar reveals new GTA 6 development details: over 33,000 unique NPCs, more than 1,000 enterable buildings and over 100 unique bars.",
+   "article": "journal/2026-12-03-33000-pnj-batiments-bars-rockstar-gta6.html"
+  },
   {
    "id": "x-recap-extensions-histoire-gtavi-countdown-2026-12-03",
    "title": "GTA 6 : Rockstar prévoirait des extensions d'histoire avec le mode en ligne, selon @GTAVI_Countdown",
@@ -9091,9 +9111,14 @@
    "summary": "0 sujet ajouté. Relevé data/x_alertes.json (maj 08 h 13 UTC, 8 posts GTA 6) : aucun sujet GTA 6 nouveau au-dessus de 20 000 vues. Écarté : extrait Lamar et fan (536 008 vues, @GTAVI_Countdown) car il parle de GTA 5, pas de GTA 6 ; posts @GTA6France1 (33 à 60 vues), @gta6hubfr (520 vues) ; récap d'extensions, Mandy, Justice, Bobby Lee et Viper déjà publiés. Aucune reprise par au moins 2 comptes."
   },
   {
-     "at": "2026-12-03T12:12:47+01:00",
-     "label": "Passage Claude Haiku (Matière X, veille 2 h)",
-     "summary": "0 sujet ajouté. Relevé data/x_alertes.json (maj 10 h 17 UTC) : aucun nouveau post GTA 6 au-dessus de 20 000 vues ; le plus récent (06 h 26 UTC, 587 229 vues) est le récap d extensions déjà publié. Écarté : extrait Lamar et fan (644 890 vues, @GTAVI_Countdown) car il parle de GTA 5, pas de GTA 6 ; posts @GTA6France1 (44 à 70 vues) et @gta6hubfr (583 vues) sous le seuil. Presse data/presse.json relue : aucun sujet social nouveau à corroborer."
+   "at": "2026-12-03T12:12:47+01:00",
+   "label": "Passage Claude Haiku (Matière X, veille 2 h)",
+   "summary": "0 sujet ajouté. Relevé data/x_alertes.json (maj 10 h 17 UTC) : aucun nouveau post GTA 6 au-dessus de 20 000 vues ; le plus récent (06 h 26 UTC, 587 229 vues) est le récap d extensions déjà publié. Écarté : extrait Lamar et fan (644 890 vues, @GTAVI_Countdown) car il parle de GTA 5, pas de GTA 6 ; posts @GTA6France1 (44 à 70 vues) et @gta6hubfr (583 vues) sous le seuil. Presse data/presse.json relue : aucun sujet social nouveau à corroborer."
+  },
+  {
+   "at": "2026-12-03T14:12:58+01:00",
+   "label": "Passage Claude Haiku (Matière X, veille 2 h)",
+   "summary": "1 sujet ajouté : post @gtasix_ sur les 33 000 PNJ (104 475 vues, reprise par Insider Gaming). Écartés : extrait Lamar (GTA 5, pas GTA 6), récap 06 h 26 UTC déjà publié, posts sous 20 000 vues sans reprise (GTAlphaintel 9 055, RockstarNewsFRA 1 091)."
   }
  ],
  "coverage": {
