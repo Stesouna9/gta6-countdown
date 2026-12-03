@@ -1,8 +1,28 @@
 {
  "title": "Le buzz GTA6",
- "updated_at": "2026-12-03T18:13:14+01:00",
+ "updated_at": "2026-12-03T20:13:00+01:00",
  "schedule": "Veille toutes les 2 h, de 8 h à minuit",
  "items": [
+  {
+   "id": "x-2128539837795828059-collection-rockstar-store-gtavi",
+   "title": "GTA 6 : Rockstar ajoute à sa boutique des articles de la collection GTA VI (Manatees, I Heart VC, Baddie Tee)",
+   "summary": "Rockstar annonce sur X que de nouveaux articles de la collection Grand Theft Auto VI sont disponibles dans sa boutique : des vêtements Vice City Manatees, la collection I Heart VC, le Baddie Tee et d'autres produits.",
+   "url": "https://x.com/RockstarGames/status/2128539837795828059",
+   "platform": "X",
+   "author": "@RockstarGames",
+   "status": "Officiel",
+   "published_at": "2026-12-03T17:20:18.000Z",
+   "checked_at": "2026-12-03T20:13:00+01:00",
+   "evidence": "Vues relevées dans data/x_alertes.json (maj du 03/12 à 18 h 11 UTC) : 389 980 vues ; 491 replies, 778 reposts, 7 590 likes, 842 bookmarks. Article de presse déjà publié sur le même sujet.",
+   "visual": "Boutique Rockstar",
+   "image": "https://pbs.twimg.com/media/HYoXsxXWIAA6UTu?format=jpg&name=small",
+   "image_alt": "Post officiel de @RockstarGames annonçant de nouveaux articles de la collection GTA VI dans la boutique Rockstar",
+   "image_credit": "@RockstarGames sur X",
+   "embed_type": "x",
+   "cta": "Ouvrir la publication sur X",
+   "post_text": "New additions to the Grand Theft Auto VI Collection are now available at the Rockstar Store. Including Vice City Manatees gear, the I Heart VC Collection, the Baddie Tee, and much more.",
+   "article": "journal/2026-12-03-rockstar-store-manatees-i-heart-vc-baddie-tee-gta6.html"
+  },
   {
    "id": "x-33000-pnj-batiments-bars-gtasix-2026-12-03",
    "title": "GTA 6 : plus de 33 000 PNJ uniques et 1 000 bâtiments, selon @gtasix_",
@@ -9129,6 +9149,11 @@
    "at": "2026-12-03T18:13:14+01:00",
    "label": "Passage Claude Haiku (Matière X, veille 2 h)",
    "summary": "Aucun sujet ajouté. Écartés : post GTAlphaintel 12 962 vues sur le portage PC pirate de GTA 6 (développeur arrêté ; repris seulement par la presse, sous le seuil de 20 000 vues ou 2 comptes) ; post officiel RockstarGames 677 610 vues sur GTA Online (GTA 5, pas GTA 6) ; gta6hubfr BnF 816 vues (1 compte) ; GTAlphaintel Paul Walker 5 870 vues (1 compte)."
+  },
+  {
+   "at": "2026-12-03T20:13:00+01:00",
+   "label": "Passage Claude Haiku (Matière X, veille 2 h)",
+   "summary": "1 sujet ajouté : post officiel RockstarGames 389 980 vues sur les nouveaux articles de la collection GTA VI à la boutique Rockstar (Manatees, I Heart VC, Baddie Tee). Écartés : GTAlphaintel 15 635 vues sur un portage PC pirate (1 compte, sous le seuil) ; GTAlphaintel 6 173 vues sur la Mustang de Paul Walker (1 compte) ; GTAlphaintel 7 889 vues sur Fast & Furious (1 compte) ; RockstarGames/RockstarNewsFRA GTA Online (GTA 5, pas GTA 6) ; gta6hubfr sous 1 000 vues."
   }
  ],
  "coverage": {
