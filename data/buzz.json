@@ -1,8 +1,27 @@
 {
  "title": "Le buzz GTA6",
- "updated_at": "2026-12-04T18:12:34+01:00",
+ "updated_at": "2026-12-04T20:12:47+01:00",
  "schedule": "Veille toutes les 2 h, de 8 h à minuit",
  "items": [
+  {
+   "id": "x-psshare-leonida-playstation-2026-12-04",
+   "title": "GTA 6 : PlayStation invite les joueurs à partager leurs moments à Leonida avec #PSshare",
+   "summary": "Le compte officiel PlayStation annonce qu'il mettra en avant, la semaine prochaine, les moments partagés sur GTA 6 à Leonida avec les mots-clés #PSshare et #PSBlog. Publication de 17 h UTC, environ 33 000 vues.",
+   "url": "https://x.com/PlayStation/status/2128897238097355074",
+   "author": "@PlayStation",
+   "status": "Officiel",
+   "published_at": "2026-12-04T17:00:00.000Z",
+   "checked_at": "2026-12-04T20:12:47+01:00",
+   "evidence": "Vues relevées dans data/x_alertes.json (maj du 04/12 à 18 h 14 UTC) : 33 363 vues. Compte officiel PlayStation ; opération promotionnelle, sans précision sur la date exacte de la sélection.",
+   "visual": "PlayStation Leonida",
+   "image": "https://pbs.twimg.com/media/HYtZ_rmXQAARTzn?format=jpg&name=small",
+   "image_alt": "Visuel de la publication officielle de PlayStation sur GTA 6",
+   "image_credit": "@PlayStation sur X",
+   "post_text": "Next week, share moments exploring Leonida in Grand Theft Auto VI using #PSshare #PSBlog for a chance to be featured.",
+   "platform": "X",
+   "embed_type": "x",
+   "cta": "Ouvrir la publication sur X"
+  },
   {
    "id": "x-jason-lucia-hang-out-gtavi-countdown-2026-12-04",
    "title": "GTA 6 : Jason laisse tout tomber dès que Lucia l'appelle, selon @GTAVI_Countdown",
@@ -18,6 +37,25 @@
    "image_alt": "Vignette de la publication de @GTAVI_Countdown sur Jason et Lucia dans GTA 6",
    "image_credit": "@GTAVI_Countdown sur X",
    "post_text": "Jason drops everything the second Lucia calls him to hang out in GTA 6.",
+   "platform": "X",
+   "embed_type": "x",
+   "cta": "Ouvrir la publication sur X"
+  },
+  {
+   "id": "x-spotify-60m-gtasix-2026-12-04",
+   "title": "GTA 6 : la musique du jeu dépasse 60 millions d'auditeurs mensuels sur Spotify, selon @gtasix_",
+   "summary": "@gtasix_ affirme que la bande-son de GTA 6 atteint 60 millions d'auditeurs mensuels sur Spotify, à peine deux semaines après sa sortie. Chiffre non vérifié auprès de Spotify ni de Rockstar.",
+   "url": "https://x.com/gtasix_/status/2128844451216826580",
+   "author": "@gtasix_",
+   "status": "Rumeur",
+   "published_at": "2026-12-04T13:30:00.000Z",
+   "checked_at": "2026-12-04T20:12:47+01:00",
+   "evidence": "Vues relevées dans data/x_alertes.json (maj du 04/12 à 18 h 14 UTC) : 21 219 vues. Un seul compte relevé ; chiffre à vérifier sur Spotify for Artists avant reprise.",
+   "visual": "Spotify musique",
+   "image": "https://pbs.twimg.com/media/HYssvjPWsAA4ks9?format=jpg&name=360x360",
+   "image_alt": "Visuel de la publication de @gtasix_ sur le streaming de GTA 6",
+   "image_credit": "@gtasix_ sur X",
+   "post_text": "GTA 6 hit 60 MILLION monthly listeners on Spotify just over TWO weeks after launch.",
    "platform": "X",
    "embed_type": "x",
    "cta": "Ouvrir la publication sur X"
@@ -9346,6 +9384,11 @@
    "at": "2026-12-04T18:12:34+01:00",
    "label": "Passage Claude Haiku (Matière X, veille 2 h)",
    "summary": "1 sujet ajouté depuis data/x_alertes.json (maj 04/12 17 h 12 UTC) : vidéo Jason et Lucia de @GTAVI_Countdown (65 828 vues, un seul compte, Rumeur). Écartés sous le seuil : PlayStation #PSshare (10 588 vues), gtasix Spotify 60 M (16 655), Key West et braqueur déjà dans items, Rockstar 1 131 vues, Leonida voitures (5 162)."
+  },
+  {
+   "at": "2026-12-04T20:12:47+01:00",
+   "label": "Passage Claude Haiku (Matière X, veille 2 h)",
+   "summary": "2 sujets ajoutés depuis data/x_alertes.json (maj 04/12 18 h 14 UTC) : publication officielle PlayStation #PSshare (33 363 vues, Officiel) et chiffre Spotify 60 M d'auditeurs de @gtasix_ (21 219 vues, Rumeur, un seul compte). Écartés sous le seuil : Frankie Chapter 2 (3 493 vues), voitures Leonida (8 719), gtasix Online (3 649), GTAlphaintel carte 12 h 22 (3 506)."
   }
  ],
  "coverage": {
