@@ -1,8 +1,65 @@
 {
  "title": "Le buzz GTA6",
- "updated_at": "2026-12-04T00:12:41+01:00",
+ "updated_at": "2026-12-04T08:12:54+01:00",
  "schedule": "Veille toutes les 2 h, de 8 h à minuit",
  "items": [
+  {
+   "id": "x-2128715419745734709-archives-bnf-gtavi-countdown",
+   "title": "GTA 6 : Rockstar aurait confié ses archives de développement à la BnF",
+   "summary": "Selon un post de @GTAVI_Countdown, Rockstar a remis à la Bibliothèque nationale de France un disque dur contenant les archives de développement du jeu : documents internes, étapes de production, croquis et versions de travail.",
+   "url": "https://x.com/GTAVI_Countdown/status/2128715419745734709",
+   "platform": "X",
+   "author": "@GTAVI_Countdown",
+   "status": "Rumeur",
+   "published_at": "2026-12-04T04:58:00.000Z",
+   "checked_at": "2026-12-04T08:12:54+01:00",
+   "evidence": "Vues relevées dans data/x_alertes.json (maj du 04/12 à 06 h 14 UTC) : 20624 vues ; 651 likes, 51 reposts, 113 bookmarks, 15 replies. Un seul compte, aucun média corroborant dans data/presse.json à cette heure.",
+   "visual": "Archives BnF",
+   "image": "https://pbs.twimg.com/media/HYq2_lmXAAAc8Hn?format=jpg&name=360x360",
+   "image_alt": "Post de @GTAVI_Countdown annonçant la remise des archives de développement de GTA VI à la BnF",
+   "image_credit": "@GTAVI_Countdown sur X",
+   "embed_type": "x",
+   "cta": "Ouvrir la publication sur X",
+   "post_text": "Rockstar has handed over GTA 6's development archives on a hard drive to the National Library of France (BnF)."
+  },
+  {
+   "id": "x-2128700969005326663-liberty-city-dlc-gtavi-countdown",
+   "title": "GTA 6 : un modder aurait chargé une carte de New York, signe possible d'un DLC Liberty City",
+   "summary": "Selon @GTAVI_Countdown, un modder a réussi à charger la carte du mini-jeu des zombies, dont l'environnement très détaillé ressemble à New York. Le post y voit une piste possible d'un DLC Liberty City ; rien n'est confirmé par Rockstar.",
+   "url": "https://x.com/GTAVI_Countdown/status/2128700969005326663",
+   "platform": "X",
+   "author": "@GTAVI_Countdown",
+   "status": "Rumeur",
+   "published_at": "2026-12-04T04:00:35.000Z",
+   "checked_at": "2026-12-04T08:12:54+01:00",
+   "evidence": "Vues relevées dans data/x_alertes.json (maj du 04/12 à 06 h 14 UTC) : 153609 vues ; 4058 likes, 174 reposts, 855 bookmarks, 77 replies. Un seul compte, pas de corroboration presse à cette heure. Déduction d'un modder, non confirmée.",
+   "visual": "Liberty City",
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2128612924235157504/img/j5qZg8FDFHHmNcuE.jpg",
+   "image_alt": "Vignette de la vidéo de @GTAVI_Countdown sur la carte zombies de GTA VI qui ressemble à New York",
+   "image_credit": "@GTAVI_Countdown sur X",
+   "embed_type": "x",
+   "cta": "Ouvrir la publication sur X",
+   "post_text": "Rockstar may be planning a Liberty City DLC for GTA 6, as a modder managed to load the zombies mini-game map."
+  },
+  {
+   "id": "x-2128610227314475195-budget-musique-gtalphaintel",
+   "title": "GTA 6 : la musique aurait coûté entre 11 et 16 millions de dollars",
+   "summary": "Selon @GTAlphaintel, la bande-son de GTA 6 aurait coûté entre 11 et 16 millions de dollars à produire, et 17 morceaux issus de fuites anciennes ont finalement été coupés. IGN relaie le même ordre de grandeur à partir de documents de licences fuités.",
+   "url": "https://x.com/GTAlphaintel/status/2128610227314475195",
+   "platform": "X",
+   "author": "@GTAlphaintel",
+   "status": "Rapporté",
+   "published_at": "2026-12-03T22:00:00.000Z",
+   "checked_at": "2026-12-04T08:12:54+01:00",
+   "evidence": "Vues relevées dans data/x_alertes.json (maj du 04/12 à 06 h 14 UTC) : 17454 vues ; 207 likes, 7 reposts, 14 bookmarks, 7 replies. Corroboré par la presse dans data/presse.json : IGN (2 déc.) et IGN France (3 déc.), chiffres de licences musicales relayés.",
+   "visual": "Bande-son",
+   "image": "https://pbs.twimg.com/media/HYn0TyBa4AAjEUV?format=jpg&name=360x360",
+   "image_alt": "Post de @GTAlphaintel annonçant le coût de la bande-son de GTA VI",
+   "image_credit": "@GTAlphaintel sur X",
+   "embed_type": "x",
+   "cta": "Ouvrir la publication sur X",
+   "post_text": "GTA 6's soundtrack cost between $11 million and $16 million to produce. 17 songs from early leaks were ultimately cut."
+  },
   {
    "id": "x-2128591922537132456-game-awards",
    "title": "GTA 6 : le jeu passe au deuxième tour des Players' Voice des Game Awards",
@@ -9202,6 +9259,11 @@
    "at": "2026-12-04T00:12:41+01:00",
    "label": "Passage Claude Haiku (Matière X, veille 2 h)",
    "summary": "2 sujets ajoutés depuis data/x_alertes.json (maj 23 h 01 UTC) : post officiel Rockstar sur les Game Awards (399 789 vues) et post de fan sur les cinématiques (281 866 vues, compte non officiel). Écartés : sous 20 000 vues et un seul compte (soundtrack, secrets, voitures, trois protagonistes, Leonida)."
+  },
+  {
+   "at": "2026-12-04T08:12:54+01:00",
+   "label": "Passage Claude Haiku (Matière X, veille 2 h)",
+   "summary": "3 sujets ajoutés depuis data/x_alertes.json (maj 04/12 06 h 14 UTC) : archives remises à la BnF (20 624 vues, un compte), carte zombies qui ressemble à New York et piste de DLC Liberty City (153 609 vues, un compte), coût de la bande-son (17 454 vues, corroboré par IGN et IGN France). Écarté : voitures rares (20 858 vues, un compte, guide plutôt qu'annonce) faute de place dans ce passage ; photo de groupe déjà couverte le 01/12 ; NC police (5 634 vues)."
   }
  ],
  "coverage": {
