@@ -1,6 +1,6 @@
 {
  "title": "Le buzz GTA6",
- "updated_at": "2026-12-04T12:12:00+01:00",
+ "updated_at": "2026-12-04T14:12:39+01:00",
  "schedule": "Veille toutes les 2 h, de 8 h à minuit",
  "items": [
   {
@@ -9274,6 +9274,11 @@
    "at": "2026-12-04T12:12:00+01:00",
    "label": "Passage Claude Haiku (Matière X, veille 2 h)",
    "summary": "Aucun sujet nouveau retenu : data/x_alertes.json (5 posts, maj 04/12 11 h 01 UTC) ne contient aucun post GTA6 inédit ≥ 20 000 vues ni repris par 2 comptes. Les 2 posts ≥ 20 000 vues (archives BnF, extension Liberty City) sont déjà dans items. Écartés, un compte chacun : Key West (7 665 vues), bank robber (10 628), NC police (10 369)."
+  },
+  {
+   "at": "2026-12-04T14:12:39+01:00",
+   "label": "Passage Claude Haiku (Matière X, veille 2 h)",
+   "summary": "Aucun sujet nouveau retenu : data/x_alertes.json (6 posts, maj 04/12 13 h 05 UTC) ne contient aucun post GTA6 inédit ≥ 20 000 vues ni repris par 2 comptes. Les 2 posts ≥ 20 000 vues (archives BnF, extension Liberty City) sont déjà dans items. Écartés, un compte chacun : Key West (16 241 vues), bank robber (16 747), NC police (13 615, corroboré par MP1st dans data/presse.json mais sous le seuil), 1131 vues (Rockstar, map future updates)."
   }
  ],
  "coverage": {
