@@ -1,8 +1,46 @@
 {
  "title": "Le buzz GTA6",
- "updated_at": "2026-12-04T14:12:39+01:00",
+ "updated_at": "2026-12-04T16:12:44+01:00",
  "schedule": "Veille toutes les 2 h, de 8 h à minuit",
  "items": [
+  {
+   "id": "x-2128783874272662000-carte-key-west-gtalphaintel",
+   "title": "GTA 6 : des fans croient à des zones de carte coupées tardivement, dont Key West",
+   "summary": "Selon @GTAlphaintel, des fans ont repéré un lieu possiblement situé à Key West dans une ancienne bande-annonce, mais cette zone n’apparaît pas dans le jeu final. Il s’agit d’une hypothèse de fans relayée par un seul compte, sans confirmation de Rockstar.",
+   "url": "https://x.com/GTAlphaintel/status/2128783874272662000",
+   "author": "@GTAlphaintel",
+   "status": "Rumeur",
+   "published_at": "2026-12-04T09:30:01.000Z",
+   "checked_at": "2026-12-04T16:12:44+01:00",
+   "evidence": "Vues relevées dans data/x_alertes.json (maj du 04/12 à 15 h 09 UTC) : 22 419 vues, 22 419 vues, 158 jaime, 10 republications, 31 signets, 9 réponses. Un seul compte dans les relevés, sans source externe citée.",
+   "visual": "Carte GTA6",
+   "image": "https://pbs.twimg.com/media/HYqn_fHaEAAFr7P?format=jpg&name=360x360",
+   "image_alt": "Visuel du post de @GTAlphaintel sur une zone de carte possiblement coupée",
+   "image_credit": "@GTAlphaintel sur X",
+   "post_text": "GTA 6 fans suspected parts of the map had been cut very late in development\n\nFans spotted a possible Key West location in an earlier trailer, but the area did not appear in the final game",
+   "platform": "X",
+   "embed_type": "x",
+   "cta": "Ouvrir la publication sur X"
+  },
+  {
+   "id": "x-2128746128153972764-braquage-ancien-braqueur-gtalphaintel",
+   "title": "GTA 6 : un ancien braqueur de banque commente le braquage du jeu",
+   "summary": "Selon @GTAlphaintel, un ancien braqueur de banque, qui a passé deux décennies en prison, a livré son point de vue sur le braquage de GTA 6. Propos cités sans nom ni source vérifiée, relayés par un seul compte.",
+   "url": "https://x.com/GTAlphaintel/status/2128746128153972764",
+   "author": "@GTAlphaintel",
+   "status": "Rumeur",
+   "published_at": "2026-12-04T07:00:01.000Z",
+   "checked_at": "2026-12-04T16:12:44+01:00",
+   "evidence": "Vues relevées dans data/x_alertes.json (maj du 04/12 à 15 h 09 UTC) : 22 738 vues, 22 738 vues, 227 jaime, 12 republications, 17 signets, 5 réponses. Un seul compte dans les relevés, sans source externe citée.",
+   "visual": "Braquage GTA6",
+   "image": "https://pbs.twimg.com/media/HYqnlFqacAA6QEx?format=jpg&name=360x360",
+   "image_alt": "Visuel du post de @GTAlphaintel sur le braquage de GTA 6",
+   "image_credit": "@GTAlphaintel sur X",
+   "post_text": "A former bank robber who was imprisoned for 2 decades shared his realization about GTA VI’s heist\n\n“When you’re sitting in a cell for 20 years like I did, it’s a different way of thinking,” he said",
+   "platform": "X",
+   "embed_type": "x",
+   "cta": "Ouvrir la publication sur X"
+  },
   {
    "id": "x-2128715419745734709-archives-bnf-gtavi-countdown",
    "title": "GTA 6 : Rockstar aurait confié ses archives de développement à la BnF",
@@ -9279,6 +9317,11 @@
    "at": "2026-12-04T14:12:39+01:00",
    "label": "Passage Claude Haiku (Matière X, veille 2 h)",
    "summary": "Aucun sujet nouveau retenu : data/x_alertes.json (6 posts, maj 04/12 13 h 05 UTC) ne contient aucun post GTA6 inédit ≥ 20 000 vues ni repris par 2 comptes. Les 2 posts ≥ 20 000 vues (archives BnF, extension Liberty City) sont déjà dans items. Écartés, un compte chacun : Key West (16 241 vues), bank robber (16 747), NC police (13 615, corroboré par MP1st dans data/presse.json mais sous le seuil), 1131 vues (Rockstar, map future updates)."
+  },
+  {
+   "at": "2026-12-04T16:12:44+01:00",
+   "label": "Passage Claude Haiku (Matière X, veille 2 h)",
+   "summary": "2 sujets ajoutés depuis data/x_alertes.json (maj 04/12 15 h 09 UTC) : carte Key West (22 419 vues) et ancien braqueur (22 738 vues), tous deux ≥ 20 000 vues, un seul compte chacun, donc Rumeur. Déjà dans items : archives BnF, Liberty City. Écartés : Spotify 60 M (8 836 vues), NC police (16 511, sous le seuil), Jason/Lucia (12 040), carte 2 587 vues."
   }
  ],
  "coverage": {
