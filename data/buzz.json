@@ -1,8 +1,27 @@
 {
  "title": "Le buzz GTA6",
- "updated_at": "2026-12-04T16:12:44+01:00",
+ "updated_at": "2026-12-04T18:12:34+01:00",
  "schedule": "Veille toutes les 2 h, de 8 h à minuit",
  "items": [
+  {
+   "id": "x-jason-lucia-hang-out-gtavi-countdown-2026-12-04",
+   "title": "GTA 6 : Jason laisse tout tomber dès que Lucia l'appelle, selon @GTAVI_Countdown",
+   "summary": "@GTAVI_Countdown publie une vidéo qui montre Jason abandonner ce qu'il fait dès que Lucia l'appelle pour traîner ensemble dans GTA 6. Publication à 14 h 30 UTC, plus de 65 000 vues. Information non confirmée par Rockstar ou Take-Two.",
+   "url": "https://x.com/GTAVI_Countdown/status/2128859491332673628",
+   "author": "@GTAVI_Countdown",
+   "status": "Rumeur",
+   "published_at": "2026-12-04T14:30:29.000Z",
+   "checked_at": "2026-12-04T18:12:34+01:00",
+   "evidence": "Vues relevées dans data/x_alertes.json (maj du 04/12 à 17 h 12 UTC) : 65 828 vues, 2 818 j'aime, 390 signets, 182 republications, 56 réponses. Un seul compte relevé ; aucune reprise presse trouvée dans data/presse.json.",
+   "visual": "Jason Lucia",
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2128859274461716480/img/O1Mb2aeB3Z2lOp3P.jpg",
+   "image_alt": "Vignette de la publication de @GTAVI_Countdown sur Jason et Lucia dans GTA 6",
+   "image_credit": "@GTAVI_Countdown sur X",
+   "post_text": "Jason drops everything the second Lucia calls him to hang out in GTA 6.",
+   "platform": "X",
+   "embed_type": "x",
+   "cta": "Ouvrir la publication sur X"
+  },
   {
    "id": "x-2128783874272662000-carte-key-west-gtalphaintel",
    "title": "GTA 6 : des fans croient à des zones de carte coupées tardivement, dont Key West",
@@ -9322,6 +9341,11 @@
    "at": "2026-12-04T16:12:44+01:00",
    "label": "Passage Claude Haiku (Matière X, veille 2 h)",
    "summary": "2 sujets ajoutés depuis data/x_alertes.json (maj 04/12 15 h 09 UTC) : carte Key West (22 419 vues) et ancien braqueur (22 738 vues), tous deux ≥ 20 000 vues, un seul compte chacun, donc Rumeur. Déjà dans items : archives BnF, Liberty City. Écartés : Spotify 60 M (8 836 vues), NC police (16 511, sous le seuil), Jason/Lucia (12 040), carte 2 587 vues."
+  },
+  {
+   "at": "2026-12-04T18:12:34+01:00",
+   "label": "Passage Claude Haiku (Matière X, veille 2 h)",
+   "summary": "1 sujet ajouté depuis data/x_alertes.json (maj 04/12 17 h 12 UTC) : vidéo Jason et Lucia de @GTAVI_Countdown (65 828 vues, un seul compte, Rumeur). Écartés sous le seuil : PlayStation #PSshare (10 588 vues), gtasix Spotify 60 M (16 655), Key West et braqueur déjà dans items, Rockstar 1 131 vues, Leonida voitures (5 162)."
   }
  ],
  "coverage": {
