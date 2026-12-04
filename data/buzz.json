@@ -1,6 +1,6 @@
 {
  "title": "Le buzz GTA6",
- "updated_at": "2026-12-04T08:12:54+01:00",
+ "updated_at": "2026-12-04T08:20:00+01:00",
  "schedule": "Veille toutes les 2 h, de 8 h à minuit",
  "items": [
   {
@@ -9264,6 +9264,11 @@
    "at": "2026-12-04T08:12:54+01:00",
    "label": "Passage Claude Haiku (Matière X, veille 2 h)",
    "summary": "3 sujets ajoutés depuis data/x_alertes.json (maj 04/12 06 h 14 UTC) : archives remises à la BnF (20 624 vues, un compte), carte zombies qui ressemble à New York et piste de DLC Liberty City (153 609 vues, un compte), coût de la bande-son (17 454 vues, corroboré par IGN et IGN France). Écarté : voitures rares (20 858 vues, un compte, guide plutôt qu'annonce) faute de place dans ce passage ; photo de groupe déjà couverte le 01/12 ; NC police (5 634 vues)."
+  },
+  {
+   "at": "2026-12-04T08:20:00+01:00",
+   "label": "Passage Claude Haiku (Matière X, veille 2 h)",
+   "summary": "Aucun sujet nouveau retenu : data/x_alertes.json (7 posts, maj 04/12 06 h 14 UTC) ne contient aucun post GTA6 inédit ≥ 20 000 vues. Écartés : photo de groupe Jason/Cal/Donnie/Brian (45 672 vues, un compte) déjà couverte le 01/12 ; NC police (7 828 vues) et 1 post GTAlphaintel (6 106 vues) sous le seuil."
   }
  ],
  "coverage": {
