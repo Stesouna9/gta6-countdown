@@ -1,8 +1,27 @@
 {
  "title": "Le buzz GTA6",
- "updated_at": "2026-12-05T10:12:58+01:00",
+ "updated_at": "2026-12-05T12:13:00+01:00",
  "schedule": "Veille toutes les 2 h, de 8 h à minuit",
  "items": [
+  {
+   "id": "x-2129097778399723712-pnj-crise-panique-braquage-gtavi-countdown",
+   "title": "GTA 6 : des PNJ peuvent faire une crise de panique pendant un braquage, selon @GTAVI_Countdown",
+   "summary": "Selon @GTAVI_Countdown, les PNJ peuvent faire une crise de panique pendant un braquage de magasin dans GTA 6, et ne préviennent pas la police si le joueur les aide. Propos relayés par un seul compte, sans source externe citée.",
+   "url": "https://x.com/GTAVI_Countdown/status/2129097778399723712",
+   "author": "@GTAVI_Countdown",
+   "status": "Rumeur",
+   "published_at": "2026-12-05T06:17:21.000Z",
+   "checked_at": "2026-12-05T12:13:00+01:00",
+   "evidence": "Vues relevées dans data/x_alertes.json (maj du 05/12 à 11 h 07 UTC) : 24 309 vues, 547 jaime, 27 republications, 77 signets, 16 réponses. Un seul compte dans les relevés, sans source externe citée.",
+   "visual": "Crise de panique",
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2129096943733202944/img/JsuWX_vrCk1eBSy2.jpg",
+   "image_alt": "Visuel du post de @GTAVI_Countdown sur les PNJ de GTA 6",
+   "image_credit": "@GTAVI_Countdown sur X",
+   "post_text": "NPCs can have a panic attack during a store robbery in GTA 6, and they won’t call the cops if you help them.",
+   "platform": "X",
+   "embed_type": "x",
+   "cta": "Ouvrir la publication sur X"
+  },
   {
    "id": "x-2129072049175879951-witcher-4-developpeurs-gtavi-countdown",
    "title": "GTA 6 : des développeurs saluent le travail de Rockstar, selon @GTAVI_Countdown",
@@ -9447,6 +9466,11 @@
    "at": "2026-12-05T10:12:58+01:00",
    "label": "Passage Claude Haiku (Matière X, veille 2 h)",
    "summary": "2 sujets ajoutés depuis data/x_alertes.json (maj 05/12 09 h 05 UTC) : réactions de développeurs (90 865 vues) et « CROAKED » (20 905 vues). Un seul compte chacun, donc statut Rumeur. Les autres posts relevés sont sous 20 000 vues ou déjà couverts. Pas de navigateur ; presse non corroborante."
+  },
+  {
+   "at": "2026-12-05T12:13:00+01:00",
+   "label": "Passage Claude Haiku (Matière X, veille 2 h)",
+   "summary": "1 sujet ajouté depuis data/x_alertes.json (maj 05/12 11 h 07 UTC) : crise de panique des PNJ (24 309 vues, un seul compte, donc Rumeur). Non retenus : GTAlphaintel (14 245 et 10 597 vues, un seul compte), RockstarNewsFRA (422 vues), Witcher 4 et CROAKED déjà publiés."
   }
  ],
  "coverage": {
