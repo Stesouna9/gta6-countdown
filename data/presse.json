@@ -1,13 +1,29 @@
 {
- "maj": "2026-12-05T00:26:39+00:00",
+ "maj": "2026-12-05T00:47:38+00:00",
  "articles": [
+  {
+   "gn": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hV05BQ0syLTNucEl3czRVQWYxWkFnMnluX2RHaGROUHFRNEJiNF9zSWFwYThhNTRUOW9Pd3NQOElldTBlZnlJOEFSdXhCa3ZMUW15ZkdTQmlHZ3Z6RldhVVU1VVN3cW94X01HUQ?oc=5",
+   "s": "MakeUseOf",
+   "d": "2026-12-05T00:30:00+00:00",
+   "lang": "en",
+   "t": "How to play GTA 6 on PS5 at 60FPS",
+   "u": "https://www.makeuseof.com/how-to-play-gta-6-on-ps5-at-60fps/",
+   "img": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/gta-6-pc-ps5-2.jpg?w=1600&h=900&fit=crop",
+   "chapeau": "My PS5 was stuck at 30FPS in GTA 6, so I streamed it to a PC and doubled the framerate.",
+   "txt": "By Shaheer Khan Published Dec 4, 2026, 7:30 PM EST Ever since a kid, Shaheer has always been intrigued by tech and how its components work, and has always geeked out over new PC component releases. His enthusiasm for tech, gaming, and composing eventually led him to become a writer, a career path he hadn’t quite planned or thought of, but it proved to be a natural fit. Nevertheless, Shaheer has been writing for over four years, having penned more than 2000 articles across multiple accredited publications. Shaheer mostly covers PC components, including in-depth coverage of each component, but his specialty extends to hardware of all kinds. Sign in to your MakeUseOf account I recently got a used PS5 specifically to play GTA 6, and my only complaint is that it's locked to 30FPS, which doesn't do justice to the game's depth and jaw-dropping visuals.\nNow, I'm not waiting a year for the PC release (as traditional Rockstar releases go) and letting $80 go to waste just because I'm unsatisfied with the framerate. Instead, I've managed to run GTA 6 at 60FPS on my PS5 using a workaround that streams the console’s output to a gaming PC.\nShaheer Khan/MUO Shaheer Khan/MUO Close Shaheer Khan/MUO Shaheer Khan/MUO You can run GTA 6 at 60FPS on PC with any console, whether it's the PlayStation 5, PlayStation 5 Pro, or the Xbox Series X|S. You'll also need a PC with a discrete GPU that has at least 8GB of VRAM, ideally an RTX 3060 or an RX 6700XT. Though the requirements state an 8GB card, Veyra runs just fine on my low-end RX 5600XT 6GB.\nThis setup hooks the console's output to the PC via either a capture card or streaming (e.g., PlayStation Remote Play). For the capture card, you'll need one that supports 4K and HDR passthrough to your monitor.\nAll of this is done through an open-source video enhancement tool called Veyra . It applies features from upscalers like DLSS or FSR to the video output in real time.\nShaheer Khan/MUO Shaheer Khan/MUO Shaheer Khan/MUO Close Shaheer Khan/MUO Shaheer Khan/MUO Shaheer Khan/MUO Before streaming GTA 6 to your PC, make sure you adjust a few settings on your console. Here are some checklists to look at before getting started.\nFor Xbox Series X|S, the settings might look different, but the underlying concept is the same: optimize the console's output so there are no issues when streaming it to a PC.\nShaheer Khan/MUO Shaheer Khan/MUO Shaheer Khan/MUO Shaheer Khan/MUO Shaheer Khan/MUO Shaheer Khan/MUO Close Shaheer Khan/MUO Shaheer Khan/MUO Shaheer Khan/MUO Shaheer Khan/MUO Shaheer Khan/MUO Shaheer Khan/MUO To install Veyra, head over to the official GitHub repository and select the version that matches your GPU.\nOnce inside Veyra, the configuration can look overwhelming since there are settings for more than just applying DLSS/FSR features. Here's what you'll need to do:\nAfter you connect and start, your PS5 stream will appear on the screen. From there, you can enhance the stream quality from the tab on the left side.\nUsing a capture card is recommended to run GTA 6 at 60FPS, since that produces less latency from the output being routed via the console to the PC than streaming the game to the PC over your network.\nI'm used to playing games at 60FPS or higher, and playing GTA 6 at 30FPS on the PS5 felt awful. I know the game is extremely demanding, and current-gen consoles are a limiting factor in achieving a higher framerate, but even so, the PS5 can't even maintain 30FPS.\nHowever, using frame gen to improve performance to 60FPS felt surreal, almost as if I were playing the game on a PC. Even though using a capture card adds minor input latency, I could barely feel it in-game.\nHowever, in my testing, I've noticed the game can dip to around 20–25 FPS in open-world areas or during fights, which ruins the console-only gameplay for me. This carries over to Veyra as well, since the source frames aren't enough for frame-gen to provide a stable 60FPS experience.\nUsing a frame-gen multiplier higher than 2x wouldn't work well due to input latency, ghosting, and the fact that you'd need an Nvidia GPU (RTX 40/50-Series), since AMD's frame-gen doesn't go beyond 2x.",
+   "pub": "2026-12-05T00:30:16Z"
+  },
   {
    "gn": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNjRSOWdlWm5DOERXTUp2d041a2ZlMElEb2pWMnZ5Z1g1ZnEyV25NU01HTlJQVS1SMEZDWjVIQ3drd1JJSEJzdklhMENqYnNINXdDZDZEREdhWkprRTJPS0xXMlhUQ1haX0NXTVRJRlVLSGVDVHhtdkpwQjBWUDJ1S0RxTTkxM3I0ZG5LWV9ycUhPVzk3N2ZYQ0dmcDhlY1ZjY1VONVMyN2txRm0yY3k4TFdpazNoV21GMFVmOTRn?oc=5",
    "s": "IGN Pakistan",
    "d": "2026-12-05T00:22:16+00:00",
    "lang": "en",
    "t": "Brian's Voice Actor Recorded 15,000 Lines of Dialogue for GTA 6",
-   "erreur": "429 : passage suivant"
+   "u": "https://pk.ign.com/grand-theft-auto-vi-rumored-title/264902/brians-voice-actor-recorded-15000-lines-of-dialogue-for-gta-6",
+   "img": "https://sm.ign.com/t/ign_pk/news/b/brians-voi/brians-voice-actor-recorded-15000-lines-of-dialogue-for-gta_fm5v.1200.jpg",
+   "chapeau": "You got to know when to get off, Jason, do you hear me?",
+   "txt": "Emmy-award winning actor Stephen Root, now best known as the voice of Brian Heder in GTA 6, says he recorded a jaw-dropping 15,000 lines of ADR for Rockstar’s record-breaking game. GTA 6 is a massive game. In fact, many players are still working their way through Chapter 3, a section that’s chock full of side quests to complete and different areas to explore. There’s no shortage of things to do in Leonida and all manner of ways players can choose to approach missions, many of which we’ve been seeing in viral clips on social media .",
+   "pub": "2026-12-05T00:06:35+00:00"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQzdVcmMweVFkSnRQdjBxNzViWVRJNURZRTdpQkdMR2FVNUZMbWVBMjhUcmNyVTNlSE1mbjZTWmZnemJxV01EQ3F0ZjdnT3NFVGlYcE1pa2dTelNqdnpCNWV4NjhIOUVNRlRqQXctNTNFakoyM0huTXo5dEhYOVhIZ0NHc1N1RnhjZWFPeU53?oc=5",
@@ -15,7 +31,7 @@
    "d": "2026-12-05T00:07:10+00:00",
    "lang": "en",
    "t": "7 Best Unique Pistols & Sidearms in GTA 6 Ranked",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMifEFVX3lxTE81UUpXUERVa3d1NlpfWk92OUtkSzAxNjZpWUJmbFRPbGdJQlpKYmRoNm9wLXlNR3B5dTNpS2ZMTThHNVRSRUdUQm1SRkU5NW9oS3lmRlVVUnlsY3JjcGZ3R0d2YlJqYlEtcDAyczhoXzd5S25fZDBKX0E5T1Y?oc=5",
@@ -23,7 +39,11 @@
    "d": "2026-12-04T23:35:39+00:00",
    "lang": "en",
    "t": "PS5 Pro restock retailers: Where to buy the best console for GTA 6",
-   "erreur": "429 : passage suivant"
+   "u": "https://mashable.com/tech/ps5-pro-retailers-restock-tracker-where-to-buy",
+   "img": "https://helios-i.mashable.com/imagery/articles/0541fnv8TNOXe6R8XU5Zer3/hero-image.fill.size_1200x675.v1796292513.png",
+   "chapeau": "Finding a PS5 Pro at retail price feels like a heist of its own.",
+   "txt": "If you are still trying to upgrade your console to play GTA 6 following its November release , you are far from alone. With Rockstar’s biggest launch in over a decade now in full swing, gamers across the country are scrambling to lock down Sony’s most powerful hardware — and that sustained rush has wiped out PS5 Pro inventory almost everywhere.\nFollowing Sony’s April price hike that pushed the PS5 Pro’s standard MSRP to $899.99, legitimate retail stock has dried up across PlayStation Direct, Best Buy, Target, and GameStop. Meanwhile, checking Amazon and Walmart shows only inflated third-party marketplace listings charging up to double the retail price.\nInstead of falling for inflated reseller markups, bookmark this tracker to monitor official retail pages directly. While major storefronts are currently sitting at zero, brief restock waves at the standard list price continue to cycle through — and having the right links ready is the easiest way to snag one without overpaying.\nIf you are trying to score a PS5 Pro at retail price to play GTA 6 , save these direct store links and check them regularly — inventory drops in brief, unpredictable waves:\nAmazon — Out of stock from Amazon directly, with only third-party marketplace sellers charging up to double or more than the retail price.\nBest Buy — Currently out of stock. Online drops typically filter buyers through a virtual queue, so stay logged into your account ahead of time. Keep an eye on local store pickup toggles too, as single units occasionally surface regionally.\nGameStop — New consoles are sold out online, so calling or walking into your neighborhood store is your best bet for retail-priced stock.\nPlayStation Direct — Currently out of stock. Buying straight from Sony is your cleanest shot at paying the list price without third-party clutter, and they cap orders at one console per customer whenever new batches go live.\nTarget — Currently out of stock. Target tends to release small online waves alongside early-morning store pickup inventory tied to local freight arrivals. Having payment details saved in the Target app saves crucial seconds at checkout.\nWalmart — Sold out at retail price, leaving only third-party marketplace listings charging heavily inflated markups.\nIt all comes down to GTA 6 following its Nov. 19 launch. Because Rockstar released the game exclusively on consoles with no PC version available yet, anyone who wants the best-looking trip to Leonida is rushing to grab Sony's flagship hardware.\nRockstar confirmed that while GTA 6 runs at 30 frames per second across all consoles, the PS5 Pro is the single best place to play on day one. It is the only console getting sharper 4K visuals through PlayStation Spectral Super Resolution (PSSR) and upgraded ray-traced shadows. Throw in faster load times, DualSense controller haptics, and a built-in 2TB drive for massive game files, and it's clear why players are upgrading right now.\nBesides that, supply has been tight for months. Component shortages and rising memory costs have slowed down console production throughout 2026 , leaving stores without enough stock to handle the pre-launch rush. Because production won't catch up to GTA 6 hype anytime soon, any standard list-price units that hit store sites will vanish in minutes.\nIf you are debating whether to hunt down a PS5 Pro instead of playing GTA 6 on a standard PlayStation 5, Rockstar confirmed exactly what the extra hardware gets you on day one.\nEven though frame rates remain the same across all consoles, the PS5 Pro is the only system to unlock two major visual upgrades. First is PlayStation Spectral Super Resolution (PSSR), Sony’s AI upscaling tech that sharpens lower-resolution images on the fly so Vice City’s neon skylines, crowded beaches, and distant horizons look noticeably crisper on a 4K TV.\nYou also get exclusive ray-traced shadows powered by the Pro’s faster graphics chip, giving sunlight, headlights, and towering cityscapes far more realistic depth and lighting than you will see on a base PS5 or Xbox Series X. Plus, with GTA 6 taking up over 210GB, the PS5 Pro’s built-in 2TB SSD gives you plenty of breathing room without having to delete half your library just to install it.\nCatching a surprise drop comes down to speed and a little bit of prep:\nDodge third-party marketplace sellers: Sites like Walmart and Amazon let outside merchants charge whatever they want. Always check the \"Sold and shipped by\" label to ensure you are buying from the actual",
+   "pub": "2026-12-03T10:11:24+00:00"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nXzc4clRDc0lKMENCaFNqTm5kTHNUM0xvWGVCQWUzTEJEZDZsWXlFaFloMGNabThQbHktdWJrQ216S0J0cTNWd2Q2dmN0TDY2SU9DYi1lcUIwNkw4dDdvQ2gzV2ZBYlExNWppWTZpZHA3cmZ6WHc?oc=5",
@@ -43,7 +63,11 @@
    "d": "2026-12-04T23:02:27+00:00",
    "lang": "en",
    "t": "▶️ GTA 6 Performance Clip",
-   "erreur": "429 : passage suivant"
+   "u": "https://www.imdb.com/video/vi1656932889/",
+   "img": "",
+   "chapeau": "",
+   "txt": "",
+   "pub": ""
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS3dIc2YxWXBnSWNRa0Jya3h1N0doQWJXUU5PN09vRkotVG4tNWpTTktTS21ndDJkempuRFlMQklvWXpWTWZ6ZUFPZjZBRjhjcGtKWXYzSnJyMGVKU191S1VnNnhtN1l5NEY3QUpLYUJ0cHJXU1NoQUhHV2dVbjFRamZ1Zlozam80MzNIeEtac1RHVms5S0d3VV9OODdwVUJZQkYtZTNIMGpZb2c?oc=5",
@@ -63,7 +87,7 @@
    "d": "2026-12-04T22:26:52+00:00",
    "lang": "fr",
    "t": "Profil criminel dans GTA 6 : comment ça marche",
-   "erreur": "HTTP Error 429: Too Many Requests"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RVlMyWXlIdHNjNVJydnBRMlZIUVRLWFdEU1oxdEVuYkJFNHlMal9WeXctNFNLeUtVX2Jobm5nbnJ5MnJVajRGT05xbElNTkh0Y1FTRWhNN3F2ZkxDTzJVYjk2RF9jMzg0a2tTNHdMX3o3RTMzR2VReElickw1cnM?oc=5",
@@ -71,7 +95,19 @@
    "d": "2026-12-04T22:15:57+00:00",
    "lang": "en",
    "t": "Say Hello To My Little GTA 6 Scarface Easter Egg And Rewards",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNEdoMExBM1AtOEtsbGozUnJubnNPX3RnQkh2Qy1WSldfa0tDWjlvVUFVTTY0WWF0UktVOXNWQTVyVnRNNFFpOEVNbkhQR2p3ZFFhSXVJX2ZRdWxPVnNzcmJ6UVZySHlwcmJZdTJhcHUxU2Q0a0t3bUg1QWRMYzdidUNKXzkwZVFY?oc=5",
+   "s": "Mashable",
+   "d": "2026-12-04T21:59:47+00:00",
+   "lang": "en",
+   "t": "Epic 'GTA 6' scavenger hunt erupts after actor asks for help finding him in the game",
+   "u": "https://mashable.com/tech/gta-6-scavanger-hunt-find-actor-guy-a-fortt-in-the-game",
+   "img": "https://helios-i.mashable.com/imagery/articles/06ytTIR2qAZwFtZmnffdb8b/hero-image.fill.size_1200x675.v1795556271.jpg",
+   "chapeau": "Want to join the hunt? Here's what the actor knows about the character he played.",
+   "txt": "Just imagine you're an actor who booked an unspecified gig years ago and then found out nearly half a decade later that you were performing a role in the biggest video game of all time, Grand Theft Auto VI ?\nPretty cool, huh? That's exactly what happened to 63-year-old Guy A. Fortt.\nAnd if you were Fortt, you'd probably want to proudly show off your scenes to your whole family and all of your friends. Right? There's one big problem for Fortt, though: He has no idea who he played in GTA 6 .\nAnd there's another issue for Fortt, who, according to IGN , previously had roles in both Jessica Jones and The Sopranos . He doesn't have an Xbox or PlayStation 5, so he can't even play the game and try to find his character(s).\nHowever, Fortt does have a Facebook and Instagram account. And he posted a video on both detailing his GTA 6 dilemma. Now, according to Fortt in a follow-up video , millions of gamers are essentially on an in-game scavenger hunt to find the character or characters that Fortt played.\n\"I was a motion capture actor on GTA 6 , but I don't know who the hell I am,” Fortt explained in his viral Instagram video. \"I auditioned about four or five years ago; they put the balls all over my body and face. And then I forgot all about it.\"\nFortt says he received an email recently informing him that he was in GTA 6 .\nAs of publication, it does not seem like anyone has found Fortt's GTA 6 character yet, so the hunt is still on.\nWant to help find Fortt in GTA 6 ? While the actor doesn't know much about the role he played, he has provided some potentially helpful information. According to Fortt, he recalls that his performance involved standing behind a counter. He also interacted with Jason and Lucia, the game's protagonists.\nAs IGN explains, while this information could help narrow down the potential characters to say, a store clerk or cop sitting at a desk, there's another variable that can make the hunt for Fortt more difficult. Rockstar Games hired dozens of actors to play various NPC roles in GTA 6 in order to make up the diverse population of Leonida. So, tracking down a more minor, essentially background, character in the game might prove to be difficult.\nHere's hoping maybe Rockstar Games can help Guy A. Fortt out.\nMatt Binder joined Mashable's tech vertical in 2018, where he covers social media, tech policy, cybersecurity, online scams, cryptocurrency, AI, creator news, weird tech, and other related tech beats.",
+   "pub": "2026-11-24T22:04:21+00:00"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbjdmbE9DaV9qMFpvZ0NHb0dlNGFnMm1JbGhHdE1KWXhITlhQWmVNWDJQQnYxRUc5eWJJRS1MUnFnWVlEZnl3dXBaUk51YTNTRHFjYndQRUl5Ul9iR1M3S2RSR1o2aHFrd3d6UzMxVnpua2dBVG1LVF85VHdiSmltdFZaS1RrSjRH?oc=5",
@@ -79,7 +115,7 @@
    "d": "2026-12-04T21:51:47+00:00",
    "lang": "en",
    "t": "If You Want Reading Glasses In GTA 6, You’ll Have To Fight For Them",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOT2pJbWlRcHFremE1MXVoRnpTUmhYR2IwajlvV19EVWhLNzREalNNM0tHQmI0a2JkYnlkZThra1BwV21kbE8tNjk1V1V3d1Zqb25HWC1sclBDQWFLVkZxc0Vib01ETXotTmVFc2tBRnpObmVPYnBYdTMxS3IwT0huVw?oc=5",
@@ -87,7 +123,7 @@
    "d": "2026-12-04T21:47:59+00:00",
    "lang": "en",
    "t": "All Gold Vehicles And Locations In GTA 6",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQU3gwaTlWRVlBbkMzdjUxVmlIVE1mWldNUEQ1MWI4d1RZZ2tCMjZIa1hKTVJvSVNFYUFocFBmVmplVURFR2ZwM2NPenpuLWZCb2JwZnhBMXpGRDRTN3R1SEJ2R2NIV0lEZ2JHNk9IcWxuUlVZYncyRmgtSVNobk9HRG1vN1hPNlU?oc=5",
@@ -107,7 +143,7 @@
    "d": "2026-12-04T21:42:05+00:00",
    "lang": "en",
    "t": "The GTA 6 Story Won't Take You To Lummox County, But Here's Why You Should Make Time For It Anyway",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBrQUZZRkdQLXphLXZtbklyN05nUzFCM1RTZ25BYjRfMlRlQy14TlJlamo2blpwQzNCOUFhLThuaUtqNDVYWWYtYUlfZGV4VlRSakxjX3A3MXFMNVJRMFhhODJoSzZ1bEJsSHEza3BYQzY5WE9BU200Qw?oc=5",
@@ -127,7 +163,7 @@
    "d": "2026-12-04T21:28:01+00:00",
    "lang": "fr",
    "t": "De nouveaux détails sur GTA 6 Online sont apparus: prix, bonus et caractéristiques du gameplay",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWnpmN19JUzRBVFdWRnoyWThTSkhFZmtLaGJoZmotZHIxa2x3MWVGczFGelBqcThuWHpfSzNuU29ONFNqeDFGQ0VqSThWVWZtQ3B1TXVzS2ZFUnlKdlBKTEVWQUV0el8yeGNxOHh5d1U3Zjh3Tk5hTUdVRHFBZ1NibzlPOG9ia01ibzVncEl6M1dqelNtSGVQdnZHdk1iQUNaUjRWZkVyWC1lRmwtRE1DeQ?oc=5",
@@ -140,22 +176,6 @@
    "chapeau": "Pop star Carly Rae Jepsen might be one of the biggest fans of GTA 6, and to prove it, she shared a video of her playing through one of Chapter 1's best missions.",
    "txt": "Pop star Carly Rae Jepsen might be one of the biggest fans of GTA 6 , and to prove it, she shared a video of herself playing through one of Chapter 1's best missions.\nJepsen has made headlines the last few weeks, but it's not because she's releasing new music (though she did do that in September). \"Run Away With Me,\" the intro track from her 2015 record Emotion, has exploded since it was featured in Rockstar Games' new Grand Theft Auto game, and its placement toward the end of Chapter 1 has only helped it reach new heights.\nMaking good on her promise to become a \"late-in-life gamer\" after purchasing a PlayStation 5 earlier this week, Jepsen returned to social media to prove that she wasn't messing around. Not only did she share footage of herself playing GTA 6, but the mission she chosen was 'Day Release,' the same one that just so happens to feature her song.\nYou can listen to \"Run Away With Me\" in the game via radio stations in vehicles or headphones, but it's the Chapter 1 moment where the song really shines. Set up almost as a highlight reel as Jason and Lucia truly take Vice City for the first time, the mission sees the duo racing on jet skis and in sports cars, with everything backed by the beat of a remix of Jepsen's music.\n@carlyraejepsen 🗣️TAKE ME🗣️TO THE 🗣️FEELING… So great to have you in Vice City 🩷\nPlenty of musicians have been featured in GTA games over the decades, and GTA 6 is no different. Jepsen has taken to the series more than most, though, with this new footage only serving as further proof of that fact.\nOkay, is her gameplay flawless? No, but for someone who said they're only just now getting into gaming, it didn't take her long to get a handle on the controls. Crashes (and maybe one killed NPC) or not, it's a great watch.\n\"Jason said it's just a scratch, so that's what I call a supportive boyfriend,\" she said. \"Am I getting good? I'm kind of getting good!\" she added.\n@carlyraejepsen @arthurdesviado \"Am i getting good?\" https://t.co/lIuy0qdhw5\nJepsen is an award-winning singer-songwriter with a laundry list of hits – including \"Call Me Maybe,\" \"Good Time,\" and \"Run Away With Me\" – under her belt, and now she's also one of the millions who helped GTA 6 become the biggest entertainment launch of all time . Like many others , IGN gave it a 10/10 review .\nWe’ve got the Official GTA 6 guide here on IGN, complete with comprehensive walkthroughs for every chapter and mission. No matter where you are in the story, you’ll want to check our guides to Chapter 1 Missables , Chapter 2 Missables , Chapter 3 Missables , and Chapter 4 Missables before moving on. Our guides and interactive map can also help you track down Standout Vehicles and Unique Weapon Variants , plus collectibles like Discovered Styles and much more.\nMichael Cripe is a freelance writer with IGN. He's best known for his work at sites like The Pitch, The Escapist, and OnlySP. Be sure to give him a follow on Bluesky (@mikecripe.bsky.social) and Twitter (@MikeCripe).",
    "pub": "2026-12-04T21:15:28.707Z"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FSEdNR2VUREJPTFUzN3VQNWZYLVRtRFd0cUZpTWhaZTh5bmRYa0FERFRzU3AyUUozUGFuMjlkSXVFbWJwakFrZmVoaTFsaFlhQ1paMGJ3?oc=5",
-   "s": "Rock Paper Shotgun",
-   "d": "2026-12-04T21:12:40+00:00",
-   "lang": "en",
-   "t": "How to get all 23 SUVs in GTA 6",
-   "erreur": "429 : passage suivant"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdmd2eXhSY0o0VmczRk5jTTVKRlpjNVY0QjJuUlE5NVhyTTk5MlNyV2U0Mm9PcnVtQkNFckdiOGhtNGdnc2FOck14eHppNDJnMF85LVRjQnZyOHZuaGItLXpSbnNpOTQ2REhaSnVRN2ZyeDRPWkNpOXY1a0lDNFAyNUloUXlCTjk1X1lZeDVodDRsWXF3aWc?oc=5",
-   "s": "GameSpot",
-   "d": "2026-12-04T21:10:21+00:00",
-   "lang": "en",
-   "t": "In GTA 6, The Most Dangerous Crime Is Texting And Driving",
-   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZDNIZnlBWXlDcjVmd0lBWHpFcENVRms1X3JQeUVDeFhiakZ0eE8tdGR2dEEtek4tZ2MtdjZRel9VVUZkbmhCSUpudFVfZ3dnWkdkQVlYY19sSFNVX19rTTRiTWFiaWpBbTlvaXFGWld6WC1xSWxibGxDZ1dsdWFRdjF3WEdMZ2pjUkowdjI4YWZzcWw4dFZPWml4bHpFZ250VjljVnFoU0N6UldFdXM1cHdkbGJyRHZyendXX18yNE5DajFpNmRRVTVFV3pkQXlBdEVpd3ZIVWItMks3aThqbA?oc=5",
@@ -175,7 +195,11 @@
    "d": "2026-12-04T18:41:53+00:00",
    "lang": "fr",
    "t": "GTA 6 à la BnF : on pourra consulter les archives secrètes de Rockstar ?",
-   "erreur": "429 : passage suivant"
+   "u": "https://www.kingofgeek.com/2026/12/gta-6-bnf-archives-rockstar-consultation-exposition/",
+   "img": "https://www.kingofgeek.com/wp-content/uploads/GTA-6-BnF-source-Odieux-Boby.webp",
+   "chapeau": "GTA 6 entre à la BnF. Peut-on consulter les archives de Rockstar ? Conditions d’accès et exposition gratuite à Paris jusqu’au 30 décembre 2026.",
+   "txt": "On s’attendait à passer le mois de décembre à explorer Vice City. Beaucoup moins à retrouver GTA 6 dans une bibliothèque nationale, au milieu du patrimoine culturel français. Pourtant, Rockstar Games vient bien de confier à la Bibliothèque nationale de France (BnF) des documents retraçant la fabrication de son dernier jeu.\nEt si vous êtes curieux de voir à quoi ressemblaient Jason et Lucia avant leur arrivée sur nos consoles, il y a une nuance importante : les archives ne seront pas librement accessibles à tous les joueurs . En revanche, une installation gratuite permet déjà de découvrir une partie de l’univers artistique du jeu à Paris.\nLe 3 décembre 2026, le studio a remis un fonds documentaire numérique à l’institution française. Il ne s’agit pas simplement d’ajouter un exemplaire de GTA VI à une collection de jeux. Le don porte sur les étapes qui ont précédé sa commercialisation.\nDans son dossier de presse officiel , la BnF explique que le studio a sélectionné et organisé des documents mêlant textes et images. Ils abordent notamment la construction du monde, la narration, les personnages et la mise en scène.\nC’est une distinction intéressante. Dans le jeu final, on voit une ville, des personnages et des missions qui semblent avoir toujours existé sous cette forme. Les documents préparatoires permettent au contraire d’étudier les choix successifs qui ont conduit à ce résultat.\nImaginez ce que représente la conception d’une scène de dialogue dans un monde ouvert : il faut penser à l’écriture, au cadrage, au décor, aux mouvements des personnages et à la manière dont le joueur interagit avec la scène. Étudier les traces de ce travail permet de comprendre le jeu autrement qu’en analysant uniquement ses performances ou son gameplay.\nPas comme on consulte une galerie d’images sur Internet. La BnF précise que l’accès à ce fonds nécessitera une autorisation. Il est destiné en particulier aux travaux de recherche sur le jeu vidéo, les arts visuels et l’histoire culturelle.\nSelon Entrevue , qui rapporte les annonces faites lors de la remise du fonds, les consultations devraient commencer début 2027.\nIl ne faut donc pas s’attendre à télécharger une ancienne version jouable de GTA 6, à récupérer son code source ou à découvrir une liste exhaustive de missions abandonnées. Aucun de ces accès n’est annoncé. Le contenu précis des documents consultables et les démarches détaillées restent à confirmer.\nCette prudence compte particulièrement dans le cas de Rockstar. On se souvient de la confusion autour du projet Leonida sur GitHub , qui n’était pas une version PC jouable du jeu. Ici, nous parlons bien d’une donation officielle, pas d’une fuite de fichiers.\nPour le grand public, le rendez-vous le plus concret se trouve au cinéma mk2 Bibliothèque, dans le 13e arrondissement de Paris. L’installation « GTAVI – Création d’un monde » y est proposée gratuitement du 3 au 30 décembre, selon Le Mag Jeux High-Tech .\nLes quatre tours du site François-Mitterrand ont également reçu un habillage aux couleurs du jeu pour accompagner l’annonce. L’installation du cinéma est toutefois distincte du fonds de recherche : visiter la première ne donne pas automatiquement accès au second.\nSi vous êtes de passage à Paris pendant les fêtes, c’est donc cette installation qu’il faut privilégier. Vérifiez les horaires du cinéma avant de vous déplacer.\nLa BnF ne découvre pas les jeux vidéo avec GTA 6. Elle en conserve environ 25 000, dans le cadre d’une mission patrimoniale qui remonte à l’élargissement du dépôt légal aux supports électroniques en 1992.\nMais préserver un jeu terminé et conserver les documents qui expliquent sa naissance sont deux exercices différents. Une copie permet d’étudier ce que le public a reçu. Les archives de production permettent de s’intéresser aux décisions artistiques, aux méthodes de travail et à la façon dont une équipe construit une œuvre interactive.\nEt cette mémoire devient précieuse quand les équipes changent. Le parcours de Dan Houser, qui développe désormais de nouveaux projets loin de Rockstar , rappelle à quel point les personnes qui façonnent une licence peuvent évoluer au fil des années.\nDans quelques décennies, les chercheurs pourront ainsi s’intéresser à GTA VI non seulement comme un jeu auquel des millions de personnes ont joué, mais comme un témoignage des méthodes de création de notre époque. C’est peut-être la dimension la plus passionnante de cette annonce, bien au-delà des quatre tours décorées aux couleurs de Vi",
+   "pub": "2026-12-04T18:41:53+00:00"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSGgtcTl1eC00OU1QNEd2cmZrMks3NzV4TlBGWnlBdzRnS2ZmTktkMlJ5RFhYdDRwUkNpQnVtdEJZTWRuU3R6ckJuZjhRMzBxdTlHSzVxZHgwcGhIYXk2b2JTOWNkYk53YW1pSnR0bHAzVU40ODVFa2NDUzlZMnpxUnJqZVNYM2RjOEt4V2ZQYnA3cFZvaF9TdDNpSFY?oc=5",
@@ -183,7 +207,7 @@
    "d": "2026-12-04T18:39:51+00:00",
    "lang": "fr",
    "t": "La musique de GTA 6 sera diffusée aux Game Awards",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQczl6Y1VfTlowYmdWbkVfZF8wT3QxMEdSV3ROVldGRVQ4N2oxb1V5VnlYRHVnRXZsb0hhdGk4UTE1dkNlaC1ucTZ3YWllUklaZFAwaHAtX2VBMmFwQWVoTFFZcmEzQUZPTEV2TTNfMFk3WGFNb3JQYVVoSFBOZV9rYW55VENYTGhBRHAzUTJRMElRb0h3SzdHcWVTNGFBV294UjRjNlpiby1pYl9tWWNLNE9vajU5azdvcE1naGtseUhUbG8tQS1QUFFCUU5OTXNJZXpUamZfQ2xzUHhic2tsTWx5MA?oc=5",
@@ -191,7 +215,7 @@
    "d": "2026-12-04T18:15:11+00:00",
    "lang": "fr",
    "t": "Bunker du Président Russo GTA 6 : Position, codes, comment terminer cette quête secrète pour débloquer le tank",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ0NDZVZxS0V0Z2otMFR0RWlXS2toNUxNcUpReFRqUENCbUlpRHVQU1QyRE1fRDJxSE5hQlFMUDZaLTUzYlhpWmNFWXAzOG1UOWFNWjdHWDE2MW1nUEd5OG4xYmRBekVoejNsM3ZmQ1JkdGdwWWk5WmxhaFBzSGJybTBSM2FSTFFZcXV5N2lLZlhWelhKTjd5TXlSNWNlTTZURVQ1d1hxc2w?oc=5",
@@ -248,7 +272,7 @@
    "d": "2026-12-04T17:05:08+00:00",
    "lang": "fr",
    "t": "Soluce Chapitre 5 GTA 6 : Liste des missions, comment les finir ?",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRUlRRGlJLTRZdmMzd1A4elFDUWx6b2tnNmc0bWFjN21saVphamxTNUw0cXNsYy0tdVFDMXFiRVZ6U3ItOXFyaFd2U2RrX21tRjA2UlpBV2h3aXdUNGNjSnFOVzQ5Y2RtT0RNdFJwUW94OS1JYzhGZ1ZPT3B3aG85UFhzeDVEWG83ZGdMblBLRW9LV2xsQ2ZTSVkzQnFNd2xKZmlYOFRNa0NSRkst?oc=5",
@@ -268,7 +292,11 @@
    "d": "2026-12-04T17:00:05+00:00",
    "lang": "en",
    "t": "GTA 6 PC Release Confirmed in Copyright Complaint Against Unofficial Ports",
-   "erreur": "429 : passage suivant",
+   "u": "https://uk.pcmag.com/pc-games/168890/gta-6-pc-release-confirmed-in-copyright-complaint-against-unofficial-ports",
+   "img": "https://sm.pcmag.com/t/pcmag_uk/news/g/gta-6-pc-r/gta-6-pc-release-confirmed-in-copyright-complaint-against-un_gmn1.1200.jpg",
+   "chapeau": "Take-Two Interactive's copyright infringement notices against unauthorized GTA 6 projects say PC game modders are tinkering with game leaks 'prior to Take-Two's commercial release.'",
+   "txt": "",
+   "pub": "2026-12-04T17:00:05+00:00",
    "cyberleek": true
   },
   {
@@ -289,7 +317,7 @@
    "d": "2026-12-04T16:53:09+00:00",
    "lang": "fr",
    "t": "Chronique Edito : Quelle est la meilleure console pour jouer à GTA 6",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQek1kbmtMUHJsODZHVHlMTzhHdUdOTHRES05KTEVZZElCMnFqTm1YQS1fazBPdFZMMVZqckhhalZNWWR0ZnN3RGI0TDdYRGRMengyZXFaUzNRaW12TndRRHVMU0xOdXZGX3FXcXJXQ3ozY3lmR3BKd1ZnaEJ1Y2NtUFZJLVpfeGt0RGJ2MVBhTlVmZzRRU2ZjdzhmQ2dnVXdqYndXdTd0Qkhfek1kNlJoMXNLQTBDMGNCVlJrSlBXWUV4Y254Ulllemdn?oc=5",
@@ -297,7 +325,7 @@
    "d": "2026-12-04T16:47:21+00:00",
    "lang": "fr",
    "t": "Chronique Edito : LA feature de GTA 6 qui rend FOU les joueurs ! Mais est-ce une mauvaise idée",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOVJmamdjN0M5bDVFUXNZVm1iaS1LVDRWS1l4d1hnUjVtUXNqRFlpQTlsNk5yUHN2OEd1cF9NbDUwZUhmal9HdmoyNUl1ajI0Q0ZUNC1UTWg3S29GODVEQUQ1eXBQMGR2UVl5LVNMcDlZYW9pb3N4OC1ZT1lTSHFuV2ZyamsxdnczZUhBcU5ORmM4UnRraVJZTQ?oc=5",
@@ -305,7 +333,7 @@
    "d": "2026-12-04T16:35:04+00:00",
    "lang": "fr",
    "t": "Chronique Journal GTA : Et vous OSEZ dire que GTA 6 manque de",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwUU9fNXZDVmFpLVYtUTVhRWxCbHY3TnZuYV83WVB3TFlaTm9id0RwRTlxN2hQN0JLaVdyU3p3MlBOTVE4MDhSTWw4ZVFOQnc2X1J2WHptMHJuZUQ5ODF5UllBc3RVV05R?oc=5",
@@ -352,7 +380,11 @@
    "d": "2026-12-04T08:56:00+00:00",
    "lang": "en",
    "t": "GTA 6 almost had three protagonists like GTA 5, new leak reveals scrapped character",
-   "erreur": "429 : passage suivant",
+   "u": "https://timesofindia.indiatimes.com/sports/esports/gta/gta-6-almost-had-three-protagonists-like-gta-5-new-leak-reveals-scrapped-character/articleshow/136446868.cms",
+   "img": "https://static.toiimg.com/thumb/msid-136446956,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+   "chapeau": "@Slant_Magazine) https://t.co/V5GBL04yHL",
+   "txt": "",
+   "pub": "",
    "cyberleek": true
   },
   {
@@ -452,7 +484,7 @@
    "d": "2026-12-03T12:38:52+00:00",
    "lang": "en",
    "t": "GTA 6 PC Confirmed? Take-Two DMCA Filing Hints at Release",
-   "erreur": "429 : passage suivant",
+   "erreur": "<urlopen error [SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1129)>",
    "cyberleek": true
   },
   {
@@ -539,7 +571,7 @@
    "d": "2026-12-02T08:29:36+00:00",
    "lang": "fr",
    "t": "Les premiers détails de GTA 6 Online ont été révélés",
-   "erreur": "429 : passage suivant",
+   "erreur": "HTTP Error 403: Forbidden",
    "cyberleek": true
   },
   {
@@ -560,8 +592,12 @@
    "s": "GinjFo",
    "d": "2026-12-02T08:00:00+00:00",
    "lang": "fr",
-   "t": "GTA 6 : Cyberleek renonce à diffuser le jeu complet, mais maintient une menace",
-   "erreur": "429 : passage suivant",
+   "t": "GTA 6 : Cyberleek renonce à diffuser le jeu complet, mais maintient une menace - GinjFo",
+   "u": "https://www.ginjfo.com/actualites/logiciels/jeux-video-logiciels/gta-6-cyberleek-renonce-a-diffuser-le-jeu-complet-mais-maintient-une-menace-20261015",
+   "img": "https://www.ginjfo.com/wp-content/uploads/2026/09/GTA6_017YA_03-scaled.jpg",
+   "chapeau": "Cyberleek annonce la fin de ses fuites de GTA 6 après l’échec de son objectif financier. Le groupe renonce à publier sa prétendue version complète.",
+   "txt": "Cyberleek annonce l’arrêt de sa campagne contre Rockstar Games et Take-Two Interactive. Dans un communiqué en trois parties publié le 14 octobre, intitulé “ La fin de la route “, le groupe anonyme affirme abandonner la publication d’une soit disant version complète et jouable de GTA 6.\nCette décision n’est pas une surprise puisqu’elle a été conditionnée à l’échec d’une opération liée à une cryptomonnaie. Le groupe voulait porter sa capitalisation à 30 millions de dollars , un seuil qui n’a pas été atteint.\nCyberleek avait conditionné la publication de l’intégralité de la campagne solo à cette valorisation. Il avait également proposé de renoncer à la diffusion si Take-Two acceptait de commercialiser le jeu sur disques physiques et présentait des excuses publiques.\nPour expliquer cette marche arrière, le groupe met en avant les difficultés d’une mise en ligne anonyme de plus de 200 Go de données. Il estime que les risques associés ne se justifient pas sans avoir atteint son objectif financier.\nEnfin le groupe assure aussi détenir la fin de GTA 6, tout en affirmant avoir choisi de ne pas la dévoiler. Selon son communiqué, certains extraits récemment diffusés proviendraient des missions finales, mais auraient été sélectionnés pour éviter les révélations importantes sur l’intrigue.\nMalgré l’annonce de son retrait, Cyberleek conserve un moyen de pression. Il prend la forme d’un prétendu “ interrupteur de l’homme mort “, censé déclencher la publication de spoilers si le groupe était ciblé.\nAucune preuve de l’existence de ce dispositif n’a été fournie.\nMAJ : GTA 6 : Cyberleek fait volte-face et propose sa prétendue build pour 40 dollars",
+   "pub": "2026-10-15T09:09:22+00:00",
    "cyberleek": true
   },
   {
@@ -583,7 +619,7 @@
    "d": "2026-12-02T00:06:37+00:00",
    "lang": "en",
    "t": "CyberLeek USD (CYBERLEEK-USD) cryptocurrency profile and facts",
-   "erreur": "429 : passage suivant",
+   "erreur": "HTTP Error 404: Not Found",
    "cyberleek": true
   },
   {
@@ -592,7 +628,7 @@
    "d": "2026-12-01T18:52:39+00:00",
    "lang": "en",
    "t": "CyberLeek USD (CYBERLEEK-USD) price history and historical data",
-   "erreur": "429 : passage suivant",
+   "erreur": "HTTP Error 404: Not Found",
    "cyberleek": true
   },
   {
@@ -627,7 +663,7 @@
    "d": "2026-12-01T13:07:34+00:00",
    "lang": "fr",
    "t": "GTA 6 inclut un « œuf de Pâques » lié à la fuite du jeu en 2022",
-   "erreur": "429 : passage suivant",
+   "erreur": "HTTP Error 403: Forbidden",
    "cyberleek": true
   },
   {
@@ -636,7 +672,11 @@
    "d": "2026-12-01T03:23:00+00:00",
    "lang": "fr",
    "t": "Cours pour CyberLeek aujourd’hui",
-   "erreur": "429 : passage suivant",
+   "u": "https://www.binance.com/fr-AF/price/cyberleek",
+   "img": "",
+   "chapeau": "",
+   "txt": "",
+   "pub": "",
    "cyberleek": true
   },
   {
@@ -645,7 +685,7 @@
    "d": "2026-11-30T23:24:00+00:00",
    "lang": "fr",
    "t": "Un joueur de GTA 6 réussit une fuite digne d’un film de Ryan Gosling",
-   "erreur": "429 : passage suivant",
+   "erreur": "HTTP Error 403: Forbidden",
    "cyberleek": true
   },
   {
@@ -719,7 +759,7 @@
    "d": "2026-11-28T12:55:00+00:00",
    "lang": "fr",
    "t": "Un repack non officiel de 209 Go de GTA 6 pour Windows aurait fait son apparition une semaine seulement après la sortie sur consoles",
-   "erreur": "429 : passage suivant",
+   "erreur": "HTTP Error 403: Forbidden",
    "cyberleek": true
   },
   {
@@ -741,7 +781,7 @@
    "d": "2026-11-27T08:00:00+00:00",
    "lang": "en",
    "t": "Cyberleek GTA 6 Xbox Build: 209 GB, Executable Reported",
-   "erreur": "429 : passage suivant",
+   "erreur": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
    "cyberleek": true
   },
   {
