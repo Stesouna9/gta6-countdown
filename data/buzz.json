@@ -1,6 +1,6 @@
 {
  "title": "Le buzz GTA6",
- "updated_at": "2026-12-05T20:18:00+01:00",
+ "updated_at": "2026-12-05T20:33:00+01:00",
  "schedule": "Veille toutes les 2 h, de 8 h à minuit",
  "items": [
   {
@@ -7952,6 +7952,11 @@
  ],
  "runs": [
   {
+   "at": "2026-12-05T20:33:00+01:00",
+   "label": "Veille permanente · recherche et vérification (Matière X)",
+   "summary": "Recherche complète du passage : Newswire Rockstar vérifié, aucune annonce GTA VI postérieure à l’ajout de la collection du 03/12 ; cet ajout est déjà dans la sélection et n’est pas dupliqué. Recherches publiques X, Instagram et TikTok : aucun nouveau post GTA VI dont l’original et les éléments de portée soient vérifiables. data/x_alertes.json (maj 05/12 16:02 UTC) est vide ; les pistes Rockstar du 03/12 et les items récents déjà couverts ont été comparés à la sélection. Aucun nouvel item retenu. Limites : X en accès public/indirect, Instagram et TikTok non exhaustifs ; TikTok refusé par robots.txt. Les 419 items existants gardent leurs visuels et crédits."
+  },
+  {
    "at": "2026-12-04T22:12:35+01:00",
    "label": "Passage Claude Haiku (Matière X, veille 2 h)",
    "summary": "0 sujet ajouté depuis data/x_alertes.json (maj 04/12 20 h 17 UTC). Écartés : post Rockstar « So great to have you in Vice City » (69 512 vues, 19 h 14 UTC), qui ne nomme pas GTA 6 ; gtasix_ « GTA 6 Online may launch early next year » (19 676 vues, sous le seuil de 20 000, question sans fait) ; Frankie Chapter 2 (9 140), carte 5 voitures GTAlphaintel (12 220), Vice City HD vs 3D (11 397), gta6hubfr PC (1 040). Aucun sujet repris par 2 comptes."
@@ -9506,7 +9511,11 @@
    "label": "Passage Claude Haiku (Matière X, veille 2 h)",
    "summary": "Aucun sujet ajouté : data/x_alertes.json ne contient aucun post (maj 05/12 16 h 02 UTC). Presse (presse.json) non retenue : elle ne sert qu'à corroborer une publication sociale."
   },
-  {"at": "2026-12-05T20:18:00+01:00", "label": "Passage Claude Haiku (Matière X, veille 2 h)", "summary": "Aucun sujet ajouté : data/x_alertes.json ne contient aucun post (maj 05/12 16 h 02 UTC, liste vide). Presse (presse.json) non retenue : elle ne sert qu'à corroborer une publication sociale. Pas de navigateur."}
+  {
+   "at": "2026-12-05T20:18:00+01:00",
+   "label": "Passage Claude Haiku (Matière X, veille 2 h)",
+   "summary": "Aucun sujet ajouté : data/x_alertes.json ne contient aucun post (maj 05/12 16 h 02 UTC, liste vide). Presse (presse.json) non retenue : elle ne sert qu'à corroborer une publication sociale. Pas de navigateur."
+  }
  ],
  "coverage": {
   "X": "Publications publiques accessibles",
