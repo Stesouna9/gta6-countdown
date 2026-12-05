@@ -1,8 +1,27 @@
 {
  "title": "Le buzz GTA6",
- "updated_at": "2026-12-05T14:12:00+01:00",
+ "updated_at": "2026-12-05T16:13:00+01:00",
  "schedule": "Veille toutes les 2 h, de 8 h à minuit",
  "items": [
+  {
+   "id": "x-2129191556275962142-projecteur-police-gtavi-countdown",
+   "title": "GTA 6 : le projecteur de la voiture de police est utilisable, selon @GTAVI_Countdown",
+   "summary": "Selon @GTAVI_Countdown, qui reprend un message de l'utilisateur Reddit u/zino_ben_m, le projecteur de la voiture de police peut être utilisé dans GTA 6. Information relayée par un seul compte, sans source officielle citée.",
+   "url": "https://x.com/GTAVI_Countdown/status/2129191556275962142",
+   "author": "@GTAVI_Countdown",
+   "status": "Rumeur",
+   "published_at": "2026-12-05T12:30:00.000Z",
+   "checked_at": "2026-12-05T16:13:00+01:00",
+   "evidence": "Vues relevées dans data/x_alertes.json (maj du 05/12 à 14 h 12 UTC) : 24 231 vues, 797 jaime, 32 republications, 107 signets, 25 réponses. Un seul compte dans les relevés ; le post cite un message Reddit.",
+   "visual": "Projecteur police",
+   "image": "https://pbs.twimg.com/amplify_video_thumb/2129191093992333312/img/yXk0XHB7LfStC97I.jpg",
+   "image_alt": "Visuel du post de @GTAVI_Countdown sur le projecteur de la voiture de police dans GTA 6",
+   "image_credit": "@GTAVI_Countdown sur X",
+   "post_text": "Fact: You can actually use the police car’s search light in GTA 6.\n\n(u/zino_ben_m)",
+   "platform": "X",
+   "embed_type": "x",
+   "cta": "Ouvrir la publication sur X"
+  },
   {
    "id": "x-2129097778399723712-pnj-crise-panique-braquage-gtavi-countdown",
    "title": "GTA 6 : des PNJ peuvent faire une crise de panique pendant un braquage, selon @GTAVI_Countdown",
@@ -9476,6 +9495,11 @@
    "at": "2026-12-05T14:12:00+01:00",
    "label": "Passage Claude Haiku (Matière X, veille 2 h)",
    "summary": "Aucun sujet ajouté. data/x_alertes.json (maj 05/12 13 h 11 UTC) : les posts à ≥ 20 000 vues (Witcher 4 : 145 801 ; PNJ panique : 31 915) sont déjà publiés. Sous le seuil : Monty/GTAlphaintel 11 597 vues, police 12 660, Rockstar FR 6 050 ; un seul compte chacun. Presse (maj 13 h 10 UTC) : articles, pas de publication sociale nouvelle, rien à corroborer. Pas de navigateur."
+  },
+  {
+   "at": "2026-12-05T16:13:00+01:00",
+   "label": "Passage Claude Haiku (Matière X, veille 2 h)",
+   "summary": "1 sujet ajouté : projecteur de la voiture de police (GTAVI_Countdown, 24 231 vues, maj 14 h 12 UTC). Sous le seuil : Monty/GTAlphaintel 12 201 vues ; Rockstar FR 9 738 et 235 vues ; un seul compte chacun."
   }
  ],
  "coverage": {
