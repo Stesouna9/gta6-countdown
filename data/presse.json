@@ -1,6 +1,22 @@
 {
- "maj": "2026-12-05T11:49:04+00:00",
+ "maj": "2026-12-05T12:09:18+00:00",
  "articles": [
+  {
+   "gn": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPczlHVXNwdDlLUUhyQ2lNM1A2U2Z5TF96bUE1M01iQWRYbjF5WmFlOGdUZ2NBTUo1Y3V2c3ZjTjkwUllqT2htVjZsSGFVdE9pRnpuQ2Zxa0ZyRjNqeVIyY3VTSnVXSnFuU3p2MGEtTjI4RXUtb2hyNDVsSkNJay1GTW1XMWVwd0doQ1ZrYkdtc2JuYmgyOEwyRG5nVnk5SzA2UDlXd3VkZGZ3REE1c3lzdzhPV09qSFd0X3B3d0JxWlRlMm54ZGZHYmVXdGU0MHBCM1E?oc=5",
+   "s": "JeuxVideo.com",
+   "d": "2026-12-05T11:50:09+00:00",
+   "lang": "fr",
+   "t": "Ne vous fiez pas au compteur de la PS5 : voilà combien d'heures vous avez vraiment joué à GTA 6",
+   "erreur": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zZXNlclpPalNrU1hSTlQ4alNrWG1NUk9NTUMydV9ORXFaNDh5YzJucGZlQmxtaExNUDIyb1RJalAzUGtHY1JkQVloT1VFbkt0MXNJOENNWWZsem02UEQxTER5Sm4?oc=5",
+   "s": "Cultured Vultures",
+   "d": "2026-12-05T11:44:45+00:00",
+   "lang": "en",
+   "t": "GTA 6: How To Rename Cars",
+   "erreur": "429 : passage suivant"
+  },
   {
    "gn": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSkE5MzhxM2Z3ZHdCTlJOdVk1V3IzVGpCXzZNOURJbVplMENiR3JYZFdFdFQyWnZYTV9hdHJfc0RVR1NTdklfMEo0bnpaUnBFRlRHaEZoLXh2Z1Zxd0tUTkNQRGdsMkYwMTE1UzBKZThXTzV6UWtfdDZ2YzIwQ2JHdlpxUG5kczVEOUFv?oc=5",
    "s": "Kingofgeek",
@@ -12,6 +28,14 @@
    "chapeau": "Comment Claude Code et Codex peuvent aider à porter GTA 6 sur PC ou créer un jeu 3D ? Décryptage des agents IA, leurs capacités et limites.",
    "txt": "Il y a quelques années, si quelqu’un m’avait expliqué qu’un internaute pouvait s’attaquer au portage d’un jeu comme GTA 6 sur PC en discutant avec une intelligence artificielle, j’aurais probablement eu du mal à le croire.\nEt pourtant, depuis la sortie du jeu sur consoles, plusieurs projets amateurs assistés par Claude Code ont fait parler d’eux. Des vidéos montrent des portions du monde de GTA VI qui semblent fonctionner sous Windows. Sur Internet, certains parlent déjà de jeux recréés en quelques heures.\nAu-delà de GTA, une question se pose direct : qu’est-ce qui permet à une IA de s’attaquer à des problèmes informatiques aussi compliqués ? Car faire apparaître une voiture en mouvement à l’écran et faire fonctionner le véritable GTA 6 sur un ordinateur, ce sont deux aventures radicalement différentes.\nCommençons par ce détail que les vidéos virales oublient souvent. Les projets de portage évoqués dans la presse s’appuient sur des fichiers issus d’une version console divulguée sans autorisation ( le fameux Cyberleek ). Ils ne sont pas partis d’une page blanche pour inventer Vice City, ses habitants et toutes ses missions.\nLe 24 novembre, Le Monde revenait sur cette course au portage . Le 4 décembre, PC Gamer rapportait les demandes de retrait adressées par Take-Two à GitHub le 1er décembre, qui touchent des milliers de dépôts et de copies dérivées.\nAu 5 décembre 2026, les démonstrations ne suffisent pas à établir qu’une version publique, stable et complète du jeu est disponible sur PC. Et Rockstar n’a toujours pas donné de date de sortie officielle pour cette plateforme. Nous avons d’ailleurs détaillé ce matin ce que les documents de Take-Two changent réellement pour GTA 6 sur PC .\nLe défi technique reste passionnant, mais il ne faut pas confondre ces travaux avec la création d’un jeu original. Méfiez-vous aussi des prétendus installateurs GTA VI pour Windows qui circulent sur Internet. ( Surtout une certaine version « Claude Theft Auto » )\nUne Xbox Series et un PC moderne ont des processeurs appartenant à la même famille d’architecture, x86-64. Cela facilite certaines choses, mais ne rend absolument pas leurs logiciels interchangeables.\nImaginez un jeu qui demande à la console de charger une texture, de lire une sauvegarde ou de communiquer avec la carte graphique. Sur Windows, les services attendus par ce programme ne sont pas forcément présents, ou ne se comportent pas de la même façon.\nLe travail consiste alors à faire correspondre ces comportements à ceux d’un autre environnement. Il faut aussi comprendre les erreurs de mémoire ( et les fuites mémoires surtout ), les différences graphiques et les innombrables cas particuliers que peut rencontrer un jeu aussi vaste.\nC’est dans CE genre de travail où un agent de programmation peut assister un développeur : lire des portions de code, repérer des incohérences, proposer des modifications et examiner les erreurs qui suivent. Rien ne garantit cependant que chacune de ses propositions soit correcte.\nSi vous avez déjà demandé à ChatGPT de vous écrire un petit programme, vous connaissez le principe : il affiche du code, vous le copiez, vous essayez de le faire fonctionner. Une erreur apparaît ? Vous revenez lui demander de la corriger.\nAvec les agents de développement, cette boucle change complètement.\nClaude Code , conçu par Anthropic, peut travailler directement dans un projet informatique. Il dispose, selon les permissions accordées, d’outils pour lire des fichiers, les modifier, lancer des commandes et analyser leurs résultats. Codex, chez OpenAI, suit une logique comparable.\nSupposons que vous lui demandiez de créer un jeu de voiture dans une petite ville en 3D. L’agent peut commencer par examiner les fichiers du projet, sélectionner une bibliothèque graphique, écrire le code de la caméra, créer la carte et programmer les déplacements.\nMais le plus intéressant arrive ensuite. Il peut lancer le programme, constater qu’une erreur empêche le démarrage, remonter au fichier responsable et essayer une correction. Puis recommencer.\nLe modèle ne devient pas miraculeusement infaillible. Il bénéficie simplement d’un retour du monde réel : le compilateur, les tests, les journaux d’erreurs et lorsque ses outils le permettent, l’affichage du jeu lui-même.\nLe mot « prompt » donne parfois une image trompeuse du processus. On imagine une question de quelques lignes suivie d’une réponse immédiate. Un agent peut au contraire enchaîner des dizaines, voire des centaines d’interactions ",
    "pub": "2026-12-05T11:37:26+00:00"
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNc0RLS19hTE9JLV9TZ0p6QVE1cm9DUEdMX3lzZ1pmN1puRkNqY2dBc2ZSQzF2ZU05S1NOVE5XQ1plUVJEbzdaZ0VaMGc3WlFLVjQ5amxnTUF2NS1xV1VTS05zZlpxME1fRGwzVjgtblAwSkJadkNVZkRtakJZUklJcjdhMWV1M0o5Rk9PQXZBTVpvZURGa3pSOVo3cE4ySnNGRmpET1o3NUYxTXZXbEJHbV9xQWpvVWFjRjFHaHN0VXFDdFF5UE5yd3ktV3Y?oc=5",
+   "s": "Notebookcheck",
+   "d": "2026-12-05T11:23:31+00:00",
+   "lang": "en",
+   "t": "This website tracks all outfits in GTA 6 so you can bring iconic characters to the game",
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOU2tybmxxN2pDMFRLVkYtaVh3ZjIzTkZiUlZmMzBLeFFOVE82NFd2WGpWN3cxVjRoWVhmOU4wcThvSk8zeG5qTU1UOElLWWJqWUpYUDBxVlJGM256VVkzdUUzRktlZWtWLTFhX040RXpqY2U2X05NeklwTVo4U21RY2JEWnpUaElzYWM4THEwVUR3T3NYUmVvUA?oc=5",
@@ -26,16 +50,20 @@
    "pub": "2026-12-05T12:05:56+01:00"
   },
   {
+   "gn": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbG56SEpTRTFqN19zOWM4NUtEUHM4X2NjSE9VTC0zMXJJanR1eDhQRTVnVG5FRHk4X3FsMmxDQThHY25LUk1NaTlXTlc4dnFUQUxNS0lnak54UE1uTktxamxuR0JwYkVPNXlTcC1EN2R4WTNBSWtWaHRXWVVXd21EYW1n0gGHAUFVX3lxTFB3YlU0REdueXZkZXFhbVNqVmJocVRLaHpTQzZzT0pxLTNqMkhBRHQ2b19hYjNwVTg4NzdNS0pqNU5PaHQyeVdfLVJWd3dZaVl0eVhIQ3l5VUpkUXJ3RXdWaEJSV1NvSkRNcXBPVTFOTjlSZE9FNmdfbTNibzRQR1lpanZrNFY5MA?oc=5",
+   "s": "ABC News - Breaking News, Latest News and Videos",
+   "d": "2026-12-05T10:33:04+00:00",
+   "lang": "en",
+   "t": "Man who stole car, went on DC crime spree said he was GTA 6 character: Court docs",
+   "erreur": "429 : passage suivant"
+  },
+  {
    "gn": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdDcxckptV2NvSHd2dVJvc3dKLXBkOTdPQzVrQ1o5dDNaa2t2WDE0TFQzc0hTM1JtbzRDM3lrYU9ET1c5ZWZ2LW9CRG40Y3VVQ0RPa3pXbzFabWc3WDhOalZXSHBReTBSaDc3NXp2THB5VXFvd2JGdkl6Mmo4aGlQM0tLaE54dw?oc=5",
    "s": "Alsa'Sports",
    "d": "2026-12-05T10:21:38+00:00",
    "lang": "fr",
    "t": "GTA 6 : Rockstar prépare déjà la suite ?",
-   "u": "https://www.alsasports.fr/jeux-video/gta-6-version-pc-contenu-solo-suite/89175/",
-   "img": "https://www.alsasports.fr/wp-content/uploads/2026/12/gta-6-jason-lucia.jpg",
-   "chapeau": "Deux semaines après sa sortie, GTA 6 n’a pas fini de faire parler. Trois pistes sur ce qui arrive ensuite,",
-   "txt": "",
-   "pub": "2026-12-05T11:21:38+01:00"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5KVFNsTUtIcmFaSUUzdzQzWHUzLW5ZNEpXY0ZDUVdPRUNVZl8zZW1rOEJMSVBlLUtndHByRjROanREUEw5dXZ2aDB2a1p5YUhFTlRuSTZTdUdTOEJVbi1fOE9UelVnUnd4S09oeG1tMUtfMXJidGpzdzlIbw?oc=5",
@@ -55,7 +83,7 @@
    "d": "2026-12-05T10:10:38+00:00",
    "lang": "en",
    "t": "GTA 6 character customisation: Clothes, hair, tattoos and body explained",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaW1UZ1JsOHZvTldPdjVpQWhKRWN5SElzTGsyUHl4eWctX0FXWWl4Y0RrWjdWeTFrUXVjTmliWThIbVRrWjI2dkNfSHVKNmJVemNpekt2RG13RW5jUXdHck1Ga0dMRzJ2QXF6ejM3UERDeTBhUGpWYVJmalVUZkowMnJiLTJkM2tDV1NfOVRqYk9oOTVMeHItT2NZWktaVDVqMlJqYVZFcTZBc0lqQS1oeGg5VXEyRzBKYTdrcGhOck1iQzYtdDZZQ1YzMkRBOXlrNlZUREhKd0c?oc=5",
@@ -70,12 +98,12 @@
    "pub": "2026-12-05T11:05:00+01:00"
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbG56SEpTRTFqN19zOWM4NUtEUHM4X2NjSE9VTC0zMXJJanR1eDhQRTVnVG5FRHk4X3FsMmxDQThHY25LUk1NaTlXTlc4dnFUQUxNS0lnak54UE1uTktxamxuR0JwYkVPNXlTcC1EN2R4WTNBSWtWaHRXWVVXd21EYW1n0gGHAUFVX3lxTFB3YlU0REdueXZkZXFhbVNqVmJocVRLaHpTQzZzT0pxLTNqMkhBRHQ2b19hYjNwVTg4NzdNS0pqNU5PaHQyeVdfLVJWd3dZaVl0eVhIQ3l5VUpkUXJ3RXdWaEJSV1NvSkRNcXBPVTFOTjlSZE9FNmdfbTNibzRQR1lpanZrNFY5MA?oc=5",
-   "s": "ABC News - Breaking News, Latest News and Videos",
-   "d": "2026-12-05T10:04:09+00:00",
+   "gn": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYVk1QTNQSVZseUU4dFBvMlVXSjRJampZcTQ2TUUwQTVJWTBZcU4td3BjVUp5TDBjVlpDMnFEb2RReUZadmRGYmduNHJMeUJDN2RBNkwwbGUycEhaQmhtSk9lbTR3TFVPM1l1aE82Z0JWVUlRQW9JSC1uWGZOVXc1TWJmNzRpZDVTcWZQVFBR?oc=5",
+   "s": "Mashable",
+   "d": "2026-12-05T10:04:56+00:00",
    "lang": "en",
-   "t": "Man who stole car, went on DC crime spree said he was GTA 6 character: Court docs",
-   "erreur": "HTTP Error 404: Not Found"
+   "t": "Electrician inspects 'GTA 6' buildings for codes violations",
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNS15MXBqOUc1bHZ0TFlxTTNGWEI5ZGxoX2h2aWpHUFZsaHZTNXBjVU1IS3NGaWlGZjZJb3Z2VDA0SzBhRmRSRklLQ2JoblNTWVJ1UW5xbTAwd3lhdmtqOGdtUjhIejhITVJ0TldjMWFQUGdGWWpRMVRZdFo5TUFBbzRxRzB6WDZmRmg3YzFyZjNwc3FmYkE?oc=5",
@@ -119,7 +147,7 @@
    "d": "2026-12-05T09:55:14+00:00",
    "lang": "fr",
    "t": "GTA 6 Online sortira en mai 2027 et sera vendu séparément au prix de 40 dollars.",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSndvUW45YWtjekNrODlXLWJRN3Jxa3JULVBtNnROdVFLU1BqV0tlWlpsbEp6X1hHVVg3SHBNcFpaYnRLRmxyVzlUYmpPX3pva0d3ZHdzVWtOZFFJSnQtbXplVGRTRmVSVjF2UDZscG9WMmM5VkdicDdsQUFEZnFSMFp2M1VRMFhad3FaMXhCMlU1UVplOEZUMHUxR2RDbFo0dUFEaGQ5bV8?oc=5",
@@ -127,7 +155,7 @@
    "d": "2026-12-05T09:55:14+00:00",
    "lang": "en",
    "t": "GTA 6 Online will be released in May 2027 and will be sold separately for $40.",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQR1Z5TEhqRm5mOXo0bUNVLUhJYml3cE5aWXE2Y0JXMlJkSDhfeFhfMFhkQTBlSTA5Y1dHNWxvQS1vcEoxSzVJamN3dmxvcDhHak94Vmh0Z0UzT015Zm8xb0I4S1ZzMWRUYTVSc3JLb09xQmlwYlNKeDNaS2JGZFNob1BNVlIyMmZxRi0yV0tLU2VVT1pTUTJIa3lhUFBCTWlzRTYydTBaa19keTdzVjhaeU9HaXRad28xakw3blF6amNBY1VBOTFUamdEOHdNR21Pc1hhN2c3RHBoUWlHamhCMUxzNjJfb2dpczVj?oc=5",
@@ -159,7 +187,7 @@
    "d": "2026-12-05T09:13:10+00:00",
    "lang": "fr",
    "t": "GTA 6 : une carte cachée rappelle Liberty City et intrigue les joueurs",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUVIyanFPOG1sa0tjYjBkcUN1azlSdVJVU0FnOXRDV3pIRFhHZGFva2xOQ2hMVFBXZS1NN1F1UWFBejh5SE5xQkFuaEtWSkE3SVY4LVdJMGdHSVhOaUY2bDhoelBjNU1nYWRHd3lqQnNCX1BiUVZ5SDJ2MUJTU0JhZEV4MGs1Z2lDTUFaZ2NGRklQNjQ?oc=5",
@@ -215,7 +243,7 @@
    "d": "2026-12-05T08:01:54+00:00",
    "lang": "en",
    "t": "7 Best Unique SMGs in GTA 6 Ranked",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQd0hqZTd1UThiTTNUUTZvX0xESnhRZHZjSjZBa1kzcXd6anpLNUVMZk5wcFhQcWxDNGJUUjc1cnBkRVBNVzNpTkVmYnFRR3VkWlNmQjkzQVQxaThLTjdlbDVwNE9RMHYtbDFzRnh5Mm91RnNDSk9Fb3RydG5LZWlCYjdkYWpVU2E1UEctbzJ3YlEzVUVyOW41YzB5Qk94cmstNUZiTmFvcGdrVlhEbEw1azFTOFRTdDRUYkdnNHJkUWNGYlFtVmFnbWUtc3R6aHJUd3haNkF5aWtBVGF3Z1duTlB1bzZ6cV9p?oc=5",
@@ -240,14 +268,6 @@
    "chapeau": "Une seule carte murale peut vous donner trois codes de coffres d’un coup dans GTA 6. Encore faut-il savoir où la trouver. Le point sur toutes les combinaisons connues.",
    "txt": "Dans Grand Theft Auto VI (GTA 6) , Jason et Lucia tombent régulièrement sur des coffres-forts et des portes à digicode , aussi bien pendant les missions de l'histoire que lors des braquages. Certains codes sont fixes : ils sont les mêmes pour tous les joueurs, et il suffit de les taper. D'autres sont générés au hasard et changent à chaque braquage. Voici la liste des combinaisons connues, l'endroit où trouver l'indice dans le jeu de Rockstar Games , et la marche à suivre pour les coffres dont le code varie.\nPensez à taper le zéro au début des codes 0420 et 0300. D'autres combinaisons circulent chez les joueurs, notamment pour un mobil-home et un poste de recherche de Pelican Valley . Nous les ajouterons à cette liste dès qu'elles seront confirmées.\nCes deux codes sont donnés pendant la mission \"Lab Fees\", jouée avec Jason. Pour ce faire, direction le Moonstone Boutique , à Artist Village. Garez-vous devant, appelez Brian au sujet du loyer, puis entrez dans la boutique. Pendant la discussion avec le vendeur, choisissez l'option pour le menacer : il crache le code de l'arrière-boutique, 0420 , et vous découvrez qu'un laboratoire d'acide s'y cache. Tapez le code sur le digicode à côté de la porte du fond, puis récupérez l'acide sur les deux tables de travail.\nAppelez ensuite Brian. Il vous indique où se trouve son local, juste à côté de l' Isla Tropical Private Club , et vous donne le code de la porte : 7700 . Passez par la ruelle sur le côté pour rejoindre la porte métallique, tapez le code, puis déposez le sac dans le coffre de Brian.\nBrooks Boatworks se trouve au nord-est de Port Gellhorn, sur les docks. C'est une opération illégale du gang Kolt & Associates , accessible au chapitre 2. Pour trouver le code, entrez par le trou dans la clôture, du côté est, et méfiez-vous des membres du gang : vous n'êtes pas dans un club nautique. Montez à l'étage et suivez la passerelle jusqu'à la carte accrochée au mur. Bonne surprise : elle donne d'un coup les codes de trois sites de la ville, Brooks Boatworks (6823) , La Cascara Motel (6969) et Kingpin Bowling (0300) . Faites donc Brooks Boatworks en premier.\nEn gros, cela concerne tous les coffres des commerces et des banques que vous braquez en dehors des missions. Leur code est aléatoire et change à chaque braquage : une liste trouvée sur internet ne vous servira à rien. Il faut le chercher sur place, à chaque fois. Trois solutions :\nQuel est le code du local de Brian dans GTA 6 ? 7700. Celui de l'arrière-boutique du Moonstone Boutique est 0420.\nQuel est le code de Brooks Boatworks ? 6823, indiqué sur la carte murale à l'étage.\nExiste-t-il un code universel pour les coffres ? Non. Les codes des commerces et des banques changent à chaque braquage.\nComment trouver un code aléatoire ? En menaçant un employé ou en fouillant les lieux à la recherche d'une note.\nPeut-on ouvrir un coffre sans code ? Oui, en le crochetant, avec le Snap Gun ou avec des explosifs.\nCette page peut contenir des éléments assistés par IA, plus d’information ici .\nRéférencez votre établissement, cliquez ici Communiquez sur votre évènement, cliquez ici",
    "pub": ""
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYUdfQjlIdExHUFBGMldhYjJoT24yNkhaazBES3Fid1dZMHZKQVJKaEo1R0V5ZEhPb05vYmVyZjdrRHllbTVkcU95eTBaUS1oZkdENWFrcU1kalp3cUcxOGluRjdudDF6MklpRUF4enpsdjRuY1pRM1lzRU9sRU54NTY0SlFqT2NSVTBHTGRSSThmNm40SjY2TWhZQ09PWTgybkt6dHhYeHlDbG5xbTExdVRxaTVuWXBjd3JoUVZjV2U3a1Ji?oc=5",
-   "s": "JeuxVideo.com",
-   "d": "2026-12-05T07:40:08+00:00",
-   "lang": "fr",
-   "t": "Non GTA 6 n'est pas parfait : ce GTA like vieux de 14 ans fait mieux dans ses combats",
-   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWWlzTmd0YWhrTHptS3pheTNqUFJkUVlZemRXbUlQUE9mMmpTb2UtZmdDRTJtWlprVHhfbnBhcmhybzJRY09nUEk3OEhIMHJCWXhmbzNWLWNFSV9TZmY4aXlGR0hybVkweHBLSjNxd2Q0YmpmREFPZlBJb2ZHX05aMjc2QXA5T09DaFE4OWVYazRaSWlJdzJkZ01lU3dkT0NRVml6WVBBanU2SzVRUGZJVG10aw?oc=5",
@@ -279,11 +299,7 @@
    "d": "2026-12-05T04:44:07+00:00",
    "lang": "en",
    "t": "GTA 6 PC Release Confirmed in Copyright Complaint Against Unofficial Ports",
-   "u": "https://me.pcmag.com/en/pc-games/38768/gta-6-pc-release-confirmed-in-copyright-complaint-against-unofficial-ports",
-   "img": "https://sm.pcmag.com/t/pcmag_me/news/g/gta-6-pc-r/gta-6-pc-release-confirmed-in-copyright-complaint-against-un_kbyf.1200.jpg",
-   "chapeau": "Take-Two Interactive's copyright infringement notices against unauthorized GTA 6 projects say PC game modders are tinkering with game leaks 'prior to Take-Two's commercial release.'",
-   "txt": "",
-   "pub": "2026-12-05T04:44:07+00:00"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOXhsVXh6dG1ibzgybm5zWnJ1aTBWSUZqVDcwanhkOUcwbHdjT3BRcFM1VTEwWVRXSU5ObzV6b3Fra29tQkxYR3oyazdsTVZOMjJrazZMS214UDJmdnNfYWtlM282OHp3SnNzMDZPaTdVWG9IYVlZTUJmQTIxTTR6Yi1HWnpUSUw4NDZyMlVQcnVWTmc?oc=5",
@@ -296,38 +312,6 @@
    "chapeau": "GTA 6's depiction of Taiwan's flag on Emilio's Auto Center sparked backlash in China, including from state-run Global Times. Should Rockstar remove it?",
    "txt": "The Grand Theft Auto VI logo is photographed through a magnifying glass in Creteil, France, on November 18, 2026. GTA VI is scheduled for release on PlayStation 5 and Xbox Series X|S on November 19. (Photo by Samuel Boivin/NurPhoto via Getty Images)\nWhen you make a game as popular and risqué as Grand Theft Auto 6 , it's almost impossible to walk the line without stepping on the antagonistic side of it, at least in someone's view.\nThe latest controversy surrounding GTA 6 stems from its depiction of Taiwan's flag on the exterior of Emilio's Auto Center.\nThe game hasn't been officially released in mainland China, but some Chinese gamers have called for boycotts and reported the content. The flag of the People's Republic of China isn't included in the display, which has drawn criticism from several sources, including China's state-run Global Times. Let's talk GTA 6 .\nRockstar may not be legally required to remove the flag from the display at the fictional auto body shop , and it's unclear whether its inclusion was intended as a political statement.\nThat said, Rockstar produces a game for the masses and has to consider political sensitivities when its product has an international audience.\nWhether this gets changed will likely depend on how long it remains a controversy and whether it generates persistent negative press for Rockstar.\nThe change could conceivably be made with an upcoming update, but that could be a slippery slope. At what point do you draw the line and refuse to make changes to your game because of public reaction?\nRockstar's decision on whether to change this aspect of the game likely doesn't have much to do with the Chinese gaming market's financial leverage.\nAt this point, the game has made so much money and stands to make more that it could likely endure a boycott from one region of the world, especially one where it hasn't even been officially released.\nBut that's not the biggest point. Rockstar has to choose its battles.\nThe publisher and developer were aware that, because of the subject matter, certain aspects of the experience would come under scrutiny .\nThey have to decide which of these fights are worth having, especially if making a change is simple and relatively inexpensive.\nRockstar could also choose to remain quiet about the protest and allow it to blow over, as many of these controversies do.\nIf Rockstar removes the flag, it could open Pandora's box. That might be the single biggest reason the company refrains from making the change.\nSomething in this game would have to be so egregiously offensive that there was no escaping its negative impact for Rockstar to make a change simply because of a protest. This doesn't feel like it'll be classified as such.",
    "pub": ""
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ0NDZVZxS0V0Z2otMFR0RWlXS2toNUxNcUpReFRqUENCbUlpRHVQU1QyRE1fRDJxSE5hQlFMUDZaLTUzYlhpWmNFWXAzOG1UOWFNWjdHWDE2MW1nUEd5OG4xYmRBekVoejNsM3ZmQ1JkdGdwWWk5WmxhaFBzSGJybTBSM2FSTFFZcXV5N2lLZlhWelhKTjd5TXlSNWNlTTZURVQ1d1hxc2w?oc=5",
-   "s": "PCMag",
-   "d": "2026-12-05T03:07:17+00:00",
-   "lang": "en",
-   "t": "Forget the Heists: GTA 6 Is Secretly the Best Birdwatching Game Ever Made",
-   "u": "https://www.pcmag.com/explainers/forget-the-heists-gta-6-is-secretly-the-best-birdwatching-game-ever-made",
-   "img": "https://i.pcmag.com/imagery/articles/04kAsfaz6f6cjwQxyKHzRBM-1.fit_lim.size_1200x630.v1796396727.jpg",
-   "chapeau": "Come for the car chases, stay for the great blue herons. Here's how to study Leonida's wildlife without firing a single shot.",
-   "txt": "“Leave the gun, take the binoculars.” Alright, that’s not quite the line from The Godfather , but it’s great advice for trying something that isn’t likely to get you into trouble with the law in GTA 6 . I’m speaking, of course, of watching the wildlife. Leonida’s virtual world is rife with critters, to the point where GTA 6 is as much of a birdwatching, underwater exploration, and hunting game as it is a Bonnie and Clyde -style crime simulator .\nThis isn’t a big surprise to me. During the early blitz of reports on GTA 6, I kept hearing one argument brought up over and over again: GTA 6 is more of a sequel to Red Dead Redemption 2 than it is to GTA 5 . And, as someone who’s played RDR2 a few times and earned a Zoologist badge on both Xbox and Steam, I immediately thought of Arthur Morgan’s quest to study, kill, and skin every animal in the game in order to get the best-looking sketches in his journal.\nWhat I wasn't prepared for was just how good the animals in GTA 6 look, and how much they act like their real-world counterparts. Birds fly away if you get too close (or if you look at them for too long), unless they're suburban seagulls who have literally no fear of humanity. Rattlesnakes will give you a loud warning if you tread too close, and bite you if you don’t back off. Wild boars will charge you. Alligators will mostly ignore you, unless they decide they’re hungry. GTA has come a long way since the days of shooting at pigeons and taking Chop for a walk.\nGTA 6 Is Here! 12 Tips to Thrive in Vice City GTA 6 isn’t the first game to include realistic animals and wildlife observation, but I can’t think of one with such a rich array of fauna, or such realistic graphics and behaviors. I spend a decent amount of my downtime out at my local wildlife preserve or watching birds at my backyard smart feeder with camera in hand, and let me tell you, watching wildlife in GTA 6 isn’t that far off from the real thing. It makes the animals in RDR2 look one-dimensional in comparison.\nThere are a total of 255 animal species that you can find and study in GTA 6, and while I don’t know if that’s an homage to Link’s maximum rupee storage in the original Legend of Zelda , I’d like to think it is. The species are divided into nine categories: Hunting, Fishing, Mammals, Cats & Dogs, Reptiles & Amphibians, Birds, Aquatic, Rare, and Other.\nMost of the categories are self-explanatory, but a few aren’t. Hunting encompasses a hodgepodge of animals hunted for sport or meat in the real world, including reptiles, mammals, and birds. Likewise, Fishing is where you’ll find the fish that you can catch with your rod and reel in-game. Other, well, I’m curious about that myself. I’ve been playing for nearly a week and trying to find as many animals as I can, but I haven’t opened up any in this category. Knowing Rockstar, though, I expect some weird entries among the 23 species in this section.\nI don’t want to hit you with spoilers; I’ll mention some specific species in this story, but nothing that you can’t see in your neighborhood or during a trip to an actual Florida wildlife preserve, and I’ll give you some tips on where to look for animals. But if you’re curious to find out what’s there and can’t wait to discover them via gameplay, you can see the full list of GTA 6 animals in a guide on PCMag’s sister site, IGN.\nThe game starts you off with a pair of binoculars, which are the easiest way to bring animals into close focus. To get to your binocs, open your weapon wheel, switch over to the Equipment tab (at the 5 o’clock position of the circle), and scroll to the binoculars. Use the left trigger to bring them up to your eyes, and the up arrow on the D-pad to zoom in.\nOnce you have a new animal in view, you’ll see an icon prompting you to “Study” it at the bottom right corner of the screen, along with a general description of what type of animal it is (bird, mammal, dog, and so on). Hold down R1 (PS5) or RB (Xbox), and the wheel around the button prompt will start to fill in. Once it’s done, the animal is added to your Progress page. Animals is the fourth entry in this menu.\nYou’ll see that one of the blank squares about that species is now filled in with a picture, along with a little bit of information about the species. I’ve already learned a few new facts from this, including that flamingos were once thought to be extinct in America. Additionally, when you see the species again, its name will appear in the bottom-right corner of your screen as you ",
-   "pub": "2026-12-04T15:05:49+00:00"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQVNsOElFRF9Tb0VNZDgtQkdnaWJRRnJ6aVBYUnRmdzJqNndocUt5cUU4RmVIU0dvZFg1TTNQNFJab3JHS0Q2Q0tmZDNFc3Ezb2dseUpxNnF0MzdObXY0QlYtaHc2WVV4T3NWbkFybmNVVXhpT3dPMkluZDRXVnBJR3RnMUdaaTJT?oc=5",
-   "s": "Mobalytics",
-   "d": "2026-12-05T01:43:44+00:00",
-   "lang": "en",
-   "t": "How to Unlock Jason's Ganado Car & Garage for Free in GTA 6",
-   "erreur": "HTTP Error 403: Forbidden"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMingFBVV95cUxNd204R2lLcWdCYkJIaTN6M2d3TmNBaU43TEhOZWRjMmlwc2FFUEVCNC04LTdENUctVjc2ZHd0SlNPYmpvREQ5eG5NemdoZlREYk5DUVgzMlR5RHRoVmpaRGw0b3cxMVpyeXVzSzZkNi1uVGVoVEw3YWxQNEJuUmhuZHFGSHlUaVRfbWszSHJBMGRZSnozaTVWcm1xeEdvQQ?oc=5",
-   "s": "CleanTechnica",
-   "d": "2026-12-05T01:29:43+00:00",
-   "lang": "en",
-   "t": "The Future of Driving Down Under — Will It Be Just Like GTA 6? - CleanTechnica",
-   "u": "https://cleantechnica.com/2026/12/04/the-future-of-driving-down-under-will-it-be-just-like-gta-6/",
-   "img": "https://cleantechnica.com/wp-content/uploads/2026/12/Oscars-first-drive.jpg",
-   "chapeau": "Electric car driving from the perspective of teenager drivers soaked in tech and working their way through GTA 6.",
-   "txt": "December 4, 2026 5 minutes David Waterworth 0 Comments Support CleanTechnica's work through a Substack subscription , on Patreon , or on Stripe . Help us produce all of the high-quality, original content we publish week after week despite the challenges of content-scraping AI, antisocial media, inflation, and other hurdles. According to my two grandsons playing GTA 6, EVs are just normal cars. Is that where Australia is heading?\nAs readers of my missives from Australia, you will have noticed that I mainly associate with and interview older people. The coffee group I convene is composed mainly of people over the age of 65. My grandson has now started driving on the roads at the age of 17 and this article is an attempt to understand and report on his view of the future of personal road travel.\nOscar is a quintessential zoomer, he has grown up surrounded by technology in the iGeneration. Technology that his aged grandfather saw introduced as a novelty is, for him, not just normal but essential — smartphones, internet, and digital gaming. He has also been exposed to older mobility technology by his mechanic father. His home “shed” houses classic Holdens and diesel-powered utes. He was driving on private land long before he got his learner’s permit. Oscar has driven V8 Holdens (GM), Tunlander diesel utes (Photon), and, of course, his mother’s Suzuki Swift until it died. You can read about that here .\nNow he is driving the new MG4 Urban and having a lot of fun by the sound of it. “The acceleration is just insane, added onto the ease it already brings to driving,” he says. In the future, he expects that he will see: “Mostly electric vehicles but with classics or cheap runaround petrols. Because of the price of diesel, I think most people who would be looking for a vehicle with storage space would opt for an EV over a pricy diesel. Though, there will still be car guys who will still want a diesel or petrol ute.”\n“What about hydrogen cars?,” I asked him. “Not until the technology makes them efficient or powerful enough to beat out petrol.”\nHis thoughts on autonomous cars, including the Tesla Cybercab? “I’ve seen multiple examples of this in media, one of them was a YouTube video where a guy wanted to live completely on his TikTok live earnings and he got around purely by Cybercab because of how inexpensive it was. Another would be in the movie Upgrade where the beginning shows an autonomous car get hacked, which is definitely a possible circumstance because of the advanced technology that is also being brought out to the public.” You can see the video here .\nWill he want to own a car of his own? “100% I want cars of my own. Petrol, diesel, electric, the lot. But with the fuel prices going up, that will be hard, especially with the fuel inefficient sh!t boxes that I like. Which is where the idea of a resto mod comes in. People have already done electric conversions on classic cars, which I think is a fantastic idea.”\nWhat sort of reactions are you getting from your school mates when you are dropped off and picked up? Some of Oscar’s friends have taken up the offer of ride-along and have been suitably impressed. Others have not been in the car and make homophobic slurs. “They are electric haters or at least don’t like the idea of EVs, and because I have the MG, they call me names associated with EV owners like homophobic slurs. I don’t really care, though.” Just highlights their ignorance and the need for bums on seats. One experience with the power and instant torque should convince the doubters if they are willing to give it a try.\n“I didn’t name it and apparently it’s named after ‘Karl Urban,’ who I don’t know. Originally I thought it was ‘Carl Urban’ simply because it was a ‘Car-l’ and it’s an (MG) Urban.”\nSo, I reached out to his mum and she supplied the answer: “Good morning. He’s a New Zealand actor who’s done a bunch of sci-fi, among other things. We kind of knew him, but then he played Dr. Bones in the Star Trek movies reboot. You may know him from RED or the Lord of the Rings ? He’s done a bunch of things we’ve seen over the years. Karl also works for Dr. Karl Kruszelnicki, again in the flavour of sciencey/tech thing.” Thanks. More on Karl Urban here .\nOne CleanTechnica reader commented on the ritual of starting the car. “Get in car, foot on brake, insert key, start the engine, let it warm up, put the car in gear (have to learn which gear), let out clutch slowly (for manual), press accelerator (have to learn to deal w",
-   "pub": "2026-12-05T01:29:43+00:00"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMDdFaGZqM2M4MVRnbW1Ub0tmT2lfZ21TZDVPV0hkMWEwNmpydS04VVFjaG92RTJwTXdlOGswREJUSldQbU1wUWxGYWEzMzVyUWdlWHJXRWxvZHdsMUlqV1g2TVc1V20xbDNxRzlFZmNfTVhhdkRKdHVCVnhuMEVtT2V4aHcyZ0d0QUhSS1o2eVRaNmxiaTdFNmRBRlVIMFZZT2lxQU9HYXQyalFGOGdHQXB2MGFKSVJHelZuUDh1ZDFJakNY?oc=5",
@@ -348,11 +332,7 @@
    "d": "2026-12-04T17:00:05+00:00",
    "lang": "en",
    "t": "GTA 6 PC Release Confirmed in Copyright Complaint Against Unofficial Ports",
-   "u": "https://uk.pcmag.com/pc-games/168890/gta-6-pc-release-confirmed-in-copyright-complaint-against-unofficial-ports",
-   "img": "https://sm.pcmag.com/t/pcmag_uk/news/g/gta-6-pc-r/gta-6-pc-release-confirmed-in-copyright-complaint-against-un_gmn1.1200.jpg",
-   "chapeau": "Take-Two Interactive's copyright infringement notices against unauthorized GTA 6 projects say PC game modders are tinkering with game leaks 'prior to Take-Two's commercial release.'",
-   "txt": "",
-   "pub": "2026-12-04T17:00:05+00:00",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -400,11 +380,7 @@
    "d": "2026-12-04T08:56:00+00:00",
    "lang": "en",
    "t": "GTA 6 almost had three protagonists like GTA 5, new leak reveals scrapped character",
-   "u": "https://timesofindia.indiatimes.com/sports/esports/gta/gta-6-almost-had-three-protagonists-like-gta-5-new-leak-reveals-scrapped-character/articleshow/136446868.cms",
-   "img": "https://static.toiimg.com/thumb/msid-136446956,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-   "chapeau": "@Slant_Magazine) https://t.co/V5GBL04yHL",
-   "txt": "",
-   "pub": "",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -595,7 +571,7 @@
    "d": "2026-12-02T08:29:36+00:00",
    "lang": "fr",
    "t": "Les premiers détails de GTA 6 Online ont été révélés",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -635,6 +611,15 @@
    "chapeau": "Cyberleek annonce la fin de ses fuites de GTA 6 après l’échec de son objectif financier. Le groupe renonce à publier sa prétendue version complète.",
    "txt": "Cyberleek annonce l’arrêt de sa campagne contre Rockstar Games et Take-Two Interactive. Dans un communiqué en trois parties publié le 14 octobre, intitulé “ La fin de la route “, le groupe anonyme affirme abandonner la publication d’une soit disant version complète et jouable de GTA 6.\nCette décision n’est pas une surprise puisqu’elle a été conditionnée à l’échec d’une opération liée à une cryptomonnaie. Le groupe voulait porter sa capitalisation à 30 millions de dollars , un seuil qui n’a pas été atteint.\nCyberleek avait conditionné la publication de l’intégralité de la campagne solo à cette valorisation. Il avait également proposé de renoncer à la diffusion si Take-Two acceptait de commercialiser le jeu sur disques physiques et présentait des excuses publiques.\nPour expliquer cette marche arrière, le groupe met en avant les difficultés d’une mise en ligne anonyme de plus de 200 Go de données. Il estime que les risques associés ne se justifient pas sans avoir atteint son objectif financier.\nEnfin le groupe assure aussi détenir la fin de GTA 6, tout en affirmant avoir choisi de ne pas la dévoiler. Selon son communiqué, certains extraits récemment diffusés proviendraient des missions finales, mais auraient été sélectionnés pour éviter les révélations importantes sur l’intrigue.\nMalgré l’annonce de son retrait, Cyberleek conserve un moyen de pression. Il prend la forme d’un prétendu “ interrupteur de l’homme mort “, censé déclencher la publication de spoilers si le groupe était ciblé.\nAucune preuve de l’existence de ce dispositif n’a été fournie.\nMAJ : GTA 6 : Cyberleek fait volte-face et propose sa prétendue build pour 40 dollars",
    "pub": "2026-10-15T09:09:22+00:00",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPc0taNnd1aFRLSy1Ga3hXMjF0NzJOU2dLS1R3ZkFaQ05RaGpJNlBCcTFWQmcwS2F3cUVPSy1qSktISFQzdVlUbTFFbXBUcmJPX2ZUOGRTeURwS3RWS3JzN0FERjU3alZWbk9NOWdoUkJPVXFKc0xuaVk0d3ZrQ0R5LTM5NHdaOXFkTkNGamlzWG15Q1JJc1ZYeWFiRFBaejR5UnREMjdmdHNJeHc2cTQyOUtmN1FEU3ZwZWQ1UVhLRi1NNUNMeno4SmhqR3d6bGllQmtWZUJicFE?oc=5",
+   "s": "GinjFo",
+   "d": "2026-12-02T08:00:00+00:00",
+   "lang": "fr",
+   "t": "GTA 6 : Cyberleek aurait finalement encaissé 350 000 $ grâce aux fuites",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -734,7 +719,7 @@
    "d": "2026-12-02T00:06:37+00:00",
    "lang": "en",
    "t": "CyberLeek USD (CYBERLEEK-USD) cryptocurrency profile and facts",
-   "erreur": "HTTP Error 404: Not Found",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -743,7 +728,7 @@
    "d": "2026-12-01T18:52:39+00:00",
    "lang": "en",
    "t": "CyberLeek USD (CYBERLEEK-USD) price history and historical data",
-   "erreur": "HTTP Error 404: Not Found",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -778,7 +763,7 @@
    "d": "2026-12-01T13:07:34+00:00",
    "lang": "fr",
    "t": "GTA 6 inclut un « œuf de Pâques » lié à la fuite du jeu en 2022",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -787,11 +772,7 @@
    "d": "2026-12-01T03:23:00+00:00",
    "lang": "fr",
    "t": "Cours pour CyberLeek aujourd’hui",
-   "u": "https://www.binance.com/fr-AF/price/cyberleek",
-   "img": "",
-   "chapeau": "",
-   "txt": "",
-   "pub": "",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -818,19 +799,6 @@
    "chapeau": "CyberLeek s'échange à €0.000698 aujourd'hui. Achetez et tradez CYBERLEEK sur LCX, une plateforme crypto mondiale depuis 2018. Graphiques en temps réel et exécution sécurisée.",
    "txt": "Acheter des crypto Marchés Négocier Produits LCX Defi Freedom of Wealth Trading IA Tradez des cryptos avec des assistants IA NOUVEAU Payagent Paiements crypto pour humains et agents. Liberty Chain Tokenisation institutionnelle Vente de jetons Découvrez les nouveaux lancements de tokens Pourquoi LCX ? À propos Votre Crypto Gateway de confiance Jeton LCX Jeton d'utilité pour des échanges transparents Partenaires Réseau de collaborateurs de confiance Plus CARACTÉRISTIQUES VIP Avantages pour les meilleurs utilisateurs Rapport sur l'impact en matière de développement durable Mesures de l'empreinte carbone des tokens Affilié Partenaire et profitez ensemble Concours de trading Participez à des concours pour gagner des prix exclusifs Hub de récompenses Gagnez des primes numériques PROMOTIONS Parrainage Parrainez des amis sur LCX Informations sur le jeton Détails, prix et utilité Campaigns Promotions et événements en cours Connaissances Nouvelles et annonces RESSOURCES Actualités Crypto Market news & analysis Documentation de l'API Documentation de référence FAQ et assistance Résoudre les requêtes de manière simple et rapide Tutoriels Apprendre étape par étape S'inscrire S'inscrire S'inscrire S'inscrire Acheter des crypto Marchés Négocier Produits Pourquoi LCX ? Plus fr S'inscrire S'inscrire cyberleek Prix CyberLeek € 0.000698 -9.65709% Capitalisation boursière €508.87K 24 h Haut €0.000796 24 h Bas €0.000694 1D 1W 1M 6M 1Y Acheter des cryptomonnaies Vous achetez CYBERLEEK 1 CyberLeek = 0.00069801 Euro Vous dépensez Euro Acheter maintenant ‌ ‌ CyberLeek ( CYBERLEEK ) Prix en direct Suivre CyberLeek le prix en temps réel, le volume de trading sur 24h et les derniers mouvements de prix. il y a 24h € 0.00069801 Prix le plus élevé en 24h € 0.00079612 Prix le plus bas en 24h € 0.00069446 Différence de 24h € -0.000075324890235989 Questions fréquentes What is the current CyberLeek price? + What was CyberLeek's 24h price range? + What is CyberLeek's market cap? + How often does the CyberLeek price update? + ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ Voir plus Plus de prix de cryptomonnaies Explorez les prix en direct des meilleurs actifs numériques par capitalisation boursière. Voir tous les prix → BTC",
    "pub": "",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcG1xSkl0cGQxSFp6Q09PV0ZkYVFOQVI0QS1sLWh5Q3BXN0JrcUJYY2JIWEdYOUpEUl9xYTlMTlJuZUF1NUUzRG9vXzMyLTJWUXJQSTBlYmVwWEpiVWVvemxERkdpdWRCQXZIdzhVd3I0dDZMZjNWS3hsUHMyR2otYmkwd05JQWdnV2gyZy1TcnY3TkJtUm95c0NGUnNYdEVlZEdPNlluMnA0QVJBejBaMXFhYTVyVHJvcnc?oc=5",
-   "s": "TweakTown",
-   "d": "2026-11-30T07:17:03+00:00",
-   "lang": "en",
-   "t": "GTA 6 is now booting on a base M5 Mac thanks to the leaked Xbox build",
-   "u": "https://www.tweaktown.com/news/114969/gta-6-is-now-booting-on-a-base-m5-mac-thanks-to-the-leaked-xbox-build/index.html",
-   "img": "https://static.tweaktown.com/news/1/1/114969_2_gta-6-is-now-booting-on-base-m5-mac-thanks-to-the-leaked-xbox-build_full.jpg?v=1796017134",
-   "chapeau": "A developer has shown GTA 6 booting natively on an Apple Silicon Mac with a base M5 chip, using an ARM64 and Metal decompilation of the leaked Xbox build.",
-   "txt": "A developer has demonstrated GTA 6 booting on a base M5 Apple Silicon Mac using a native ARM64 and Metal decompilation of the leaked Xbox build. The clip reaches loading screens but shows neither gameplay nor frame rate; the build relies on leaked game files.\nAs an Amazon Associate, we earn from qualifying purchases. TweakTown may also earn commissions from Best Buy and other affiliate partners at no extra cost to you.\nGrand Theft Auto 6 has now booted natively on an Apple Silicon Mac, with a developer going by JB sharing a 15-second clip of what he calls a \" Native ARM64/Metal decompilation boot of GTA 6, \" built from the leaked Xbox version of Rockstar's game.\nA terminal window at the start of JB's clip on X shows a program called \" florida_boot \" pointed at a folder named \" GTA6.Xbox.v1.0.2.1-CYBERLEEK, \" matching the Xbox build 1.0.2.1 that hacker group Cyberleek leaked , before logging 1,114 C runtime initializers, a WinMain call, and the game's first application states.\nFrom there, a window opens and cycles through GTA 6's loading screen artwork before landing on the Rockstar Games logo, and JB says in a reply that it's running on a \" Base M5 chip 24GB memory. \"\nWhat makes JB's GTA 6 Mac port different? Other Mac efforts, such as VIctory for macOS , run the Xbox build's code through Wine and Apple's D3DMetal translation layer, while JB is decompiling the game into native ARM64 code that talks to Apple's Metal graphics API directly.\nJB has mocked a rival Mac effort running at about 5 FPS on an M4 Pro MacBook Pro, claiming \" I am winning the GTA 6 decomp race for macOS, \" but this clip only shows GTA 6 booting to its loading screens, with no gameplay or frame rate on show.\nNotably, JB has also warned other modders against using Claude for reverse engineering games, claiming it \" silently tries to poison your repo ,\" after Anthropic added a rule to Claude Code steering it away from recreating existing games.",
-   "pub": "2026-11-30T01:17:03-06:00",
    "cyberleek": true
   }
  ]
