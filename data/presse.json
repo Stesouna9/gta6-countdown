@@ -1,13 +1,29 @@
 {
- "maj": "2026-12-05T11:28:11+00:00",
+ "maj": "2026-12-05T11:49:04+00:00",
  "articles": [
+  {
+   "gn": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSkE5MzhxM2Z3ZHdCTlJOdVk1V3IzVGpCXzZNOURJbVplMENiR3JYZFdFdFQyWnZYTV9hdHJfc0RVR1NTdklfMEo0bnpaUnBFRlRHaEZoLXh2Z1Zxd0tUTkNQRGdsMkYwMTE1UzBKZThXTzV6UWtfdDZ2YzIwQ2JHdlpxUG5kczVEOUFv?oc=5",
+   "s": "Kingofgeek",
+   "d": "2026-12-05T11:37:26+00:00",
+   "lang": "fr",
+   "t": "GTA 6 sur PC grâce à l’IA : comment Claude Code et Codex réalisent l’impensable",
+   "u": "https://www.kingofgeek.com/2026/12/gta-6-pc-ia-claude-code-codex-comment-ca-marche/",
+   "img": "https://www.kingofgeek.com/wp-content/uploads/city-drive-kingofgeek.webp",
+   "chapeau": "Comment Claude Code et Codex peuvent aider à porter GTA 6 sur PC ou créer un jeu 3D ? Décryptage des agents IA, leurs capacités et limites.",
+   "txt": "Il y a quelques années, si quelqu’un m’avait expliqué qu’un internaute pouvait s’attaquer au portage d’un jeu comme GTA 6 sur PC en discutant avec une intelligence artificielle, j’aurais probablement eu du mal à le croire.\nEt pourtant, depuis la sortie du jeu sur consoles, plusieurs projets amateurs assistés par Claude Code ont fait parler d’eux. Des vidéos montrent des portions du monde de GTA VI qui semblent fonctionner sous Windows. Sur Internet, certains parlent déjà de jeux recréés en quelques heures.\nAu-delà de GTA, une question se pose direct : qu’est-ce qui permet à une IA de s’attaquer à des problèmes informatiques aussi compliqués ? Car faire apparaître une voiture en mouvement à l’écran et faire fonctionner le véritable GTA 6 sur un ordinateur, ce sont deux aventures radicalement différentes.\nCommençons par ce détail que les vidéos virales oublient souvent. Les projets de portage évoqués dans la presse s’appuient sur des fichiers issus d’une version console divulguée sans autorisation ( le fameux Cyberleek ). Ils ne sont pas partis d’une page blanche pour inventer Vice City, ses habitants et toutes ses missions.\nLe 24 novembre, Le Monde revenait sur cette course au portage . Le 4 décembre, PC Gamer rapportait les demandes de retrait adressées par Take-Two à GitHub le 1er décembre, qui touchent des milliers de dépôts et de copies dérivées.\nAu 5 décembre 2026, les démonstrations ne suffisent pas à établir qu’une version publique, stable et complète du jeu est disponible sur PC. Et Rockstar n’a toujours pas donné de date de sortie officielle pour cette plateforme. Nous avons d’ailleurs détaillé ce matin ce que les documents de Take-Two changent réellement pour GTA 6 sur PC .\nLe défi technique reste passionnant, mais il ne faut pas confondre ces travaux avec la création d’un jeu original. Méfiez-vous aussi des prétendus installateurs GTA VI pour Windows qui circulent sur Internet. ( Surtout une certaine version « Claude Theft Auto » )\nUne Xbox Series et un PC moderne ont des processeurs appartenant à la même famille d’architecture, x86-64. Cela facilite certaines choses, mais ne rend absolument pas leurs logiciels interchangeables.\nImaginez un jeu qui demande à la console de charger une texture, de lire une sauvegarde ou de communiquer avec la carte graphique. Sur Windows, les services attendus par ce programme ne sont pas forcément présents, ou ne se comportent pas de la même façon.\nLe travail consiste alors à faire correspondre ces comportements à ceux d’un autre environnement. Il faut aussi comprendre les erreurs de mémoire ( et les fuites mémoires surtout ), les différences graphiques et les innombrables cas particuliers que peut rencontrer un jeu aussi vaste.\nC’est dans CE genre de travail où un agent de programmation peut assister un développeur : lire des portions de code, repérer des incohérences, proposer des modifications et examiner les erreurs qui suivent. Rien ne garantit cependant que chacune de ses propositions soit correcte.\nSi vous avez déjà demandé à ChatGPT de vous écrire un petit programme, vous connaissez le principe : il affiche du code, vous le copiez, vous essayez de le faire fonctionner. Une erreur apparaît ? Vous revenez lui demander de la corriger.\nAvec les agents de développement, cette boucle change complètement.\nClaude Code , conçu par Anthropic, peut travailler directement dans un projet informatique. Il dispose, selon les permissions accordées, d’outils pour lire des fichiers, les modifier, lancer des commandes et analyser leurs résultats. Codex, chez OpenAI, suit une logique comparable.\nSupposons que vous lui demandiez de créer un jeu de voiture dans une petite ville en 3D. L’agent peut commencer par examiner les fichiers du projet, sélectionner une bibliothèque graphique, écrire le code de la caméra, créer la carte et programmer les déplacements.\nMais le plus intéressant arrive ensuite. Il peut lancer le programme, constater qu’une erreur empêche le démarrage, remonter au fichier responsable et essayer une correction. Puis recommencer.\nLe modèle ne devient pas miraculeusement infaillible. Il bénéficie simplement d’un retour du monde réel : le compilateur, les tests, les journaux d’erreurs et lorsque ses outils le permettent, l’affichage du jeu lui-même.\nLe mot « prompt » donne parfois une image trompeuse du processus. On imagine une question de quelques lignes suivie d’une réponse immédiate. Un agent peut au contraire enchaîner des dizaines, voire des centaines d’interactions ",
+   "pub": "2026-12-05T11:37:26+00:00"
+  },
   {
    "gn": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOU2tybmxxN2pDMFRLVkYtaVh3ZjIzTkZiUlZmMzBLeFFOVE82NFd2WGpWN3cxVjRoWVhmOU4wcThvSk8zeG5qTU1UOElLWWJqWUpYUDBxVlJGM256VVkzdUUzRktlZWtWLTFhX040RXpqY2U2X05NeklwTVo4U21RY2JEWnpUaElzYWM4THEwVUR3T3NYUmVvUA?oc=5",
    "s": "Gamereactor France",
    "d": "2026-12-05T11:05:56+00:00",
    "lang": "fr",
-   "t": "Un avis DMCA de Take-Two suggère qu'une sortie PC de GTA 6 est en préparation",
-   "erreur": "HTTP Error 429: Too Many Requests"
+   "t": "Un avis DMCA de Take-Two suggère qu'une sortie PC de GTA 6 est en préparation - Gamereactor France",
+   "u": "https://www.gamereactor.fr/un-avis-dmca-de-take-two-suggere-qu-une-sortie-pc-de-gta-6-est-en/",
+   "img": "https://www.gamereactor.fr/wp-content/uploads/sites/10/2026/12/YY60ebaVpVhf4xjzbKLb2_f0ohMzRe.jpg",
+   "chapeau": "La demande de retrait DMCA de Take-Two visant un portage PC non officiel de GTA 6 mentionne « prior to Take-Two's commercial release », une formulation qui laisse entendre qu'une version PC officielle est en préparation.",
+   "txt": "Take-Two Interactive a déposé une demande de retrait DMCA contre VIctory, le projet de portage PC non officiel de Grand Theft Auto VI, et la formulation de l'avis juridique de l'éditeur elle-même suggère qu'une sortie PC du jeu est prévue.\nLa notification, déposée via le dépôt public DMCA de GitHub le 3 décembre 2026, vise une tentative de créer une version jouable de GTA 6 sur PC à partir de builds de console fuités. Dans celle-ci, Take-Two indique que « des tiers non autorisés ont obtenu illégalement et diffusé en ligne des builds propriétaires de GRAND THEFT AUTO VI pour Xbox et PlayStation 5 » à partir du 20 novembre 2026 environ. Le document ajoute que « des tiers utilisent activement GitHub pour héberger et diffuser le produit de leurs travaux visant à décompiler, traduire et recompiler ces binaires de console fuités afin de créer une version PC de GRAND THEFT AUTO VI non autorisée et fonctionnelle avant la sortie commerciale de Take-Two ».\nCette formule finale, « antérieure à la commercialisation par Take-Two », est celle que les joueurs PC liront deux fois. Rockstar Games a lancé GTA 6 sur Xbox Series X|S et PlayStation 5 le 19 novembre 2026, et ni Rockstar ni Take-Two n'a annoncé de version PC. Le dépôt ne change rien à cela : aucune date ni fenêtre de sortie n'existe, et le seul calendrier avancé, une rumeur antérieure au lancement évoquant le T1 2027, demeure non confirmé. La référence à une commercialisation pourrait aussi relever du langage juridique standard plutôt que d'un signal délibéré.\nAu cours des semaines qui ont suivi le lancement, des fans ont tenté de réaliser des portages PC non officiels de GTA 6 à partir d'un build ayant fuité et d'outils d'IA. L'historique récent de Rockstar en matière de portages PC donne une idée approximative du délai que pourrait prendre une version officielle : Grand Theft Auto V est arrivé sur PC 19 mois après son lancement sur consoles, et Red Dead Redemption 2 a suivi 13 mois plus tard.\nGTA 6 Online reste également sans date de sortie de la part de Rockstar, et les récentes fuites à ce sujet doivent être considérées avec scepticisme.",
+   "pub": "2026-12-05T12:05:56+01:00"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdDcxckptV2NvSHd2dVJvc3dKLXBkOTdPQzVrQ1o5dDNaa2t2WDE0TFQzc0hTM1JtbzRDM3lrYU9ET1c5ZWZ2LW9CRG40Y3VVQ0RPa3pXbzFabWc3WDhOalZXSHBReTBSaDc3NXp2THB5VXFvd2JGdkl6Mmo4aGlQM0tLaE54dw?oc=5",
@@ -15,7 +31,11 @@
    "d": "2026-12-05T10:21:38+00:00",
    "lang": "fr",
    "t": "GTA 6 : Rockstar prépare déjà la suite ?",
-   "erreur": "429 : passage suivant"
+   "u": "https://www.alsasports.fr/jeux-video/gta-6-version-pc-contenu-solo-suite/89175/",
+   "img": "https://www.alsasports.fr/wp-content/uploads/2026/12/gta-6-jason-lucia.jpg",
+   "chapeau": "Deux semaines après sa sortie, GTA 6 n’a pas fini de faire parler. Trois pistes sur ce qui arrive ensuite,",
+   "txt": "",
+   "pub": "2026-12-05T11:21:38+01:00"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5KVFNsTUtIcmFaSUUzdzQzWHUzLW5ZNEpXY0ZDUVdPRUNVZl8zZW1rOEJMSVBlLUtndHByRjROanREUEw5dXZ2aDB2a1p5YUhFTlRuSTZTdUdTOEJVbi1fOE9UelVnUnd4S09oeG1tMUtfMXJidGpzdzlIbw?oc=5",
@@ -28,6 +48,14 @@
    "chapeau": "Take-Two's DMCA takedown of an unofficial GTA 6 PC port says 'prior to Take-Two's commercial release', wording that implies an official PC version is in the works.",
    "txt": "Take-Two Interactive has filed a DMCA takedown against the unofficial Grand Theft Auto VI PC port project VIctory, and the wording of the publisher's own legal notice suggests a PC release of the game is planned.\nThe notice, filed through GitHub's public DMCA repository on 3 December 2026, targets an attempt to build a playable PC version of GTA 6 from leaked console builds. In it, Take-Two states that \"unauthorized third parties have unlawfully obtained and distributed online proprietary Xbox and PlayStation 5 builds of GRAND THEFT AUTO VI\" beginning on or about 20 November 2026. It goes on to say that \"third parties are actively using GitHub to host and distribute the proceeds of their work to decompile, translate, and recompile these leaked console binaries into an unauthorized, functioning PC build of GRAND THEFT AUTO VI prior to Take-Two's commercial release.\"\nThat closing phrase, \"prior to Take-Two's commercial release\", is the part PC players will read twice. Rockstar Games launched GTA 6 on Xbox Series X|S and PlayStation 5 on 19 November 2026, and neither Rockstar nor Take-Two has announced a PC version. The filing does not change that: no release date or window exists, and the only suggested timing, a pre-launch rumour pointing to Q1 2027, remains unconfirmed. The reference to a commercial release may also be standard legal boilerplate rather than a deliberate signal.\nIn the weeks since launch, fans have been attempting unofficial PC ports of GTA 6 using a leaked build and AI tools. Rockstar's recent record on PC ports offers a rough guide to how long an official version might take: Grand Theft Auto V arrived on PC 19 months after its console launch, and Red Dead Redemption 2 followed 13 months behind.\nGTA 6 Online also remains without a release date from Rockstar, and recent leaks about it should be treated with scepticism.",
    "pub": "2026-12-05T10:15:22+00:00"
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9kQWhGc0JyTmt1b1FDYzhVZDBNZy1mclZ3SWRFMlE2bUxWa2FFaS1RYlpxem1oNHNDYkFnRVVLWFdLMmdidy1fLTREbVdrS3Fra0JuYW5MYjE5SldTdnd4UG9JMFliTlY1SEdzQl9zbWRnS05u?oc=5",
+   "s": "Red Bull",
+   "d": "2026-12-05T10:10:38+00:00",
+   "lang": "en",
+   "t": "GTA 6 character customisation: Clothes, hair, tattoos and body explained",
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaW1UZ1JsOHZvTldPdjVpQWhKRWN5SElzTGsyUHl4eWctX0FXWWl4Y0RrWjdWeTFrUXVjTmliWThIbVRrWjI2dkNfSHVKNmJVemNpekt2RG13RW5jUXdHck1Ga0dMRzJ2QXF6ejM3UERDeTBhUGpWYVJmalVUZkowMnJiLTJkM2tDV1NfOVRqYk9oOTVMeHItT2NZWktaVDVqMlJqYVZFcTZBc0lqQS1oeGg5VXEyRzBKYTdrcGhOck1iQzYtdDZZQ1YzMkRBOXlrNlZUREhKd0c?oc=5",
@@ -47,7 +75,7 @@
    "d": "2026-12-05T10:04:09+00:00",
    "lang": "en",
    "t": "Man who stole car, went on DC crime spree said he was GTA 6 character: Court docs",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 404: Not Found"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNS15MXBqOUc1bHZ0TFlxTTNGWEI5ZGxoX2h2aWpHUFZsaHZTNXBjVU1IS3NGaWlGZjZJb3Z2VDA0SzBhRmRSRklLQ2JoblNTWVJ1UW5xbTAwd3lhdmtqOGdtUjhIejhITVJ0TldjMWFQUGdGWWpRMVRZdFo5TUFBbzRxRzB6WDZmRmg3YzFyZjNwc3FmYkE?oc=5",
@@ -91,7 +119,7 @@
    "d": "2026-12-05T09:55:14+00:00",
    "lang": "fr",
    "t": "GTA 6 Online sortira en mai 2027 et sera vendu séparément au prix de 40 dollars.",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSndvUW45YWtjekNrODlXLWJRN3Jxa3JULVBtNnROdVFLU1BqV0tlWlpsbEp6X1hHVVg3SHBNcFpaYnRLRmxyVzlUYmpPX3pva0d3ZHdzVWtOZFFJSnQtbXplVGRTRmVSVjF2UDZscG9WMmM5VkdicDdsQUFEZnFSMFp2M1VRMFhad3FaMXhCMlU1UVplOEZUMHUxR2RDbFo0dUFEaGQ5bV8?oc=5",
@@ -99,7 +127,7 @@
    "d": "2026-12-05T09:55:14+00:00",
    "lang": "en",
    "t": "GTA 6 Online will be released in May 2027 and will be sold separately for $40.",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQR1Z5TEhqRm5mOXo0bUNVLUhJYml3cE5aWXE2Y0JXMlJkSDhfeFhfMFhkQTBlSTA5Y1dHNWxvQS1vcEoxSzVJamN3dmxvcDhHak94Vmh0Z0UzT015Zm8xb0I4S1ZzMWRUYTVSc3JLb09xQmlwYlNKeDNaS2JGZFNob1BNVlIyMmZxRi0yV0tLU2VVT1pTUTJIa3lhUFBCTWlzRTYydTBaa19keTdzVjhaeU9HaXRad28xakw3blF6amNBY1VBOTFUamdEOHdNR21Pc1hhN2c3RHBoUWlHamhCMUxzNjJfb2dpczVj?oc=5",
@@ -131,7 +159,7 @@
    "d": "2026-12-05T09:13:10+00:00",
    "lang": "fr",
    "t": "GTA 6 : une carte cachée rappelle Liberty City et intrigue les joueurs",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUVIyanFPOG1sa0tjYjBkcUN1azlSdVJVU0FnOXRDV3pIRFhHZGFva2xOQ2hMVFBXZS1NN1F1UWFBejh5SE5xQkFuaEtWSkE3SVY4LVdJMGdHSVhOaUY2bDhoelBjNU1nYWRHd3lqQnNCX1BiUVZ5SDJ2MUJTU0JhZEV4MGs1Z2lDTUFaZ2NGRklQNjQ?oc=5",
@@ -187,7 +215,19 @@
    "d": "2026-12-05T08:01:54+00:00",
    "lang": "en",
    "t": "7 Best Unique SMGs in GTA 6 Ranked",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQd0hqZTd1UThiTTNUUTZvX0xESnhRZHZjSjZBa1kzcXd6anpLNUVMZk5wcFhQcWxDNGJUUjc1cnBkRVBNVzNpTkVmYnFRR3VkWlNmQjkzQVQxaThLTjdlbDVwNE9RMHYtbDFzRnh5Mm91RnNDSk9Fb3RydG5LZWlCYjdkYWpVU2E1UEctbzJ3YlEzVUVyOW41YzB5Qk94cmstNUZiTmFvcGdrVlhEbEw1azFTOFRTdDRUYkdnNHJkUWNGYlFtVmFnbWUtc3R6aHJUd3haNkF5aWtBVGF3Z1duTlB1bzZ6cV9p?oc=5",
+   "s": "La Crème Du Gaming",
+   "d": "2026-12-05T08:00:43+00:00",
+   "lang": "fr",
+   "t": "GTA 6 : voici les 8 missions secondaires à terminer pour obtenir le trophée Inconnus et détraqués",
+   "u": "https://www.lacremedugaming.fr/jeux/gta/gta-6/gta-6-voici-les-8-missions-secondaires-a-terminer-pour-obtenir-le-trophee-inconnus-et-detraques-236945.html",
+   "img": "https://sf.lacremedugaming.fr/wp-content/uploads/creme-gaming/2026/12/gta-6-voici-les-8-missions-secondaires-a-terminer-pour-obtenir-le-trophee-inconnus-et-detraques-1200x660.png",
+   "chapeau": "Tu vises le trophée Inconnus et détraqués de GTA 6 mais tu ignores quelles missions secondaires sont vraiment essentielles ? Voici les huit arcs d",
+   "txt": "Tu vises le trophée Inconnus et détraqués de GTA 6 mais tu ignores quelles missions secondaires sont vraiment essentielles ? Voici les huit arcs d'inconnus à garder en tête avant de boucler l'histoire.\nGTA 6 ne plaisante pas avec ses missions secondaires Strangers and Freaks. Si tu vises le trophée Argent Inconnus et détraqués , mauvaise nouvelle : le jeu ne dit jamais clairement quelles séries d’inconnus comptent réellement, ni combien tu dois en finir.\nBonne nouvelle , la communauté a fini par trancher : selon les gros guides de trophées comme PowerPyx ou GTABase, il faut terminer huit séries complètes d’inconnus bien précises. De Dr. Merle à Pilot Pete , voilà les missions secondaires à prioriser pour ton platine.\nLe trophée Argent Inconnus et détraqués se débloque quand tu as fini huit séries d’ inconnus , appelées « mission strands ». Il ne suffit pas de boucler huit missions secondaires isolées : chaque série va de un à six objectifs scénarisés autour d’un même personnage.\nProblème : dans GTA 6, l’interface ne précise jamais quelles séries comptent pour ce trophée. Les guides recommandent donc de surveiller le compteur de progression du trophée dans le menu PlayStation ou Xbox juste avant et juste après la dernière mission d’un inconnu, pour vérifier qu’elle ajoute bien un point.\nAutre subtilité : toutes les missions secondaires violettes ne sont pas des séries d’ inconnus utiles au trophée. Des arcs comme ceux de Billy , Andy ou Tyrone donnent parfois leur propre trophée, mais ne font pas progresser Inconnus et détraqués et ne sont pas requis pour le 100 pour cent.\nVoici la liste à jour des huit séries confirmées par GTABase et PowerPyx comme comptant pour le trophée Argent Inconnus et détraqués dans GTA 6.\nChapitre 1 puis 2 : termine d’abord Kirk , puis enchaîne avec Kyle McKittrick , Alvan West , Dr. Merle et Freddie , tous rapides à finir.\nConsacre le chapitre 3 à Yago et Papa Audacity , puis termine avec Pilot Pete au chapitre 4 ; pense à vérifier ton compteur de trophée et à faire une sauvegarde avant la dernière mission.",
+   "pub": "2026-12-05T08:00:43+00:00"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcjBIT3hDbUg2a2NUQ1lodWVlMFdLbjhMVWwxZUhlZUNhb3VSQTFyS05SaDZ5TFMtcTRoR1hMcWRDdmNBSjNFZzR0Yl9LeDZLUEZmLVpMYTd5U2s0WFh6cFJxdEFwSnhUR3Fod2hnY250Wk1HU3VnTElxTTB1NXZUd1ZJSXB5Mm1vN09iMlUtTWJGVW5uS2V2TVlkblBFLUYxb3RMaldLLXNxcWoxcExxT1U4MmVkTnhHRlNWU1k5bVhKSklXMmhNYXR1eUtnb1JQSG5nZmFWWXpqdw?oc=5",
@@ -207,7 +247,7 @@
    "d": "2026-12-05T07:40:08+00:00",
    "lang": "fr",
    "t": "Non GTA 6 n'est pas parfait : ce GTA like vieux de 14 ans fait mieux dans ses combats",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWWlzTmd0YWhrTHptS3pheTNqUFJkUVlZemRXbUlQUE9mMmpTb2UtZmdDRTJtWlprVHhfbnBhcmhybzJRY09nUEk3OEhIMHJCWXhmbzNWLWNFSV9TZmY4aXlGR0hybVkweHBLSjNxd2Q0YmpmREFPZlBJb2ZHX05aMjc2QXA5T09DaFE4OWVYazRaSWlJdzJkZ01lU3dkT0NRVml6WVBBanU2SzVRUGZJVG10aw?oc=5",
@@ -234,20 +274,16 @@
    "pub": "2026-12-05T06:00:00Z"
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUHp2Yl92THQ3RnJhSkdvUEcwN3hkSXlra0FlbDNDTW1YWldLNWcxb2VjVXhQZHlfVm1iNkk3eUhGZzhWRGt3LWxxQ1p4cFZZYnYtc2tfWjZMZU1hQml3XzJFZ2ZtVzcyMUZmZTRmZkdwSExubUZyc0tETGp2bzR0SDhBMUUyV2duUTc4eFhNbURuU1BFWWtmLWRLMXlYVVJ3a3VLWXJDOWVkSldM?oc=5",
-   "s": "GameGPU",
-   "d": "2026-12-05T05:49:59+00:00",
-   "lang": "fr",
-   "t": "Seulement 18 FPS sur Radeon RX 9070 XT dans GTA 6 sur PC lorsque le ray tracing est activé",
-   "erreur": "429 : passage suivant"
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaFdzejZUMUhwTEUzTUtfeFF1cEU0d2xVRURxQ3dSNEZaNkd3OE16Ykw2RnZZVDJONG5hMEdvdW95dzBtdzhRZUN1c2V5WnNqcFdoeUpITDVwSmJHc2lzM2EyWXltRkJSX0ZxNU9qWmNPamFqdGRtZHRlamZSVFlVcENHWDJ0RWg5YTExamtZWnF4VkljcWJCRG9vcjBxQkpWWm5vWFIySEhDOXNmS1Mwd2Jqdw?oc=5",
    "s": "PCMag Middle East",
    "d": "2026-12-05T04:44:07+00:00",
    "lang": "en",
    "t": "GTA 6 PC Release Confirmed in Copyright Complaint Against Unofficial Ports",
-   "erreur": "429 : passage suivant"
+   "u": "https://me.pcmag.com/en/pc-games/38768/gta-6-pc-release-confirmed-in-copyright-complaint-against-unofficial-ports",
+   "img": "https://sm.pcmag.com/t/pcmag_me/news/g/gta-6-pc-r/gta-6-pc-release-confirmed-in-copyright-complaint-against-un_kbyf.1200.jpg",
+   "chapeau": "Take-Two Interactive's copyright infringement notices against unauthorized GTA 6 projects say PC game modders are tinkering with game leaks 'prior to Take-Two's commercial release.'",
+   "txt": "",
+   "pub": "2026-12-05T04:44:07+00:00"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOXhsVXh6dG1ibzgybm5zWnJ1aTBWSUZqVDcwanhkOUcwbHdjT3BRcFM1VTEwWVRXSU5ObzV6b3Fra29tQkxYR3oyazdsTVZOMjJrazZMS214UDJmdnNfYWtlM282OHp3SnNzMDZPaTdVWG9IYVlZTUJmQTIxTTR6Yi1HWnpUSUw4NDZyMlVQcnVWTmc?oc=5",
@@ -279,7 +315,7 @@
    "d": "2026-12-05T01:43:44+00:00",
    "lang": "en",
    "t": "How to Unlock Jason's Ganado Car & Garage for Free in GTA 6",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMingFBVV95cUxNd204R2lLcWdCYkJIaTN6M2d3TmNBaU43TEhOZWRjMmlwc2FFUEVCNC04LTdENUctVjc2ZHd0SlNPYmpvREQ5eG5NemdoZlREYk5DUVgzMlR5RHRoVmpaRGw0b3cxMVpyeXVzSzZkNi1uVGVoVEw3YWxQNEJuUmhuZHFGSHlUaVRfbWszSHJBMGRZSnozaTVWcm1xeEdvQQ?oc=5",
@@ -292,22 +328,6 @@
    "chapeau": "Electric car driving from the perspective of teenager drivers soaked in tech and working their way through GTA 6.",
    "txt": "December 4, 2026 5 minutes David Waterworth 0 Comments Support CleanTechnica's work through a Substack subscription , on Patreon , or on Stripe . Help us produce all of the high-quality, original content we publish week after week despite the challenges of content-scraping AI, antisocial media, inflation, and other hurdles. According to my two grandsons playing GTA 6, EVs are just normal cars. Is that where Australia is heading?\nAs readers of my missives from Australia, you will have noticed that I mainly associate with and interview older people. The coffee group I convene is composed mainly of people over the age of 65. My grandson has now started driving on the roads at the age of 17 and this article is an attempt to understand and report on his view of the future of personal road travel.\nOscar is a quintessential zoomer, he has grown up surrounded by technology in the iGeneration. Technology that his aged grandfather saw introduced as a novelty is, for him, not just normal but essential — smartphones, internet, and digital gaming. He has also been exposed to older mobility technology by his mechanic father. His home “shed” houses classic Holdens and diesel-powered utes. He was driving on private land long before he got his learner’s permit. Oscar has driven V8 Holdens (GM), Tunlander diesel utes (Photon), and, of course, his mother’s Suzuki Swift until it died. You can read about that here .\nNow he is driving the new MG4 Urban and having a lot of fun by the sound of it. “The acceleration is just insane, added onto the ease it already brings to driving,” he says. In the future, he expects that he will see: “Mostly electric vehicles but with classics or cheap runaround petrols. Because of the price of diesel, I think most people who would be looking for a vehicle with storage space would opt for an EV over a pricy diesel. Though, there will still be car guys who will still want a diesel or petrol ute.”\n“What about hydrogen cars?,” I asked him. “Not until the technology makes them efficient or powerful enough to beat out petrol.”\nHis thoughts on autonomous cars, including the Tesla Cybercab? “I’ve seen multiple examples of this in media, one of them was a YouTube video where a guy wanted to live completely on his TikTok live earnings and he got around purely by Cybercab because of how inexpensive it was. Another would be in the movie Upgrade where the beginning shows an autonomous car get hacked, which is definitely a possible circumstance because of the advanced technology that is also being brought out to the public.” You can see the video here .\nWill he want to own a car of his own? “100% I want cars of my own. Petrol, diesel, electric, the lot. But with the fuel prices going up, that will be hard, especially with the fuel inefficient sh!t boxes that I like. Which is where the idea of a resto mod comes in. People have already done electric conversions on classic cars, which I think is a fantastic idea.”\nWhat sort of reactions are you getting from your school mates when you are dropped off and picked up? Some of Oscar’s friends have taken up the offer of ride-along and have been suitably impressed. Others have not been in the car and make homophobic slurs. “They are electric haters or at least don’t like the idea of EVs, and because I have the MG, they call me names associated with EV owners like homophobic slurs. I don’t really care, though.” Just highlights their ignorance and the need for bums on seats. One experience with the power and instant torque should convince the doubters if they are willing to give it a try.\n“I didn’t name it and apparently it’s named after ‘Karl Urban,’ who I don’t know. Originally I thought it was ‘Carl Urban’ simply because it was a ‘Car-l’ and it’s an (MG) Urban.”\nSo, I reached out to his mum and she supplied the answer: “Good morning. He’s a New Zealand actor who’s done a bunch of sci-fi, among other things. We kind of knew him, but then he played Dr. Bones in the Star Trek movies reboot. You may know him from RED or the Lord of the Rings ? He’s done a bunch of things we’ve seen over the years. Karl also works for Dr. Karl Kruszelnicki, again in the flavour of sciencey/tech thing.” Thanks. More on Karl Urban here .\nOne CleanTechnica reader commented on the ritual of starting the car. “Get in car, foot on brake, insert key, start the engine, let it warm up, put the car in gear (have to learn which gear), let out clutch slowly (for manual), press accelerator (have to learn to deal w",
    "pub": "2026-12-05T01:29:43+00:00"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNb1R3eFMzM001ajlWYXB3VXpNVi1vdnlHRWJzSkNSY1lGWFRkTnMtTGxpamV3dnR4OTRkTzBMZ2gxSEh2M1N4NVQ3VmNLaUI0bDR6Q1BKdk52eW8wUEV1ZjFaWjlkd0Rlbi1lbFNHMElyUmdXTWt6eHFIVlhYa0ZrRlhR?oc=5",
-   "s": "GameSpot",
-   "d": "2026-12-05T01:04:02+00:00",
-   "lang": "en",
-   "t": "There’s A Fortune Teller In GTA 6 Who Knows All Your Secrets",
-   "erreur": "429 : passage suivant"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMHJaRXhvXzR2bGx4UkE3b3FxSDdSQmY4eVg1R2w3WE1hdnFFeXFxNEx1Y29ybGpucldMTG1nbXdickROQVNZa2FOS0Nqa1pLUDUtYndUd2ZXTVBGcFF3anlKdmFRMnFmZ3N2N1c1YlFHdEd1Uk5HX2h2dlBZTHJZb3RVNlBaZU0?oc=5",
-   "s": "games.gg",
-   "d": "2026-12-04T23:57:13+00:00",
-   "lang": "fr",
-   "t": "GTA 6 : peut-on vendre des montres dans le jeu ?",
-   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMDdFaGZqM2M4MVRnbW1Ub0tmT2lfZ21TZDVPV0hkMWEwNmpydS04VVFjaG92RTJwTXdlOGswREJUSldQbU1wUWxGYWEzMzVyUWdlWHJXRWxvZHdsMUlqV1g2TVc1V20xbDNxRzlFZmNfTVhhdkRKdHVCVnhuMEVtT2V4aHcyZ0d0QUhSS1o2eVRaNmxiaTdFNmRBRlVIMFZZT2lxQU9HYXQyalFGOGdHQXB2MGFKSVJHelZuUDh1ZDFJakNY?oc=5",
@@ -328,7 +348,11 @@
    "d": "2026-12-04T17:00:05+00:00",
    "lang": "en",
    "t": "GTA 6 PC Release Confirmed in Copyright Complaint Against Unofficial Ports",
-   "erreur": "429 : passage suivant",
+   "u": "https://uk.pcmag.com/pc-games/168890/gta-6-pc-release-confirmed-in-copyright-complaint-against-unofficial-ports",
+   "img": "https://sm.pcmag.com/t/pcmag_uk/news/g/gta-6-pc-r/gta-6-pc-release-confirmed-in-copyright-complaint-against-un_gmn1.1200.jpg",
+   "chapeau": "Take-Two Interactive's copyright infringement notices against unauthorized GTA 6 projects say PC game modders are tinkering with game leaks 'prior to Take-Two's commercial release.'",
+   "txt": "",
+   "pub": "2026-12-04T17:00:05+00:00",
    "cyberleek": true
   },
   {
@@ -376,7 +400,11 @@
    "d": "2026-12-04T08:56:00+00:00",
    "lang": "en",
    "t": "GTA 6 almost had three protagonists like GTA 5, new leak reveals scrapped character",
-   "erreur": "429 : passage suivant",
+   "u": "https://timesofindia.indiatimes.com/sports/esports/gta/gta-6-almost-had-three-protagonists-like-gta-5-new-leak-reveals-scrapped-character/articleshow/136446868.cms",
+   "img": "https://static.toiimg.com/thumb/msid-136446956,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+   "chapeau": "@Slant_Magazine) https://t.co/V5GBL04yHL",
+   "txt": "",
+   "pub": "",
    "cyberleek": true
   },
   {
@@ -567,7 +595,7 @@
    "d": "2026-12-02T08:29:36+00:00",
    "lang": "fr",
    "t": "Les premiers détails de GTA 6 Online ont été révélés",
-   "erreur": "429 : passage suivant",
+   "erreur": "HTTP Error 403: Forbidden",
    "cyberleek": true
   },
   {
@@ -610,19 +638,6 @@
    "cyberleek": true
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPc0taNnd1aFRLSy1Ga3hXMjF0NzJOU2dLS1R3ZkFaQ05RaGpJNlBCcTFWQmcwS2F3cUVPSy1qSktISFQzdVlUbTFFbXBUcmJPX2ZUOGRTeURwS3RWS3JzN0FERjU3alZWbk9NOWdoUkJPVXFKc0xuaVk0d3ZrQ0R5LTM5NHdaOXFkTkNGamlzWG15Q1JJc1ZYeWFiRFBaejR5UnREMjdmdHNJeHc2cTQyOUtmN1FEU3ZwZWQ1UVhLRi1NNUNMeno4SmhqR3d6bGllQmtWZUJicFE?oc=5",
-   "s": "GinjFo",
-   "d": "2026-12-02T08:00:00+00:00",
-   "lang": "fr",
-   "t": "GTA 6 : Cyberleek aurait finalement encaissé 350 000 $ grâce aux fuites - GinjFo",
-   "u": "https://www.ginjfo.com/actualites/logiciels/jeux-video-logiciels/gta-6-cyberleek-aurait-finalement-encaisse-350-000-grace-aux-fuites-20260902",
-   "img": "https://www.ginjfo.com/wp-content/uploads/2026/06/Official_Cover_Art_GTA6-scaled.jpg",
-   "chapeau": "L’opération Cyberleek autour des fuites de GTA 6 aurait rapporté bien davantage qu’estimé. Le chiffre de 350 000 $ est avancé.",
-   "txt": "L’affaire des fuites “Cyberleek” de GTA 6 continue de dévoiler de précieuses informations. Une nouvelle analyse des transactions blockchain estime désormais à environ 350 000 $ les sommes encaissées via le memecoin $CYBERLEEK.\nLe chiffre provient de Conor Grogan, analyste on-chain connu notamment pour ses travaux sur les mouvements de cryptomonnaies. Dans une récente publication , il affirme que les fonds auraient été générés entièrement par les frais de fourniture de liquidité, et non par la vente brutale d’une énorme réserve de jetons.\nLe mécanisme utilisé apparaît plus sophistiqué qu’un classique “ pump and dump” . Comme GinjFo l’a expliqué , Cyberleek a créé son propre crypto-monnaie nommée le $CYBERLEEK, que l’on a découvert sur plusieurs des vidéos de GTA 6. Le ou les wallets associés à ce projet $CYBERLEEK auraient fourni de la liquidité au marché et bien qu’il ne gagne pas d’argent directement à partir de sa vente, chaque fois que quelqu’un achète $CYBERLEEK, il y a des frais de transaction supplémentaires qui vont directement à son créateur.\nSelon Conor Grogan, environ 350 000 $ auraient ainsi été retirés uniquement sous forme de commissions. L’intérêt des internautes pour les vidéos de GTA 6 aurait directement alimenté ce mécanisme : davantage de fuites signifiait davantage d’attention autour de $CYBERLEEK, davantage d’échanges et donc davantage de commissions.\nCette nouvelle étude modifie de manière très importante le bilan financier de l’opération. Le 22 août, GinjFo avait rapporté une première enquête de Vice Cit sur GTAForums. À ce moment-là, les commissions potentielles étaient encore évaluées à plusieurs dizaines de milliers de dollars, avec également une piste remontant jusqu’à KuCoin.\nCe nouveau chiffre de 350 000 $ repose sur des mouvements intervenus aprés cette première évaluation suite à plusieurs jours supplémentaires de forte activité autour du jeton. En clair le volume généré par le memecoin a continué à produire d’importantes commissions pendant toute cette campagne de fuites.\nGrogan indique également que les fonds ont ensuite été déplacés au travers de plusieurs fournisseurs de services OTC. Il s’agit d’intermédiaires permettant d’échanger des cryptomonnaies hors des carnets d’ordres classiques.\nCette stratégie rend le suivi des fonds plus complexe qu’une simple vente sur une plateforme centralisée. Elle n’efface cependant pas nécessairement toutes les traces. En effet les mouvements effectués sur la blockchain restent publics et certaines plateformes ou intermédiaires peuvent disposer d’informations complémentaires pouvant intéresser l’enquête menée par Take-Two.\nSelon BeInCrypto $CYBERLEEK a bénéficié d’une forte spéculation pendant la publication des vidéos de GTA 6, avec une capitalisation approchant les 25 millions de dollars. Sa valeur s’est ensuite effondrée de plus de 90 % par rapport à son sommet.\nLa nouvelle analyse permet de suivre des wallets, des transactions et des retraits de commissions. Elle ne permet pas d’établir qui contrôlait réellement ces portefeuilles. La relation entre Cyberleek, les détenteurs des portefeuilles et les personnes responsables de la fuite reste pour le moment qu’une hypothèse d’enquête.",
-   "pub": "2026-09-02T13:50:59+00:00",
-   "cyberleek": true
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYnVPbFhMM21rcXlieTNQS01rM0l5OUdBVV8zcjVhSkRwMUs1ZE5qd1RCNWpobk9xQnpPdEdxcWdxOTJQVWxWOEdDODVYaWRqMTVWTnJqSUNYelViYm95TnRubkZFYjhZRVROODhDRENNM2hpS0NsR3lNeHB1bXhVaHpsNWtqTGk5Q1ItaXh6Nm85WlFGVmpHWVJ1bldScVFkOFp6VTlBeW1SSVdoa1dNM1V4NkRrUzRuRWpVR2wybEI?oc=5",
    "s": "GinjFo",
    "d": "2026-12-02T08:00:00+00:00",
@@ -633,6 +648,19 @@
    "chapeau": "La traque des responsables des fuites de GTA 6 progresse. Take-Two demande une nouvelle assignation contre Discord",
    "txt": "L’enquête autour des fuites “Cyberleek” de GTA 6 se poursuivent. Take-Two Interactive retourne devant la justice fédérale américaine afin d’obtenir une deuxième assignation visant Discord. La démarche est cette fois beaucoup plus ciblée que la précédente.\nEn effet dans les nouveaux documents déposés auprès du tribunal fédéral du district sud de New York, Take-Two décrit son enquête comme « rapidly evolving and ongoing », autrement dit en évolution rapide et toujours active. L’éditeur affirme avoir identifié un nouvel utilisateur Discord et obtenu des informations supplémentaires concernant un utilisateur déjà repéré auparavant.\nLa première demande adressée à Discord avait un périmètre assez large et concernait plusieurs serveurs ainsi qu’un grand nombre d’utilisateurs susceptibles d’avoir participé à la circulation des vidéos. La nouvelle démarche est très différente.\nTake-Two affirme avoir identifié un utilisateur supplémentaire et disposer d’éléments permettant d’identifier un autre compte déjà connu. Ld’entreprise demande également des informations plus précises sur les serveurs communautaires mentionnés dans sa première assignation.\nCette évolution suggère que l’enquête passe d’une recherche très large à des pistes individuelles bien plus précises et surtout ciblées\nTake-Two demande cependant au tribunal de placer une partie du dossier sous scellés. L’idée est de rendre le document contenant les nouvelles demandes et les identifiants ciblés inaccessible publiquement.\nL’éditeur justifie sa demande en expliquant que dévoiler ces informations pourrait prévenir les personnes recherchées. Dès lors elles pourraient supprimer, détruire ou dissimuler des preuves, voire de prendre de nouvelles mesures pour échapper à leur identification. De plus ces informations pourraient révéler aux auteurs présumés l’état d’avancement de l’enquête et les éléments déjà recueillis.\nSoulignons que dans son argumentaire, Take-Two évoque des « alleged infringers ». En clair il semble qu’il y aurait des auteurs présumés. Il serait cependant excessif d’en conclure que Rockstar a établi que Cyberleek constitue un groupe organisé.\nEnfin Take-Two avait précédemment demandé à Google des informations concernant trois identités ayant diffusé ou relayé une vidéo : CyberLeeks, Surfer24k et CyberLeek_ar_io. Take-Two a finalement décidé de retirer cette demande d’assignation. La raison semble directement liée à l’évolution de l’enquête. Les informations recherchées auprès de YouTube ne seraient désormais plus nécessaires.",
    "pub": "2026-09-01T05:39:04+00:00",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOV9QYmxkZnJTTXNfVDIwTWw4MWc1TDhBMHNYWlRuWEw5ZHFrN1JHeGxJdnNJc1dCWTBzN043UDdoNnBRbXlHbjVuZ1pMNGJjM0xOUVNlYkRqUDRZd2RKVHctd0FjdEZUX3ZKbkhpUzNTcmZCSGNJOXFMTjhMMGtrWVRDa2RkanBYal9LWmU3djVrLS1TcWpELUF1UHJoNWptVFptclpXakhVV0lkSHJ3akRiUk9ZWF9QNDhMUU9iZXdFeGxZNkRMZ2tuSW1WTF85Zlp5T2JnWTJYODg?oc=5",
+   "s": "GinjFo",
+   "d": "2026-12-02T08:00:00+00:00",
+   "lang": "fr",
+   "t": "GTA 6 : Cyberleek veut vendre des publicités dans ses prochaines vidéos - GinjFo",
+   "u": "https://www.ginjfo.com/actualites/logiciels/jeux-video-logiciels/gta-6-cyberleek-veut-vendre-des-publicites-dans-ses-prochaines-videos-20260823",
+   "img": "https://www.ginjfo.com/wp-content/uploads/2026/06/Official_Cover_Art_GTA6-scaled.jpg",
+   "chapeau": "L’affaire des fuites de GTA 6 prend une tournure commerciale. Cyberleek propose désormais des publicités intégrées à ses futures vidéos et même du gameplay.",
+   "txt": "L’affaire Cyberleek autour de GTA 6 prend une drole de tournure. Elle ne se limite désormais plus à la publication de vidéos. Le responsable des fuites propose de commercialiser des espaces publicitaires dans ses prochaines séquences. De plus il affirme pouvoir réaliser du gameplay personnalisé pour des annonceurs.\nL’information est associée à une nouvelle section « Secure Contact & Advertising » apparue sur son site. Cette évolution est intéressante surtout que du coté de Take-Two des procédures judiciaires ont été engagé. Elle visent Microsoft et Discord afin de tenter d’identifier les personnes derrière Cyberleek.\nCyberleek explique rechercher des financements via ce qu’il décrit comme des « partenariats stratégiques ». L’offre est vraiment inhabituelle dans un cas de piratage. L’idée avancée est que les annonceurs pourraient acheter un emplacement publicitaire directement à l’intérieur des prochaines vidéos divulguées, par exemple sous la forme d’un filigrane ou d’un élément promotionnel intégré aux images.\nCyberleek affirme aussi pouvoir produire des séquences de gameplay personnalisées autour d’une marque ou d’une demande particulière.\nLes précédentes vidéos avaient déjà fourni un indice important concernant la nature de l’accès dont dispose cette source. Dans l’une d’elles, lors d’un gamplay elle a fait écrit « LEEK » par Jason sur un mur avec des impacts de balles. Comme GinjFo l’a alors souligné cela suggére que le personnage était controlé par quelqu’un.\nAvec cette nouvelle offre commerciale Cyberleek va plus loin en affirmant pouvoir être capable de fabriquer des séquences sur demande.\nLe système de contact est lui aussi particulièrement inhabituel. Cyberleek demande un paiement préalable de 400 XMR, la cryptomonnaie Monero. Selon le cours relevé lors de la publication de l’offre, cette somme représentait environ 162 000 à 165 000 dollars.\nIl ne s’agit même pas du prix de la publicité. Le paiement sert uniquement de frais de contact et garantit, selon Cyberleek, l’ouverture d’une discussion via la messagerie chiffrée Session.\nLes prix, les conditions et le contenu de l’éventuelle opération commerciale seraient ensuite négociés séparément. Autrement dit, un annonceur devrait verser l’équivalent de plus de 160 000 dollars avant même de connaître le tarif final de son opération.\nCyberleek affirme ne pas demander d’argent à Rockstar ou Take-Two en échange de l’arrêt des publications. Il présente au contraire son système comme une méthode de financement reposant sur la communauté et les annonceurs.\nAjoutons que le contenu attribué à un jeu non commercialisé est tout de même utilisé afin de promouvoir une cryptomonnaie et désormais de tenter de vendre des prestations publicitaires.\nRappelons que Cyberleek avait déjà créé son propre jeton sur blockchain et lié la publication de certaines vidéos à sa valorisation. Une enquête menée par un membre de GTAForums avait ensuite remonté certaines transactions jusqu’à KuCoin et estimé à plusieurs dizaines de milliers de dollars les commissions potentiellement générées par le jeton. La vente de publicité représente cependant une nouvelle méthode de monétisation, distincte de la cryptomonnaie.\nEnfin ajoutons qu’une entreprise qui accepterait de financer et d’apparaître dans une vidéo contenant des contenus présumés volés à Rockstar pourrait se retrouver dans une situation très délicate.",
+   "pub": "2026-08-23T10:10:12+00:00",
    "cyberleek": true
   },
   {
@@ -692,8 +720,12 @@
    "s": "GinjFo",
    "d": "2026-12-02T08:00:00+00:00",
    "lang": "fr",
-   "t": "GTA 6 : une dixième vidéo fuite et confirme des zones de pêche dédiées",
-   "erreur": "429 : passage suivant",
+   "t": "GTA 6 : une dixième vidéo fuite et confirme des zones de pêche dédiées - GinjFo",
+   "u": "https://www.ginjfo.com/actualites/logiciels/jeux-video-logiciels/gta-6-une-dixieme-video-fuite-et-confirme-des-zones-de-peche-dediees-20260824",
+   "img": "https://www.ginjfo.com/wp-content/uploads/2025/05/GTA_VI_Capture_2.jpg",
+   "chapeau": "Cyberleek poursuit les fuites de GTA 6 avec une dixième vidéo tournée de nuit au-dessus de Vice City. Nous avons plusieurs nouveautés",
+   "txt": "La vague de fuites autour de GTA 6 continue. Cyberleek vient de publier une dixième vidéo, cette fois centrée sur un vol de nuit au-dessus de Vice City.\nL’élément le plus intéressant de cette vidéo apparaît lorsque Jason survole une étendue d’eau. Un message du jeu indique qu’il s’agit d’un emplacement destiné à la pêche au snook et invite le joueur à s’équiper d’une canne à pêche.\nCette indication suggère donc que GTA 6 intègre des zones de pêche contextuelles liées à certaines espèces, une mécanique qui rappelle dans son principe la gestion de la faune de Red Dead Redemption 2.\nLa vidéo offre également un nouvel aperçu aérien de Vice City de nuit. Depuis l’avion, la circulation est visible sur de nombreux axes routiers et il est possible d’apercevoir ce qui est présenté comme Vice City International Airport , avec ses pistes et son éclairage nocturne. Le relief associé à Mount Kalaga est également visible au loin.\nLa séquence expose également davantage le système radio. Nous découvrons les stations Dirty South Classics, Circoloco Records, V-Rock, Symphony FM, Stockyard FM, Back Country Radio, Radio On.U, Emotion 98.3, Cocoteo FM, Worldwide FM, Kaleidoscope FM.\nPlusieurs titres musicaux sont entendus pendant le vol, dont des morceaux de Lindsay Buckingham, George Strait, Tommy Richman, Horace Andy, Cliff Richard, Jamiroquai ou encore Marianne Rosenberg.\nRockstar Games n’a pour le moment pas authentifié cette dixième vidéo, pas plus que les précédentes. La crédibilité générale des séquences reste néanmoins élevée en raison de leur cohérence mutuelle, de leur continuité et des nombreuses demandes de retrait visant les copies publiées sur Internet.",
+   "pub": "2026-08-24T05:25:37+00:00",
    "cyberleek": true
   },
   {
@@ -702,7 +734,7 @@
    "d": "2026-12-02T00:06:37+00:00",
    "lang": "en",
    "t": "CyberLeek USD (CYBERLEEK-USD) cryptocurrency profile and facts",
-   "erreur": "429 : passage suivant",
+   "erreur": "HTTP Error 404: Not Found",
    "cyberleek": true
   },
   {
@@ -711,7 +743,7 @@
    "d": "2026-12-01T18:52:39+00:00",
    "lang": "en",
    "t": "CyberLeek USD (CYBERLEEK-USD) price history and historical data",
-   "erreur": "429 : passage suivant",
+   "erreur": "HTTP Error 404: Not Found",
    "cyberleek": true
   },
   {
@@ -746,7 +778,7 @@
    "d": "2026-12-01T13:07:34+00:00",
    "lang": "fr",
    "t": "GTA 6 inclut un « œuf de Pâques » lié à la fuite du jeu en 2022",
-   "erreur": "429 : passage suivant",
+   "erreur": "HTTP Error 403: Forbidden",
    "cyberleek": true
   },
   {
@@ -755,7 +787,11 @@
    "d": "2026-12-01T03:23:00+00:00",
    "lang": "fr",
    "t": "Cours pour CyberLeek aujourd’hui",
-   "erreur": "429 : passage suivant",
+   "u": "https://www.binance.com/fr-AF/price/cyberleek",
+   "img": "",
+   "chapeau": "",
+   "txt": "",
+   "pub": "",
    "cyberleek": true
   },
   {
