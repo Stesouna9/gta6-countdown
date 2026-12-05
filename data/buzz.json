@@ -1,8 +1,46 @@
 {
  "title": "Le buzz GTA6",
- "updated_at": "2026-12-05T08:12:00+01:00",
+ "updated_at": "2026-12-05T10:12:58+01:00",
  "schedule": "Veille toutes les 2 h, de 8 h à minuit",
  "items": [
+  {
+   "id": "x-2129072049175879951-witcher-4-developpeurs-gtavi-countdown",
+   "title": "GTA 6 : des développeurs saluent le travail de Rockstar, selon @GTAVI_Countdown",
+   "summary": "Selon @GTAVI_Countdown, le réalisateur des cinématiques de The Witcher 4 décrit GTA 6 comme un aperçu de l'avenir du développement de jeux, et un ancien développeur de Naughty Dog y voit un résultat révolutionnaire. Il s'agit de propos relayés par un seul compte, sans lien vers les déclarations d'origine.",
+   "url": "https://x.com/GTAVI_Countdown/status/2129072049175879951",
+   "author": "@GTAVI_Countdown",
+   "status": "Rumeur",
+   "published_at": "2026-12-05T04:35:07.000Z",
+   "checked_at": "2026-12-05T10:12:58+01:00",
+   "evidence": "Vues relevées dans data/x_alertes.json (maj du 05/12 à 09 h 05 UTC) : 90 865 vues, 3 406 jaime, 252 republications, 643 signets, 46 réponses. Un seul compte dans les relevés, sans source externe citée.",
+   "visual": "Avis développeurs",
+   "image": "https://pbs.twimg.com/media/HYv7EigW4AAlKoO?format=jpg&name=360x360",
+   "image_alt": "Visuel du post de @GTAVI_Countdown sur les réactions de développeurs à GTA 6",
+   "image_credit": "@GTAVI_Countdown sur X",
+   "post_text": "Developers across the industry are blown away by Rockstar's achievement with GTA 6: The Witcher 4 cinematic director described playing it as looking into the future of game development. A former Naughty Dog dev says it will have a revolutionary...",
+   "platform": "X",
+   "embed_type": "x",
+   "cta": "Ouvrir la publication sur X"
+  },
+  {
+   "id": "x-2128962145870389264-mort-grenouille-croaked-gtalphaintel",
+   "title": "GTA 6 : mourir en grenouille affiche « CROAKED » à l'écran, selon @GTAlphaintel",
+   "summary": "Selon @GTAlphaintel, mourir sous forme de grenouille dans GTA 6 fait apparaître le mot « CROAKED » à l'écran. Un seul compte le signale, sans autre source citée.",
+   "url": "https://x.com/GTAlphaintel/status/2128962145870389264",
+   "author": "@GTAlphaintel",
+   "status": "Rumeur",
+   "published_at": "2026-12-04T21:18:24.000Z",
+   "checked_at": "2026-12-05T10:12:58+01:00",
+   "evidence": "Vues relevées dans data/x_alertes.json (maj du 05/12 à 09 h 05 UTC) : 20 905 vues, 317 jaime, 13 republications, 35 signets, 9 réponses. Un seul compte dans les relevés, sans source externe citée.",
+   "visual": "Mort grenouille",
+   "image": "https://pbs.twimg.com/media/HYuW14YbAAAQXRn?format=png&name=small",
+   "image_alt": "Visuel du post de @GTAlphaintel sur l'écran « CROAKED » de GTA 6",
+   "image_credit": "@GTAlphaintel sur X",
+   "post_text": "Die as a frog in GTA 6 and the screen literally says 'CROAKED'",
+   "platform": "X",
+   "embed_type": "x",
+   "cta": "Ouvrir la publication sur X"
+  },
   {
    "id": "x-psshare-leonida-playstation-2026-12-04",
    "title": "GTA 6 : PlayStation invite les joueurs à partager leurs moments à Leonida avec #PSshare",
@@ -9401,9 +9439,14 @@
    "summary": "0 sujet ajouté : data/x_alertes.json (maj 04/12 23 h 03 UTC) ne contient aucun post (posts vide), donc rien de neuf à retenir. Pas de navigateur : X, Instagram, TikTok et Rockstar non consultés directement, aucune publication sociale à corroborer."
   },
   {
-    "at": "2026-12-05T08:12:00+01:00",
-    "label": "Passage Claude Haiku (Matière X, veille 2 h)",
-    "summary": "0 sujet ajouté : data/x_alertes.json (maj 05/12 07 h 01 UTC) ne contient aucun post (posts vide), donc aucun buzz X neuf à retenir. data/presse.json : titres GTA 6 PC, Online et Cyberleek, pas de publication sociale à corroborer. Pas de navigateur : X, Instagram, TikTok et Rockstar non consultés directement."
+   "at": "2026-12-05T08:12:00+01:00",
+   "label": "Passage Claude Haiku (Matière X, veille 2 h)",
+   "summary": "0 sujet ajouté : data/x_alertes.json (maj 05/12 07 h 01 UTC) ne contient aucun post (posts vide), donc aucun buzz X neuf à retenir. data/presse.json : titres GTA 6 PC, Online et Cyberleek, pas de publication sociale à corroborer. Pas de navigateur : X, Instagram, TikTok et Rockstar non consultés directement."
+  },
+  {
+   "at": "2026-12-05T10:12:58+01:00",
+   "label": "Passage Claude Haiku (Matière X, veille 2 h)",
+   "summary": "2 sujets ajoutés depuis data/x_alertes.json (maj 05/12 09 h 05 UTC) : réactions de développeurs (90 865 vues) et « CROAKED » (20 905 vues). Un seul compte chacun, donc statut Rumeur. Les autres posts relevés sont sous 20 000 vues ou déjà couverts. Pas de navigateur ; presse non corroborante."
   }
  ],
  "coverage": {
