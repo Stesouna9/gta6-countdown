@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-05T17:54:47+00:00",
+ "maj": "2026-12-05T18:10:57+00:00",
  "articles": [
   {
    "gn": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOWGN1QWlpZktMa2gtTTM1Y004ZW9iLU5QZ1lWV2RyTE1SVW1WUzhPVXhyYXhBUERyc3hpNWN2SVh6dmRHQUtJNmNYTXlVREt0TU5lN3V2Zi14V0IwRGE2bXZrZ0dPUXY5UjR1a2tMU0pmTjBRWXdWYjRsQ3pVd3ZjbXFDR0NsRXBhemt6cVNkMTJpbE5NdlJ3Z3Z4Q1lQZjRHa2swWHBOUDgwcjJIWHZDZWN3WXRxdVhySkNsYjZUaUlYcmNiM0lZWmhWM2d5RXk5SlE0UjdvR1ZsVWdOMjJDZUptdURDVjhpTnVkbWozTHV6SWw5S1dNNEgzLXBERWhFaTBnVzBubF9kZ0ZTbGlTb2prWTBGR0xGZnpEcg?oc=5",
@@ -7,7 +7,7 @@
    "d": "2026-12-05T17:52:24+00:00",
    "lang": "fr",
    "t": "« Tout est pointu », « Immersion totale », « Du jamais-vu » : pour ces fans qui y ont joué 15 jours, « GTA 6 » est un vrai chef-d’œuvre",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "HTTP Error 429: Too Many Requests"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWEJqank3bzhBNDNPbnV3QWp2N1U5V1lfQzF1VEhUUjBscEZxc0d5LUZveEZPbVJVNGNraVB1YmZQQkFQTTN6UDk1ckxBT2RoREVzeGM4aXVsdjhSNC1nVEdyZzNNeldXQWVpS0c3U29NcWd6a1NsWUpLbkdDWnd2SHdoUTlNNTcxbkZPeV9vbldxZnVpOTBQT1Btd2Rrams?oc=5",
@@ -15,7 +15,15 @@
    "d": "2026-12-05T17:45:08+00:00",
    "lang": "fr",
    "t": "GTA 6 sur PC : quelles sont les dates de sortie possibles ?",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVWlmcmJKc0pzRS1jdFV4eG9laExnSXE5allLc212N2FZd0N0OFJnQkJxQzMzOTNoQnFEVkoxdFBrdDBLajNZcmpncmhhUnVfc3BPTEJiUHRLZDdrUGJLSzFwNDZuOHgxRWNCWFFyekdvWk1uVW5VekZMNzl6SEc5Y2xkYnFzNkk?oc=5",
+   "s": "DualShockers",
+   "d": "2026-12-05T17:30:00+00:00",
+   "lang": "en",
+   "t": "8 Elements Every Open World Should Borrow From GTA 6",
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQQUlJQzBRODRnSWNiNlQyLUxUN3g4dUJ0Q2lNM3VGM2Y5MUtRQWsycXVIYXYzd1pRRENaQkpUYWtpUFE1VF9Ncjg0ZnV3T3dVSElPM0RrSEQ1TWpiWGFyMDRDdnBrbjdENE1KVG1GSGl6cGFpd1ZBQS1TZWpXZ3FsS2NwRUo5MElfbkFaVXBrN0J0OEo1dTVRYmpRVUo2clpDQ0d2eWpISjVfNkt2M3VoUzVyVEhGN0E2V3BZMVZMODlsMmtMM2sySktZdGM1OXhTVUhVUjQ0Z3JsX21ZeVhpZF9XTE02MFloeEhOOW1TenQ0ZmRKeU94WTFCRUwzZkNlbXBuRm1rZFBSVFM5ekVUcVhVUzUtNWNRV3RHemxmdTB5UmlkNGNBUGtJdU9zZw?oc=5",
@@ -23,7 +31,7 @@
    "d": "2026-12-05T17:27:03+00:00",
    "lang": "fr",
    "t": "Le jeu le plus attendu de la décennie est introuvable en magasin : ce site remet en vente de nouveaux exemplaires de GTA 6",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPandZV1NOTFFqWGlLb2VHQkZyeWZKc1NwdnNiOG81ZTYzZ2pSa1NKVW5CdEtpS2YtQkNac0lGWEVOTHd6UGhmVDg3TkJMRGUzbHd4VmVkOGN6YWphQktGeUNVcXBHRVRuNE9aUHJGR0JoZ0tlSmtvX19BWEFLNGkxZklUb2Zhdl83eUdhQkFZZ0oxMkpVOWNBVElCTlJsazg0SkxDVEllalBfUmRvY0xvY0tVazlPc29RZTlWQUdLNW5oMmJnckdKRTVoSXlXa19XTFphSnFFVW5VUWVpZ01MMEhJcE9Cbmlyd19DQzhJNks4dF9yNXhRRHBXMFY2UFE?oc=5",
@@ -79,7 +87,7 @@
    "d": "2026-12-05T16:54:26+00:00",
    "lang": "en",
    "t": "‘GTA 6’ Has Officially Been Dethroned as the Greatest Game of All Time on Metacritic",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVE5falZ2Y1I3OHNjaUpwaFRtUmFoUHpBbUUwcTdSQmwwVFNGNFR2LXB0ejZXeTI4MzcwdG1nRWJYQk5oRklfVkpsbjY2VmV1c091bVIycXpueEFpZnpwQmNRcUh3cWRZa0pJWmlIaHFWa3U0ejlBNVBsc29falhwT3VrT3FfWXI4QkY3bHJzeFVfMUdnRUE?oc=5",
@@ -99,7 +107,7 @@
    "d": "2026-12-05T16:35:02+00:00",
    "lang": "fr",
    "t": "Les tenues de GTA 6 disposent désormais de leur propre base de données et de leur propre flux dédié à la mode",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUndwM1VtcktabG5heENReDhVcHo2UWxVZ0hRNUJzNThOWkJMemFBdzVNamJtdThKTmZxYlJ3aUpSV1hnS3owYjd4RjFoVXZ1RDRueW9hN3dpTkV5dkJFMEZhQ2pDYWVLTmVDNVpadFlNbFMzTDFBc2xwNF9zZF93b25WZXJSR2ZEUXdmdHAxYlVnbWxEWkhhRUtNTThSVFVNNE0xVFV0UEdOR2dlcHBlR203TWlMdG04Zi1xVEdDQlY0Y3NxQVJ1V3hicndVVEpSSmc?oc=5",
@@ -126,6 +134,14 @@
    "pub": "2026-12-05T16:34:43Z"
   },
   {
+   "gn": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CR3lxMkdLclFzX2xYTnNYMGZvRUdqWi1qTWFxMXV3cUE0Y25NM3RDbXdtWWtLYTAzZGVyRGJhNUtkZjhwR3BGQV83U0NLcmNuOEdiVlhrcFAwS183X2tERW1ldjU1c1Bvd21YWkloTExEZDMzNWVmRHVIZUstQQ?oc=5",
+   "s": "destroy all fanboys!",
+   "d": "2026-12-05T16:28:41+00:00",
+   "lang": "en",
+   "t": "GTA 6 Modder Restores Cut Prone Mechanic",
+   "erreur": "429 : passage suivant"
+  },
+  {
    "gn": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOGJQaldHbHJmMkl2XzNzampuNkpGbnpmc01MazU3TUlLTkdDNDBWRzhZWEcydjlRTkw3d3E2Ym56QUljLVFZNEJQSDlFTkdZTHZiWkNTS2d1eUNqT1luVDIxM3U4RkI3dlFuVkp5VHlWYmlVQ0lUYS1WSTh5emt1LW00Xy1RdFF2Nm9QcFduekNPUQ?oc=5",
    "s": "PCMag",
    "d": "2026-12-05T16:00:08+00:00",
@@ -142,12 +158,8 @@
    "s": "X",
    "d": "2026-12-05T15:57:51+00:00",
    "lang": "en",
-   "t": "GTA VI Player Stages Epic Tiger vs. Crocodile Clash",
-   "u": "https://x.com/i/trending/2129226779948630500",
-   "img": "https://pbs.twimg.com/media/HYxdDwfXEAAh2gI?format=jpg&name=medium",
-   "chapeau": "In Grand Theft Auto VI's Leonida world, inspired by Florida, a player unleashed a Bengal tiger from a stuck van into a showdown with an American crocodile. The dynamic animal AI lets these beasts clash realistically, with the tiger wading deeper—maybe handing the croc the advantage. Fans love the advanced wildlife simulation, from escaped pets to random attacks, and say early discoveries like this hint at endless surprises ahead.",
-   "txt": "",
-   "pub": "2026-12-05T14:49:58.117Z"
+   "t": "GTA 6 Players Stage Epic Tiger vs Crocodile Battles in Sw...",
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBZUlpKMUhxVkFtcURTd1lteDl3OXA0Wm1GaUV4emlCZFFDRW5GaEcxakh6Vlk2MDBZdlJ1SWdnajRDM1BlYnRqOTJxcVc4SVkyczFNQ0VOMHRWQlZsQzVxeGozb1cxZU5UbnR2anRoZXdDYnM?oc=5",
@@ -167,7 +179,7 @@
    "d": "2026-12-05T15:52:14+00:00",
    "lang": "fr",
    "t": "Les fans ont découvert un détail incroyable dans GTA 6 lié aux gouttes d'eau",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOV3JvYVc3R3kwVVMzSjUzb1BiUkxFTDJPTVdnbU91N2NiblR1eFlJOVAzdHE1d3VGWEV0ZGpfQmFKc3dYanFxczVIZ2F4NTFzbldDZGQxR0VLa2hIODJZQmdPWHhSV0xteS1nUHR3SXlZdUdOX2QyMWplZkNObFBhQk5EYjFrMDg2Ny0yOFlHTEJMVGJTdE5TZll4dWdYZ0VQUlpFamZQSHlUWEVVMWs5X1BsQlZ3eGtjckhtSVBpQVFXNGJBUG9uLThrVks4T2JYazdxUw?oc=5",
@@ -218,36 +230,12 @@
    "pub": "2026-12-05T15:16:13+00:00"
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HM3dzYzEzVEVwMFNZU29pZlpSTTlsSGFnV2s3dnhnYjNYUXU4Z01KMUtvT1hBWUs1amJCZXE2cHJqYldSYmZxNlV2MFJDNWhleERmQkt0TUFBYURnRDVSOFRrVzhKSVk?oc=5",
-   "s": "MakeUseOf",
-   "d": "2026-12-05T15:00:16+00:00",
-   "lang": "en",
-   "t": "DLSS 5 already works on GTA 6",
-   "u": "https://www.makeuseof.com/dlss-5-already-works-on-gta-6/",
-   "img": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/gta-6-dlss-5.jpg?w=1600&h=900&fit=crop",
-   "chapeau": "We got DLSS 5 in GTA 6 before an official PC port.",
-   "txt": "By Suman Biswas Published Dec 5, 2026, 10:00 AM EST Suman is a Computer Science graduate with a passion for gaming and technology. His love for technology started when he first got his hands on an NES. An avid gamer and PC enthusiast at heart, Suman started his writing journey back in 2023. While gaming takes up most of his free time, Suman also dabbles in tinkering with PC builds and consoles. Sign in to your MakeUseOf account GTA 6 is still months (if not years) away from getting an official PC release. However, that doesn't stop modders from already tinkering with the game and trying out wacky ideas with Rockstar Games's latest open-world behemoth. Although we don't have a PC version of GTA 6, the closest it got was a decompiled port with myriad stability issues; there are already mods that inject DLSS 5 into the game. I mean, the game already looks incredibly realistic. How much more \"realistic\" can it get?\nTurns out there's still some headroom for \"realism\" in GTA 6, based on the results I got with the DLSS 5 mod. However, I'm not necessarily impressed by the \"improved\" visuals.\nVeyra-NR/GitHub Lehzan/YouTube Lehzan/YouTube Lehzan/YouTube Lehzan/YouTube Close Veyra-NR/GitHub Lehzan/YouTube Lehzan/YouTube Lehzan/YouTube Lehzan/YouTube Obviously, we don't have a native PC version of GTA 6 to inject DLSS 5 into. Instead, the mod we're using essentially applies a neural-rendering \"filter\" over the remote play stream of the game. The mod in question is Veyra-NR Video by Likely7 , an open-source video enhancement application that also supports PS5 remote play. This means you don't need a capture card to stream your gameplay to the PC. Veyra-NR takes care of the streaming via chiaki , the open-source remote play client.\nThat said, the software also has an option for capture card streaming. The concept is very simple: you stream your GTA 6 gameplay via Veyra-NR to your PC, and it injects DLSS 5 and frame generation into the output image.\nIt's essentially the same concept we used to play GTA 6 at 60fps on PC . However, this time around, we're also using a \"ReShade-like\" filter on top of the output stream. Installing Veyra-NR is very easy. Just download the application from GitHub and run the setup file. Next, set up Remote Play from your PS5 to Veyra-NR.\nIt's also a very straightforward process. Just make sure that Remote Play is enabled on your PS5 under System > Settings > Remote Play . From there, just follow the instructions on Veyra-NR to start streaming GTA 6 to your PC.\nInitially, when you're testing the stream, keep the output resolution at 1080p and the frame rate at 60 fps. Furthermore, don't enable DLSS 5 enhancements just yet. Once you've confirmed that the stream is stable and Veyra-NR recognizes your DualSense controller , enable enhancements one at a time.\nSuman Biswas/MUO The first thing that I noticed with the DLSS 5 mod in GTA 6 is that the lighting in the indoor scenes looks incredibly good. As much as I like Rockstar Games' RAGE engine, Ambient Occlusion (AO) and shading have always been pain points. That's very evident in GTA 6's indoor scenes. This is where DLSS 5's neural rendering helps a lot. While it doesn't necessarily improve the quality of shadows in the interiors, it presents a more reliable implementation of AO.\nHowever, unfortunately, that's where the \"improvements\" end. The outdoor lighting with DLSS 5 is incredibly rough, with shimmering on most flat surfaces and broken reflections in most scenes.\nFurthermore, as with DLSS 5 in old PS2 games , there's noticeable ghosting across most meshes. Even the character models look like they're constantly in a state of shimmering, which is a sign of the neural renderer trying to superimpose its own lighting over the existing model.\nThat said, I can totally see DLSS 5 making a substantial improvement to Rockstar Games' engine, if it's implemented officially by the developers themselves.\nSuman Biswas/MUO While I do think there can be benefits to adding DLSS 5 officially to GTA 6 (whenever it releases on PC), it's not really a necessity. Despite some issues with shadow rendering and AO, GTA 6 still looks leaps and bounds better than any modern open-world game that has released thus far. If there's one thing that the RAGE engine specializes in, it has to be global illumination (GI). Red Dead Redemption 2 already demonstrated this with its robust GI that worked dynamically with the game's weather system.\nGTA 6 simply uses the same tech, but ditches rast",
-   "pub": "2026-12-05T15:00:16Z"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcXNDNE9qZ1hXdDRwRnU0WUpVSENMd2VNT2tQR01IN0NjYmtIS3dXVWtCMTJpT05XcWE0NEhybENtd0FZTDRtNmliZGlCRmEyMkNPMDJudEs3M1RRdlBHMzNDSWJlTUNoWWpMLThZTWVfelNkSlZwcTZ6cEtPQlpvRFE4czhrakpRV2pHX0ZTTlJSZ1ZfNE9vcV9hMkF4MzUtQ3VQTGwzSzR4ZDI3ZFZQOEZvVERBRWFKMWoyV05VNA?oc=5",
-   "s": "Digital Foundry",
-   "d": "2026-12-05T15:00:00+00:00",
-   "lang": "en",
-   "t": "Grand Theft Auto 6",
-   "u": "https://www.digitalfoundry.net/features/grand-theft-auto-6s-biggest-open-world-upgrade-plus-what-it-means-for-gta-6-online",
-   "img": "https://images.digitalfoundry.net/bcfcb8ee2f6e5/1280x720.jpg",
-   "chapeau": "Nice city.",
-   "txt": "The Grand Theft Auto series has impressed with its open world designs since the very beginning, but every release up to 2013's GTA 5 wasn't quite able to match the scale and scope of its environments with its interior spaces. GTA 6 breaks the mould in this respect, with a staggering number and variety of explorable buildings that must have required untold thousands of hours to realistically design and fill. This article (and accompanying video) literally explores these spaces and explains why developer Rockstar Games has gone so far to realise them in such granular detail.\nTo put GTA 6's interiors into perspective, it's instructive to start with GTA 5 - which, like past entries, expanded the game world significantly, yet didn't match that scale with internal depth. Ultimately, the environment here serves the immediate narrative requirements of the story, with interiors largely built out for character homes and mission locations.\nIn comparison, GTA 6 places a much stronger emphasis of moment-to-moment realism outside of missions, with an unprecedented number of bespoke arrangements - even the likes of World of Warcraft reuses building layouts to save development time, but that doesn't feel the case here. Rockstar reportedly invested significantly in this effort, and it shows.\nThe game features well over a hundred enterable bars, for instance, starting with the coastal establishments you find in the first chapter's Key Lento locale. These initial locations reflect local aesthetics and themes, from waterfront establishments with translucent awnings to tiki bars and poolside spots. Critically, key story venues don't feel artificially elevated above standard open-world venues, with matching levels of polish throughout.\nMoving into Vice City proper, the watering holes transition to high-end establishments, including rooftop bars and hotel lounges. The Grand Majestic Lobby Bar, for instance, is a showcase for the game's ray-traced global illumination, and undoubtedly a classy place. Other venues showcase diverse visual styles in keeping with their environments, from pastel-themed multi-level complexes to themed mall bars.\nWhile the interior design is largely varied, minor inconsistencies exist. Elevator controls occasionally feature redundant directional buttons for top floors, and elevator interiors remain fairly uniform across buildings. Further out in rural Leonida, the selection shifts back to roadside venues, RV park spots, biker bars and larger nightclub venues with dance floors.\nRestaurants and retail storefronts lean into natural real-world repetition while maintaining visual interest. Fast food chains share branding and artwork, whereas convenience and liquor stores feature distinct layouts despite using common product assets. Gun shops, hair salons, clothing outlets and tattoo parlours similarly use shared item kits to maintain high asset quality across diverse setups.\nBeyond standard commercial storefronts, the game map includes large-scale structures such as a fully realised airport terminal, which you can explore from bag drop to the airplane itself - potentially while being chased by airport security. The global illumination system plays a critical role in standardising lighting detail across these varied spaces, reducing the need for baked lighting while maintaining realistic shading on complex interior geometry.\nThis emphasis on detailed interiors is likely driven by the ongoing requirements of GTA Online. Enterable structures provide functional social hubs, cover during open-world combat, roleplay opportunities and spaces for future content expansions. The increased world depth directly supports these multiplayer mechanics, which demand richer ambient interaction than traditional single-player titles.\nHowever, it's a mistake to think of GTA 6 as a game written with GTA Online as its primary focus - even if that's where the game's total revenue may ultimately be centred around. Single-player gameplay also benefits from this expanded infrastructure. Systems like dynamic store robberies rely on a vast density of unique interior locations to remain engaging over time.\nUltimately, GTA 6 delivers a level of single-player world granularity that sets a new benchmark for open-world design. It's been fascinating to see other game developers react to the quality of GTA 6's interiors specifically , and I wonder if we'll see a bit of a renaissance in other games as we approach the next generation. A lot of Rockstar's su",
-   "pub": "2026-12-05T15:00:00+00:00"
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTUdPbHJMYVdtM1RoeW91ZjlJdkNRM05YUlA2MmZaNjJxS0RKRkZEVC1jaUktNzNGUXRmTVo3Y0JwUmt4Tm1NMkYtcHp6NFk3S1dWUmxCdHVfdzBtdzJLemNXalFGcDVSVDhPdzBWajlXd0F6QWVqUVBGRGMtQWhsc21GY2xhdw?oc=5",
    "s": "JeuxVideo.com",
    "d": "2026-12-05T14:45:07+00:00",
    "lang": "fr",
    "t": "Endgame GTA 6 : Que faire après la fin ?",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMG9MUHFRUElLMkE4YUpOQ3YyelpPbm93M0QyejFsYXVJX1dyYU15SDY2Qm1VNmtDbmItWVZGOGFuU3AtdUFQZFpfMHJLNUVJMThiRVFzZjhDU3pTTzJ2ZER0SEZMM1VhQ0RiNG4yR3NzdWQzYTdLR2J4ZHJmcWtjQ3RhTXRWMnRzUGl3Y2E5eWlaOHpUdjc4blJZV012ZWFuLTR2UXpfUjJDWlE2T2FTaW9ublVNdzJNMmc?oc=5",
@@ -267,7 +255,7 @@
    "d": "2026-12-05T13:48:19+00:00",
    "lang": "en",
    "t": "These ‘GTA 6 Online’ Leaks Can’t Be Trusted But Do Raise A Key Question",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -276,7 +264,7 @@
    "d": "2026-12-05T13:09:37+00:00",
    "lang": "fr",
    "t": "Stephen Root, l'acteur de GTA 6, a enregistré 15 000 répliques pour le personnage de Brian Heder",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNS2lDckltNi1ybW5FWF9rS1VpZUlBbVhVWEEtMDJDMndhQi1qbkNNNU4yV2dycWt2ZE9nalc3V0xDa2tKbGdUMTRLN3R3LThHWjUtRERFZkNUaU9LY3JaVHdLcjZxMVFmNzh2RGxkRUl1STFpZnlsNkNjcW1paEp5blMza2hJeDg?oc=5",
@@ -296,7 +284,15 @@
    "d": "2026-12-05T12:40:07+00:00",
    "lang": "fr",
    "t": "Peewees Billboards GTA 6 : Où trouver tous les panneaux publicitaires et la récompense ?",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSDloTXlFQmFGMHlSSG4ySE9aUUdfTkcyQVkxLWFrOEdXaVN3OC1hN2tia0I1RExpVFpnWkdsanA4c1p3VVRIOFU5Z29SMHh2WDVKZnF2TjhGQ0ZJOFRsSGk3eHhQdEZNRzVjVnpDOWQwVVk3YTlaWk9zU0JIS3lZeXVsU1RRTURTT3RNeUdXbTJvT2Uzd0Jic21TZ04wT2lVY1BlckU5Ml9hRnVuMGJiVkJRU1pWbmJER3dUdjVwQkl4NGFMTlBHTDVXTHRXSHJfM3FseUE3WEVTWEk?oc=5",
+   "s": "La Crème Du Gaming",
+   "d": "2026-12-05T12:00:29+00:00",
+   "lang": "fr",
+   "t": "GTA 6 : un joueur affirme avoir découvert une voiture invisible cachée dans un entrepôt",
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPczlHVXNwdDlLUUhyQ2lNM1A2U2Z5TF96bUE1M01iQWRYbjF5WmFlOGdUZ2NBTUo1Y3V2c3ZjTjkwUllqT2htVjZsSGFVdE9pRnpuQ2Zxa0ZyRjNqeVIyY3VTSnVXSnFuU3p2MGEtTjI4RXUtb2hyNDVsSkNJay1GTW1XMWVwd0doQ1ZrYkdtc2JuYmgyOEwyRG5nVnk5SzA2UDlXd3VkZGZ3REE1c3lzdzhPV09qSFd0X3B3d0JxWlRlMm54ZGZHYmVXdGU0MHBCM1E?oc=5",
@@ -304,7 +300,7 @@
    "d": "2026-12-05T11:50:09+00:00",
    "lang": "fr",
    "t": "Ne vous fiez pas au compteur de la PS5 : voilà combien d'heures vous avez vraiment joué à GTA 6",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaC1xVDNmUS1QZ1U0Vlp0RGhZWnFIS08tQnVqaEVOWjdXbnRnMUlweDRkdFA0Q2Fad1R4S2YtNlk3OE1QeU1SQ19WcXJmdVdtQTNVZ3V6QkliR3RZcktwY21qN1lRUmtsbjYxMGhOVWNEVnFzY3NCYVZ1dTFJWXdxdjJNMi01cGJCMkZITHNSRWkxN1B1a3c?oc=5",
@@ -325,19 +321,7 @@
    "d": "2026-12-05T11:42:08+00:00",
    "lang": "fr",
    "t": "GTA 6 a perdu la première place du classement des meilleurs jeux de l'histoire sur Metacritic",
-   "erreur": "HTTP Error 403: Forbidden"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSkE5MzhxM2Z3ZHdCTlJOdVk1V3IzVGpCXzZNOURJbVplMENiR3JYZFdFdFQyWnZYTV9hdHJfc0RVR1NTdklfMEo0bnpaUnBFRlRHaEZoLXh2Z1Zxd0tUTkNQRGdsMkYwMTE1UzBKZThXTzV6UWtfdDZ2YzIwQ2JHdlpxUG5kczVEOUFv?oc=5",
-   "s": "Kingofgeek",
-   "d": "2026-12-05T11:37:26+00:00",
-   "lang": "fr",
-   "t": "GTA 6 sur PC grâce à l’IA : comment Claude Code et Codex réalisent l’impensable",
-   "u": "https://www.kingofgeek.com/2026/12/gta-6-pc-ia-claude-code-codex-comment-ca-marche/",
-   "img": "https://www.kingofgeek.com/wp-content/uploads/city-drive-kingofgeek.webp",
-   "chapeau": "Comment Claude Code et Codex peuvent aider à porter GTA 6 sur PC ou créer un jeu 3D ? Décryptage des agents IA, leurs capacités et limites.",
-   "txt": "Il y a quelques années, si quelqu’un m’avait expliqué qu’un internaute pouvait s’attaquer au portage d’un jeu comme GTA 6 sur PC en discutant avec une intelligence artificielle, j’aurais probablement eu du mal à le croire.\nEt pourtant, depuis la sortie du jeu sur consoles, plusieurs projets amateurs assistés par Claude Code ont fait parler d’eux. Des vidéos montrent des portions du monde de GTA VI qui semblent fonctionner sous Windows. Sur Internet, certains parlent déjà de jeux recréés en quelques heures.\nAu-delà de GTA, une question se pose direct : qu’est-ce qui permet à une IA de s’attaquer à des problèmes informatiques aussi compliqués ? Car faire apparaître une voiture en mouvement à l’écran et faire fonctionner le véritable GTA 6 sur un ordinateur, ce sont deux aventures radicalement différentes.\nCommençons par ce détail que les vidéos virales oublient souvent. Les projets de portage évoqués dans la presse s’appuient sur des fichiers issus d’une version console divulguée sans autorisation ( le fameux Cyberleek ). Ils ne sont pas partis d’une page blanche pour inventer Vice City, ses habitants et toutes ses missions.\nLe 24 novembre, Le Monde revenait sur cette course au portage . Le 4 décembre, PC Gamer rapportait les demandes de retrait adressées par Take-Two à GitHub le 1er décembre, qui touchent des milliers de dépôts et de copies dérivées.\nAu 5 décembre 2026, les démonstrations ne suffisent pas à établir qu’une version publique, stable et complète du jeu est disponible sur PC. Et Rockstar n’a toujours pas donné de date de sortie officielle pour cette plateforme. Nous avons d’ailleurs détaillé ce matin ce que les documents de Take-Two changent réellement pour GTA 6 sur PC .\nLe défi technique reste passionnant, mais il ne faut pas confondre ces travaux avec la création d’un jeu original. Méfiez-vous aussi des prétendus installateurs GTA VI pour Windows qui circulent sur Internet. ( Surtout une certaine version « Claude Theft Auto » )\nUne Xbox Series et un PC moderne ont des processeurs appartenant à la même famille d’architecture, x86-64. Cela facilite certaines choses, mais ne rend absolument pas leurs logiciels interchangeables.\nImaginez un jeu qui demande à la console de charger une texture, de lire une sauvegarde ou de communiquer avec la carte graphique. Sur Windows, les services attendus par ce programme ne sont pas forcément présents, ou ne se comportent pas de la même façon.\nLe travail consiste alors à faire correspondre ces comportements à ceux d’un autre environnement. Il faut aussi comprendre les erreurs de mémoire ( et les fuites mémoires surtout ), les différences graphiques et les innombrables cas particuliers que peut rencontrer un jeu aussi vaste.\nC’est dans CE genre de travail où un agent de programmation peut assister un développeur : lire des portions de code, repérer des incohérences, proposer des modifications et examiner les erreurs qui suivent. Rien ne garantit cependant que chacune de ses propositions soit correcte.\nSi vous avez déjà demandé à ChatGPT de vous écrire un petit programme, vous connaissez le principe : il affiche du code, vous le copiez, vous essayez de le faire fonctionner. Une erreur apparaît ? Vous revenez lui demander de la corriger.\nAvec les agents de développement, cette boucle change complètement.\nClaude Code , conçu par Anthropic, peut travailler directement dans un projet informatique. Il dispose, selon les permissions accordées, d’outils pour lire des fichiers, les modifier, lancer des commandes et analyser leurs résultats. Codex, chez OpenAI, suit une logique comparable.\nSupposons que vous lui demandiez de créer un jeu de voiture dans une petite ville en 3D. L’agent peut commencer par examiner les fichiers du projet, sélectionner une bibliothèque graphique, écrire le code de la caméra, créer la carte et programmer les déplacements.\nMais le plus intéressant arrive ensuite. Il peut lancer le programme, constater qu’une erreur empêche le démarrage, remonter au fichier responsable et essayer une correction. Puis recommencer.\nLe modèle ne devient pas miraculeusement infaillible. Il bénéficie simplement d’un retour du monde réel : le compilateur, les tests, les journaux d’erreurs et lorsque ses outils le permettent, l’affichage du jeu lui-même.\nLe mot « prompt » donne parfois une image trompeuse du processus. On imagine une question de quelques lignes suivie d’une réponse immédiate. Un agent peut au contraire enchaîner des dizaines, voire des centaines d’interactions ",
-   "pub": "2026-12-05T11:37:26+00:00"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUUZhWENUVHZUaXBpMEVPMW84N3ZxRlVFX193Z01iSHNrVThtS0h0dXkxNjU5alVpUHdfTmtmQUplYkFDbzFJeGw5WkEtRExpRi01V1lFeFEzU3FybzVqOG1SSjBNQzhTeGF5cWVMV3BDeE1BV2daOEwtNEJBMDBJRTMwcjY0VXZSRlpXQVdBZ3RWeVZfVDlFZXNHZ3FuazA0Z25ONlNuWW9BUmZo?oc=5",
@@ -371,11 +355,7 @@
    "d": "2026-12-04T17:00:05+00:00",
    "lang": "en",
    "t": "GTA 6 PC Release Confirmed in Copyright Complaint Against Unofficial Ports",
-   "u": "https://uk.pcmag.com/pc-games/168890/gta-6-pc-release-confirmed-in-copyright-complaint-against-unofficial-ports",
-   "img": "https://sm.pcmag.com/t/pcmag_uk/news/g/gta-6-pc-r/gta-6-pc-release-confirmed-in-copyright-complaint-against-un_gmn1.1200.jpg",
-   "chapeau": "Take-Two Interactive's copyright infringement notices against unauthorized GTA 6 projects say PC game modders are tinkering with game leaks 'prior to Take-Two's commercial release.'",
-   "txt": "",
-   "pub": "2026-12-04T17:00:05+00:00",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -405,29 +385,12 @@
    "cyberleek": true
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOFdSVy1RcUM5SFFkTzlFMVExb213TkduTlVoelgwUU9yeTZsRzN5Q1lSNUlVTWpUZHBrQnZVcXhWTE9fNkJYMjVNWEh1WDd2TXItWlRBUEcyOWM0Y3lteTRoSkRHTzh2R1hUSGE1eVFWQWhnSUhRa1ZaWDBFVTFHb19Pdm0?oc=5",
-   "s": "Insider Gaming",
-   "d": "2026-12-04T11:02:22+00:00",
-   "lang": "en",
-   "t": "Where To Find Lucia's Original 'Leak' Outfit in GTA 6",
-   "u": "https://insider-gaming.com/where-to-find-lucias-original-leak-outfit-in-gta-6/",
-   "img": "https://insider-gaming.com/wp-content/uploads/2026/12/453cc71b-b996-4380-9215-99b70f8a9e23-1-1024x597.png",
-   "chapeau": "Lucia's iconic blue and pink 'leak outfit' from GTA 6 can be bought in a cheap and easy store, but where is it? Find out here.",
-   "txt": "In 2022, Grand Theft Auto 6 suffered major , unparalleled leaks, with more than 100 GB of files being dropped online by malicious operators. The leaks revealed all kinds of content from the game, including cutscenes, mission sequences, the two playable characters, and more. The co-lead, Lucia, was seen wearing an outfit that became iconic in the months and years that followed, and it featured later in marketing materials.\nWell, time passed, and GTA 6 eventually hit the market. In November 2026, actually. Imagine our surprise when users ventured into a particular store in Leonida and found that, rather than scrubbing the notorious outfit from the game, Rockstar kept it in .\nHere’s where you can find Lucia’s ‘original’ outfit from the GTA 6 leaks.\nIf you want to pick up the legendary blue camouflage pants and pink crop top clothing items that Lucia was caught wearing in the GTA 6 leaks years ago, you don’t need to go far. You can actually get these items from the very start of the game (more or less), assuming you’ve taken control of Lucia by the time you get there.\nI’m talking about Hamlet Thrift, the cut-price, budget clothing store in the first town you’re likely to visit outside Key Lento:\nWhen you get to Hamlet Thrift, head inside, and immediately go to the right side of the store. If you have a sharp eye, you’ll actually see the blue pants hanging near the ceiling. This is a good indicator of where to go for these items.\nPick up the blue camouflage pants and then, to the right of them, you’ll see a rack with crop tops on it. Interact with that and scroll through until you find the iconic pink top that Lucia wore in the GTA 6 leaks and the earliest marketing materials.\nThat’s it! Have fun exploring Leonida in the first outfit we ever saw Lucia wearing.\nIf you need to know anything else about Grand Theft Auto 6, make sure you stop by our full guides hub . It contains everything you could need to learn about the most important game release of all time!\nAlso, you can buy Grand Theft Auto 6 here if you haven’t already!\nLet us know if you’re enjoying GTA 6 on the Insider Gaming Discord server .\nFor more Insider Gaming coverage, check out the best locations for early cash in GTA 6 , and don’t forget to sign up for our free weekly newsletter\nGrant has been gaming for 30+ years and in the industry for 10+. You'll probably find him playing a post-apocalyptic game or an extraction shooter somewhere.",
-   "pub": "2026-12-04T11:02:22+00:00",
-   "cyberleek": true
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPeFRuQlFHQjcxTkZhQzJlUEIzTndVS0xNZXhOakcxZnVWY254SWlvTS1kb1BxcTZkY1NrMXg0TWVGTlRoUThWaEM3cGw0T09aZnV1b0E4V2ltNWpHU3p4QTlLQjlHR2dDZFpvODU2Z3ZqOExzZmFRUzlxa2xVdEdEckRCYVhhQkV6RnV5dHBHMmVweUliOTVfSDBNZnRhLXNuSmpmN3Y3YUxIN25ZQm4xbE1JVllmR1Y4TVlVQUgtckNkTk5QTm1PakRrbGdDZUVTUkF1ZGhHS3hHSHlIUF9mRGg1TXBFZmpJZXg4ZkRYbVdNZzhCeHfSAfsBQVVfeXFMTUVGWDNRNFZ3Vi1xUG5OWlh6ODFOQTZLOWdMampVWHM5YXd6S242U0lMd0k2NUc0QTZIUlRZNlBORU1tTlJVdXdDZHJaZHZVUUwyWm1seUx0UXZQM2M3bDdRYnlBeTZWeEFmU3NIdUZwY0JTMEl0Yi1Gel9qYjNPSnNERDNQTWd6VlZDM2Q2TzZLYWFSWUlQMDhjeDRXaENHQXhxRUxqWlYtUHdGVmhYOXgzTjRFRkViRm1NYWc2a1FnUExRaEZGWW1yejItVHFQM3lxLU5tUV9LR0xNX2pUWW9yMzVSS3lCYkRQeTBhUHpoVjl6Q1o3dW0tdlU?oc=5",
    "s": "The Times of India",
    "d": "2026-12-04T08:56:00+00:00",
    "lang": "en",
    "t": "GTA 6 almost had three protagonists like GTA 5, new leak reveals scrapped character",
-   "u": "https://timesofindia.indiatimes.com/sports/esports/gta/gta-6-almost-had-three-protagonists-like-gta-5-new-leak-reveals-scrapped-character/articleshow/136446868.cms",
-   "img": "https://static.toiimg.com/thumb/msid-136446956,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-   "chapeau": "@Slant_Magazine) https://t.co/V5GBL04yHL",
-   "txt": "",
-   "pub": "",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -548,6 +511,15 @@
    "cyberleek": true
   },
   {
+   "gn": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WemRySmJRY2tiVkd5X0xaNWdtOWlSa0pzNWRSRlpvYXVyWmVuVUUwdDBWQWJJZVNCMGZSbXd2c3ZRYU10SFFndUlYMlBoRTBCVWViYTBZMmlwVnRPWDQwaE9zc0d5LTlaQy0wa0NsUTFmRlhtWlE?oc=5",
+   "s": "BigGo Finance",
+   "d": "2026-12-03T02:35:00+00:00",
+   "lang": "en",
+   "t": "Pirated GTA 6 PC Builds Shrink to 147 GB as Take-Two's DMCA Sweep Erases 7,900 Repos",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
    "gn": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPY2RNM1hnRDBQQ0dTU00xMVN2V09sWGdBVDZFOHg3VWg0ejJ3cFhtUVdac2Y3NzhRQXJxdUtWR1FEbjdWZXVPc255bDZYNHVjWkt1VHJTcjBlSGt3RC1uTTlBaWptamtDQXRMVjFrWHRkaGVkdm9VWmJ0emVMVV9XSVpQcjBMei0xVmRCTnhmcTZTVTRWbjlDQ05nbDJnWVpxcnNHbDdNU2RwdVpwRDBhdVMwQ0Z2VTUxZS1rb1ln?oc=5",
    "s": "La Crème Du Gaming",
    "d": "2026-12-02T18:30:24+00:00",
@@ -579,7 +551,7 @@
    "d": "2026-12-02T08:29:36+00:00",
    "lang": "fr",
    "t": "Les premiers détails de GTA 6 Online ont été révélés",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -713,12 +685,21 @@
    "cyberleek": true
   },
   {
+   "gn": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VVlZELWJxRTMybjNVYzBXMTAxSjRoWVZZalV4NC1ta29mSHdVcXNkUkFISEZzMGx0V0lHdlpuaGkxYzZieGlSMUtTVW9YTnZRRjBkSFNNWHVpR29HNThXZGN6RVc?oc=5",
+   "s": "Yahoo Finance UK",
+   "d": "2026-12-02T01:42:53+00:00",
+   "lang": "en",
+   "t": "CyberLeek USD (CYBERLEEK-USD) latest stock news and headlines",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
    "gn": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzcDRnUUZ4NExKZEZCS2EyZEZ3RU5pZFpYekVzSEowRDYxSmZZbEZGY3ZabnRSWG1GeU9oUlZaRUVYS282Vkh5YXdxY29WSmp2UC1qaTBpMEhtTGR5ZndkMzB3OHlTaHlI?oc=5",
    "s": "Yahoo Finance UK",
    "d": "2026-12-02T00:06:37+00:00",
    "lang": "en",
    "t": "CyberLeek USD (CYBERLEEK-USD) cryptocurrency profile and facts",
-   "erreur": "HTTP Error 404: Not Found",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -727,7 +708,7 @@
    "d": "2026-12-01T18:52:39+00:00",
    "lang": "en",
    "t": "CyberLeek USD (CYBERLEEK-USD) price history and historical data",
-   "erreur": "HTTP Error 404: Not Found",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -762,7 +743,7 @@
    "d": "2026-12-01T13:07:34+00:00",
    "lang": "fr",
    "t": "GTA 6 inclut un « œuf de Pâques » lié à la fuite du jeu en 2022",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -771,11 +752,7 @@
    "d": "2026-12-01T03:23:00+00:00",
    "lang": "fr",
    "t": "Cours pour CyberLeek aujourd’hui",
-   "u": "https://www.binance.com/fr-AF/price/cyberleek",
-   "img": "",
-   "chapeau": "",
-   "txt": "",
-   "pub": "",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -802,19 +779,6 @@
    "chapeau": "CyberLeek s'échange à €0.000616 aujourd'hui. Achetez et tradez CYBERLEEK sur LCX, une plateforme crypto mondiale depuis 2018. Graphiques en temps réel et exécution sécurisée.",
    "txt": "Acheter des crypto Marchés Négocier Produits LCX Defi Freedom of Wealth Trading IA Tradez des cryptos avec des assistants IA NOUVEAU Payagent Paiements crypto pour humains et agents. Liberty Chain Tokenisation institutionnelle Vente de jetons Découvrez les nouveaux lancements de tokens Pourquoi LCX ? À propos Votre Crypto Gateway de confiance Jeton LCX Jeton d'utilité pour des échanges transparents Partenaires Réseau de collaborateurs de confiance Plus CARACTÉRISTIQUES VIP Avantages pour les meilleurs utilisateurs Rapport sur l'impact en matière de développement durable Mesures de l'empreinte carbone des tokens Affilié Partenaire et profitez ensemble Concours de trading Participez à des concours pour gagner des prix exclusifs Hub de récompenses Gagnez des primes numériques PROMOTIONS Parrainage Parrainez des amis sur LCX Informations sur le jeton Détails, prix et utilité Campaigns Promotions et événements en cours Connaissances Nouvelles et annonces RESSOURCES Actualités Crypto Market news & analysis Documentation de l'API Documentation de référence FAQ et assistance Résoudre les requêtes de manière simple et rapide Tutoriels Apprendre étape par étape S'inscrire S'inscrire S'inscrire S'inscrire Acheter des crypto Marchés Négocier Produits Pourquoi LCX ? Plus fr S'inscrire S'inscrire cyberleek Prix CyberLeek € 0.000616 -20.25912% Capitalisation boursière €449.70K 24 h Haut €0.00078 24 h Bas €0.000589 1D 1W 1M 6M 1Y Acheter des cryptomonnaies Vous achetez CYBERLEEK 1 CyberLeek = 0.00061559 Euro Vous dépensez Euro Acheter maintenant ‌ ‌ CyberLeek ( CYBERLEEK ) Prix en direct Suivre CyberLeek le prix en temps réel, le volume de trading sur 24h et les derniers mouvements de prix. il y a 24h € 0.00061559 Prix le plus élevé en 24h € 0.00077986 Prix le plus bas en 24h € 0.00058936 Différence de 24h € -0.000155715293373271 Questions fréquentes What is the current CyberLeek price? + What was CyberLeek's 24h price range? + What is CyberLeek's market cap? + How often does the CyberLeek price update? + ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ Voir plus Plus de prix de cryptomonnaies Explorez les prix en direct des meilleurs actifs numériques par capitalisation boursière. Voir tous les prix → BTC",
    "pub": "",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcG1xSkl0cGQxSFp6Q09PV0ZkYVFOQVI0QS1sLWh5Q3BXN0JrcUJYY2JIWEdYOUpEUl9xYTlMTlJuZUF1NUUzRG9vXzMyLTJWUXJQSTBlYmVwWEpiVWVvemxERkdpdWRCQXZIdzhVd3I0dDZMZjNWS3hsUHMyR2otYmkwd05JQWdnV2gyZy1TcnY3TkJtUm95c0NGUnNYdEVlZEdPNlluMnA0QVJBejBaMXFhYTVyVHJvcnc?oc=5",
-   "s": "TweakTown",
-   "d": "2026-11-30T07:17:03+00:00",
-   "lang": "en",
-   "t": "GTA 6 is now booting on a base M5 Mac thanks to the leaked Xbox build",
-   "u": "https://www.tweaktown.com/news/114969/gta-6-is-now-booting-on-a-base-m5-mac-thanks-to-the-leaked-xbox-build/index.html",
-   "img": "https://static.tweaktown.com/news/1/1/114969_2_gta-6-is-now-booting-on-base-m5-mac-thanks-to-the-leaked-xbox-build_full.jpg?v=1796017134",
-   "chapeau": "A developer has shown GTA 6 booting natively on an Apple Silicon Mac with a base M5 chip, using an ARM64 and Metal decompilation of the leaked Xbox build.",
-   "txt": "A developer has demonstrated GTA 6 booting on a base M5 Apple Silicon Mac using a native ARM64 and Metal decompilation of the leaked Xbox build. The clip reaches loading screens but shows neither gameplay nor frame rate; the build relies on leaked game files.\nAs an Amazon Associate, we earn from qualifying purchases. TweakTown may also earn commissions from Best Buy and other affiliate partners at no extra cost to you.\nGrand Theft Auto 6 has now booted natively on an Apple Silicon Mac, with a developer going by JB sharing a 15-second clip of what he calls a \" Native ARM64/Metal decompilation boot of GTA 6, \" built from the leaked Xbox version of Rockstar's game.\nA terminal window at the start of JB's clip on X shows a program called \" florida_boot \" pointed at a folder named \" GTA6.Xbox.v1.0.2.1-CYBERLEEK, \" matching the Xbox build 1.0.2.1 that hacker group Cyberleek leaked , before logging 1,114 C runtime initializers, a WinMain call, and the game's first application states.\nPopular Now: NVIDIA RTX 20 and 30 series GPUs get up to 15% more FPS with INT8 DLSS mod, developer claims From there, a window opens and cycles through GTA 6's loading screen artwork before landing on the Rockstar Games logo, and JB says in a reply that it's running on a \" Base M5 chip 24GB memory. \"\nWhat makes JB's GTA 6 Mac port different? Other Mac efforts, such as VIctory for macOS , run the Xbox build's code through Wine and Apple's D3DMetal translation layer, while JB is decompiling the game into native ARM64 code that talks to Apple's Metal graphics API directly.\nJB has mocked a rival Mac effort running at about 5 FPS on an M4 Pro MacBook Pro, claiming \" I am winning the GTA 6 decomp race for macOS, \" but this clip only shows GTA 6 booting to its loading screens, with no gameplay or frame rate on show.\nNotably, JB has also warned other modders against using Claude for reverse engineering games, claiming it \" silently tries to poison your repo ,\" after Anthropic added a rule to Claude Code steering it away from recreating existing games.",
-   "pub": "2026-11-30T01:17:03-06:00",
    "cyberleek": true
   }
  ]
