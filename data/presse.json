@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06T08:54:43+00:00",
+ "maj": "2026-12-06T09:14:56+00:00",
  "articles": [
   {
    "gn": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZHJ1LTZVOFlQUTBFZWFmdVByWldIemZCVjd1N09tX3hUTmhZeUpZSWNjYzNjR25ONTVDYURmWlY4WWtjVXRXTG1FRmd0R1otbXFacDJzUHJzTDlSVFRSZ2pLTTItZ0pYTjBCMC1QZFdvQnNKT1ZqNUdGMkJWdHRiLWsxVmRkTGdUd3lqcA?oc=5",
@@ -15,6 +15,14 @@
    "d": "2026-12-06T08:24:11+00:00",
    "lang": "fr",
    "t": "GTA 6 : une astuce permet de livrer les voitures à Randy sans déclencher les traceurs avancés",
+   "erreur": "429 : passage suivant"
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPY0xLb2ZBYUhPN09jOHlrd2NMN2RQSnVnWnozZHF5QzRaZGJ6bW5oeXdDTGVPYWVwMWlOMEl0a2Y4bkhhcTRJTVhaLUt2cjdiSm1hU0JJRWl4Qjc3dkZzWnFQY05GS3N6MURWeW9wZHZLem1pRDdWTDA0dU9oYUlGQmhJclJuTW5rLVkyNEduV1hfWU1D?oc=5",
+   "s": "OpenCritic",
+   "d": "2026-12-06T08:20:10+00:00",
+   "lang": "en",
+   "t": "GTA 6 Dev Reveals His Favorite Mission Types in the Game",
    "erreur": "429 : passage suivant"
   },
   {
@@ -59,14 +67,6 @@
    "d": "2026-12-06T07:54:58+00:00",
    "lang": "en",
    "t": "7 Best Unique Assault Rifles in GTA 6 Ranked",
-   "erreur": "429 : passage suivant"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVGZjUDBXa0UtbGtuRXJjWUdteUo1c2pTbUtkVDRFZGk0ZE1GRy1TZEtsUFN2Y2FkVVdpbk5zSGx2NEt6SUFiLVc1dWVHcGNuU0Y3UTkzY1dKRXpQbVJDVExMUHFyUXdCZmM2YnI3YWhPV1A0Yng1ZFVxQldlVVdRS3ozRlc?oc=5",
-   "s": "shattered.io",
-   "d": "2026-12-06T07:36:31+00:00",
-   "lang": "en",
-   "t": "GTA VI Metacritic Ranking: No. 2 Behind Ocarina",
    "erreur": "429 : passage suivant"
   },
   {
@@ -117,14 +117,6 @@
    "chapeau": "Seule la GeForce RTX 5090 encaisse le rendu neuronal 4K de Veyra 2.2.4 sur GTA 6 à 60 FPS et plus. Latence mesurée, alertes de sécurité et fiche technique.",
    "txt": "Faire tourner Grand Theft Auto VI à 60 images par seconde fluides alors que la version console reste verrouillée à 30 FPS : c’est le défi technique que relève l’utilitaire open-source Veyra (projet Likely7/Veyra-NRVideo sur GitHub ). Mais derrière les démonstrations bluffantes publiées cette semaine, les relevés matériels montrent une limite très nette : en 4K avec rendu neuronal complet, seule la NVIDIA GeForce RTX 5090 dispose d’assez de réserve pour maintenir une fluidité stable à 60 FPS et au-delà.\nContrairement au portage PC non officiel Darner qui atteint 40 FPS en 1440p sur RTX 5080 , Veyra ne touche absolument pas aux fichiers ni au moteur RAGE de Rockstar Games. Le logiciel fonctionne comme un pipeline de post-traitement vidéo en temps réel sur Windows 11. Le joueur relie sa PS5, sa PS5 Pro ou sa Xbox Series à une carte d’acquisition HDMI à faible latence (comme une Elgato 4K X ou 4K Pro) ou passe par Remote Play, puis laisse son GPU PC traiter l’image entrante.\nDéployée le 5 décembre 2026, la mise à jour Veyra 2.2.4 revoit l’architecture en profondeur. Elle refond la cadence d’envoi des images sur écran à rafraîchissement fixe, unifie le moteur de génération d’images vidéo (VFG DirectML + HLSL) pour NVIDIA et AMD, corrige les baisses de fréquence intempestives et ajoute une télémétrie DXGI réelle. Le projet dépasse désormais les 6 900 étoiles et les 214 000 téléchargements d’archives sur GitHub.\nPourquoi seule la GeForce RTX 5090 encaisse le 60 FPS en 4K L’empilement des filtres IA en temps réel sur un flux 4K consomme une puissance de calcul considérable. Veyra permet de superposer de la Super Résolution, du débruitage neuronal, plusieurs couches de rendu neuronal (NR) et de la génération d’images vidéo en mode 2x ou 4x pour transformer le signal 30 FPS natif en 60 FPS, voire 120 FPS affichés.\nSur une GeForce RTX 5090 et ses 32 Go de VRAM GDDR7, le temps de traitement d’une image en profil élevé tourne autour de 7 ms en 4K, ce qui laisse une marge suffisante pour absorber les pics de charge sans saccades. À l’inverse, les cartes inférieures se heurtent vite au mur de calcul Tensor dès que l’on active le rendu neuronal multi-couches en 4K : il faut alors réduire le nombre de passes ou redescendre en 1080p pour éviter l’effondrement du framerate.\nMême sur un GPU flagship, l’illusion visuelle a un prix mesurable. La simulation du jeu et la lecture de la manette restent verrouillées à 30 FPS sur la console (environ 160 à 180 ms de latence de base sur GTA 6). À cela s’ajoutent 20 à 42 ms pour la carte de capture selon l’interface PCIe ou USB, puis 20 à 62,5 ms liés au pipeline VFG. La latence totale dépasse facilement les 220 à 230 ms, avec en prime une consommation soutenue comprise entre 450 et 600 W sur la RTX 5090 lors des longues sessions.\nAutre point critique signalé directement sur le dépôt officiel : le développeur alerte contre le site usurpateur « veyra-nrv[.]com », qui diffuse un lanceur piégé par un cheval de Troie. Il faut impérativement récupérer les installateurs uniquement via les GitHub Releases officielles de Likely7/Veyra-NRVideo et vérifier l’empreinte avec le fichier SHA256SUMS.txt avant exécution. Pensez aussi à couper les overlays comme MSI Afterburner ou RTSS, connus pour provoquer des saccades avec le pipeline DXGI.\nSur le papier, voir GTA 6 glisser à 60 ou 120 images par seconde en 4K grâce à une RTX 5090 et un outil open-source gratuit impressionne sur le plan purement technique. Techniquement, le travail accompli sur le frame pacing de Veyra 2.2.4 tient la route, surtout sans accès aux vecteurs de mouvement internes du moteur RAGE.\nEn pratique, je ne recommande pas d’investir dans une carte de capture haut de gamme et un GPU de ce calibre uniquement pour contourner le cap 30 FPS des consoles. Passer au-dessus de 220 ms de latence globale reste perceptible dès que l’on conduit vite ou que l’on vise au stick, et les artefacts sur le HUD ou le réticule rappellent vite qu’il s’agit d’un post-traitement vidéo. Pour les possesseurs de RTX 5090 déjà équipés d’une carte d’acquisition PCIe, c’est un laboratoire passionnant à tester dès maintenant. Pour tous les autres, mieux vaut patienter jusqu’au vrai portage PC de Rockstar.\nRetrouvez toutes les bandes-annonces, la fiche technique et les actualités dédiées à Grand Theft Auto 6 (GTA 6).\nSuivez Pro-Gamer sur Discord Recevez toutes nos actus gaming, les alertes de prix hardware et votez sur les sorties en direct avec la communauté. Rejoindre l",
    "pub": "2026-12-06T06:39:34+00:00"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1QZDNzYzVnY3NfZVFOZ3pSVHJJX0RfRXJCUi14U2dvYkFoeXVpMkdXMk1EOWh2YmpEeU9aUDRYRktpVFBnZEN6WURMcDJzdDJ0NlIyalBKNW1Hb21xdjJ0b3Zn?oc=5",
-   "s": "DualShockers",
-   "d": "2026-12-06T06:22:45+00:00",
-   "lang": "en",
-   "t": "GTA 6 Mission: Don Gone",
-   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSUkwa181b0tOTHp1Mlg3QkJMRUpXcWR5Q3lOenFnbUlrbjFfUDlTQlRpTXZYa2Y5bV9tYUxNTWs4ZWdlT2hJNXNiN2JsT2pxVlRHYzlrUktUaUxid3ZHYllSb2RpRzIwaHhNajJlRUgtdWVQaHIxZzBfNHB2N1k2ZHQzVHozb0NqYi00ZlBsd29vbWlPRjJlUVBR?oc=5",
@@ -245,6 +237,14 @@
    "d": "2026-12-06T03:22:04+00:00",
    "lang": "en",
    "t": "GTA 6 players are draining an entire lake just to find a gun at the bottom😅 One lever at the Kalaga Reservoir turns the river into white water rapids, and after a full in game week of sleeping, the water is gone and the Patriarch DRX pistol is sitting right there next",
+   "erreur": "429 : passage suivant"
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYVk1QTNQSVZseUU4dFBvMlVXSjRJampZcTQ2TUUwQTVJWTBZcU4td3BjVUp5TDBjVlpDMnFEb2RReUZadmRGYmduNHJMeUJDN2RBNkwwbGUycEhaQmhtSk9lbTR3TFVPM1l1aE82Z0JWVUlRQW9JSC1uWGZOVXc1TWJmNzRpZDVTcWZQVFBR?oc=5",
+   "s": "Mashable",
+   "d": "2026-12-06T03:08:10+00:00",
+   "lang": "en",
+   "t": "Electrician inspects 'GTA 6' buildings for codes violations",
    "erreur": "429 : passage suivant"
   },
   {
@@ -444,6 +444,15 @@
    "chapeau": "Take-Two's DMCA notice hit Leonida, an unofficial GTA 6 PC port, and 2,900+ forks. It confirms no GTA 6 PC release. Here is what is verified.",
    "txt": "Image: Rockstar Games / Take-Two Interactive GTA 6 PC is not confirmed. Take-Two’s copyright notice against the unofficial Leonida project, which GitHub logged in its public DMCA archive , asked GitHub to remove the ItsNotRexed repository and more than 2,900 forks. It names no PC release date , no window, no price and no system requirements.\nThat gap matters because some headlines this week read the takedown as a hint at a PC launch. The notice says something narrower. It describes a project that tried to run a leaked Xbox Series build of Grand Theft Auto VI on Windows, and it asks for that project to come down. Players who bought the game on PlayStation 5 or XBOX Series X|S since the biggest US physical launch since Zelda have no new information about a PC version.\nThis analysis lays out what the filing confirms, what it leaves open, how the takedown counts differ between outlets, and what the story means for Take-Two, for platform holders and for anyone waiting on a PC port. Every figure below traces to the notice, to Rockstar’s own platform page, or to a named outlet.\nGoogle · Preferred Sources Don't miss new tech stories on Google\nAdd Shattered once in the Google app and our stories show up in your news suggestions.\nThe notice opens with a plain statement of who is writing. Take-Two’s enforcement staff introduce themselves with the sentence “We are the IP Enforcement Team for Take-Two Interactive Software, Inc., parent company of Rockstar Games.” That line establishes the legal standing of the filer. Take-Two owns the rights through its Rockstar Games label, and the IP Enforcement Team acts on its behalf.\nThe target is specific. Take-Two asked for the removal of the ItsNotRexed repository and more than 2,900 forks tied to an unauthorized project called Leonida. The repository described itself as “A Native PC Recompilation Of The Xbox Version Of Grand Theft Auto 6.” Forks are copies that other users make of a repository, so a notice that covers the parent and its forks aims to remove the whole tree of copies rather than a single page.\nTake-Two also laid out a sequence of events. According to the notice, stolen game files from an Xbox Series build were publicly distributed on November 20, 2026. The Leonida repository opened the following day with the aim of running that version on PC. In other words, the company frames Leonida as a downstream product of a theft, not as an independent engineering effort.\nWhat the notice leaves out is just as telling. It contains no statement about an official PC edition, no platform roadmap and no release window. It does not name a storefront. Any reader who finds a Q1 or any other date in the document is reading something into it that the text does not say. The notice is a copyright enforcement document, written to get content removed, and it does that job without making product announcements.\nSeparating the verified record from the rumor mill is the most useful thing a news piece can do here. The table below sorts each claim in circulation by what the cited records support. Note that “unconfirmed” in this table does not mean false. It means no official source has stated the point.\nThe pattern is easy to read. Everything about the leak and the takedown is documented. Everything about a PC product is silent. When a search query asks whether GTA 6 PC is confirmed, the honest answer today is no, and the DMCA filing does not change that answer.\nThe sequence moved fast. Rockstar Games launched Grand Theft Auto VI on PlayStation 5 and XBOX Series X|S on November 19, 2026. One day later, per Take-Two’s notice, stolen Xbox Series build files started circulating publicly. A day after that, the Leonida repository went live. By the time GitHub logged the takedown request in its archive under the date November 24, the project had gathered thousands of forks.\nThe compression is the story. From launch day to a repository with thousands of forks took about a week. Take-Two’s enforcement team then needed only days to file against the whole network, and it kept filing into December. That cadence tells readers more about the company’s priorities than any single sentence in the notice does.\nA recompilation project takes compiled game code, translates it into a form a different processor or operating system can run, and builds a new executable. Console builds for Xbox Series hardware target a specific system. A native PC recompilation tries to make that code run on Windows without an emulator in betwe",
    "pub": "2026-12-04T11:27:22+00:00",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPLV95OGREOHg1Tmk1YmpIelBXT2tObjRScVZoUEhpWkIzOFd0MHdCVlp5dXFmZzE5VndkOFpuYjJBbGVSazhqOFpNd2RVeC1jR3ZiX2d2Q3lNNUtuRXNLMVVTWmtqSXpYVWtSZ1pKaXdTMEJPT0J6UVZ3MnpFWDVZeWFNaktmaFpNRXNnRGpOYlFVSm5uRGtqYU9QWkM4c005c0lfSUxkb2pPRGxXMVB1T0VBTQ?oc=5",
+   "s": "Nordpresse",
+   "d": "2026-12-04T06:45:00+00:00",
+   "lang": "fr",
+   "t": "GTA 6 : la soluce pas à pas de « Clean Getaway », où toute la fuite se joue au lavage automatique",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -731,15 +740,6 @@
    "chapeau": "Fin 2026, la fuite d’un Xbox GDK interne chez Microsoft affole les modders de GTA 6 et les joueurs PC en attente d’un portage. Entre percée technique et mirage juridique, ce dossier explosif pourrait rebattre les cartes.",
    "txt": "Fin 2026, la fuite d’un Xbox GDK interne chez Microsoft affole les modders de GTA 6 et les joueurs PC en attente d’un portage. Entre percée technique et mirage juridique, ce dossier explosif pourrait rebattre les cartes.\nAlors que GTA 6 vient tout juste de sortir sur PS5 et Xbox Series X|S , les joueurs PC scrutent le moindre indice d’un futur portage. Après la diffusion par le leaker CyberLeek d’une build Xbox quasi complète, un nouveau dossier brûlant s’ajoute au feuilleton : la fuite d’une version interne du Xbox Game Development Kit , le fameux Xbox GDK de Microsoft .\nCe kit de développement, normalement réservé aux studios sous NDA, détaille en profondeur la façon de programmer pour les consoles Series X et S. Selon Notebookcheck, l’accès à ces fichiers pourrait lever plusieurs blocages techniques qui freinaient jusque-là les projets de portage PC non officiels de GTA 6 . Mais jusqu’où cela peut-il vraiment aller pour les joueurs Windows 10 et Windows 11 ?\nLe Xbox GDK existe en deux volets : une partie publique orientée Windows, et une couche spécifique aux consoles, livrée uniquement aux développeurs approuvés. La fuite actuelle concernerait justement cette brique console, avec documentation et outils internes pour l’architecture RDNA 2 des Xbox Series X|S .\nPour les équipes qui dissèquent la build Xbox de GTA 6 , c’est potentiellement un changement de dimension. Jusqu’ici, elles devaient deviner comment compiler les shaders, ces petits programmes qui disent au GPU comment afficher chaque surface. Avec le GDK, elles disposent d’un manuel technique détaillé sur la façon dont les jeux Series X et S gèrent ces shaders et le pipeline graphique.\nSur le papier, le premier gain concerne justement cette compilation de shaders. Au lieu de bricoler des conversions au cas par cas pour chaque GPU Nvidia , AMD ou Intel , les modders peuvent s’appuyer sur les mêmes schémas que ceux pensés pour la console, puis les adapter de manière plus systématique. Résultat attendu : moins de micro-freezes et de gros pics de compilation au lancement des missions.\nLe GDK décrit aussi comment les consoles gèrent le ray tracing , que GTA 6 affiche déjà, y compris sur la plus modeste Series S. En comprenant mieux ces réglages, les projets comme Leonida peuvent tenter de transposer l’éclairage avancé sur PC sans faire chuter le framerate à quelques images par seconde. Mais les obstacles majeurs restent là : la Xbox utilise une mémoire unifiée alors que le PC sépare RAM et VRAM, et aucun code source de Rockstar Games n’a fuité. On parle donc toujours de recompilation partielle et de reverse engineering, pas d’un portage propre.\nAu 28 novembre 2026, les trackers spécialisés sont clairs : il n’existe ni version PC officielle de GTA 6 , ni port non officiel stable jouable de bout en bout. Au mieux, certains travaux lancent les menus et commencent à afficher des quartiers de Vice City avec un framerate catastrophique. Pour le grand public, ce n’est pas jouable.\nSur le plan légal, Take-Two multiplie déjà les demandes de retrait DMCA contre les projets de portage hébergés sur GitHub, ce qui confirme sa volonté de verrouiller le dossier. La fuite du Xbox GDK pourrait accélérer les expérimentations des modders sur GTA 6 , mais elle ne change rien à la feuille de route officielle de Rockstar Games . Pour l’instant, les joueurs PC devront se contenter d’observer de loin ces avancées techniques et attendre l’annonce d’un véritable portage commercial.",
    "pub": "2026-11-28T20:00:22+00:00",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQVEcybk5ZeVhtUlhHelJ1dVp3SU5WbHFnZ0xxS2MyX1BXQ0Zydm9tNWUxemJFM0M4Z2ZnYUpySXdhNjJTaU50THVfTDhJSmVQWDZqVmwxclE5VFV6M2dqWWxuOHptZ3dHQWd6Mml5UHRVcVZ5WWotU3o5aGV1bTFuMl96TjNjYmhVVEhIUV9uM0FXU0h0bDFXdlpKYkItclFUbksxdVFVVTZXNmxqa2VqclFaaGRsVDRNU1BfMFlWc1FpeVFjMElhdGpWbGs3LU00UU12amU2TWlHWVZBR3FnN2pJcTctdnhXdHdUeTBmM2M4Ql9Qelo5RTlib3p3aFcyaElLZkhnYkU?oc=5",
-   "s": "Notebookcheck.fr",
-   "d": "2026-11-28T12:55:00+00:00",
-   "lang": "fr",
-   "t": "Un repack non officiel de 209 Go de GTA 6 pour Windows aurait fait son apparition une semaine seulement après la sortie sur consoles",
-   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
