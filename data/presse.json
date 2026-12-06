@@ -1,13 +1,29 @@
 {
- "maj": "2026-12-06T06:31:08+00:00",
+ "maj": "2026-12-06T06:52:11+00:00",
  "articles": [
+  {
+   "gn": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBiS2RWQlgyQUxtcjZVUHdiWHlfdFJfaVBxbG5IWUR2SWtTTnpfM0lZcFBMMjZwc1lwdHBWbXpUNzliRUFVV2hDVERPZHoyMnRxOS05UWFpMm5yTVZhVDFULUozZkppYmJUNk5nY0puSHlDNmFnSlpGcTN2R3R0NDg?oc=5",
+   "s": "pro-gamer.fr",
+   "d": "2026-12-06T06:40:14+00:00",
+   "lang": "fr",
+   "t": "GTA 6 à 60 FPS sur RTX 5090 : comment Veyra 2.2.4 pousse la 4K",
+   "u": "https://pro-gamer.fr/gta-6-60-fps-temps-reel-geforce-rtx-5090-veyra-2-2-4/",
+   "img": "https://pro-gamer.fr/wp-content/uploads/2026/12/rtx-5090-veyra-gta-6-fr.webp",
+   "chapeau": "Seule la GeForce RTX 5090 encaisse le rendu neuronal 4K de Veyra 2.2.4 sur GTA 6 à 60 FPS et plus. Latence mesurée, alertes de sécurité et fiche technique.",
+   "txt": "Faire tourner Grand Theft Auto VI à 60 images par seconde fluides alors que la version console reste verrouillée à 30 FPS : c’est le défi technique que relève l’utilitaire open-source Veyra (projet Likely7/Veyra-NRVideo sur GitHub ). Mais derrière les démonstrations bluffantes publiées cette semaine, les relevés matériels montrent une limite très nette : en 4K avec rendu neuronal complet, seule la NVIDIA GeForce RTX 5090 dispose d’assez de réserve pour maintenir une fluidité stable à 60 FPS et au-delà.\nContrairement au portage PC non officiel Darner qui atteint 40 FPS en 1440p sur RTX 5080 , Veyra ne touche absolument pas aux fichiers ni au moteur RAGE de Rockstar Games. Le logiciel fonctionne comme un pipeline de post-traitement vidéo en temps réel sur Windows 11. Le joueur relie sa PS5, sa PS5 Pro ou sa Xbox Series à une carte d’acquisition HDMI à faible latence (comme une Elgato 4K X ou 4K Pro) ou passe par Remote Play, puis laisse son GPU PC traiter l’image entrante.\nDéployée le 5 décembre 2026, la mise à jour Veyra 2.2.4 revoit l’architecture en profondeur. Elle refond la cadence d’envoi des images sur écran à rafraîchissement fixe, unifie le moteur de génération d’images vidéo (VFG DirectML + HLSL) pour NVIDIA et AMD, corrige les baisses de fréquence intempestives et ajoute une télémétrie DXGI réelle. Le projet dépasse désormais les 6 900 étoiles et les 214 000 téléchargements d’archives sur GitHub.\nPourquoi seule la GeForce RTX 5090 encaisse le 60 FPS en 4K L’empilement des filtres IA en temps réel sur un flux 4K consomme une puissance de calcul considérable. Veyra permet de superposer de la Super Résolution, du débruitage neuronal, plusieurs couches de rendu neuronal (NR) et de la génération d’images vidéo en mode 2x ou 4x pour transformer le signal 30 FPS natif en 60 FPS, voire 120 FPS affichés.\nSur une GeForce RTX 5090 et ses 32 Go de VRAM GDDR7, le temps de traitement d’une image en profil élevé tourne autour de 7 ms en 4K, ce qui laisse une marge suffisante pour absorber les pics de charge sans saccades. À l’inverse, les cartes inférieures se heurtent vite au mur de calcul Tensor dès que l’on active le rendu neuronal multi-couches en 4K : il faut alors réduire le nombre de passes ou redescendre en 1080p pour éviter l’effondrement du framerate.\nMême sur un GPU flagship, l’illusion visuelle a un prix mesurable. La simulation du jeu et la lecture de la manette restent verrouillées à 30 FPS sur la console (environ 160 à 180 ms de latence de base sur GTA 6). À cela s’ajoutent 20 à 42 ms pour la carte de capture selon l’interface PCIe ou USB, puis 20 à 62,5 ms liés au pipeline VFG. La latence totale dépasse facilement les 220 à 230 ms, avec en prime une consommation soutenue comprise entre 450 et 600 W sur la RTX 5090 lors des longues sessions.\nAutre point critique signalé directement sur le dépôt officiel : le développeur alerte contre le site usurpateur « veyra-nrv[.]com », qui diffuse un lanceur piégé par un cheval de Troie. Il faut impérativement récupérer les installateurs uniquement via les GitHub Releases officielles de Likely7/Veyra-NRVideo et vérifier l’empreinte avec le fichier SHA256SUMS.txt avant exécution. Pensez aussi à couper les overlays comme MSI Afterburner ou RTSS, connus pour provoquer des saccades avec le pipeline DXGI.\nSur le papier, voir GTA 6 glisser à 60 ou 120 images par seconde en 4K grâce à une RTX 5090 et un outil open-source gratuit impressionne sur le plan purement technique. Techniquement, le travail accompli sur le frame pacing de Veyra 2.2.4 tient la route, surtout sans accès aux vecteurs de mouvement internes du moteur RAGE.\nEn pratique, je ne recommande pas d’investir dans une carte de capture haut de gamme et un GPU de ce calibre uniquement pour contourner le cap 30 FPS des consoles. Passer au-dessus de 220 ms de latence globale reste perceptible dès que l’on conduit vite ou que l’on vise au stick, et les artefacts sur le HUD ou le réticule rappellent vite qu’il s’agit d’un post-traitement vidéo. Pour les possesseurs de RTX 5090 déjà équipés d’une carte d’acquisition PCIe, c’est un laboratoire passionnant à tester dès maintenant. Pour tous les autres, mieux vaut patienter jusqu’au vrai portage PC de Rockstar.\nRetrouvez toutes les bandes-annonces, la fiche technique et les actualités dédiées à Grand Theft Auto 6 (GTA 6).\nSuivez Pro-Gamer sur Discord Recevez toutes nos actus gaming, les alertes de prix hardware et votez sur les sorties en direct avec la communauté. Rejoindre l",
+   "pub": "2026-12-06T06:39:34+00:00"
+  },
   {
    "gn": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSUkwa181b0tOTHp1Mlg3QkJMRUpXcWR5Q3lOenFnbUlrbjFfUDlTQlRpTXZYa2Y5bV9tYUxNTWs4ZWdlT2hJNXNiN2JsT2pxVlRHYzlrUktUaUxid3ZHYllSb2RpRzIwaHhNajJlRUgtdWVQaHIxZzBfNHB2N1k2ZHQzVHozb0NqYi00ZlBsd29vbWlPRjJlUVBR?oc=5",
    "s": "shattered.io",
    "d": "2026-12-06T06:22:28+00:00",
    "lang": "en",
    "t": "GTA 6 PC Release Confirmed in Take-Two Complaint",
-   "erreur": "429 : passage suivant"
+   "u": "https://shattered.io/gta-6-pc-release-confirmed-copyright-complaint-21-projects-no-date-dec-6/",
+   "img": "https://shattered.io/wp-content/uploads/2026/12/gta-6-pc-release-confirmed-copyright-complaint-21-projects-no-date-dec-6-img13.webp",
+   "chapeau": "Take-Two's copyright notices against 21 unofficial GTA 6 projects confirm a PC version is planned, but no date, price or specs exist yet.",
+   "txt": "Image: Rockstar Games Take-Two Interactive has confirmed, without announcing anything, that a PC version of Grand Theft Auto VI is on its roadmap. According to PCMag UK , the company’s copyright notices against unofficial ports describe the builds as running the game on PC “prior to Take-Two’s commercial release,” and that phrasing only makes sense if a commercial PC release exists.\nThe confirmation has hard limits. A takedown filing is not a launch announcement, and neither Rockstar Games nor Take-Two has published a PC release date , a price, system requirements or a launch storefront. The cited reporting also treats a Q1 2027 window as a rumor, not a promise. So the GTA 6 PC release is now a matter of “when,” but the paper trail does not say when.\nThe notices hit 21 unauthorized GTA 6 projects in two waves, and one of them, Leonida, had collected more than 2,900 forks on GitHub. We covered the first round in our report on why GTA 6 PC was still unconfirmed while Take-Two chased Leonida’s forks. The new wording changes that picture, and the sections below sort out what it proves, what it leaves open and who feels the effects.\nGoogle · Preferred Sources Don't miss new tech stories on Google\nAdd Shattered once in the Google app and our stories show up in your news suggestions.\nThe notices came from Take-Two Interactive’s “IP Enforcement Team,” the corporate unit that files copyright complaints on behalf of the publisher and its Rockstar Games label. The target was a group of unauthorized projects built to run Grand Theft Auto VI on PC. According to PCMag UK, the notice described those projects as recompiling leaked console binaries into an unauthorized PC build of the game “prior to Take-Two’s commercial release.”\nRead the sentence in three parts. The first part names the act, which is recompiling leaked console binaries. The second names the product, an unauthorized PC build of GRAND THEFT AUTO VI. The third sets a sequence, with the unofficial build arriving before a commercial release. A sequence needs two events, and the notice implies the second one is coming.\nCopyright notices are drafted with care because errors invite counterclaims. Lawyers rarely describe a “commercial release” of a product the company never intends to sell. That is our reading, not a statement from Take-Two, but it matches how PCMag UK framed the story. The outlet’s headline calls the PC release confirmed, and its body points to the notice wording as the basis.\nWhat the notice does not contain matters just as much. It names no date, no price, no hardware requirements and no storefront. It does not say whether the PC version will launch with the console feature set or later. Anyone quoting the filing as proof of a specific launch window is adding detail the filing never supplied.\nPCMag UK counts 21 unauthorized GTA 6 projects across the two waves of notices. That is a wide sweep for a game that has been out on consoles for only a few weeks. It suggests Take-Two’s team treats PC recompilation as an organized trend, not a few isolated hobby uploads.\nLeonida drew the most attention. The Verge reported that Take-Two shut down the Leonida PC recompilation project , and Take-Two’s complaint pointed to the original repository and its more than 2,900 forks. A fork is a full copy of a repository under another account. When a project has thousands of them, a single takedown has to reach each copy to matter.\nReports describe Leonida as a project that translates a leaked console build so it can run natively on Windows. Take-Two’s position, as relayed in the coverage, is that the work infringes its copyrights and facilitates infringement of Rockstar’s game. GitHub’s public DMCA archive carries a Take-Two entry filed under a Nov. 24 date, which anchors the first wave in time.\nA second round followed. PCMag UK ran a separate report on Take-Two going after even more GTA 6 PC ports on GitHub, which pushed the total to 21. PC Games Hardware, a German outlet, reported that one of the later targets, a project called VIctory, had made early progress toward running the game on PC. Those details come from reports, and Take-Two has not published a list of the projects it targeted.\nTechRadar added a hint of how fast the scene moved. Its coverage said the unofficial ports were speeding ahead, with Chapter 1 seemingly playable, and described Rockstar as rumored to be playing whack-a-mole with the projects. TechRadar framed the whack-a-mole line as a rumor, so treat it",
+   "pub": "2026-12-06T06:20:24+00:00"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQejltaUFJaER4U3dSSEtvVHAwQnBPQ2pwbWd0R2JaNzUxMUZoVUd2ajdwQ0JzQ29tNHh3MktrbmlqR3lWeEdOZ1BZMWZ1Q19xUjdxUUFNNkw1dGNsbmhsbWhpNUpmUUlWUjdHSGphdnBBVVhQaVhHaHlZdFhDNTF2d3Iydi13TlVmTm5Jd0NTQUhIaEZZWVFRVmFqRGR2UjRyYzRUTXJOYTU2V0M2ekVuWUY4eE5fd2M?oc=5",
@@ -15,7 +31,7 @@
    "d": "2026-12-06T06:10:15+00:00",
    "lang": "fr",
    "t": "Seule la carte graphique haut de gamme GeForce RTX 5090 était capable d'afficher les graphismes de GTA 6 de manière fluide à 60 images par seconde.",
-   "erreur": "HTTP Error 429: Too Many Requests"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWa1JlTWVLbEZYUkplRnF6aVZ2YXhuczdhd2FHX0lyaXFTQ1dfaEZXcGJabzJ1NDZIUFNVc0dYSzR5bEtkRldSb3RGczZvYXNHUnNsSS1iTHpHTnF0bzAtYzA3TFVzdw?oc=5",
@@ -23,7 +39,19 @@
    "d": "2026-12-06T06:03:25+00:00",
    "lang": "en",
    "t": "GTA 6 Mission: Clear Skies",
-   "erreur": "429 : passage suivant"
+   "erreur": "<urlopen error [SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1129)>"
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQM1B4M29YNHRNbEQ2b05aLTlBN2VwcVBkNWxOSDQxVkg1YWl3SU5GQ3JPQlJJUW5DQmRaS1J3TGM3YzU0LWxxdkZnNmE2aHdYejEyNnhZX3hxTnpJeEYtWHhRSUlPbnNvcVJoczQ3UEFSMEgtU1VtQ241OGZoZDNXU19ORUsyb1FhQWkzVURHa2NIUDFuZEdjTHlMTnJNZkxjbDNTanRYdEFaRDdLVVpWb3FpaEstZWg4RnlTbEJHMWNkaGxUWlotTmNvM1ozaWNmVVBGRlpPU1pXUlc3bUMxcVFING5JX3hqemZwLU5hR09vY1pjazRmNw?oc=5",
+   "s": "La Crème Du Gaming",
+   "d": "2026-12-06T06:00:28+00:00",
+   "lang": "fr",
+   "t": "GTA 6 a fait chuter l",
+   "u": "https://www.lacremedugaming.fr/jeux/gta/gta-6/gta-6-a-fait-chuter-laudience-de-pornhub-mais-ce-sont-les-chiffres-concernant-lucia-qui-surprennent-le-plus-236986.html",
+   "img": "https://sf.lacremedugaming.fr/wp-content/uploads/creme-gaming/2026/12/gta-6-a-fait-chuter-laudience-de-pornhub-mais-ce-sont-les-chiffres-concernant-lucia-qui-surprennent-le-plus-1200x660.png",
+   "chapeau": "Sorti le 19 novembre 2026, GTA 6 a brièvement détourné une partie du public de Pornhub aux États-Unis. Les statistiques consacrées à Lucia laissent pourtant entrevoir tout autre chose.",
+   "txt": "Sorti le 19 novembre 2026, GTA 6 a brièvement détourné une partie du public de Pornhub aux États-Unis. Les statistiques consacrées à Lucia laissent pourtant entrevoir tout autre chose.\nDans la nuit du 18 au 19 novembre 2026, tout Internet avait les yeux rivés sur Grand Theft Auto VI . Au point que même Pornhub a senti le passage de l’ouragan GTA 6 : son trafic américain a brusquement décroché au moment précis où les joueurs ont pu lancer le jeu de Rockstar Games .\nQuelques heures plus tard pourtant, le site pour adultes voyait exploser les recherches liées à GTA 6 , et surtout à sa nouvelle héroïne Lucia . Les statistiques publiées par Pornhub Insights , reprises notamment par Xboxygen et Gamekult , racontent une soirée assez dingue. Voici ce que disent vraiment les chiffres.\nLes analystes de Pornhub Insights ont comparé le trafic américain de la plateforme à une journée moyenne. Le 18 novembre à 20 h, le site était légèrement au-dessus de la normale avec +2,1 %, puis à 22 h la hausse montait déjà à +16,5 %.\nChangement total de dynamique à minuit, heure de déblocage de GTA 6 sur consoles. À 0 h, le trafic passe soudain à -7,5 %, avant d’atteindre -15,5 % à 1 h du matin, son point le plus bas. Autrement dit, une partie des habitués a clairement quitté le site pour filer à Vice City et Leonida.\nVers 5 h, après plusieurs heures manette en main, nouveau retournement : Pornhub repasse à +13,8 %. Le message est limpide : le lancement de GTA 6 ne tue pas la consommation de contenu adulte, il décale simplement le moment où les internautes s’y connectent.\nEntre le 18 et le 22 novembre, Pornhub a enregistré environ 15 millions de recherches supplémentaires contenant « gta » ou « grand theft auto ». Le 19 novembre, jour de sortie, le volume de requêtes liées à la licence a atteint un pic délirant de +16 196 % par rapport à la référence habituelle.\nIl s’agit de recherches internes à Pornhub, pas de Google. Dans le top des requêtes, le terme le plus tapé reste « gta 6 », mais le deuxième est déjà « gta 6 lucia ». Suivent « gta 6 strip club / tacon », « gta 6 sex « , « gta 6 mandy », « gta 6 lucia and jason » ou encore « gta 6 rule34 ».\nClassique effet Rule 34 : dès qu’une œuvre domine la culture web, une partie du public cherche sa version sexualisée. Le cas de GTA 6 est frappant, car Lucia devient immédiatement le nom propre le plus recherché, loin devant Jason ou les autres personnages féminins secondaires.\nLucia est l’un des deux protagonistes jouables de GTA 6 , aux côtés de Jason . C’est la première fois qu’un épisode numéroté de la série met une femme aussi frontalement au centre de son récit et de sa promotion. Trailers, jaquettes, miniatures YouTube : elle est partout.\nCette visibilité maximale explique en partie le raz-de-marée sur Pornhub. Avant même la sortie, le hashtag #GTA6 affolait déjà TikTok et X, avec une avalanche de fan arts, de cosplays et de montages centrés sur Lucia. Les recherches « gta 6 lucia » prolongent simplement cette focalisation, mais sur un terrain beaucoup plus explicite.\nLe contraste est d’autant plus intéressant que Rockstar Games a justement réduit certaines mécaniques sexuelles en jeu, comme l’impossibilité d’acheter des services de prostituées, pour rester cohérent avec son histoire de couple en cavale. En dehors de l’écran toutefois, les chiffres de Pornhub montrent qu’une partie d’Internet continue de ramener ce nouveau visage fort de la saga à une pure curiosité sexuelle.\nAu final, en une nuit, GTA 6 a fait chuter l’audience américaine de Pornhub de 15,5 %, avant de lui offrir des millions de recherches supplémentaires, avec Lucia en première ligne. Une preuve de plus que le phénomène dépasse largement le simple cadre du jeu vidéo.",
+   "pub": "2026-12-06T06:00:28+00:00"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1VV2hqTkp3Vm9yS0gtc18tazVJY2dEb2FNd0RFelEwRXJBZE53dFB1SFBUMXJSX3lpWFdXTjV0VmFnNDB4VlZVQ19ZcW9yRU9mZXpNbHdqUjJIRmNzcUV6VVplRmEzMXZU?oc=5",
@@ -31,7 +59,7 @@
    "d": "2026-12-06T05:54:22+00:00",
    "lang": "en",
    "t": "GTA 6 Mission: Down to Earth",
-   "erreur": "429 : passage suivant"
+   "erreur": "<urlopen error [SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1129)>"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JeHFGdDBLQjc5WGpTSXNuanA0NmM5T1Utb3FGTGp6bWtkak00aWp4aWVjVXhNVTl5eFNWVmVNcGlVYmUwTHJGZXNmWW83YXk2ZUJBVnBIck1VM1pUY3JsVGVBSXNLdw?oc=5",
@@ -39,7 +67,7 @@
    "d": "2026-12-06T05:42:00+00:00",
    "lang": "en",
    "t": "GTA 6 Mission: Coming Home",
-   "erreur": "429 : passage suivant"
+   "erreur": "<urlopen error [SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1129)>"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA4T0o2U3ZOTnFTQ2lKTVM0MVllNllrdzllWHNuWWxPSXhLNzR5QWJuVEpDbklhbF80Y3cxVXFyU0ktWEx1ajNsRTlsX0YycjI0SklGZ1Rwbkg5SHp4VW93eGpvMmJyYm5yTkZKSjBSWlZGV3gzempyUVJlRmk?oc=5",
@@ -47,7 +75,7 @@
    "d": "2026-12-06T05:23:57+00:00",
    "lang": "en",
    "t": "All GTA 6 Collectible Cards In Lummox County",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV0phX2RiWURhdXZraC1KWU83aWx3eC1vbFdCcHAySkgyS1VqeXhSdmt2U1gyczg2X2VkQlgzc3J1R3pIX1QtYVcyd2lzd2wtWUt1cjJJZmo0NUhmSUJqRDVmbG8zcW5uR2ZwdFFoNU95a2IzMDJWTHhydVZoYzlQdWZCZFZDODRfNHE4Tk1ZV3hvc0htalUyRmEyWQ?oc=5",
@@ -55,7 +83,7 @@
    "d": "2026-12-06T05:22:37+00:00",
    "lang": "en",
    "t": "All GTA 6 Collectible Cards In Leonard County",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUEpPX21EYlNhWVFNSTVXVTB1S2xiTTMwZlJ2SjlGSVNNTFh2VUxUeHVaU1hkQjZZZnRjcHFyekVEVGdtMV9iVkZzQVdGWVFvQ2lTQkdQRncyTE1QQkRlMlVqQ0lTU0cwZ0RhWGxZZjZNWkV3Y1hKaFZ1c2t5U2p6WmdmSFJxUUU?oc=5",
@@ -63,7 +91,7 @@
    "d": "2026-12-06T05:19:13+00:00",
    "lang": "en",
    "t": "How To Solve The Four Horses Monument Puzzle In GTA 6",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wM3AwZGxZaVpjZ1U1SGhEX0pFUVNlQlNUMHNFcEZ5MUVraFVUckVLYzVqaExEbXhZUWdfSy1UYkh0dF9rRm9LcmhRVl9fRGQyVGZxSERvTEtGSjFPOWVHY0dST2pVRnJpUF91OVFHUnY2VVFHMkxpSWdRU2lXQQ?oc=5",
@@ -71,23 +99,19 @@
    "d": "2026-12-06T05:16:17+00:00",
    "lang": "en",
    "t": "All Underwater Burg Facility Locations In GTA 6",
-   "erreur": "429 : passage suivant"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNMWVJMy0yb2dYTm9zV1E4NGZzNjdrcnhDMm1IUmdlSW1NNVQ2cFlwYmJwaTlKVUo4anRXd19BbVVUWHQ1Z1RRczlrUUVxQ0p4MURCbVBValprdVF1UzFDMFEwWFlMX2RPZlBCOHNJZVlIQy1uU3BTTkhoTVpDQUFEdXZRQW5nbGhDSzk3TWwwUjdXWUJpeDNRVEd6cnJ3WDZHNUxPSDZWN3doOU90R2JQdlJSR3h2cVRvbGhkT0hNOWZhVHd0aXlRdFVQNl9Sc3FGTV9qZTBPZWhfUzA1YkxaaFhwMDJiRGh6RVo2VUllOGJlQ2ZDTFNfZ2tPODZkZ3hSX0dieWFNclFoV0VfUmdj?oc=5",
-   "s": "Notebookcheck.fr",
-   "d": "2026-12-06T04:02:52+00:00",
-   "lang": "fr",
-   "t": "Les PNJ au volant dans GTA 6 restent étrangement calmes alors qu’un camion en stationnement bloque une autoroute pendant plus d’une heure",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fVVc4WFlNaGl3VGtOQ0JOczVDdlBPTEp5SUlCRjBaR2Q1bl9ZdXR6UEVkVUZNY3I5Qk9jTmtkZlpKaVRieUczenN1QTFVRjBWT0IyMVNzaklDb2xzOEhTRTdzeHhjUnQtRUI4Zg?oc=5",
    "s": "X",
    "d": "2026-12-06T03:22:04+00:00",
    "lang": "en",
-   "t": "GTA 6 players are draining an entire lake just to find a gun at the bottom😅 One lever at the Kalaga Reservoir turns the river into white water rapids, and after a full in game week of sleeping, the water is gone and the Patriarch DRX pistol is sitting right there next",
-   "erreur": "429 : passage suivant"
+   "t": "Mario Nawfal (@MarioNawfal) on X",
+   "u": "https://x.com/MarioNawfal/status/2129416054220697703",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2129375125946691585/img/D69gx9f6fGah95VT?format=webp&name=large",
+   "chapeau": "GTA 6 players are draining an entire lake just to find a gun at the bottom😅\n\nOne lever at the Kalaga Reservoir turns the river into white water rapids, and after a full in game week of sleeping, the water is gone and the Patriarch DRX pistol is sitting right there next to a sunken car.\n\nRockstar r…",
+   "txt": "",
+   "pub": "2026-12-06T03:22:04.000Z"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYVk1QTNQSVZseUU4dFBvMlVXSjRJampZcTQ2TUUwQTVJWTBZcU4td3BjVUp5TDBjVlpDMnFEb2RReUZadmRGYmduNHJMeUJDN2RBNkwwbGUycEhaQmhtSk9lbTR3TFVPM1l1aE82Z0JWVUlRQW9JSC1uWGZOVXc1TWJmNzRpZDVTcWZQVFBR?oc=5",
@@ -95,15 +119,19 @@
    "d": "2026-12-06T03:08:10+00:00",
    "lang": "en",
    "t": "Electrician inspects 'GTA 6' buildings for codes violations",
-   "erreur": "429 : passage suivant"
+   "u": "https://mashable.com/entertainment/gta-grand-theft-auto-6-electrician-code-violations",
+   "img": "https://helios-i.mashable.com/imagery/articles/04QatPilpwxm8HP3JgAIkVv/hero-image.fill.size_1200x675.v1796402259.jpg",
+   "chapeau": "Leonida is not the safest place to live, it turns out.",
+   "txt": "When a video game is as big as Grand Theft Auto VI , lots of people are going to approach it from lots of different angles. For some, it's a game about cheating to get infinite money . For others, it's about finding the right nail color before driving away in a pink getaway car.\nAnd for one guy on TikTok , it's about exposing the ridiculously unsafe nature of electrical wiring in the Vice City metro area.\nThe person behind the account called The Angry Sparky, who claims to be a \"licensed master electrician\" on Instagram , has been posting videos where he carefully examines outdoor electrical configurations on buildings in GTA 6 . So far, there are three such videos , with a teaser for a fourth revolving around protagonist Jason Duval's house.\nThese videos are pretty amusing, and simultaneously showcase how realistic Rockstar's virtual world is — and how there are limits to that kind of realism. In each video, The Angry Sparky closely looks at a building and meticulously studies its wiring situation for National Electrical Code (or NEC) violations. Needless to say, there are plenty . The wrong kinds of cords are improperly fastened to the sides of buildings, cables are not fitted correctly, and several objects simply are not where they are supposed to be.\nThere are multiple ways of looking at this. One is that this is a video game about robbing convenience stores, and thus completely proper wiring protocols should not be expected. Another is that it's actually sort of impressive that the world of GTA 6 is believable enough that someone like The Angry Sparky can actually examine insignificant set dressing closely enough to assign specific NEC violations to it.\nNext time, someone should make sure all proper takeoff and landing procedures are being followed at the Vice City airport or something.\nAlex Perry is a tech reporter at Mashable who primarily covers video games and consumer tech. Alex has spent most of the last decade reviewing games, smartphones, headphones, and laptops, and he doesn’t plan on stopping anytime soon. He is also a Pisces, a cat lover, and a Kansas City sports fan. Alex can be found on Bluesky at yelix.bsky.social .",
+   "pub": "2026-12-04T16:59:48+00:00"
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93Z1RYa1A1VDBlSDV1N1BSQWRuNWt2d3YxMDJZazQ1TVpVS0ZFdzd4WFBEZmhnWTI0RmYyLXE1b3BxNERPQzZkQUY3YWhuX2d0NGxBcFpoeG1ncExnNXBpLUdOcVkwV04xaUhucUdn?oc=5",
-   "s": "Yahoo News Singapore",
-   "d": "2026-12-06T02:57:00+00:00",
+   "gn": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQVzdoZUg3T3FhQTE1dU4xU1B4c1o1QlBGZ3ZJbUhLQlJyOXY1MC00clp4S2c3VlZLYThhQXhWeTBUMGdIa0pWSldEOTBMM1JNdnFBT0dUWEJYc1RRanBFeGJ2NEx1dWxCM25xMEJiYWxwNTlNLXZ5NEZLb0hKaWVBQWFuMnNfTVlyNm9Lczc5WUhybEhNaGQ5d3hQTDZ6NkQyWXN2SnowZENDNHJYOTNxZ29MUFRldG1yRG01bFNvblRIUHVUWnZPZ3hFaWtvM2dqUU15SEdIOTJ1U3VZdnd4UkROZjFfS3d0ZHd6SHY1SVBaTjFMNUZxc2Z3?oc=5",
+   "s": "Forbes",
+   "d": "2026-12-06T02:57:37+00:00",
    "lang": "en",
-   "t": "‘GTA 6’ Has Been Out For 2 Weeks, And Almost 90 Percent Of Tracked Players Still Haven’t Made It Past The Same Point",
-   "erreur": "429 : passage suivant"
+   "t": "'GTA 6' Chapter 4 Is Still Unfinished for Most Tracked Players",
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5tMV9ONzN3ZF83aVN2b2NVdG03NThTT0MwWF9hV0dLSllGWXNHLUdwdmVhbzFkTk00TVE0M3pzNEJJQzl5VXBQRFdTclQ0OXRDM3RnTmszbzVOeTloTGVZaE5lUUg0QzgzLWlXR3F3Q3BxSmtGRVBKck9PNWI?oc=5",
@@ -170,8 +198,12 @@
    "s": "X",
    "d": "2026-12-06T00:50:40+00:00",
    "lang": "en",
-   "t": "GTA 6 Player Pits Tiger Against Crocodile in Wild Encounter",
-   "erreur": "429 : passage suivant"
+   "t": "GTA VI Players Stage Epic Tiger vs. Crocodile Battles",
+   "u": "https://x.com/i/trending/2129226779948630500",
+   "img": "https://pbs.twimg.com/media/HYxdDwfXEAAh2gI?format=jpg&name=medium",
+   "chapeau": "Since GTA VI launched on November 19, 2026, players have been engineering wild wildlife moments, like scripted tiger releases leading to predator showdowns in Leonida's swamps. Clips show tigers chasing beachgoers, sharks startling scuba divers, and gator standoffs, all pulling huge views with reactions like 'there’s literally nothing you can’t do in this game.' These encounters showcase the game's living ecosystem packed with hundreds of animal species, blending chaos, beauty, and emergent fun that even blurs into real-life alligator scares.",
+   "txt": "",
+   "pub": "2026-12-05T14:49:58.117Z"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLUxQYllDb0pFU2hkY0Zxd0tqMENhX0I3NUZFOHhHNm1Xd2pDWGZOSDdyZ3FOeEVadnBHcDE4dFptaThWNjlTQTU4endwejk3WF9wbm9QTjRtLUlVMC14Qnp2UzhucGxlRTdBNHdVTHNJMDV3VzRUZHV6YzU4Q29jUlRwX2xZZWdnLXFfSkNqaVJTZGp0LWl0NFVnMmhGQnFsYVdLRnBJTzdSTGRi?oc=5",
@@ -215,8 +247,12 @@
    "s": "JVMag",
    "d": "2026-12-05T21:48:12+00:00",
    "lang": "fr",
-   "t": "GTA 6, la neige s’empare de Vice City, mais pas pour tout le monde",
-   "erreur": "429 : passage suivant"
+   "t": "GTA 6, la neige s'empare de Vice City, mais pas pour tout le monde",
+   "u": "https://jvmag.ch/2026/12/05/gta-6-la-neige-sempare-de-vice-city-mais-pas-pour-tout-le-monde/",
+   "img": "https://jvmag.ch/wp-content/uploads/2026/12/HYzLOQdXQAAZgPv.jpg",
+   "chapeau": "Depuis que la version craquée de GTA 6 circule, les moddeurs multiplient les découvertes en fouillant dans les fichiers du jeu. Ces derniers parviennent",
+   "txt": "",
+   "pub": "2026-12-05T21:48:12+00:00"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOS19pM0RQZ3NWX2U5UnlIVlhYdUZXWmVpLTN3RS1kYkktOHJPMnVlWU1obEw3Sjh2a2ZBczk3ZElYeFN5T3U2NldkQThRZERqRTh5MXhsQ0I1a2F4T0hyS2hfdklKalI2QUJoWmRaZzRZUnFzRUlZbDR0aWpNZ0NTcFNwN0xvaDRrOEptV1BtbkQ2NkZRZWJfTUZxU3p6b0JYNE1UbzRMS2RIN1ZqeGs3VEk0aUExWlptazhvTE01VjhNYS1RVGdlbnBEOThoZzhmWWVVTU5zUWhjd01TLUxvRnY3ekdTbE5jWDhRbnpFNEdzWGRlRXNN?oc=5",
@@ -303,33 +339,12 @@
    "pub": "2026-12-05T18:31:13+00:00"
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZ3ZEaS1TSXJNcUVZdnBaR21OUFNPb2xGX3RiSUtaQXhhdTZUci13TXBUN0FNWnZLMzlvYnlHQjVhSXp1ejI4TkdnaWJOX0VSV0o4QUZ5UW9GeDZkQklTS3F4eWR1M2pLdE9qcTQ3T0hrc0NKQUpRdkt3aDdkXzJBbTlRYnhReXBKRFJNdVdnOU5FN2tKcV83b2ZoNDJNX05KaU5ad3BQckJ2dU5QX1V2Z0pJbnNDOXFkckpvNzl1R0pqVW1MbjdFNUxnbE50OWgy?oc=5",
-   "s": "Numerama",
-   "d": "2026-12-05T18:30:00+00:00",
-   "lang": "fr",
-   "t": "Peluche du loup mal-aimé, codes de triches de GTA 6, le recap Pop Culture de la semaine",
-   "u": "https://www.numerama.com/pop-culture/2392651-peluche-du-loup-mal-aime-codes-de-triches-de-gta-6-le-recap-pop-culture-de-la-semaine.html",
-   "img": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/11/loup-intermarche-2.jpg?resize=1600,900&key=1cc5a3a2",
-   "chapeau": "De la peluche du loup mal-aimé d’Intermarché aux derniers secrets de GTA 6, l’actualité de la semaine a encore réservé son lot de surprises. Alors que l’enseigne française relance les précommandes officielles de sa mascotte dès ce 5 décembre, sans livraison garantie avant Noël après un défaut de fabrication, Rockstar",
-   "txt": "De la peluche du loup mal-aimé d’Intermarché aux derniers secrets de GTA 6 , l’actualité de la semaine a encore réservé son lot de surprises. Alors que l’enseigne française relance les précommandes officielles de sa mascotte dès ce 5 décembre, sans livraison garantie avant Noël après un défaut de fabrication, Rockstar Games continue de monopoliser l’attention des joueurs : entre les coulisses d’un développement rallongé par un souci du détail hallucinant sur les animations de Jason et Lucia, et la liste complète des 61 codes de triche du jeu sur PS5 et Xbox, tour d’horizon des temps forts à ne pas manquer cette semaine.\nLoup intermarché // Source : Ebay / Montage Numerama Le loup mal-aimé d’Intermarché revient : comment et quand précommander la peluche officielle Les précommandes de la peluche du loup mal-aimé d’Intermarché débuteront le 5 décembre. Retirée à cause d’une pièce défectueuse, la peluche ne sera pas livrée avant Noël 2026. Attention aux contrefaçons, la peluche officielle sera vendue uniquement sur leloup.intermarche.com. Lire l’article complet\nCe contenu est bloqué car vous n’avez pas accepté les cookies et autres traceurs. Ce contenu est fourni par YouTube. Pour pouvoir le visualiser, vous devez accepter l’usage étant opéré par YouTube avec vos données qui pourront être utilisées pour les finalités suivantes : vous permettre de visualiser et de partager des contenus avec des médias sociaux, favoriser le développement et l’amélioration des produits d’Humanoid et de ses partenaires, vous afficher des publicités personnalisées par rapport à votre profil et activité, vous définir un profil publicitaire personnalisé, mesurer la performance des publicités et du contenu de ce site et mesurer l’audience de ce site (en savoir plus)\nEn cliquant sur « J’accepte tout », vous consentez aux finalités susmentionnées pour l’ensemble des cookies et autres traceurs déposés par Humanoid et ses partenaires .\nVous gardez la possibilité de retirer votre consentement à tout moment. Pour plus d’informations, nous vous invitons à prendre connaissance de notre Politique cookies .\nZéro publicité, fonctions avancées de lecture, articles résumés par l'I.A, contenus exclusifs et plus encore.\nTout le monde n'a pas les moyens de payer pour l'information. C'est pourquoi nous maintenons notre journalisme ouvert à tous.\nMais si vous le pouvez, voici trois bonnes raisons de soutenir notre travail :\nSi vous croyez en un web gratuit et à une information de qualité accessible au plus grand nombre, rejoignez Numerama+.\nAjoutez Numerama à votre écran d'accueil et restez connectés au futur !\nAnticipez le futur en vous inscrivant gratuitement à ToujoursPlus , la newsletter tech de référence.",
-   "pub": "2026-12-05T18:30:03+00:00"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcTRRblRpYXRGd3hYRk5udWx0SUdjdzl6SzljbmUyTHVaaTNNaUVRR0V4bW5IcUNmektHa1pZemJsek9oQ05TUG1NR0NReDFla3NTcUdZLTJCQ1FKTE95Vk9LeEplT2x0cW1BSUdETzl1X3NkQ3JEdFFfUXZFM1BoQXp0R2xla1ZUNjJHNVpqdlVRa1FaVjBB?oc=5",
-   "s": "games.gg",
-   "d": "2026-12-05T15:04:11+00:00",
-   "lang": "fr",
-   "t": "GTA 6 lie les gains à l'histoire de Jason et Lucia",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQ0VIaWt3VHIwdFpNTHJQRFA3REsxUTUyR3YwdWtKQ2JNdjE0QjZjX0ROSV9hZnBMWFQxd3hzREYtZjhEMTBBUFNSZ29IbzVMTnNlY1ktZXVHTzN2Uk5sU1pPQXRoT0RFRkNFeHFndzlOVFE2Y1J1anRyS0lQMC1sMHhfT0RvYTJjdlpNdDJZeGVid2E3dHNBUl9KekFJdUJiOS1UUDJtUzM0a2Nhc2I4NEIwakdKbzJZT1Vj?oc=5",
    "s": "Forbes",
    "d": "2026-12-05T13:48:19+00:00",
    "lang": "en",
    "t": "These ‘GTA 6 Online’ Leaks Can’t Be Trusted But Do Raise A Key Question",
-   "erreur": "429 : passage suivant",
+   "erreur": "HTTP Error 403: Forbidden",
    "cyberleek": true
   },
   {
@@ -377,7 +392,11 @@
    "d": "2026-12-04T17:00:05+00:00",
    "lang": "en",
    "t": "GTA 6 PC Release Confirmed in Copyright Complaint Against Unofficial Ports",
-   "erreur": "429 : passage suivant",
+   "u": "https://uk.pcmag.com/pc-games/168890/gta-6-pc-release-confirmed-in-copyright-complaint-against-unofficial-ports",
+   "img": "https://sm.pcmag.com/t/pcmag_uk/news/g/gta-6-pc-r/gta-6-pc-release-confirmed-in-copyright-complaint-against-un_gmn1.1200.jpg",
+   "chapeau": "Take-Two Interactive's copyright infringement notices against unauthorized GTA 6 projects say PC game modders are tinkering with game leaks 'prior to Take-Two's commercial release.'",
+   "txt": "",
+   "pub": "2026-12-04T17:00:05+00:00",
    "cyberleek": true
   },
   {
@@ -407,12 +426,29 @@
    "cyberleek": true
   },
   {
+   "gn": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOFdSVy1RcUM5SFFkTzlFMVExb213TkduTlVoelgwUU9yeTZsRzN5Q1lSNUlVTWpUZHBrQnZVcXhWTE9fNkJYMjVNWEh1WDd2TXItWlRBUEcyOWM0Y3lteTRoSkRHTzh2R1hUSGE1eVFWQWhnSUhRa1ZaWDBFVTFHb19Pdm0?oc=5",
+   "s": "Insider Gaming",
+   "d": "2026-12-04T11:02:22+00:00",
+   "lang": "en",
+   "t": "Where To Find Lucia's Original 'Leak' Outfit in GTA 6",
+   "u": "https://insider-gaming.com/where-to-find-lucias-original-leak-outfit-in-gta-6/",
+   "img": "https://insider-gaming.com/wp-content/uploads/2026/12/453cc71b-b996-4380-9215-99b70f8a9e23-1-1024x597.png",
+   "chapeau": "Lucia's iconic blue and pink 'leak outfit' from GTA 6 can be bought in a cheap and easy store, but where is it? Find out here.",
+   "txt": "In 2022, Grand Theft Auto 6 suffered major , unparalleled leaks, with more than 100 GB of files being dropped online by malicious operators. The leaks revealed all kinds of content from the game, including cutscenes, mission sequences, the two playable characters, and more. The co-lead, Lucia, was seen wearing an outfit that became iconic in the months and years that followed, and it featured later in marketing materials.\nWell, time passed, and GTA 6 eventually hit the market. In November 2026, actually. Imagine our surprise when users ventured into a particular store in Leonida and found that, rather than scrubbing the notorious outfit from the game, Rockstar kept it in .\nHere’s where you can find Lucia’s ‘original’ outfit from the GTA 6 leaks.\nIf you want to pick up the legendary blue camouflage pants and pink crop top clothing items that Lucia was caught wearing in the GTA 6 leaks years ago, you don’t need to go far. You can actually get these items from the very start of the game (more or less), assuming you’ve taken control of Lucia by the time you get there.\nI’m talking about Hamlet Thrift, the cut-price, budget clothing store in the first town you’re likely to visit outside Key Lento:\nWhen you get to Hamlet Thrift, head inside, and immediately go to the right side of the store. If you have a sharp eye, you’ll actually see the blue pants hanging near the ceiling. This is a good indicator of where to go for these items.\nPick up the blue camouflage pants and then, to the right of them, you’ll see a rack with crop tops on it. Interact with that and scroll through until you find the iconic pink top that Lucia wore in the GTA 6 leaks and the earliest marketing materials.\nThat’s it! Have fun exploring Leonida in the first outfit we ever saw Lucia wearing.\nIf you need to know anything else about Grand Theft Auto 6, make sure you stop by our full guides hub . It contains everything you could need to learn about the most important game release of all time!\nAlso, you can buy Grand Theft Auto 6 here if you haven’t already!\nLet us know if you’re enjoying GTA 6 on the Insider Gaming Discord server .\nFor more Insider Gaming coverage, check out the best locations for early cash in GTA 6 , and don’t forget to sign up for our free weekly newsletter\nGrant has been gaming for 30+ years and in the industry for 10+. You'll probably find him playing a post-apocalyptic game or an extraction shooter somewhere.",
+   "pub": "2026-12-04T11:02:22+00:00",
+   "cyberleek": true
+  },
+  {
    "gn": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPeFRuQlFHQjcxTkZhQzJlUEIzTndVS0xNZXhOakcxZnVWY254SWlvTS1kb1BxcTZkY1NrMXg0TWVGTlRoUThWaEM3cGw0T09aZnV1b0E4V2ltNWpHU3p4QTlLQjlHR2dDZFpvODU2Z3ZqOExzZmFRUzlxa2xVdEdEckRCYVhhQkV6RnV5dHBHMmVweUliOTVfSDBNZnRhLXNuSmpmN3Y3YUxIN25ZQm4xbE1JVllmR1Y4TVlVQUgtckNkTk5QTm1PakRrbGdDZUVTUkF1ZGhHS3hHSHlIUF9mRGg1TXBFZmpJZXg4ZkRYbVdNZzhCeHfSAfsBQVVfeXFMTUVGWDNRNFZ3Vi1xUG5OWlh6ODFOQTZLOWdMampVWHM5YXd6S242U0lMd0k2NUc0QTZIUlRZNlBORU1tTlJVdXdDZHJaZHZVUUwyWm1seUx0UXZQM2M3bDdRYnlBeTZWeEFmU3NIdUZwY0JTMEl0Yi1Gel9qYjNPSnNERDNQTWd6VlZDM2Q2TzZLYWFSWUlQMDhjeDRXaENHQXhxRUxqWlYtUHdGVmhYOXgzTjRFRkViRm1NYWc2a1FnUExRaEZGWW1yejItVHFQM3lxLU5tUV9LR0xNX2pUWW9yMzVSS3lCYkRQeTBhUHpoVjl6Q1o3dW0tdlU?oc=5",
    "s": "The Times of India",
    "d": "2026-12-04T08:56:00+00:00",
    "lang": "en",
    "t": "GTA 6 almost had three protagonists like GTA 5, new leak reveals scrapped character",
-   "erreur": "429 : passage suivant",
+   "u": "https://timesofindia.indiatimes.com/sports/esports/gta/gta-6-almost-had-three-protagonists-like-gta-5-new-leak-reveals-scrapped-character/articleshow/136446868.cms",
+   "img": "https://static.toiimg.com/thumb/msid-136446956,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+   "chapeau": "@Slant_Magazine) https://t.co/V5GBL04yHL",
+   "txt": "",
+   "pub": "",
    "cyberleek": true
   },
   {
@@ -426,6 +462,28 @@
    "chapeau": "Take-Two's DMCA notice hit Leonida, an unofficial GTA 6 PC port, and 2,900+ forks. It confirms no GTA 6 PC release. Here is what is verified.",
    "txt": "Image: Rockstar Games / Take-Two Interactive GTA 6 PC is not confirmed. Take-Two’s copyright notice against the unofficial Leonida project, which GitHub logged in its public DMCA archive , asked GitHub to remove the ItsNotRexed repository and more than 2,900 forks. It names no PC release date , no window, no price and no system requirements.\nThat gap matters because some headlines this week read the takedown as a hint at a PC launch. The notice says something narrower. It describes a project that tried to run a leaked Xbox Series build of Grand Theft Auto VI on Windows, and it asks for that project to come down. Players who bought the game on PlayStation 5 or XBOX Series X|S since the biggest US physical launch since Zelda have no new information about a PC version.\nThis analysis lays out what the filing confirms, what it leaves open, how the takedown counts differ between outlets, and what the story means for Take-Two, for platform holders and for anyone waiting on a PC port. Every figure below traces to the notice, to Rockstar’s own platform page, or to a named outlet.\nGoogle · Preferred Sources Don't miss new tech stories on Google\nAdd Shattered once in the Google app and our stories show up in your news suggestions.\nThe notice opens with a plain statement of who is writing. Take-Two’s enforcement staff introduce themselves with the sentence “We are the IP Enforcement Team for Take-Two Interactive Software, Inc., parent company of Rockstar Games.” That line establishes the legal standing of the filer. Take-Two owns the rights through its Rockstar Games label, and the IP Enforcement Team acts on its behalf.\nThe target is specific. Take-Two asked for the removal of the ItsNotRexed repository and more than 2,900 forks tied to an unauthorized project called Leonida. The repository described itself as “A Native PC Recompilation Of The Xbox Version Of Grand Theft Auto 6.” Forks are copies that other users make of a repository, so a notice that covers the parent and its forks aims to remove the whole tree of copies rather than a single page.\nTake-Two also laid out a sequence of events. According to the notice, stolen game files from an Xbox Series build were publicly distributed on November 20, 2026. The Leonida repository opened the following day with the aim of running that version on PC. In other words, the company frames Leonida as a downstream product of a theft, not as an independent engineering effort.\nWhat the notice leaves out is just as telling. It contains no statement about an official PC edition, no platform roadmap and no release window. It does not name a storefront. Any reader who finds a Q1 or any other date in the document is reading something into it that the text does not say. The notice is a copyright enforcement document, written to get content removed, and it does that job without making product announcements.\nSeparating the verified record from the rumor mill is the most useful thing a news piece can do here. The table below sorts each claim in circulation by what the cited records support. Note that “unconfirmed” in this table does not mean false. It means no official source has stated the point.\nThe pattern is easy to read. Everything about the leak and the takedown is documented. Everything about a PC product is silent. When a search query asks whether GTA 6 PC is confirmed, the honest answer today is no, and the DMCA filing does not change that answer.\nThe sequence moved fast. Rockstar Games launched Grand Theft Auto VI on PlayStation 5 and XBOX Series X|S on November 19, 2026. One day later, per Take-Two’s notice, stolen Xbox Series build files started circulating publicly. A day after that, the Leonida repository went live. By the time GitHub logged the takedown request in its archive under the date November 24, the project had gathered thousands of forks.\nThe compression is the story. From launch day to a repository with thousands of forks took about a week. Take-Two’s enforcement team then needed only days to file against the whole network, and it kept filing into December. That cadence tells readers more about the company’s priorities than any single sentence in the notice does.\nA recompilation project takes compiled game code, translates it into a form a different processor or operating system can run, and builds a new executable. Console builds for Xbox Series hardware target a specific system. A native PC recompilation tries to make that code run on Windows without an emulator in betwe",
    "pub": "2026-12-04T11:27:22+00:00",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPLV95OGREOHg1Tmk1YmpIelBXT2tObjRScVZoUEhpWkIzOFd0MHdCVlp5dXFmZzE5VndkOFpuYjJBbGVSazhqOFpNd2RVeC1jR3ZiX2d2Q3lNNUtuRXNLMVVTWmtqSXpYVWtSZ1pKaXdTMEJPT0J6UVZ3MnpFWDVZeWFNaktmaFpNRXNnRGpOYlFVSm5uRGtqYU9QWkM4c005c0lfSUxkb2pPRGxXMVB1T0VBTQ?oc=5",
+   "s": "Nordpresse",
+   "d": "2026-12-04T06:45:00+00:00",
+   "lang": "fr",
+   "t": "GTA 6 : la soluce pas à pas de « Clean Getaway », où toute la fuite se joue au lavage automatique",
+   "u": "https://nordpresse.be/gta-6-la-soluce-pas-a-pas-de-clean-getaway-ou-toute-la-fuite-se-joue-au-lavage-automatique/",
+   "img": "https://nordpresse.be/wp-content/uploads/2026/12/illustration-105370.jpg",
+   "chapeau": "À Leonida, la police ne poursuit jamais une voiture propre : elle part du principe que son propriétaire a quelque chose à perdre.",
+   "txt": "La mission se lance par un appel de Raul Bautista, juste après un braquage qu'il qualifie de « globalement réussi ». Jason et Lucia doivent quitter Vice City avec le butin, cinq étoiles de recherche et une berline couverte de boue.\nLa plupart des joueurs échouent parce qu'ils roulent vite. C'est précisément l'erreur. Le titre de la mission est à prendre au pied de la lettre.\nLa mission rapporte 6 000 dollars et une carte de fidélité du lavage que Jason gardera dans son portefeuille jusqu'au générique de fin.",
+   "pub": "2026-12-04T06:45:00+00:00",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcG1xSkl0cGQxSFp6Q09PV0ZkYVFOQVI0QS1sLWh5Q3BXN0JrcUJYY2JIWEdYOUpEUl9xYTlMTlJuZUF1NUUzRG9vXzMyLTJWUXJQSTBlYmVwWEpiVWVvemxERkdpdWRCQXZIdzhVd3I0dDZMZjNWS3hsUHMyR2otYmkwd05JQWdnV2gyZy1TcnY3TkJtUm95c0NGUnNYdEVlZEdPNlluMnA0QVJBejBaMXFhYTVyVHJvcnc?oc=5",
+   "s": "TweakTown",
+   "d": "2026-12-04T05:50:07+00:00",
+   "lang": "en",
+   "t": "GTA 6 is now booting on a base M5 Mac thanks to the leaked Xbox build",
+   "erreur": "HTTP Error 403: Forbidden",
    "cyberleek": true
   },
   {
@@ -507,15 +565,6 @@
    "cyberleek": true
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQU04tbkJCN3BiQk1aMUdqQmZ4Nk9wXy1kd3YwcV91U012SmdCWGVVOG1keE1ZS0p4SEt0V0x5aDV6b3FJb2JYcEZ1VVhNdm5ETzJubnFHMk5oX2VNcUNaN2N6U1d0QXlXOHlSQXJqN0hvdUpic3NDZEdfa1BkbUJFaklKa0lORGVBTm5CN3ZTX05MNDhIZmRTcng3QVo1TWNGTHQtVU1MdkMwQ0laa1NF?oc=5",
-   "s": "Notebookcheck",
-   "d": "2026-12-03T09:47:00+00:00",
-   "lang": "en",
-   "t": "GTA 6: Exclusive Reddit giveaway – how to enter and what you can win",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQY3FtaFl2NlBUNUtCSFBLeUwzek1kcE5tdFJ4UDVtdHpKbHh4ZThfaTJxbFU2dlJhSkozd2JVSHlvbnR6X1Vnbm55bENmaFR1THcyYWlJVEhnWU9HRFdFVjZ2THJwclVQRlJ6V3c2dHczX2wzTV9vVC1HMXpkVjhRQ3RrX01mWkZwS19zc0Y4MGRwelhKd0F3TDZwdmZRZk9wU0JpRnNTanEyVnNHNllKeWRWbjN2MmNBRmY5d3VLSjdDRHdxRV94RFVueFlxcHZZV1hyZlJiOHIwUUU?oc=5",
    "s": "IGN France",
    "d": "2026-12-03T08:41:00+00:00",
@@ -560,7 +609,7 @@
    "d": "2026-12-02T08:29:36+00:00",
    "lang": "fr",
    "t": "Les premiers détails de GTA 6 Online ont été révélés",
-   "erreur": "429 : passage suivant",
+   "erreur": "HTTP Error 403: Forbidden",
    "cyberleek": true
   },
   {
@@ -642,6 +691,24 @@
    "cyberleek": true
   },
   {
+   "gn": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzcDRnUUZ4NExKZEZCS2EyZEZ3RU5pZFpYekVzSEowRDYxSmZZbEZGY3ZabnRSWG1GeU9oUlZaRUVYS282Vkh5YXdxY29WSmp2UC1qaTBpMEhtTGR5ZndkMzB3OHlTaHlI?oc=5",
+   "s": "Yahoo Finance UK",
+   "d": "2026-12-02T00:06:37+00:00",
+   "lang": "en",
+   "t": "CyberLeek USD (CYBERLEEK-USD) cryptocurrency profile and facts",
+   "erreur": "HTTP Error 404: Not Found",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40ejRFLVV5dzV5YWN1U25iUW5HQTZuQUFsbHkySUlmeFNmajRncWpZOEZPWjlPakNBWF85NUVBdHFUWklpWlVWWTU4YWlaNG1sOXJhcm1lZTdxSDg1YUROa0FFekF5YXZ3?oc=5",
+   "s": "Yahoo Finance UK",
+   "d": "2026-12-01T18:52:39+00:00",
+   "lang": "en",
+   "t": "CyberLeek USD (CYBERLEEK-USD) price history and historical data",
+   "erreur": "HTTP Error 404: Not Found",
+   "cyberleek": true
+  },
+  {
    "gn": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVUlIZmxoNzJjOHE2dEpqU2NsX3Z2WkpvdGlaQ0pfMU9mRXdXVmRFMGIzeUdSQVBYYm95Sng2S3FDVXZ0SVhPZjBQS3pyX29BQkhxTGZqYXlDV05lc1dJcGpKWFZHNS1SNHIwNk5sOGNEdkFPbFp6ZEk5RkVsUzlweC1hV2ZwWGFMbW9LazE0QjJCcEF5bTVleFdPc0M5SkpRV3pvalduSTlfTzNkQ1ZiSA?oc=5",
    "s": "Clubic.com",
    "d": "2026-12-01T15:12:00+00:00",
@@ -673,7 +740,7 @@
    "d": "2026-12-01T13:07:34+00:00",
    "lang": "fr",
    "t": "GTA 6 inclut un « œuf de Pâques » lié à la fuite du jeu en 2022",
-   "erreur": "429 : passage suivant",
+   "erreur": "HTTP Error 403: Forbidden",
    "cyberleek": true
   },
   {
@@ -682,7 +749,11 @@
    "d": "2026-12-01T03:23:00+00:00",
    "lang": "fr",
    "t": "Cours pour CyberLeek aujourd’hui",
-   "erreur": "429 : passage suivant",
+   "u": "https://www.binance.com/fr-AF/price/cyberleek",
+   "img": "",
+   "chapeau": "",
+   "txt": "",
+   "pub": "",
    "cyberleek": true
   },
   {
@@ -742,35 +813,12 @@
    "s": "La Crème Du Gaming",
    "d": "2026-11-28T20:00:22+00:00",
    "lang": "fr",
-   "t": "GTA 6 sur PC : une fuite majeure chez Microsoft sur le point d'accélérer le portage du jeu",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQRHVJWjExS0R0U0dBSGJfeTEtd2xsQm40dFdmLWF4ZnVvVy0yWjFtZFMxRE5qT0NGdGFWa0lqbU5mdTdQVTdKT1p5amgzdjladU8zR2pndjRfYm9JajRzM0V4X3hWMmlycmVTZ3lTSVBrUWVjcDdnLVBpc3V3S2FfQlJxcW5QOXEzaE04VGVFUlNaZXI5LVR6RVZLWWhHZndEcHBKZnQzeTlHTkNaMVRRTGZSYUFySjhaZmJfSXBvUi13cXQzNXJRMnp1VW5ObktnSVdIUk90dTh1c3ZoUkJ3M0xmd3hUQmFIaEhTQk1EcUxGLTNvbGt0Uk9oRDFfbjNsbl93T2pNandKcTdrRkpiWTZfU3IyMEk?oc=5",
-   "s": "La Crème Du Gaming",
-   "d": "2026-11-25T06:30:00+00:00",
-   "lang": "fr",
-   "t": "Quelques heures après la dernière fuite de Cyberleek, les moddeurs ont déjà réussi à lancer GTA 6 sur PC et les progrès s'enchaînent",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUm5GenBUVUViVzJER0R1bk9jUE1OcEUwM1RYcGtoZ3FYaFQySk5FeEQ2NGUtLWFiUDRXclZHcm5UNVJIOUotZHVzZ1pYcXMxMDBDbEMwQ1F6TEtCbFh4c2t2REloR1JMMTZNZlIwX2FzdE16MzQ0ZXlSWW1EdDNKb0tsYm1qTVZHeUpSZ3hWOUwtcDRKR3hGS2RkbmtRaTVOalpwdDV1OXZUbkE2V0EzMnE0WHZuWjB6VlA2aDZ6bUdWbWszM0FfVVZkQjFhanhQQ3pMbXVMbzE5WlZRcHNqSlc2NHlDT2k4QVgwZ1h0Q2kyeWIydXNv?oc=5",
-   "s": "La Crème Du Gaming",
-   "d": "2026-11-24T08:00:00+00:00",
-   "lang": "fr",
-   "t": "Cyberleek passe à l'acte et publie l'intégralité de GTA 6 sur Xbox et veut désormais le faire tourner sur PC",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVXNpV1YwSjJIX0xBMjVQLVY1R0lEYzh1bTYxbnBRVjVlaHZhVE1CT3ZGbHNlQTBoMDgyOEZaRHo0Ni1fMXJpeFNZMjlibjFjVjllM29jUXV6WTBBNGJadkJGcExsaTJURDV6WnlZbHhVMzZCb09WRmpyM1Uwd05NTW1nMkJJQkp0UUdLd2hiQ1ZJajNNcHZRMnJaQl8waG4yaFp6N0VjRnhMMjMyWWtTTUptdlZScGd3UUtsN1hEV3lhdmwwamFwZmJpczJ0TXVjNFJxUzJqODRYNThKTXRjWTh4M0JDcGtK?oc=5",
-   "s": "Notebookcheck.fr",
-   "d": "2026-11-24T08:00:00+00:00",
-   "lang": "fr",
-   "t": "Cyberleek publie le .exe de la version Xbox de GTA 6, augmentant les chances de voir un portage jouable sur PC",
-   "erreur": "429 : passage suivant",
+   "t": "GTA 6 sur PC : une fuite majeure chez Microsoft sur le point d",
+   "u": "https://www.lacremedugaming.fr/jeux/gta/gta-6/gta-6-sur-pc-une-fuite-majeure-chez-microsoft-sur-le-point-daccelerer-le-portage-du-jeu-236259.html",
+   "img": "https://sf.lacremedugaming.fr/wp-content/uploads/creme-gaming/2026/11/gta-6-sur-pc-une-fuite-majeure-chez-microsoft-sur-le-point-daccelerer-le-portage-du-jeu-1200x660.jpg",
+   "chapeau": "Fin 2026, la fuite d’un Xbox GDK interne chez Microsoft affole les modders de GTA 6 et les joueurs PC en attente d’un portage. Entre percée technique et mirage juridique, ce dossier explosif pourrait rebattre les cartes.",
+   "txt": "Fin 2026, la fuite d’un Xbox GDK interne chez Microsoft affole les modders de GTA 6 et les joueurs PC en attente d’un portage. Entre percée technique et mirage juridique, ce dossier explosif pourrait rebattre les cartes.\nAlors que GTA 6 vient tout juste de sortir sur PS5 et Xbox Series X|S , les joueurs PC scrutent le moindre indice d’un futur portage. Après la diffusion par le leaker CyberLeek d’une build Xbox quasi complète, un nouveau dossier brûlant s’ajoute au feuilleton : la fuite d’une version interne du Xbox Game Development Kit , le fameux Xbox GDK de Microsoft .\nCe kit de développement, normalement réservé aux studios sous NDA, détaille en profondeur la façon de programmer pour les consoles Series X et S. Selon Notebookcheck, l’accès à ces fichiers pourrait lever plusieurs blocages techniques qui freinaient jusque-là les projets de portage PC non officiels de GTA 6 . Mais jusqu’où cela peut-il vraiment aller pour les joueurs Windows 10 et Windows 11 ?\nLe Xbox GDK existe en deux volets : une partie publique orientée Windows, et une couche spécifique aux consoles, livrée uniquement aux développeurs approuvés. La fuite actuelle concernerait justement cette brique console, avec documentation et outils internes pour l’architecture RDNA 2 des Xbox Series X|S .\nPour les équipes qui dissèquent la build Xbox de GTA 6 , c’est potentiellement un changement de dimension. Jusqu’ici, elles devaient deviner comment compiler les shaders, ces petits programmes qui disent au GPU comment afficher chaque surface. Avec le GDK, elles disposent d’un manuel technique détaillé sur la façon dont les jeux Series X et S gèrent ces shaders et le pipeline graphique.\nSur le papier, le premier gain concerne justement cette compilation de shaders. Au lieu de bricoler des conversions au cas par cas pour chaque GPU Nvidia , AMD ou Intel , les modders peuvent s’appuyer sur les mêmes schémas que ceux pensés pour la console, puis les adapter de manière plus systématique. Résultat attendu : moins de micro-freezes et de gros pics de compilation au lancement des missions.\nLe GDK décrit aussi comment les consoles gèrent le ray tracing , que GTA 6 affiche déjà, y compris sur la plus modeste Series S. En comprenant mieux ces réglages, les projets comme Leonida peuvent tenter de transposer l’éclairage avancé sur PC sans faire chuter le framerate à quelques images par seconde. Mais les obstacles majeurs restent là : la Xbox utilise une mémoire unifiée alors que le PC sépare RAM et VRAM, et aucun code source de Rockstar Games n’a fuité. On parle donc toujours de recompilation partielle et de reverse engineering, pas d’un portage propre.\nAu 28 novembre 2026, les trackers spécialisés sont clairs : il n’existe ni version PC officielle de GTA 6 , ni port non officiel stable jouable de bout en bout. Au mieux, certains travaux lancent les menus et commencent à afficher des quartiers de Vice City avec un framerate catastrophique. Pour le grand public, ce n’est pas jouable.\nSur le plan légal, Take-Two multiplie déjà les demandes de retrait DMCA contre les projets de portage hébergés sur GitHub, ce qui confirme sa volonté de verrouiller le dossier. La fuite du Xbox GDK pourrait accélérer les expérimentations des modders sur GTA 6 , mais elle ne change rien à la feuille de route officielle de Rockstar Games . Pour l’instant, les joueurs PC devront se contenter d’observer de loin ces avancées techniques et attendre l’annonce d’un véritable portage commercial.",
+   "pub": "2026-11-28T20:00:22+00:00",
    "cyberleek": true
   }
  ]
