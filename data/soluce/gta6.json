@@ -534,9 +534,45 @@
     "d": "Yasmani side mission: find and steal the Gold Blammer necklace in a Rockridge shop.",
     "h": ""
    }
+  },
+  {
+   "id": "gta6-s-the-final-flush-dr-merle",
+   "game": "gta6",
+   "type": "side",
+   "order": null,
+   "chapter": null,
+   "nom": "The Final Flush",
+   "trophee": null,
+   "spoiler": 1,
+   "missable": false,
+   "steps": [
+    "Scanner l'affiche « Stop! Don't Flush » (scan WAiNK), par exemple près des toilettes d'un camping à l'est de Watson Bay ; répondre TRUTH au SMS.",
+    "Rejoindre Frank's Waffles à Tequesta et suivre le Dr Merle en van jusqu'à la station d'épuration de Gloriana Key.",
+    "Monter d'un étage, activer la console, percer le sol ; suivre Dr Merle dans la chambre."
+   ],
+   "tips": [
+    "Récompense : hausse permanente de l'endurance (valeur exacte non publiée)."
+   ],
+   "sources": [
+    "https://www.pushsquare.com/guides/gta-6-the-final-flush-dr-merle-meet-at-franks-waffles-walkthrough",
+    "https://www.magicgameworld.com/?p=151170"
+   ],
+   "verifie": true,
+   "updated": "2026-12-06",
+   "fr": {
+    "t": "The Final Flush",
+    "d": "Mission secondaire du Dr Merle : hausse permanente de l'endurance.",
+    "h": ""
+   },
+   "en": {
+    "t": "The Final Flush",
+    "d": "Dr Merle side mission: permanent stamina increase.",
+    "h": ""
+   }
   }
  ],
  "hub_articles": [
+  "2026-12-06-the-final-flush-stamina-gta6",
   "2026-12-06-easter-eggs-skunk-ape-tour-radio-gta6",
   "2026-12-05-pay-abes-fee-vice-city-gta6",
   "2026-11-28-yasmani-payday-loan-jobs-gta6",
