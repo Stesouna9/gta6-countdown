@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-06T18:12:35+01:00",
+  "updated_at": "2026-12-06T18:17:40+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -211,6 +211,23 @@
       "embed_type": "x",
       "cta": "Ouvrir la publication sur X",
       "post_text": "Rockstar may be planning a Liberty City DLC for GTA 6, as a modder managed to load the zombies mini-game map."
+    },
+    {
+      "id": "rockstar-vice-city-dreamin-radio-album-2026-12-04",
+      "title": "GTA 6 : Rockstar annonce l’album Vice City Dreamin’ pour mars 2027",
+      "summary": "Le Newswire de Rockstar annonce Vice City Dreamin’, un album attendu en mars 2027 qui réunira la collection complète des morceaux diffusés sur CircoLoco Records Radio dans GTA VI. Cette station du jeu est consacrée à la house et à la techno underground ; Rockstar n’a pas donné de jour précis pour la sortie.",
+      "url": "https://www.rockstargames.com/newswire/article/o3953831k8932o/circoloco-records-presents-vice-city-dreamin",
+      "author": "Rockstar Games",
+      "status": "Officiel",
+      "published_at": "2026-12-04",
+      "checked_at": "2026-12-06T18:17:40+01:00",
+      "evidence": "Annonce publiée sur le Newswire officiel de Rockstar le 4 décembre 2026 ; le texte confirme la sortie en mars 2027 et la collection complète des titres de CircoLoco Records Radio. Visuel hébergé par le Newswire vérifié en HTTP 200 (JPEG 3840 × 2160). Aucun chiffre de portée ajouté.",
+      "visual": "Album officiel",
+      "image": "https://media-rockstargames-com.akamaized.net/tina-uploads/posts/o3953831k8932o/6dda740680d818e4e66f5cf06d2e7cf964d1b2a2.jpg",
+      "image_alt": "Visuel officiel de Vice City Dreamin’ : logo CircoLoco Records et coucher de soleil violet sur des palmiers",
+      "image_credit": "Artwork officiel : Rockstar Games / CircoLoco Records",
+      "platform": "Rockstar",
+      "cta": "Lire l’annonce Rockstar"
     },
     {
       "id": "x-2128610227314475195-budget-musique-gtalphaintel",
@@ -9560,6 +9577,11 @@
       "at": "2026-12-06T18:12:35+01:00",
       "label": "Passage Claude Haiku (Matière X, veille 2 h)",
       "summary": "Aucun sujet ajouté. data/x_alertes.json ne contient toujours aucun post (posts: [], maj 05/12 16 h 02 UTC : relevé périmé de plus de 24 h, à relancer depuis le Mac). Presse (data/presse.json) : corroboration seule, aucun post social à reprendre, donc rien retenu. Pas de navigateur, aucun post X ni message à un tiers."
+    },
+    {
+      "at": "2026-12-06T18:17:40+01:00",
+      "label": "Passage Codex (veille permanente, étapes 1–7)",
+      "summary": "1 item officiel ajouté depuis le Newswire Rockstar (4/12) : Vice City Dreamin’, album prévu en mars 2027 avec la collection des titres de CircoLoco Records Radio de GTA VI. Visuel original du Newswire vérifié HTTP 200, JPEG 3840 × 2160. data/x_alertes.json reste vide et périmé (maj 05/12 16:02 UTC). X : flux public récent non récupérable ; Instagram : accès direct indisponible, l’index du profil indique une publication du 4/12 sur cette annonce, confirmée par le Newswire ; TikTok : accès bloqué par robots.txt. Aucun autre sujet vérifiable, aucune portée inventée ; l’annonce Players’ Voice repérée sur X est antérieure et sa date de clôture est incohérente, donc non reprise."
     }
   ],
   "coverage": {
