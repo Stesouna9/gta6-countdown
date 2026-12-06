@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06T09:35:51+00:00",
+ "maj": "2026-12-06T09:56:05+00:00",
  "articles": [
   {
    "gn": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTWNTc1lPSkJxYmMzMG1ET2dHN1RUMTBLNjlLd0lBRDRMNmZseGpJZ0tmZU0wTDgxS1lTQTFvak9yZ2hhTXZQRXROS3UwMDVpMV9xV0lVWS00Zjd2RDZsMTY1UmpVUkdKNUlEbDVTVHdFNGlGeUM2MUh5MDFybndFcm0yYThRdVlIUzRLeWRGWDBmc3hWOGpaWDljWm5NLWgwMUI3aEdsSjhLQ2ZFLThiT1RyX2ZrbHFUVGVtYmVZOVdCMk1ZOGt0Xw?oc=5",
@@ -7,7 +7,7 @@
    "d": "2026-12-06T09:30:09+00:00",
    "lang": "fr",
    "t": "Un avertissement pour GTA 6 : quand Red Dead Redemption 2 échoua à être Game of the Year",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "HTTP Error 429: Too Many Requests"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNDFqYXJFSnZjZWJWd2tVWGZMYU1HRER6eERab1ZNVHlTSEY5cW42bzIyRmJOcUJfamNXcHUwbnlSNHhYbWR3V19Lc3VtQUhxalVDYlRWelQxVUh0bVA3S1pVS1BqOE9YT1JCZGZxNEJvZWlLMFBLRnlQbW9GaE02RmNR?oc=5",
@@ -15,7 +15,15 @@
    "d": "2026-12-06T09:26:42+00:00",
    "lang": "fr",
    "t": "GTA 6 : la neige découverte dans les fichiers du jeu, GTA Online en vue ?",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVzZZUUJQRUZ6aWxUWnVxREN2X0VaaWdyY2MwNVRBa2Myd0pINTdQRU1TdFpKUHpudUdBLUw4ZEp4ZmJ4aVRwTGZBSkRqbnZ4OWdob1lNYjFPTzhiLXVKbUkwamxmc2s1ZjRCUkMtenl1OXpHWTh4R3JpWU8xUm5sZkdycVI4ajZYRlFz?oc=5",
+   "s": "Aleteia",
+   "d": "2026-12-06T09:00:00+00:00",
+   "lang": "fr",
+   "t": "GTA VI ou l’art de ne pas subir les règles du jeu",
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZHJ1LTZVOFlQUTBFZWFmdVByWldIemZCVjd1N09tX3hUTmhZeUpZSWNjYzNjR25ONTVDYURmWlY4WWtjVXRXTG1FRmd0R1otbXFacDJzUHJzTDlSVFRSZ2pLTTItZ0pYTjBCMC1QZFdvQnNKT1ZqNUdGMkJWdHRiLWsxVmRkTGdUd3lqcA?oc=5",
@@ -107,7 +115,7 @@
    "d": "2026-12-06T07:54:58+00:00",
    "lang": "en",
    "t": "7 Best Unique Assault Rifles in GTA 6 Ranked",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVGZjUDBXa0UtbGtuRXJjWUdteUo1c2pTbUtkVDRFZGk0ZE1GRy1TZEtsUFN2Y2FkVVdpbk5zSGx2NEt6SUFiLVc1dWVHcGNuU0Y3UTkzY1dKRXpQbVJDVExMUHFyUXdCZmM2YnI3YWhPV1A0Yng1ZFVxQldlVVdRS3ozRlc?oc=5",
@@ -176,7 +184,7 @@
    "d": "2026-12-06T06:22:45+00:00",
    "lang": "en",
    "t": "GTA 6 Mission: Don Gone",
-   "erreur": "<urlopen error [SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1129)>"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSUkwa181b0tOTHp1Mlg3QkJMRUpXcWR5Q3lOenFnbUlrbjFfUDlTQlRpTXZYa2Y5bV9tYUxNTWs4ZWdlT2hJNXNiN2JsT2pxVlRHYzlrUktUaUxid3ZHYllSb2RpRzIwaHhNajJlRUgtdWVQaHIxZzBfNHB2N1k2ZHQzVHozb0NqYi00ZlBsd29vbWlPRjJlUVBR?oc=5",
@@ -196,11 +204,7 @@
    "d": "2026-12-06T06:19:35+00:00",
    "lang": "fr",
    "t": "GTA 6 : trois animations pour interagir avec les objets",
-   "u": "https://karlobag.eu/fr/technologie/gta-6-rockstar-cree-trois-animations-pour-chaque-interaction-avec-les-objets-afi-ykbld/",
-   "img": "https://karlobag.eu/images/upload/072ww.jpg",
-   "chapeau": "Rockstar a créé trois variantes d'animation pour les interactions avec les objets dans GTA 6, selon que les deux mains ou une seule sont libres.",
-   "txt": "",
-   "pub": ""
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWa1JlTWVLbEZYUkplRnF6aVZ2YXhuczdhd2FHX0lyaXFTQ1dfaEZXcGJabzJ1NDZIUFNVc0dYSzR5bEtkRldSb3RGczZvYXNHUnNsSS1iTHpHTnF0bzAtYzA3TFVzdw?oc=5",
@@ -269,7 +273,7 @@
    "d": "2026-12-06T05:23:57+00:00",
    "lang": "en",
    "t": "All GTA 6 Collectible Cards In Lummox County",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV0phX2RiWURhdXZraC1KWU83aWx3eC1vbFdCcHAySkgyS1VqeXhSdmt2U1gyczg2X2VkQlgzc3J1R3pIX1QtYVcyd2lzd2wtWUt1cjJJZmo0NUhmSUJqRDVmbG8zcW5uR2ZwdFFoNU95a2IzMDJWTHhydVZoYzlQdWZCZFZDODRfNHE4Tk1ZV3hvc0htalUyRmEyWQ?oc=5",
@@ -277,7 +281,7 @@
    "d": "2026-12-06T05:22:37+00:00",
    "lang": "en",
    "t": "All GTA 6 Collectible Cards In Leonard County",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUEpPX21EYlNhWVFNSTVXVTB1S2xiTTMwZlJ2SjlGSVNNTFh2VUxUeHVaU1hkQjZZZnRjcHFyekVEVGdtMV9iVkZzQVdGWVFvQ2lTQkdQRncyTE1QQkRlMlVqQ0lTU0cwZ0RhWGxZZjZNWkV3Y1hKaFZ1c2t5U2p6WmdmSFJxUUU?oc=5",
@@ -285,7 +289,7 @@
    "d": "2026-12-06T05:19:13+00:00",
    "lang": "en",
    "t": "How To Solve The Four Horses Monument Puzzle In GTA 6",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wM3AwZGxZaVpjZ1U1SGhEX0pFUVNlQlNUMHNFcEZ5MUVraFVUckVLYzVqaExEbXhZUWdfSy1UYkh0dF9rRm9LcmhRVl9fRGQyVGZxSERvTEtGSjFPOWVHY0dST2pVRnJpUF91OVFHUnY2VVFHMkxpSWdRU2lXQQ?oc=5",
@@ -293,7 +297,7 @@
    "d": "2026-12-06T05:16:17+00:00",
    "lang": "en",
    "t": "All Underwater Burg Facility Locations In GTA 6",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOU29PM0plWGV0cGZoX0tMRGdJS0ZiNHJjb3VQOGlrMGlJWkhKa3lOaFE2LVFtQ3lIYUpGemNwcXp5VzRRNktZMzR4dlhGOWoxbGw5MFE2dTlCeGxHRVpmaEl2THFRQlRFQndBMUJycjREWmJVVm9BWW14cW0zcUZmS2k1d3hlYnUxZFMwM1NlSGRuWUtW?oc=5",
@@ -333,18 +337,6 @@
    "pub": "2026-12-05T22:11:52+00:00"
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPMEw0VWNYMTdTZjdlNUxySk41ZVZkTzQ5OVM5NFNadVFRTk55ek9oNWpyN2JhaU9rT2xBZEZjM1VkNDZ3MUhtUS1lWklxSUlIdThVYWVWVUFfWGJSLS1qN2dMcEZwbEFvYVpnUVd3NVZNQUUzN1JMMldXRW5qTU1rMXBjQ05QQVl0UF9jOGdQX0dDU1JHcG1NakVFanhLbTdxa001ZVVqbGZDeDdxSzB2d3NsbEpqQzdJSmJiZGM5eVdQSUZqUVBKVTlUbUl2dEJ3ZVMwVF8zUEFUMTlZUjFPd2ZUdFBPWDlGQm5ONHFtdmVoUkFNU2NGZVBjM1gyam0yU3VxbUtQOGxnZmNKaUFlV1VEUjVvOXlBRm1qV1ZrMmJoYVNYNkdvM0tUc0JtZHBkenRxWWtR?oc=5",
-   "s": "Les Numériques",
-   "d": "2026-12-05T22:00:00+00:00",
-   "lang": "fr",
-   "t": "Rockstar confie à la Bibliothèque nationale de France un disque dur contenant des documents inédits sur la création de GTA 6 et les anciennes versions du jeu",
-   "u": "https://www.lesnumeriques.com/jeux-video/rockstar-confie-a-la-bibliotheque-nationale-de-france-un-disque-dur-contenant-des-documents-inedits-sur-la-creation-de-gta-6-et-les-anciennes-versions-du-jeu-n269268.html",
-   "img": "https://cdn.lesnumeriques.com/optim/news/26/269268/bc21e959-rockstar-confie-a-la-bibliotheque-nationale-de-france-un-disque-dur-contenant-des-documents-inedits-sur-la-creation-de-gta-6-et-les-anciennes-versions-du-jeu__1200_678__256-0-1856-840.webp",
-   "chapeau": "Rockstar Games a confié un disque dur à la Bibliothèque nationale de France (BnF) avec dessus des documents inédits sur le développement de GTA 6. De quoi découvrir les premières étapes de création du jeu vidéo alors que le studio étasunien garde habituellement ces informations secrètes.",
-   "txt": "C'est à la bibliothèque François-Mitterrand, dans le 13e arrondissement de Paris, qu'Alex Hadjadj, vice-président de Rockstar en charge de la technologie, a remis les archives de GTA 6 . Xavier de Rosnay, membre du duo français Justice à qui l'on doit la bande originale de GTA 6 , est aussi venu déposer la musique du jeu auprès de la BnF.\nPhilippe Lonné, directeur général de la BnF, explique que le disque dur regroupe des esquisses, des documents préparatoires et des versions de travail. On parle de \"documents internes jamais montrés, jamais rendus publics\" . Le studio a notamment sélectionné des textes et des images sur la création des personnages et de l'univers de GTA 6 .\nIl faut dire que Rockstar a commencé à plancher sur GTA 6 en 2015, même si une grosse partie des développeurs a rejoint le projet après la sortie de Red Dead Redemption 2 en 2018. Et forcément, beaucoup d'idées ont été écartées en plusieurs années de développement.\nRob Nelson, responsable du développement chez Rockstar, a expliqué cet été que le studio avait envisagé plusieurs possibilités au niveau des protagonistes avant d'opter pour un couple à la Bonnie et Clyde avec Jason et Lucia. Un choix qui a convaincu les joueurs depuis la sortie de GTA 6 .\nQuant à la création de Vice City, les équipes de Rockstar ont d'abord pris énormément de photographies en Floride pour déterminer quels endroits intégrer à la carte. Les scénaristes ont ensuite imaginé des personnages dont les activités et l'histoire donnent aux joueurs des raisons de parcourir ces différents lieux.\nPour rappel, la BnF conserve environ 25 000 jeux vidéo puisque le dépôt légal concerne aussi les documents électroniques depuis 1992. La bibliothèque garde deux exemplaires de chaque titre, dont un pour la consultation. Il est même possible de jouer à d'anciens jeux via des émulateurs.\nSauf qu'en jouant à GTA 6 , impossible de savoir quelles idées Rockstar avait en tête il y a dix ans, à quoi ressemblaient les personnages ou quelles parties du scénario ont été abandonnées. Jean-Charles Bédague, directeur des collections de la BnF, fait justement le parallèle avec les manuscrits de Marcel Proust dont les chercheurs étudient les passages raturés pour comprendre comment l'auteur en est arrivé au texte que l'on trouve dans les librairies.\nLe principe est donc le même avec les documents de Rockstar que les chercheurs consulteront dès le début de l'année 2027 avec une autorisation. Pour le moment, le studio n'a pas précisé si le disque dur contient d'anciennes versions jouables de GTA 6 .\nEt si vous passez près de la BnF, le cinéma mk2 Bibliothèque expose gratuitement des objets de GTA 6 jusqu'au 30 décembre. On trouve notamment des reproductions de vêtements du jeu et des équipements sportifs aux couleurs des Vice City Manatees.\nSuivez toute l'actualité des Numériques sur Google Actualités et sur la chaîne WhatsApp des Numériques\nEnvie de faire encore plus d'économies ? Découvrez nos codes promo sélectionnés pour vous.",
-   "pub": "2026-12-05T22:00:00Z"
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNS2lDckltNi1ybW5FWF9rS1VpZUlBbVhVWEEtMDJDMndhQi1qbkNNNU4yV2dycWt2ZE9nalc3V0xDa2tKbGdUMTRLN3R3LThHWjUtRERFZkNUaU9LY3JaVHdLcjZxMVFmNzh2RGxkRUl1STFpZnlsNkNjcW1paEp5blMza2hJeDg?oc=5",
    "s": "pro-gamer.fr",
    "d": "2026-12-05T19:44:47+00:00",
@@ -362,7 +354,7 @@
    "d": "2026-12-05T13:48:19+00:00",
    "lang": "en",
    "t": "These ‘GTA 6 Online’ Leaks Can’t Be Trusted But Do Raise A Key Question",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -410,11 +402,7 @@
    "d": "2026-12-04T17:00:05+00:00",
    "lang": "en",
    "t": "GTA 6 PC Release Confirmed in Copyright Complaint Against Unofficial Ports",
-   "u": "https://uk.pcmag.com/pc-games/168890/gta-6-pc-release-confirmed-in-copyright-complaint-against-unofficial-ports",
-   "img": "https://sm.pcmag.com/t/pcmag_uk/news/g/gta-6-pc-r/gta-6-pc-release-confirmed-in-copyright-complaint-against-un_gmn1.1200.jpg",
-   "chapeau": "Take-Two Interactive's copyright infringement notices against unauthorized GTA 6 projects say PC game modders are tinkering with game leaks 'prior to Take-Two's commercial release.'",
-   "txt": "",
-   "pub": "2026-12-04T17:00:05+00:00",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -462,11 +450,7 @@
    "d": "2026-12-04T08:56:00+00:00",
    "lang": "en",
    "t": "GTA 6 almost had three protagonists like GTA 5, new leak reveals scrapped character",
-   "u": "https://timesofindia.indiatimes.com/sports/esports/gta/gta-6-almost-had-three-protagonists-like-gta-5-new-leak-reveals-scrapped-character/articleshow/136446868.cms",
-   "img": "https://static.toiimg.com/thumb/msid-136446956,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-   "chapeau": "@Slant_Magazine) https://t.co/V5GBL04yHL",
-   "txt": "",
-   "pub": "",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -618,7 +602,7 @@
    "d": "2026-12-02T08:29:36+00:00",
    "lang": "fr",
    "t": "Les premiers détails de GTA 6 Online ont été révélés",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -679,7 +663,7 @@
    "d": "2026-12-02T00:06:37+00:00",
    "lang": "en",
    "t": "CyberLeek USD (CYBERLEEK-USD) cryptocurrency profile and facts",
-   "erreur": "HTTP Error 404: Not Found",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -688,7 +672,7 @@
    "d": "2026-12-01T18:52:39+00:00",
    "lang": "en",
    "t": "CyberLeek USD (CYBERLEEK-USD) price history and historical data",
-   "erreur": "HTTP Error 404: Not Found",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
