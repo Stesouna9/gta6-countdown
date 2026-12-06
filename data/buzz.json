@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-06T18:17:40+01:00",
+  "updated_at": "2026-12-06T20:15:00+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -9582,6 +9582,11 @@
       "at": "2026-12-06T18:17:40+01:00",
       "label": "Passage Codex (veille permanente, étapes 1–7)",
       "summary": "1 item officiel ajouté depuis le Newswire Rockstar (4/12) : Vice City Dreamin’, album prévu en mars 2027 avec la collection des titres de CircoLoco Records Radio de GTA VI. Visuel original du Newswire vérifié HTTP 200, JPEG 3840 × 2160. data/x_alertes.json reste vide et périmé (maj 05/12 16:02 UTC). X : flux public récent non récupérable ; Instagram : accès direct indisponible, l’index du profil indique une publication du 4/12 sur cette annonce, confirmée par le Newswire ; TikTok : accès bloqué par robots.txt. Aucun autre sujet vérifiable, aucune portée inventée ; l’annonce Players’ Voice repérée sur X est antérieure et sa date de clôture est incohérente, donc non reprise."
+    },
+    {
+      "at": "2026-12-06T20:15:00+01:00",
+      "label": "Passage Codex (veille permanente, étapes 1–7)",
+      "summary": "Aucun sujet retenu. data/x_alertes.json est vide et périmé (maj 05/12 16:02 UTC, posts : []), donc aucune publication X nouvelle à vérifier. data/presse.json (maj 06/12 19:14 UTC) ne contient que de la presse : elle ne suffit pas comme source d'un Buzz. Les annonces Rockstar déjà relevées (Newswire du 4/12) sont déjà dans items. Aucune portée ni statistique inventée."
     }
   ],
   "coverage": {
