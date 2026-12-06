@@ -1,6 +1,14 @@
 {
- "maj": "2026-12-06T01:22:09+00:00",
+ "maj": "2026-12-06T01:42:41+00:00",
  "articles": [
+  {
+   "gn": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOU29PM0plWGV0cGZoX0tMRGdJS0ZiNHJjb3VQOGlrMGlJWkhKa3lOaFE2LVFtQ3lIYUpGemNwcXp5VzRRNktZMzR4dlhGOWoxbGw5MFE2dTlCeGxHRVpmaEl2THFRQlRFQndBMUJycjREWmJVVm9BWW14cW0zcUZmS2k1d3hlYnUxZFMwM1NlSGRuWUtW?oc=5",
+   "s": "pro-gamer.fr",
+   "d": "2026-12-06T01:37:27+00:00",
+   "lang": "fr",
+   "t": "Zelda Ocarina of Time repasse n°1 devant GTA 6 sur Metacritic",
+   "erreur": "HTTP Error 429: Too Many Requests"
+  },
   {
    "gn": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mc3U1aUlJYWwwUWxHal9tS0Q0UHR3b2h5b1dtUXd3WjZVVHdFMXVWWDhCZXl2Z3U0TW1NTmc2bFRJbUlQOVJ2ZVQ5bEpMRVhnS2V4bk1QM0JHVVljdUd5ZWgzQ3VoTEI1RGdiNA?oc=5",
    "s": "SVG",
@@ -31,7 +39,7 @@
    "d": "2026-12-06T00:33:07+00:00",
    "lang": "en",
    "t": "8 Best Ways to Farm Cash in GTA 6",
-   "erreur": "<urlopen error [SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1129)>"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1YVGdtTGstU29TckFfLUdXY2JVNEc5NmQ3TUNiTXRVdGFIRThoT0xPZkVQcVNNRlNkcEJ3c194SXphZ2Z1WHVXZEQ0eTByVjY2endOci1jbw?oc=5",
@@ -39,11 +47,7 @@
    "d": "2026-12-06T00:20:41+00:00",
    "lang": "en",
    "t": "GTA 6 Player Pits Tiger Against Crocodile in Wild Encounter",
-   "u": "https://x.com/i/trending/2129226779948630500",
-   "img": "https://pbs.twimg.com/media/HYxdDwfXEAAh2gI?format=jpg&name=medium",
-   "chapeau": "Released on November 19, 2026, GTA 6's Leonida open world packs over 170 animal species with dynamic interactions, letting players trigger unscripted chaos like beach tigers and underwater sharks. Fans shared screenshots of the tiger-croc fight, scuba threats, and escaped pets near crowds, praising the game's freedom with comments like 'literally nothing you can’t do.' These moments highlight the advanced wildlife AI, from hunting legendaries to random swamp clashes, as players dive into every map corner.",
-   "txt": "",
-   "pub": "2026-12-05T14:49:58.117Z"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLTl1Q2ExV0ktaThZYjh5cVc2S2lXcEpYTDhPVjRfaDlEckFZbVI0VXI2ajZKUC1EbGpSbnlZNnB2SGZRVUJZN014R0FHanYyV2x6UkVtM1BHSEs3RE1jSE5tVzh0SHpxVDFCYldEYWFlbWFSNkRhYVFJaTRfNEZnb0V5SWJVQlk4eUJEQ3FodHZYM0NRcjJZbXNfbW54VHRjaU9Zdg?oc=5",
@@ -51,7 +55,7 @@
    "d": "2026-12-06T00:00:00+00:00",
    "lang": "en",
    "t": "Rockstar Donates Never-Seen ‘GTA 6’ Files to National Library of France",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWmUyRDlEdkRfekFWTzBUUnpyVHdtUkVwdUxrOEVvR3hMRXBuQTdIQmR0cjN3dEJDVFhqX3N6UTNuWlF5Rzl3eUtTdkhxSHhJUXZTMEVpaV9sVTRFbmItQjBxQ1M5ZkRuQ05TNmdHWjJ0amRXNGNiUVVlQ1pPXzJHVW41d3Q3bThHV1E?oc=5",
@@ -71,11 +75,7 @@
    "d": "2026-12-05T23:02:08+00:00",
    "lang": "en",
    "t": "9 Best Movie References in GTA 6",
-   "u": "https://www.imdb.com/news/ni66142213/?ref_",
-   "img": "",
-   "chapeau": "",
-   "txt": "",
-   "pub": ""
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1EakthRXdqMVJGV3JsMC1vU3R6aG93U0ZCTzB5dGhWZkNxR0VLTVpLTXRvTkFBeFBUSmRfTV91V2FGQm5tRzhXdG1EZWx4MzhybkJYeHF1dHZIeGU0RzRHRmtOSlNiUlBlelczLTNrSFRUc0tVOFE?oc=5",
@@ -151,28 +151,12 @@
    "pub": "2026-12-05T22:00:00Z"
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQSVpzbWhBeU1jQll6N3ZZaDhES2RaTDJEYXdwcl96cTNhUm9zdlVrWml3V01jQ05HWFJfdDdodENOU2h6M21NSnlSRVJpeDZia25PaTJPY195YkxTaFU2RlVMSklxdG1rZFk3cllhN3N2VG52aVZKMjdYU2g5OG1iSHpfOUR6N2hEV21MVVotOVRCZzhJY29ueE1seXE5b0lhUDE0TUtKX0dRNExrSk9QakZSRzRqd0RibURkaUc4aVNRQnY0V19vYWJHaWQ4NnR6SkJKRDdRNGJzTndxWXBDek41ZHZaQ25rVHV5Ty1wS051OC1kZElvREM4THpOWjJCY2FWMjVVb3N2d3pQRW14SXk0cnRxVnc5Vng2Sy1UT05GLW8ta1FEcVVnRXZKbllXN2dUV1h3?oc=5",
-   "s": "TechRadar",
-   "d": "2026-12-05T22:00:00+00:00",
-   "lang": "en",
-   "t": "GTA 6 devs say they want players ‘to be constantly presented with a feeling of wonder’ as they experience the ‘high-stakes’ and ‘quiet’ moments the game has to offer — ‘We’ve tried to play with people’s expectations’",
-   "u": "https://www.techradar.com/gaming/we-want-players-to-be-constantly-presented-with-a-feeling-of-wonder-gta-6-senior-design-director-hopes-players-feel-a-mixture-of-emotions-while-exploring-all-leonida-has-to-offer",
-   "img": "https://cdn.mos.cms.futurecdn.net/5gDdYZusaqkHstwdiJbPBS-1920-80.jpg",
-   "chapeau": "Grand Theft Auto 6 senior design director hopes players feel \"wonder\" as they experience all the game has to offer.",
-   "txt": "(Image credit: Rockstar Games) {alert('Link copied')}).catch(err => {console.error('Failed to copy: ', err)})\" data-platform=\"copy_link\" data-action=\"\" class=\"font-ui-heading py-2 text-sm text-neutral-700 hover:bg-neutral-100 transition-colors no-underline block cursor-pointer border-0 bg-transparent w-full text-left normal-case\" aria-label=\"Copy link\" role=\"menuitem\" data-analytics-id=\"article-social\" analytics-label=\"utility-bar-social-share-copy-link\" analytics-name=\"utility-bar-secondary\" data-mrf-recirculation=\"article-social\"> Copy link Facebook X Whatsapp Reddit Pinterest Flipboard Threads Email Instagram Share this article 0 Join the conversation Follow us Add us as a preferred source on Google Newsletter Subscribe to our newsletter Grand Theft Auto 6 Senior Design Director: Exploration Ghyan Koehne says Rockstar wants players \"to be constantly presented with a feeling of wonder\" Koehne says the game offers a balance of \"high-stakes\" and \"quiet\" moments and hopes \"everyone feels a mixture of emotions\" Senior Vice President of Narrative Rupert Humphries adds, \"We’ve tried to play with people’s expectations\" Rockstar Games has built a living, breathing world in Grand Theft Auto 6 filled with seemingly endless opportunities for discovery, and the studio hopes players feel that \"wonder\" as they explore.\nWhile the game offers a fast-paced, Bonnie-and-Clyde-style narrative with Jason and Lucia at its centre, the game also offers calm moments where players can relax from the pressure of the story.\n“There are clearly tons of high-stakes, high-energy, fast-paced moments and thrills and laughs along the way, but there are also quiet, meditative experiences and adventures to be had that offer a fully different feeling,\" said Senior Design Director: Exploration Ghyan Koehne in developer comments provided to TechRadar Gaming .\n\"If I had to be held to a single feeling, I’d say ‘wonder.’ We want players to be constantly presented with a feeling of wonder — we hope everyone feels a mixture of emotions.\"\nSenior Vice President of Narrative Rupert Humphries added that the team exceeds players' initial expectations for the story, as well as what they can encounter in the world by making the experience perpetually entertaining.\n\"We’ve tried to play with people’s expectations — of the kinds of characters they are going to meet, or the type of Mission that might come out of something they are interacting with,\" Humphries said.\n\"There are so many things to discover here, and characters to get to know, and adventures to go on, I just hope people have as much fun finding them as we had making them.\"\nSign up for breaking news, reviews, opinion, top tech deals, and more.\nElsewhere, Rockstar explained how GTA 6 's all-new dynamic soundscape is so immersive it can realistically emulate sound echoing between buildings , and why it chose electronic duo Justice to score the official soundtrack .\nGTA 6 is out now on PS5, Xbox Series X, and Xbox Series S. Here are the best places to buy GTA 6 .\nFollow TechRadar on Google News and add us as a preferred source to get our expert news, reviews, and opinion in your feeds. Make sure to click the Follow button!\nThe best gaming consoles ➡️ Read our full guide to the best gaming consoles 1. Best overall: PlayStation 5 Slim 2. Best budget: Xbox Series S 3. Best handheld: Nintendo Switch 2 4. Most powerful: PlayStation 5 Pro\nRob Dwiar Managing Editor, TechRadar Gaming and Streaming Rob is the Managing Editor of TechRadar Gaming and Streaming, a video games journalist, critic, editor, and writer, and has years of experience gained from multiple publications. Prior to being TechRadar Gaming's Managing Editor, he was TRG's Deputy Editor, and a longstanding member of GamesRadar+, being the Commissioning Editor for Hardware there for years, while also squeezing in a short stint as Gaming Editor at WePC just before joining TechRadar Gaming. He is also a writer on tech, gaming hardware, and video games but also gardens and landscapes, and has written about the virtual landscapes of games for years.\nPlease logout and then login again, you will then be prompted to enter your display name.",
-   "pub": "2026-12-05T22:00:00Z"
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPT1lXTVJrUFJSa3ZibGFoVlk3V3haSkNYenM0Mks0cXV2ZzFQVG9Valg5LUI3MV9QWHE2V1lYX2haWTBTSEZUN3lZdF9VQURrMGVIcGwzYVBROUNsdFRWSU1Qcm1lb2dlUEwzWVBIeFdmaHVWM0U0enZFamVBYUpTbGF2Y0lTZnNuem5xN1Nvdm1TY2hIeHpv?oc=5",
    "s": "JVMag",
    "d": "2026-12-05T21:48:12+00:00",
    "lang": "fr",
-   "t": "GTA 6, la neige s'empare de Vice City, mais pas pour tout le monde",
-   "u": "https://jvmag.ch/2026/12/05/gta-6-la-neige-sempare-de-vice-city-mais-pas-pour-tout-le-monde/",
-   "img": "https://jvmag.ch/wp-content/uploads/2026/12/HYzLOQdXQAAZgPv.jpg",
-   "chapeau": "Depuis que la version craquée de GTA 6 circule, les moddeurs multiplient les découvertes en fouillant dans les fichiers du jeu. Ces derniers parviennent",
-   "txt": "",
-   "pub": "2026-12-05T21:48:12+00:00"
+   "t": "GTA 6, la neige s’empare de Vice City, mais pas pour tout le monde",
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOS19pM0RQZ3NWX2U5UnlIVlhYdUZXWmVpLTN3RS1kYkktOHJPMnVlWU1obEw3Sjh2a2ZBczk3ZElYeFN5T3U2NldkQThRZERqRTh5MXhsQ0I1a2F4T0hyS2hfdklKalI2QUJoWmRaZzRZUnFzRUlZbDR0aWpNZ0NTcFNwN0xvaDRrOEptV1BtbkQ2NkZRZWJfTUZxU3p6b0JYNE1UbzRMS2RIN1ZqeGs3VEk0aUExWlptazhvTE01VjhNYS1RVGdlbnBEOThoZzhmWWVVTU5zUWhjd01TLUxvRnY3ekdTbE5jWDhRbnpFNEdzWGRlRXNN?oc=5",
@@ -264,7 +248,15 @@
    "d": "2026-12-05T19:29:57+00:00",
    "lang": "en",
    "t": "Why Rockstar Was Nervous About This Early GTA 6 Mission That Involves No Action at All",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVzQ2VlRmMWZsY0E4WGROZHg1RzZoRFp4S0tlY1VkeDNtYzNRZDFCWmxGanhlN3hycXh3cXpUdGtHTXZ2ZXVhRkpwRENhSFUtcU5McGdQd2pqMUtRRVhMeEg2VEpfX3dWTWx4RzdmQ2tKb05mNEt2NjhTQjNsMFBheDZtQ25rRkV1WExCWUd2Zw?oc=5",
+   "s": "GameSpot",
+   "d": "2026-12-05T19:02:03+00:00",
+   "lang": "en",
+   "t": "Meet Leonida Man, The Worst Thing To Happen To GTA 6",
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBxV2lhems1UDVqYnlUSjBPTTVkbjhMT0dKbUp6SzA5eHozMkc4c0hjWVBrTGtIVzdzM3gzY05wVUdMVC04cDNwSkdqbngwQjd4Zmt4TzF6TXZ5Y2Y2?oc=5",
@@ -320,7 +312,7 @@
    "d": "2026-12-05T17:45:08+00:00",
    "lang": "fr",
    "t": "GTA 6 sur PC : quelles sont les dates de sortie possibles ?",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQQUlJQzBRODRnSWNiNlQyLUxUN3g4dUJ0Q2lNM3VGM2Y5MUtRQWsycXVIYXYzd1pRRENaQkpUYWtpUFE1VF9Ncjg0ZnV3T3dVSElPM0RrSEQ1TWpiWGFyMDRDdnBrbjdENE1KVG1GSGl6cGFpd1ZBQS1TZWpXZ3FsS2NwRUo5MElfbkFaVXBrN0J0OEo1dTVRYmpRVUo2clpDQ0d2eWpISjVfNkt2M3VoUzVyVEhGN0E2V3BZMVZMODlsMmtMM2sySktZdGM1OXhTVUhVUjQ0Z3JsX21ZeVhpZF9XTE02MFloeEhOOW1TenQ0ZmRKeU94WTFCRUwzZkNlbXBuRm1rZFBSVFM5ekVUcVhVUzUtNWNRV3RHemxmdTB5UmlkNGNBUGtJdU9zZw?oc=5",
@@ -328,7 +320,7 @@
    "d": "2026-12-05T17:27:03+00:00",
    "lang": "fr",
    "t": "Le jeu le plus attendu de la décennie est introuvable en magasin : ce site remet en vente de nouveaux exemplaires de GTA 6",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPandZV1NOTFFqWGlLb2VHQkZyeWZKc1NwdnNiOG81ZTYzZ2pSa1NKVW5CdEtpS2YtQkNac0lGWEVOTHd6UGhmVDg3TkJMRGUzbHd4VmVkOGN6YWphQktGeUNVcXBHRVRuNE9aUHJGR0JoZ0tlSmtvX19BWEFLNGkxZklUb2Zhdl83eUdhQkFZZ0oxMkpVOWNBVElCTlJsazg0SkxDVEllalBfUmRvY0xvY0tVazlPc29RZTlWQUdLNW5oMmJnckdKRTVoSXlXa19XTFphSnFFVW5VUWVpZ01MMEhJcE9Cbmlyd19DQzhJNks4dF9yNXhRRHBXMFY2UFE?oc=5",
@@ -341,18 +333,6 @@
    "chapeau": "Depuis la sortie de GTA VI, le 19 novembre, des internautes affirment sur les réseaux sociaux que la relation amoureuse entre les deux personnages principaux du jeu serait à l'origine de séparations dans la vie réelle. En cause, Lucia, le personnage féminin qui est aussi la cible de nombreuses critiques.",
    "txt": "Le vrai ou faux junior Le samedi à 17h52, 20h22 et 22h52 s'abonner flux rss (Nouvelle fenêtre) Depuis la sortie de GTA VI, le 19 novembre, des internautes affirment sur les réseaux sociaux que la relation amoureuse entre les deux personnages principaux du jeu serait à l'origine de séparations dans la vie réelle. En cause, Lucia, le personnage féminin qui est aussi la cible de nombreuses critiques.\nPour sauvegarder cet article, connectez-vous ou créez un compte franceinfo\nArticle rédigé par Antoine Deiana Radio France Publié le 05/12/2026 18:00 Temps de lecture : 3min Grand Theft Auto VI, le jeu vidéo qui provoquerait des ruptures amoureuses ? (VCG / VISUAL CHINA GROUP / GETTY IMAGES) C'est l'un des jeux vidéo les plus attendus de ces dernières années. Grand Theft Auto VI, plus communément appelé GTA VI, est sorti le 19 novembre dernier . Dans ce nouvel épisode de la célèbre série de jeux vidéo, les joueurs incarnent des hors-la-loi, entre braquages et courses-poursuites.\n\"GTA VI, le jeu vidéo qui rend la planète folle\" : regardez le documentaire de franceinfo consacré à la sortie mondiale la plus attendue des gamers",
    "pub": "2026-12-05T18:00:03+01:00"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zc05xNlNMQVRPbDQzaGlaQWlNQXNPTllXZm03elVaNlhSdlByZVYyc04wb2xNamxoZGJlWWRzYnFrYmRxWVJMVUczRno1Ym1jbFZHcXhGZGhhNjRveVgxdG55QkE?oc=5",
-   "s": "L'Info Tout Court",
-   "d": "2026-12-05T17:00:00+00:00",
-   "lang": "fr",
-   "t": "GTA 6 : l'astuce pour avoir de l'argent à l'infini",
-   "u": "https://linfotoutcourt.com/gta-6-argent-infini-glitch/",
-   "img": "https://linfotoutcourt.com/wp-content/uploads/2026/12/gta-6-argent-glitch-01.jpg",
-   "chapeau": "GTA 6 propose un glitch caché, permettant de rapidement emmagasiner de l'argent sans danger. Explication sur cette astuce.",
-   "txt": "GTA 6 place une bonne partie de son game design autour de l’argent. Et tandis que Jason & Lucia doivent collecter plusieurs millions (notamment dans le but d’avoir la meilleure fin du jeu ), voici une astuce pour rapidement remplir le compte en banque.\nGrand Theft Auto 6 propose ni plus ni moins que le monde vidéoludique le plus vaste et détaillé de l’Histoire du jeu vidéo . Si bien que sur les 3 milliers de bâtiments au sein de l’état de Leonida, près de 1500 sont visitables par le joueur. Et outre des items à collectionner, des rencontres fortuites, ou des débuts de quêtes plus ou moins loufoques, il y a un entrepôt à l’Est d’Hamlet qui nous interpelle.\nAu niveau de chantier sans aucun PNJ, l’entrepôt visible cache plusieurs secrets. En rentrant dans la bâtisse, le joueur découvrira plusieurs cadavres (visiblement un gang s’étant entretué comme dans Reservoir Dogs ou City on Fire ). Et outre plusieurs mitraillettes disponibles, on pourra trouver un pick-up garé à l’intérieur dont le coffre ouvert laisse apercevoir de grands ours en peluche et plusieurs sacs de cocaïne . En s’aventurant un peu plus loin dans les bureaux, on pourra également trouver de l’argent, et un coffre à forcer cachant lui aussi des billets et de la drogue.\nMais avant de partir, il faut également ouvrir le volet électrique pour découvrir que le second pick-up garé à l’extérieur contient lui aussi de la cocaïne dans son coffre. Tout ceci permet de glaner environ 7200 dollars de ressources, qu’il faut ensuite aller revendre à Tyrone dans Vice City. La subtilité tient dans le fait que le joueur peut ensuite retourner à cet endroit à l’infini et toujours trouver les mêmes sacs de cocaïne : chose encore plus rapide en switchant de personnage… puis en re-switchant directement avec le premier personnage (qui se trouve à l’entrepôt) pour faire la même manipulation.\nDans GTA 6 , le joueur peut ainsi collecter jusqu’à 10 sacs, pour les entreposer dans le coffre du pick-up pour emmener le tout à Tyrone. De quoi avoir plus de 70 000 dollars avec cette manipulation après l’aller-retour. Pourtant, il existe une astuce encore plus rapide pour faire monter les chiffres, à travers un glitch étonnant : en collectant un sac, il suffit au joueur de garder son personnage accroupi, d’ouvrir la roue de sélection d’objets et d’aller au niveau du sac porté pour ensuite appuyer sur la touche pour le lâcher sur le sol.\nEt sans bouger le personnage avec le stick gauche, il faudra bouger le stick droit afin d’orienter la caméra vers le sac pour ensuite le reprendre. Ce faisant, la somme de drogue (ou de billets) contenue à l’intérieur du sac doublera. On peut alors répéter l’opération jusqu’à ce que le sac affiche une somme de 129 000 dollars… à aller ainsi revendre à Tyrone. En faisant cette manipulation avec les 2 personnages de GTA 6 successivement, puis en faisant des aller-retours rapides chez Tyrone, le joueur pourra aisément gagner plus de 500 000-600 000 dollars par heure . Enjoy !",
-   "pub": "2026-12-05T17:00:00+00:00"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcTRRblRpYXRGd3hYRk5udWx0SUdjdzl6SzljbmUyTHVaaTNNaUVRR0V4bW5IcUNmektHa1pZemJsek9oQ05TUG1NR0NReDFla3NTcUdZLTJCQ1FKTE95Vk9LeEplT2x0cW1BSUdETzl1X3NkQ3JEdFFfUXZFM1BoQXp0R2xla1ZUNjJHNVpqdlVRa1FaVjBB?oc=5",
@@ -373,7 +353,7 @@
    "d": "2026-12-05T13:48:19+00:00",
    "lang": "en",
    "t": "These ‘GTA 6 Online’ Leaks Can’t Be Trusted But Do Raise A Key Question",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -421,11 +401,7 @@
    "d": "2026-12-04T17:00:05+00:00",
    "lang": "en",
    "t": "GTA 6 PC Release Confirmed in Copyright Complaint Against Unofficial Ports",
-   "u": "https://uk.pcmag.com/pc-games/168890/gta-6-pc-release-confirmed-in-copyright-complaint-against-unofficial-ports",
-   "img": "https://sm.pcmag.com/t/pcmag_uk/news/g/gta-6-pc-r/gta-6-pc-release-confirmed-in-copyright-complaint-against-un_gmn1.1200.jpg",
-   "chapeau": "Take-Two Interactive's copyright infringement notices against unauthorized GTA 6 projects say PC game modders are tinkering with game leaks 'prior to Take-Two's commercial release.'",
-   "txt": "",
-   "pub": "2026-12-04T17:00:05+00:00",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -460,11 +436,7 @@
    "d": "2026-12-04T08:56:00+00:00",
    "lang": "en",
    "t": "GTA 6 almost had three protagonists like GTA 5, new leak reveals scrapped character",
-   "u": "https://timesofindia.indiatimes.com/sports/esports/gta/gta-6-almost-had-three-protagonists-like-gta-5-new-leak-reveals-scrapped-character/articleshow/136446868.cms",
-   "img": "https://static.toiimg.com/thumb/msid-136446956,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-   "chapeau": "@Slant_Magazine) https://t.co/V5GBL04yHL",
-   "txt": "",
-   "pub": "",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -616,7 +588,7 @@
    "d": "2026-12-02T08:29:36+00:00",
    "lang": "fr",
    "t": "Les premiers détails de GTA 6 Online ont été révélés",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -703,7 +675,7 @@
    "d": "2026-12-02T01:42:53+00:00",
    "lang": "en",
    "t": "CyberLeek USD (CYBERLEEK-USD) latest stock news and headlines",
-   "erreur": "HTTP Error 404: Not Found",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -712,7 +684,7 @@
    "d": "2026-12-02T00:06:37+00:00",
    "lang": "en",
    "t": "CyberLeek USD (CYBERLEEK-USD) cryptocurrency profile and facts",
-   "erreur": "HTTP Error 404: Not Found",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -721,7 +693,7 @@
    "d": "2026-12-01T18:52:39+00:00",
    "lang": "en",
    "t": "CyberLeek USD (CYBERLEEK-USD) price history and historical data",
-   "erreur": "HTTP Error 404: Not Found",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -756,7 +728,7 @@
    "d": "2026-12-01T13:07:34+00:00",
    "lang": "fr",
    "t": "GTA 6 inclut un « œuf de Pâques » lié à la fuite du jeu en 2022",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -765,11 +737,7 @@
    "d": "2026-12-01T03:23:00+00:00",
    "lang": "fr",
    "t": "Cours pour CyberLeek aujourd’hui",
-   "u": "https://www.binance.com/fr-AF/price/cyberleek",
-   "img": "",
-   "chapeau": "",
-   "txt": "",
-   "pub": "",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
