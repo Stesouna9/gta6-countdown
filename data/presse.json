@@ -1,6 +1,22 @@
 {
- "maj": "2026-12-07T06:06:41+00:00",
+ "maj": "2026-12-07T06:27:06+00:00",
  "articles": [
+  {
+   "gn": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0cXVQajFpaFFDa0xMbjZ5VDBPZ0FTLXVFWk9OeTAyTm1QZTBDLTNDY05IOExhLW5nZVdtNlJqbnpndXFNT0JoNVpmNFQyVS1vUzRuTVZ0Rk45TUkxME4xdUVNaHVfczdFSkdESlgzMko?oc=5",
+   "s": "UExpress",
+   "d": "2026-12-07T06:09:09+00:00",
+   "lang": "en",
+   "t": "Parents Can Say No to GTA 6 - Parents Talk Back",
+   "erreur": "429 : passage suivant"
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVml4eEh4Z3VoOUVxMWFwbEo2eW91NDVOUDRXUGxLS1dYZ21BMERlMG1GY0hoSDd6YjA4RUZnbG1XZkJHRHdTS3R1dmw3WWs2RXk1THdpc194OHl2VVhlLWN3WjZEQWp6aUYyem02TUlhdFRXOFB3ZlZmYW80b0FDMmcyZG5KMkhDVDlmM2ZNbDVjZFFoVDh6N0ZIQWlBemM0TzlkdVhxNkZtck9CS2ZRX0E5Um53cHkxWlBwTjktRGxqOWRkbHhRaVJRWFhyc3czU3RRdF82WElCUQ?oc=5",
+   "s": "La Crème Du Gaming",
+   "d": "2026-12-07T06:00:30+00:00",
+   "lang": "fr",
+   "t": "GTA 6 : des cadeaux d'une valeur de 120 euros sont à gagner gratuitement dès aujourd'hui",
+   "erreur": "HTTP Error 429: Too Many Requests"
+  },
   {
    "gn": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNGtkZGhaSzVsVjR5SWl3TGQ2V0VZUkt3Ri0yY294a2RrZkhFYUM3dVFmZnJLcDdEQVVneUZCVkhVd2RqcG52M2pWOEhjRml4N0F5OHNLbHlWeVJpUEoxZ0FrSHJvLUVxNHA3SU1vcTIxdWtIeFZFcWUwM2ttOXlxUkVkVU9YdmNJeUN6d0llcFgySnBSbktYcFRIUC1DcXlCVDhqYzE0aDF0dzg?oc=5",
    "s": "Notebookcheck",
@@ -11,7 +27,8 @@
    "img": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/gta-6-netfloix-deal691045.jpg",
    "chapeau": "An unofficial PC port of GTA 6 has run on a Lenovo Legion Go S fitted with an AMD Ryzen Z1 Extreme chip, 32GB of memory, and SteamOS. The handheld averaged about 17fps in busy outdoor areas and 22fps in quieter ones.",
    "txt": "An unofficial PC port of GTA 6 has run on Lenovo’s Legion Go S handheld, less than three weeks after Rockstar Games released the game on PS5 and Xbox Series X|S. Enthusiasts in Reddit’s PC Master Race community tested the build on the SteamOS edition of the handheld, which pairs an AMD Ryzen Z1 Extreme processor with 32GB of LPDDR5X memory.\nThe handheld averaged about 17fps in complex outdoor scenes and about 22fps in less demanding parts of the map. Switching on frame generation lifted output to roughly 40fps. The device ran from its internal battery at a 30W TDP, and the tester did not disclose the resolution or graphics settings used.\nThe test used a recent build labelled victory-xmems, a name that points to VIctory, one of the more prominent unofficial port projects. It ran alongside modified versions of the Mesa RADV graphics drivers used on Linux, the platform SteamOS is built on. About 16GB of the handheld’s shared memory pool went to the integrated graphics.\nThose running the build describe it as unplayable in its current state. Base frame rates remain too low for smooth play, and the installation exceeds 200GB. The fan developers behind it expect a stable version by the end of 2026. The Ryzen Z1 Extreme combines eight Zen 4 CPU cores with AMD Radeon 780M integrated graphics built on 12 RDNA 3 compute units. It is the same chip found in the original Legion Go and the Asus ROG Ally X.\nA separate tester reported more than 15fps at 1080p on a laptop with a mobile Nvidia RTX A4000 graphics card carrying 8GB of video memory and 16GB of system RAM. That run used the game’s Xbox Series S settings profile with ray tracing enabled and DLSS set to Balanced.\nEvery unofficial port in circulation depends on leaked console code. Take-Two’s legal filings state that unauthorized parties began distributing Xbox and PS5 builds of the game on or about November 20, a day after launch. Projects such as Leonida and VIctory have since worked to get those builds running natively on PC.\nTake-Two has filed 22 takedown notices on GitHub since November 24, and the platform has disabled about 14,000 repositories linked to the ports. Leonida and its forks went offline first, on November 24. Notices filed on December 1 and December 3 describe the projects as efforts to run the game on PC “prior to Take-Two’s commercial release.”\nRockstar has not announced a PC version of GTA 6 , and neither Rockstar, Take-Two nor Lenovo has commented on the Legion Go S test. Reports placing an official PC release in the first quarter of 2027 remain unconfirmed. GTA 5 arrived on PC 19 months after its console debut, while Red Dead Redemption 2 took 13 months.",
-   "pub": ""
+   "pub": "",
+   "cyberleek": true
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNzhRMDMyVHI3S0xncy00OUQ4RnlxaUtQcmMzQ3FIZWV6MmtDZUo2ZlN1ZVJXQXBRNWxJTHFYaEV2cTlqMGRON25Ma3BDcHhYbGIzZFlEVkctQnlGZVFkMGFkbUY4Zmg4VUhtb2JpVmk4alNyZlNNOVBsdF9NdWtfdkR3?oc=5",
@@ -19,35 +36,23 @@
    "d": "2026-12-07T05:45:30+00:00",
    "lang": "en",
    "t": "7 Best Unique Snipers in GTA 6 Ranked",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTWliZkFvNjlBdkN3ajlqWHFiZjk1Y3lUMlRVbG5jUXNCY0xBOU9CWGREb0xHb3Y5R3VSeXM0LU9QSnRKMHVEQUVrLVdiTlJUUURtd0lsdGZ3QW9fN1pzWXZWUFlxR1gwVnRYZ3k2LUFLRkdrbDN0ZlFnRjQ0OFhCLVdTM3BwVG81dWVyWnRucTkyZlg4UWw0VlFLY191VHdwYXUtejVHVWNMRW16?oc=5",
-   "s": "games.gg",
-   "d": "2026-12-07T05:23:07+00:00",
-   "lang": "fr",
-   "t": "GTA 6 : faut-il investir dans le DacityCoin et quand le vendre ?",
-   "erreur": "HTTP Error 403: Forbidden"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBMS0ZRYk1ZR0V3VURVMXl1TF9YbnUycjVqUUtWbFlwR2Nvc1ZaZFFzUEdDOXRnM3kxczl0ajd1bkZGTEstSG9PblBoNkVuYy03ejZzdEU2YTNoR3BVMG1CQzhjWFFqcFpIYm9QeWFB?oc=5",
+   "gn": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwU3ctRDRtVWZXQlpTcDNGZmN2bWxGZmEyQ2E4SjItVVhqRWF1SmdJWWk5QmludUhzQW1NcV9CVkEyUzY0YXN1dElXZnMzZDRmUmk2VTIzQVNtMkdxUi1Db20zNTB4dGQzRmh3Ull3?oc=5",
    "s": "Comic Book Resources",
-   "d": "2026-12-07T05:09:48+00:00",
+   "d": "2026-12-07T04:58:00+00:00",
    "lang": "en",
    "t": "The Walking Dead Star Confirms Surprise Role in GTA 6: 'Yes, That Was Me'",
-   "erreur": "HTTP Error 404: Not Found"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QaTF6d1JyN2xYdF9sejd6dTlQb1VFdDNJc3NGOFFjRnV1Y1hZMVVqS2VGcG9iRUFHRXJVWUxkUUhkeFZJUll1TWU4WWhhUmp6dnNpVGtrUlFDeHk1QmhOLVN1U0NNTDBSQTE3OQ?oc=5",
    "s": "X",
    "d": "2026-12-07T04:00:01+00:00",
    "lang": "en",
-   "t": "Mario Nawfal (@MarioNawfal) on X",
-   "u": "https://x.com/MarioNawfal/status/2129787992751657399",
-   "img": "https://pbs.twimg.com/amplify_video_thumb/2129384917679198208/img/XqdjpGUcD4Mzh1gr?format=webp&name=large",
-   "chapeau": "GTA 6 players have figured out how to turn the COPS into their personal robbery crew 😂\n\nApparently, you can get the police to deal with rival gangs and then loot their hideouts yourself.\n\nBro outsourced organized crime to law enforcement 😭\n\nWriter: Sol",
-   "txt": "",
-   "pub": "2026-12-07T04:00:01.000Z"
+   "t": "GTA 6 players have figured out how to turn the COPS into their personal robbery crew 😂 Apparently, you can get the police to deal with rival gangs and then loot their hideouts yourself. Bro outsourced organized crime to law enforcement 😭 Writer: Sol",
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbkhLYks2VVpfa19yOUJfcmJfVS04T1hrMGpwRzVSUlM2SjBJSEJuSURxbjJrb3BERk41dFpxNzAtWEtIRUZpNEdUVjdpY05oclNUVlVNLWRzUEVGV1dGWlFkS05BS0tHWWdrdS05eXVWNEhZUzdsTnZScVZEMHJnM2QyTnh2RFpaZG0tTHYyVjFvUTRhZ3hPVmVUc2MyaWUzb3l2WDBqcUlvNjhNeG5hdFhXOFZHUWRlaUJ0WXNLZEoyd1dG?oc=5",
@@ -109,18 +114,6 @@
    "chapeau": "In case your need for violence and freedom remains unsated, here are 10 more sandboxes to explore after GTA 6.",
    "txt": "Now that Grand Theft Auto 6 has been out for more than two weeks, players have had time to explore the far reaches of Leonida. Some of us will no doubt keep at it for months to come , but others among us are already looking for our next conquest. Fortunately, we have options. GTA 6 might be the most ambitious game of its kind to date, but it’s far from the only one. There are plenty of terrific games worth revisiting.​​​​​​​ Here is a list of the ten best games like GTA 6 to help you find your next open-world adventure​​​​​​​ .\nImage: CD Projekt Red Originally released on: PS4, Windows PC, Xbox One\nBased on the works of author Andrzej Sapkowski, The Witcher 3: Wild Hunt is one of the most absorbing open-world games ever created. Despite the presence of a variety of mythical beasts and sorcerers, it makes you believe in – and love inhabiting – its grim fantasy world. There’s a focus on epic action that isn’t a perfect match for the more grounded approach seen in GTA 6 , but it’s a great next stop if the scale of the world was what drew you to Leonida. Best of all, it still looks and plays great. That’s because CD Projekt Red has offered the remastered version of The Witcher 3 free for those who already own the game, along with the Hearts of Stone and Blood and Wine expansions.\nThe Yakuza games have moments of extreme violence that make the criminal underworld of Japan terrifying to imagine. But most activities outside the main story are almost cozy. Yakuza 0 leans into humor more than GTA 6 , and most conflicts are solved with fisticuffs rather than bullets, but both games present a vivid world seen through the eyes of society’s struggling outcasts. If you ever want to swap sunny Leonida for inner-city Japan, there’s no better way to do it.\nImage: CD Projekt Red Originally released on: PS4, Windows PC, Xbox One\nBuilding on a classic tabletop role-playing game​​​​​​​ from Mike Pondsmith, Cyberpunk 2077 imagines a distant future where everything sucks. Technology has made all sorts of fantasy scenarios possible, and yet the people who populate that crime-ridden metropolis have problems very much like our own. The more things change, the more they stay the same… or get even worse. For players fresh off a Leonida crime spree, the world of Cyberpunk 2077 will feel pleasantly familiar in all the right ways, despite its sci-fi stylings.\nImage: Paramount Pictures Originally released on: PS2, PSP, Windows PC, Xbox, Xbox 360\nIn the movie The Godfather , director Francis Ford Coppola brilliantly adapted Mario Puzo’s 1969 novel about a crime family that was big on favors, weddings, and bloodshed. In the video game of the same name, which was licensed from Paramount Pictures, players step into that world as a character not seen in the novel. The adventure follows many of the events of the movie, and Electronic Arts even had Marlon Brando deliver some lines for the project. There were also opportunities to expand that world, and the developers took advantage, resulting in an immersive open-world game that feels like GTA with a touch of Old World class.\nPhoto: Universal Pictures Originally released on: PS2, Windows PC, Xbox\nWhen Al Pacino invited viewers to say hello to his little friend, he delivered one of the greatest lines in crime cinema. It’s only natural that someone would see the potential to turn the Scarface film into a violent sandbox title, and in this case that someone was Radical Entertainment. The developers used their expertise to build a satisfying open world riddled with crime, and let players build empires of their own within it. With a few tweaks, the result would have fit in quite nicely with Rockstar’s oeuvre. Even with a few missed connections, Scarface: The World Is Yours feels like one of the best GTA games that wasn’t GTA at all.\nImage: United Front Games/Square Enix Originally released on: PS3, Windows PC, Xbox 360\nIf China had a Leonida, it would probably look a lot like the version of Hong Kong in Sleeping Dogs , which remains one of my favorite open-world games. It has all the violence you would expect from a Jason and Lucia crime spree, with no apologies. Players own the streets, racing and punching their way to wealth, even as they deal with shocking twists and grief that would be enough to sideline most of us. The martial arts and dark color palettes offer a sharp contrast to the sun-drenched exploits featured so prominently in GTA 6 , but everything that truly matters is still the same.\nImage: Rocks",
    "pub": "2026-12-07T02:00:18Z"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNHFCYnBwQVQtS0xNZFd4VG1LTE9BYXQ2Ym93R005a3J3TnhRUWRYTFA4MDMzX0FGZFdvX1RpTDVNRkpnQU1fOFpUR2hQWU1mVUZZdU95VWNOdWppX1VQUFFqMVhMVHZiSVhacUtSOC1pd3pHUVhNTUxhMjNZNHZZRl9SeVBQZw?oc=5",
-   "s": "Video Games Chronicle",
-   "d": "2026-12-07T01:28:52+00:00",
-   "lang": "en",
-   "t": "GTA 6 Close Surveillance walkthrough | VGC",
-   "u": "https://www.videogameschronicle.com/guide/gta-6-close-surveillance-walkthrough/",
-   "img": "https://www.videogameschronicle.com/files/2026/12/gta-6-close-surveilliance-walkthrough-8.jpg",
-   "chapeau": "Here’s how to complete Close Surveillance in GTA 6…",
-   "txt": "Close Surveillance is a Chapter 4 mission in GTA 6 that leads up to the Vice City Airport heist at the end of the chapter. This mission sees Jason fly a drone to spy on some of Lucia’s gym pals.\nGuides: If you're playing Grand Theft Auto 6, make sure to check out our complete walkthrough hub , featuring beginner tips , navigation experience explained , GTA 6 cheats , and more.\nClose Surveillance becomes available after completing Power Play in Chapter 4.\nOnce the mission is unlocked, switch to Jason and head to the marked parking garage in Ocean Beach.\nDrive to the top floor and look for Karim standing beside his van. Speak to him to begin the mission.\nKarim will explain that he wants to investigate Nate and Cisco. He’ll handle the microphone while Jason takes control of the spy drone.\nYour first objective is to fly the spy drone to The Calique, a rooftop bar in Ocean Beach.\nOnce you arrive, search the rooftop by flying close to the white boxes.\nYou’ll eventually spot Nate and Cisco sitting underneath a small white shelter on the far side of the roof. Fly the drone close enough to Nate and Cisco to fill the listening bar at the bottom of the screen.\nBe careful not to get too close, as the pair can spot the drone if you’re careless. If the drone is spotted, the mission will fail. Once you’ve listened to their conversation, they’ll head towards an elevator.\nFollow them down and search the alley to the right of the elevator. You’ll find Cisco’s car parked nearby.\nYour next objective is to follow Nate and Cisco as they drive.\nKeep the drone above the vehicle and maintain enough distance to avoid being detected. You’ll also need to keep the listening bar within the green zone to continue listening to their conversation.\nAvoid flying too low or getting too far behind the car, as this can cause you to lose the signal.\nEventually, Nate will stop to collect some equipment before the pair continue towards an apartment building.\nNate and Cisco are heading to Omar’s apartment. He’s the head baggage handler at the Vice City International Airport that Jason met in the Too Much Baggage mission.\nFly the drone towards the third-floor balcony Karim points out. You’ll find an open door that allows you to enter the apartment without attracting attention.\nOnce inside, your next objective is to install six surveillance cameras around the property. The first two cameras need to be placed in the living room.\nOmar will move around the apartment while you’re installing the equipment, so keep an eye on his awareness indicator. If he enters the room, move into another area and wait until he leaves before continuing. Being spotted here will also fail the mission.\nNext, you’ll need to place three cameras around the kitchen and entrance area.\nBe patient and watch Omar’s movements. If he gets too close, retreat into another room and wait for an opportunity to continue. The sixth and final camera needs to be installed in the bedroom. Wait until Omar opens the bedroom door, then fly inside when it’s safe. Place the camera on the shelf to the right of the bed.\nOnce all six cameras have been installed, you’ll be able to monitor the apartment remotely.\nNate and Cisco eventually arrive at the apartment and begin interrogating Omar.\nSwitch between the six camera feeds to follow the conversation and listen to what they’re discussing.\nThings go wrong when Karim accidentally broadcasts through the drone’s speaker, potentially exposing your drone.\nYou’ll need to get the drone out of the apartment as quickly as possible. Fly back through the open balcony door and head towards the street. Look for Karim’s van, which will be marked with a green square on your screen. Once in the van, you’ll head back and meet up with Raul, Lucia and Karim.\nAfter the conversation with Karim and Lucia, get into the car with Lucia.\nDrive towards the alley near Ajax Gym and drop her off at the marked location.\nOnce Lucia has left the vehicle, Close Surveillance will be complete.",
-   "pub": "2026-12-07T01:28:52+00:00"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdC1OY2xRZmpYTzhvZVhrWWdQRnE1enNhbXk3UVY3U05PMjNhT1FTdUdoVmJRMUNNLWlfMnVJak1vRDBWRDExYmdIOVg5WnpYaHUzeXFHX19ENTdTMFdkMTdQOWJ0MXRNd1d6OVZEWi1wUDctX0pYLXMwbzJqVWV2TW9TVQ?oc=5",
@@ -211,12 +204,8 @@
    "s": "JVFrance",
    "d": "2026-12-06T22:51:03+00:00",
    "lang": "fr",
-   "t": "Pour Rockstar, GTA 6 reste fidèle à l'esprit de la licence, mais élève ses enjeux",
-   "u": "https://www.jvfrance.com/rockstar-gta-6-fidele-esprit-licence-enjeux-286527/",
-   "img": "https://www.jvfrance.com/wp-content/uploads/2026/06/GTA_6_Jason_Lucia_Heros.jpg",
-   "chapeau": "Est-ce que GTA 6 est une trahison ou reste fidèle à la licence ? Pour Rockstar, il s'agit en tout cas d'une étape voulue pour la série.",
-   "txt": "",
-   "pub": "2026-12-06T22:50:09+00:00"
+   "t": "Pour Rockstar, GTA 6 reste fidèle à l’esprit de la licence, mais élève ses enjeux",
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOMjJGTVJIQnlQeDkxNk41MEM5b2VRbks2UmZYUUFRMWxNSElXdHVpUjBsMFJtM1VPZjRKLWJhb2lGSkJubEVFWXpTejJtZnBnLVVBakU1WXZ4SDl1Um85VTlDblhsZkFmUC1sT0dnM1NXcXBOZFdlNVdmRElkTGNvWjdTaG9qOHVfY081LTlfM1lrTEwxeWlPZUg4ekxOSXRzZi13dVkxZ0FUT0d1OGd3RV9IeGxIM3ZOTnV4QkdYelp4ZWZCOGdkblNvNDltNTZPdlI4dEFROGR1Um8zMHdnb2c1UkZHbjJzaDdnR0FWaFY1QXU4MFhHZGRiWlBBQVpqb2pxcGREcGw0aDhCLTFxS3ZtQkFCY0NLQlBndUV1Z0N4TlA1WFNnSzVIdTNIUWVqLVhBNTVlU2xHQ21DWUE?oc=5",
@@ -224,7 +213,7 @@
    "d": "2026-12-06T21:26:05+00:00",
    "lang": "fr",
    "t": "C’est confirmé, ce site débloque de nouveaux exemplaires de GTA 6 ce lundi matin : les magasins en rupture de stock sont pris de vitesse",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQcXpHSTlsZVFPWnZ3WkFOSGktYzJBcnRld3c1ODF4Q3VzREwwbVowSmJjRUJOQVROS1Nqa2dLWmJPbDRwNkpjZmtuTFU5dUFjUGNkd08tb3lMeDBWSGFVUjF0Q2VabEFQNS1DVnlYSVkzVUQ1dHQ2dzA2YnBPVFYyZHBMeWd5UTlEQTUwTXVoN0VHWkk2UlplNXU2OTYxSXB3a1loNWxFTlQ5WGJlMHB0MXlaRGRjeUs2Smx6STFuMFZkdHREZk5hOWVGZERhS3JkZ1E2WHpoaVpzYlVsM01lclpjdGZCcU0tQ1VjcTVMWkRmWk5DWnYxRkc4STBaNjFUeXJTLVJfSGI3blo0?oc=5",
@@ -244,7 +233,7 @@
    "d": "2026-12-06T21:04:52+00:00",
    "lang": "fr",
    "t": "Insider a révélé comment fonctionne le système immobilier dans GTA 6 Online et a partagé d'autres détails sur le gameplay",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUWY2N1FsUUdVOFdkdVlpQTd6OGowYjdZekhELWJxZ2FKSVNrQVgwVXprZDMzZ3RvOXVTaUlKd2lrRlVjZHdYTktOMWVTUGpRM3NlZldobkpWZ1dLbTQzM3puVk45Vm9mR09jSHYxTDBMVzVrZ2ZKczltTGNKZUY2QlBxVWY2NTJaUWk2bExoRlc0QjExYkE2RndXV2s0SzdOOUFVZ09nVzVyZTBRY0MyWVdGNWFsNHZ0YWI4MDdXOUc?oc=5",
@@ -289,7 +278,7 @@
    "d": "2026-12-06T19:03:36+00:00",
    "lang": "fr",
    "t": "La version next-gen de GTA VI sur PlayStation 6 et Xbox Project Helix pourrait avoir des graphismes supérieurs à la version PC.",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNRWFqNG5KbW1pcUdZNmZpOVpoM3dwUGJiVGpHZEY0ZTZfb0pUTjlWRFcycmdpVHBMT3JnQ1pQa0VOOHRqRDFZNHk5S1E2NEtDWU9LRWdPOTdYXzlrRmtmVDMwNGdoWnhZMzRPajZfWGZvMURKVXk3MDVCUE5CeXEwczhSX3NyU2p6VkduSkozNTZuS3JjZzc0eW5FZDlPSHZweDJ3NktucnZyeVoyRWFxS1BncGZiYmpyQy1fNlRuYWQ1SUdDLW10RW8wQXVvT2ZJSjgxX2JsQzV0T3ZETE10WXNpWXJjbHAyN0IzOWdGZjQyQ2tVM0VlVWlPQ3VFUFFIOWVEN0xCR24?oc=5",
@@ -321,11 +310,7 @@
    "d": "2026-12-06T17:14:31+00:00",
    "lang": "fr",
    "t": "GTA 6 a-t-il éclipsé le jeu indépendant ?",
-   "u": "https://www.bfmtv.com/tech/replay-emissions/multijoueurs/video-gta-6-a-t-il-eclipse-le-jeu-independant_VN-202612060365.html",
-   "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/LkMVQx7V-REDt7KKAX-_s-whcJ4=/0x0:1280x720/1280x0/images/GTA-6-a-t-il-eclipse-le-jeu-independant-2396728.jpg",
-   "chapeau": "VIDÉO - Dans Multijoueurs, Melinda Davan-Soulas reçoit Elisa Rahouadj, journaliste chez Journal du Geek, et Valentin Cebo, journaliste indépendant.\n\n\n\n\nAprès “Hades II” et “Clair Obscur: Expedition 33\" l’an dernier, ou encore “Balatro” l’année précédente, aucun jeu indépendant ne figure en 2026 parmi les...",
-   "txt": "",
-   "pub": ""
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMVI0bnZyVDN0akRYeXFsdnBBTndCam1fUEZvd1pGXzRXZW9sTm9xTmRIb3dwZ2Y1cFQyTW5fQWFweGROU05Hb1pTcUFzU1AzVVJSSGJNN0tEdmFxQmRIUHpPc29WNVUtclNyYXJhX3F3bE03bDFzYWF2ZVBTRW1HclRjQVdnd1hjSHQ3TlFOd3BXcnpfTUFSbWdnZy1KVEM0?oc=5",
@@ -365,6 +350,15 @@
    "cyberleek": true
   },
   {
+   "gn": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQmJLM3A0aWxMNmtHX1RyZlV6cVRhWFEwbmJpZXdOUlhnalhDYlFsaFRjSEM2N3p1d3JsS3FzNDRjQ0hMbzhiLW9TU1BhVEk2VE5IQV84QlFjMnFWWkQyRmVmUmR1ek1RWmdvTldpWkJQdG1jYXpRU0RWS3FIbHZYejdyX2tVRHpBWlZGQ1h0RTA2VDRYMFppUURld0h6WnBTcWMyek9oQnVSRTNra3c?oc=5",
+   "s": "JournalArta",
+   "d": "2026-12-06T09:06:21+00:00",
+   "lang": "en",
+   "t": "These ‘GTA 6 Online’ Leaks Can’t Be Trusted But Do Raise A Key Question",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
    "gn": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOa0tkM043MmZIZzUzNGduQmxTdnZBclo0UHMzV0VYa0pmeVRpSTl5WkM1NU1JcnhFVk5HMlgtdHVfVk9FeGlvVnlYUG9PcUtnazRPbzRrbjNGR2lxWTc0aWcxZXU5MnJZd0JiQUFrLWxORGNmdll0TzdwWGpwNzRiT2dxY05XODZiZ3pVcllrT3RCODB1OVl6Y3dKeTdkLVl5allnNl93NXBRdzl3cW9wVmZ0TVR1Z2tURVJjdlphLUltMnZXNEw0dmhlTHAxbWpvVktYTE5FVE11UQ?oc=5",
    "s": "TweakTown",
    "d": "2026-12-06T07:08:06+00:00",
@@ -396,7 +390,7 @@
    "d": "2026-12-05T13:48:19+00:00",
    "lang": "en",
    "t": "These ‘GTA 6 Online’ Leaks Can’t Be Trusted But Do Raise A Key Question",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -496,11 +490,7 @@
    "d": "2026-12-04T08:56:00+00:00",
    "lang": "en",
    "t": "GTA 6 almost had three protagonists like GTA 5, new leak reveals scrapped character",
-   "u": "https://timesofindia.indiatimes.com/sports/esports/gta/gta-6-almost-had-three-protagonists-like-gta-5-new-leak-reveals-scrapped-character/articleshow/136446868.cms",
-   "img": "https://static.toiimg.com/thumb/msid-136446956,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-   "chapeau": "@Slant_Magazine) https://t.co/V5GBL04yHL",
-   "txt": "",
-   "pub": "",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -553,19 +543,6 @@
    "chapeau": "A site known for digital piracy is circulating files and a torrent containing early attempts to port GTA 6 to PC. At least 40,000 users are currently trying to download it.",
    "txt": "The pirating community is celebrating after a site known for bootlegging games began circulating a download that can run the leaked Grand Theft Auto 6 files on PCs.\nOn Wednesday, FitGirl Repacks—which is run by a Russian pirate, according to TorrentFreak —published a torrent and links for anyone to download both the leaked Xbox build for GTA 6 and a community-developed launcher that can run the files on Windows.\nInternet users have been scrambling to torrent the 147GB of compressed files. FitGirl Repack reports more than 104,000 downloads of the torrent in less than 24 hours since its publication. Another piracy site showed that 41,000 users were currently trying to download it.\nThe modding community has been creating unauthorized ports of GTA 6 for PCs after hacking gang CyberLeek somehow obtained a leaked Xbox build of the game and then dumped the files on the internet. Thanks to AI coding tools, modders have already made progress in recompiling the Xbox files for Windows and macOS, all the while posting their efforts on GitHub for anyone to download.\nThe torrent from FitGirl Repacks essentially takes the leaked 208GB Xbox files from CyberLeek and pairs them with a Windows launcher that harnesses community projects to port GTA 6 to Windows. FitGirl Repacks is also available on the open web, making it easy for video game pirates to access and download the files.\nHence, GTA 6’s parent company, Take-Two Interactive, might face an uphill battle to stop efforts to pirate the game, despite shutting down a growing number of projects on GitHub over the copyright infringement. That said, the company might crack down on FitGirl Repacks, too.\nThe only good news for Take-Two is that the resulting PC ports are arguably unplayable, with users complaining of crashes, freezes, game stuttering, and frame rate drops. One user who installed the files from FitGirl Repacks reported experiencing frame rates of 10-15 FPS on an RTX 3070 graphics card. “Whoever calls this playable is a delusional retard,” the user wrote, though they acknowledged, “It's incredible how fast it got to this state and I know it's vibecoded but it wouldn't be possible otherwise.”\nIndeed, it may only be a matter of time before modders resolve the issues and successfully create a playable PC port, a nightmare scenario for Take-Two. That said, there’s been speculation that the company could fast-track an official PC release, which is rumored for Q1. The game is currently exclusive to the PlayStation 5 and Xbox Series X/S consoles.\nExperience I've been a journalist for over 15 years. I got my start as a schools and cities reporter in Kansas City and joined PCMag in 2017, where I cover satellite internet services, cybersecurity, PC hardware, and more. I'm currently based in San Francisco, but previously spent over five years in China, covering the country's technology sector.\nSince 2020, I've covered the launch and explosive growth of SpaceX's Starlink satellite internet service, writing 600+ stories on availability and feature launches, but also the regulatory battles over the expansion of satellite constellations, fights with rival providers like AST SpaceMobile and Amazon, and the effort to expand into satellite-based mobile service. I've combed through FCC filings for the latest news and driven to remote corners of California to test Starlink's cellular service.\nI also cover cyber threats, from ransomware gangs to the emergence of AI-based malware. In 2024 and 2025, the FTC forced Avast to pay consumers $16.5 million for secretly harvesting and selling their personal information to third-party clients, as revealed in my joint investigation with Motherboard.\nI also cover the PC graphics card market. Pandemic-era shortages led me to camp out in front of a Best Buy to get an RTX 3000. I'm now following how the AI-driven memory shortage is impacting the entire consumer electronics market. I'm always eager to learn more, so please jump in the comments with feedback and send me tips.",
    "pub": "2026-12-03T18:09:59+00:00",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbnkyeUZVdkhrcUNYYWZrcG5Hc2RRVDdqRmdsUHdCaEZOOEVEUXBaNjJuMUNhdnl6NTQxYXNoS3ZwOHdETmJ1N0twa3ExZkotTDJtVFBtMEo4UUM1SEFqeVVhejVWcEVOZ2tLRVRHNVZ0VEhuNGV2emZjNFFaa0VXQVJKeEZRb1lsNjhCODNJMnoxQzM4dDlodGc2QlNIbzE3VHBxY3RLXzJKTTcwNl9qZGlBVUs4RFRU?oc=5",
-   "s": "XDA",
-   "d": "2026-12-03T18:05:01+00:00",
-   "lang": "en",
-   "t": "One of the biggest names in PC game piracy just made unofficial GTA 6 PC ports much easier to download",
-   "u": "https://www.xda-developers.com/biggest-name-in-pc-game-piracy-just-made-unofficial-gta-6-pc-ports-easier-to-download/",
-   "img": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2026/11/gta-6-jason-lucia-screenshot.jpg?w=1600&h=900&fit=crop",
-   "chapeau": "This isn't good news for Rockstar.",
-   "txt": "By Patrick O'Rourke Published Dec 3, 2026, 1:05 PM EST Patrick O'Rourke is XDA's News Editor and Entertainment Segment Lead. Previously, he was Pocket-lint's Editor-in-Chief, the Editor-in-Chief of Canadian tech publication MobileSyrup , and earlier in his career, he worked as the technology editor at the Financial Post and Postmedia . He's based in Toronto. Over the past 15 years, he's written thousands of articles. Patrick has also interviewed dozens of tech industry executives and covered GDC, E3, Gamescom, WWDC, Apple keynotes, Samsung Unpacked events and more. Patrick has a BA in journalism from Toronto Metropolitan University. Sign in to your XDA account Summary FitGirl Repacks shrinks leaked GTA 6 Xbox files to 147GB and simplifies the process of using unofficial PC ports. Take-Two hit thousands of related GTA 6 port projects with DMCA takedowns on GitHub. The repack runs on PC, but performance is inconsistent; some high-end rigs are capable of 25-30fps in some areas of the game. Unofficial GTA 6 porting tools are everywhere, despite Rockstar parent company Take-Two Interactive's efforts to get them pulled from GitHub, but the actual leaked Xbox game files have been relatively hard to track down so far (especially if you don't want your PC turned into a trojan-filled bitcoin mining rig).\nNow that FitGirl Repacks, a major video game piracy group, has released a compressed repackage of the game that also includes game files, getting an unofficial GTA 6 PC port up and running is far more straightforward than it was a few days ago.\nEarlier this week, Take-Two recently hit 7,800 unofficial GTA 6 PC ports with DMCA takedown notices . Cyberleek, the same individual or group behind GTA 6 leaks earlier this year, released an Xbox build in late November , followed by the game's missing executable a few days later.\nCredit: Rockstar FitGirl Repacks, one of the most recognizable names in PC game piracy, is known for taking existing pirated game releases and tools and repackaging them into smaller downloads. The file compression typically means games hosted on the piracy group's website take quite some time to install.\nIn this case, GTA 6's file size has been shrunk from just over 200GB to 147GB. It's important to note that while GTA 6 now runs on PC, performance remains inconsistent, though some tools have achieved 25-30fps with high-end PC hardware in specific areas of the game. FitGirl's packaged build features a version of Americas Launcher, a notable GTA 6 PC port effort, which its creator apparently wasn't even aware of .\nIt's unclear if Take-Two will take legal action against Fitgirl Repacks and try to get the game pulled from the piracy platform, but I wouldn't be surprised, given it makes pirating GTA 6 far easier.\nWhile GTA 6 is now available on the PlayStation 5 and Xbox Series X/S, Rockstar hasn't announced an official PC version yet. Rumors suggest an official PC version of GTA 6 could launch in six months to a year. The rapid progress of these unofficial PC ports could encourage Take-Two to release the PC port earlier than initially planned.",
-   "pub": "2026-12-03T18:05:01Z",
    "cyberleek": true
   },
   {
@@ -626,7 +603,7 @@
    "d": "2026-12-01T18:52:39+00:00",
    "lang": "en",
    "t": "CyberLeek USD (CYBERLEEK-USD) price history and historical data",
-   "erreur": "HTTP Error 404: Not Found",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -752,7 +729,7 @@
    "d": "2026-11-27T08:00:00+00:00",
    "lang": "fr",
    "t": "GTA 6 : Rob Nelson « priait » pour éviter une fuite",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
