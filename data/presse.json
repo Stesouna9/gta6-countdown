@@ -1,17 +1,21 @@
 {
- "maj": "2026-12-07T07:28:49+00:00",
+ "maj": "2026-12-07T07:49:04+00:00",
  "articles": [
+  {
+   "gn": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOU1lUcENhLTgyd0FMVXFPVzBQVDhEbFBFdGx5Z0cwT0kxQ3FQeTZVOGtDVG14MlRZdHRnOGxIdTNGV2dQVEJjMGRRVHhab1VGUV81Y2V4cFZHUkpDMmhuLV9QWHoxdUNwMzZMNUlSUjBMcGdGU0pyekVzRjgySmNtaGFFQQ?oc=5",
+   "s": "Hypebeast",
+   "d": "2026-12-07T07:36:06+00:00",
+   "lang": "en",
+   "t": "Take-Two's GitHub Takedown of Leaked 'GTA VI' PC Ports Confirms a PC Version Is Coming",
+   "erreur": "429 : passage suivant"
+  },
   {
    "gn": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT21PaW5VMUVTZF9ocnF0X0FCQnp1MUVHVkx5alBHUWxSeWRrRlBLTzZNdDVSY29nYzMzdXhYaWtDMlAxbzJOU0lIcExCbm9rNUItazBIZ1BaamxHMVFUWTBaRXVhREZEQ1dHMGJVa3hwRklTNWVDVGZkQUhBZTVIcVA4Q0RyM0NXbmFheTIxMzFlODhndkFvSkJIWWxKdFJmajVKZWdMNi1RNUt0X1ZGei0ycw?oc=5",
    "s": "Top Gear",
    "d": "2026-12-07T07:06:31+00:00",
    "lang": "en",
    "t": "Streamers have already made over 41,000 years of GTA 6 content after TWO DAYS",
-   "u": "https://www.topgear.com/car-news/gaming/streamers-have-already-made-over-41000-years-gta-6-content-after-two-days",
-   "img": "https://www.topgear.com/sites/default/files/images/news-article/2026/12/33c0b02ec79b470d55cf242ab441532d/GTA6.jpg?w=1280&h=720",
-   "chapeau": "That’s a lot of hand-holding",
-   "txt": "",
-   "pub": "2026-12-07T07:00:00+00:00"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBvTk9QLUNPX1BuN1FWSGtmX0FjWlFmV3ZQcXQ3T094cXBUd1FBRzlkdmlIbU12a0RpOElQMWFXZzNzZS1kWERzMjdYVVg0ZHM?oc=5",
@@ -43,7 +47,7 @@
    "d": "2026-12-07T06:42:02+00:00",
    "lang": "fr",
    "t": "Les développeurs de GTA 6 ont délibérément écarté des fonctionnalités qui auraient ajouté un « niveau de réalisme agaçant",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "HTTP Error 429: Too Many Requests"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiggJBVV95cUxObTVHZExjMTJRbVYtdF8wWV9iTTZpOTNqdHBRNUJCdkw1b0F1c0Zma3hER1k4UUVOQTBIcndySlRRS1RUQUxmOTl3ZnJVakUtcWIwVy1pWUVUaElibk91Y2FfdTBVNHNlcWNMV2NPS3UxVXZ0WmRMbjZMUTFVajZ4Snd0S0NpVlVvS3g3RnhMOGlrYlZpMU9kZXVTZmEzTDhCUkhGalhyd29aZGEyNDljTWVfc1VsYm1LYzE2OWtvYmhGR0RyQm83dVhER0xjXzBFd3JsUzdVc3N2elJ4NnpRYUxKZGV4VjhnXzF6cGxZVmRkcHNyWDR5U2V6VElrYzRiRFE?oc=5",
@@ -51,7 +55,7 @@
    "d": "2026-12-07T06:40:45+00:00",
    "lang": "fr",
    "t": "Le vice-président du design de Rockstar : dans GTA 6, tout est si interconnecté qu’aucun correctif n’est resté sans effet ailleurs",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdFgzbTRzZXVpb2Jqc2Q3N1N6ZEZScVhiVUxHLXE1SnRBNHVPeXBUcl93VWhKYmZ3UUVsWE1GbFp0eF9mSTBkeFhLdWp3cWFyUDdOeld3Q2ZsQ0xNZk1sMTNSYlBUSUloV0tmYlhtS29RQUgwV3U0cmV2eUF2NVRQRWlOV1dTMl9LNXl1aS1aOHBLQjRMSElGZ3FyRlg4X1pQWGhOTFY5STJidnBKM2c0cllYaUJxMXB3OC1OMg?oc=5",
@@ -63,7 +67,8 @@
    "img": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2026/12/gta6-legion-go-featured.jpg?w=1200&h=675&fit=crop",
    "chapeau": "It's not playable, but it is promising.",
    "txt": "By Simon Batt Published Dec 7, 2026, 1:38 AM EST Simon is a Computer Science BSc graduate who has been writing about technology since 2014, and using Windows machines since 3.1. After working for an indie game studio and acting as the family's go-to technician for all computer issues, he found his passion for writing and decided to use his skill set to write about all things tech. Since beginning his writing career, he has written for many different publications such as WorldStart , Listverse , and MakeTechEasier . However, after finding his home at MakeUseOf in February 2019, he would eventually move on to its sister site, XDA, to bring the latest and greatest in Windows, Linux, and DIY electronics. Sign in to your XDA account Summary After the GTA 6 executable leaked, modders squeezed a build onto a Lenovo Legion Go S. Performance: ~17 FPS average, ~22 in calm scenes, ~40 with frame generation—not truly playable yet. Huge early milestone as it comes two weeks after the leak; the handheld tech demo shows big modding potential despite Rockstar's ire. The PC gaming community has been abuzz with excitement after the executable for GTA 6 leaked online. Modders have been working tirelessly to get the game running at an acceptable frame rate on their PCs, and Rockstar has definitely made it clear that it's not happy about it .\nNow, in another milestone in the GTA 6 modding community, someone has squeezed the game onto a Lenovo Legion Go S. And while I, personally, would not sit down and play the game to completion in its current state, it's an extremely promising glimpse into what could be possible.\nRedditor Confident_Paint6902 shared their experience on the r/PCMasterRace subreddit . They managed to get a victory-xmems build of the game running on a Lenovo Legion Go S Z1E with custom MESA-RADV GPU drivers on SteamOS. So far, the performance is looking promising: Confident_Paint6902 reports a 17 FPS average, rising to 22 FPS in calmer scenes, and 40 FPS with frame generation on.\nIs it playable? Not really. You can see for yourself in the video above. If I had the chance to play GTA 6 like that, I'd just wait for something better to release rather than tough it out. However, it's still early days for the GTA 6 modding community, and it has only been two weeks since the executable leaked, so I'd say that any technically playable build on a handheld is a huge achievement given the timeframe.",
-   "pub": "2026-12-07T06:38:15Z"
+   "pub": "2026-12-07T06:38:15Z",
+   "cyberleek": true
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0cXVQajFpaFFDa0xMbjZ5VDBPZ0FTLXVFWk9OeTAyTm1QZTBDLTNDY05IOExhLW5nZVdtNlJqbnpndXFNT0JoNVpmNFQyVS1vUzRuTVZ0Rk45TUkxME4xdUVNaHVfczdFSkdESlgzMko?oc=5",
@@ -71,7 +76,7 @@
    "d": "2026-12-07T06:09:09+00:00",
    "lang": "en",
    "t": "Parents Can Say No to GTA 6 - Parents Talk Back",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUV9RWkE3NDNWSUJXTEFQU0hEYnB0TVNFdzVwcUlkU1l4WkMzWk9ldkZqTXBPWnVMZ3BfYUlwYk1HbTBXN1ZkTTFNREViNFp2Y0FId2hucjhmbVQ4WjZ5SFZxZzB5NkpHNmJXX3JKUWJQSXlqcjliblJsNkRObGpkUjJOUFp1TlZQNkRKdi1FdjZFTEo4REw5eE9YYkxkRFRNd2ZEd0NjLWE3WkluN2xsZ0gwd2hmTlZMWmppdlZXb3lzWC1JVWFVU2M2dl9MYzh2QWVUNGswWWFkdw?oc=5",
@@ -79,7 +84,7 @@
    "d": "2026-12-07T06:02:00+00:00",
    "lang": "fr",
    "t": "Un mod multijoueur pour GTA 6 sur PS5 permet de jouer en ligne en coopération avec Jason et Lucia",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPc0ZQTjlfZnh4UkVPdHluYVVVYjRTSk1HbFlZaVl6TnFyeHZXOEpRSW9HQjA1ZkFMM19CeGEzaUJOZThlMnBnZDQwQ2VobHd6UU5aNThZUnlleGJ5OGVlV29JUURpcDdjMVBSNzM5eVpGb21XTjVhV3NVM0J6T2F0WGR2NHplRlVoNHlNTVgyWW5tN3l4c1k1OF91UlI1eFVRaVJWNXZsR0V3RjZadnF0bEtoTlppbWpJRDhaQkFMMERpOEVYRGQ4bFNQV3d4UQ?oc=5",
@@ -87,7 +92,7 @@
    "d": "2026-12-07T06:02:00+00:00",
    "lang": "fr",
    "t": "Un portage PC non officiel de GTA 6 tourne sur la console portable Legion Go S de Lenovo",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVml4eEh4Z3VoOUVxMWFwbEo2eW91NDVOUDRXUGxLS1dYZ21BMERlMG1GY0hoSDd6YjA4RUZnbG1XZkJHRHdTS3R1dmw3WWs2RXk1THdpc194OHl2VVhlLWN3WjZEQWp6aUYyem02TUlhdFRXOFB3ZlZmYW80b0FDMmcyZG5KMkhDVDlmM2ZNbDVjZFFoVDh6N0ZIQWlBemM0TzlkdVhxNkZtck9CS2ZRX0E5Um53cHkxWlBwTjktRGxqOWRkbHhRaVJRWFhyc3czU3RRdF82WElCUQ?oc=5",
@@ -120,7 +125,7 @@
    "d": "2026-12-07T05:45:30+00:00",
    "lang": "en",
    "t": "7 Best Unique Snipers in GTA 6 Ranked",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBMS0ZRYk1ZR0V3VURVMXl1TF9YbnUycjVqUUtWbFlwR2Nvc1ZaZFFzUEdDOXRnM3kxczl0ajd1bkZGTEstSG9PblBoNkVuYy03ejZzdEU2YTNoR3BVMG1CQzhjWFFqcFpIYm9QeWFB?oc=5",
@@ -128,19 +133,15 @@
    "d": "2026-12-07T05:09:48+00:00",
    "lang": "en",
    "t": "The Walking Dead Star Confirms Surprise Role in GTA 6: 'Yes, That Was Me'",
-   "erreur": "HTTP Error 404: Not Found"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QaTF6d1JyN2xYdF9sejd6dTlQb1VFdDNJc3NGOFFjRnV1Y1hZMVVqS2VGcG9iRUFHRXJVWUxkUUhkeFZJUll1TWU4WWhhUmp6dnNpVGtrUlFDeHk1QmhOLVN1U0NNTDBSQTE3OQ?oc=5",
    "s": "X",
    "d": "2026-12-07T04:00:01+00:00",
    "lang": "en",
-   "t": "Mario Nawfal (@MarioNawfal) on X",
-   "u": "https://x.com/MarioNawfal/status/2129787992751657399",
-   "img": "https://pbs.twimg.com/amplify_video_thumb/2129384917679198208/img/XqdjpGUcD4Mzh1gr?format=webp&name=large",
-   "chapeau": "GTA 6 players have figured out how to turn the COPS into their personal robbery crew 😂\n\nApparently, you can get the police to deal with rival gangs and then loot their hideouts yourself.\n\nBro outsourced organized crime to law enforcement 😭\n\nWriter: Sol",
-   "txt": "",
-   "pub": "2026-12-07T04:00:01.000Z"
+   "t": "GTA 6 players have figured out how to turn the COPS into their personal robbery crew 😂 Apparently, you can get the police to deal with rival gangs and then loot their hideouts yourself. Bro outsourced organized crime to law enforcement 😭 Writer: Sol",
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbkhLYks2VVpfa19yOUJfcmJfVS04T1hrMGpwRzVSUlM2SjBJSEJuSURxbjJrb3BERk41dFpxNzAtWEtIRUZpNEdUVjdpY05oclNUVlVNLWRzUEVGV1dGWlFkS05BS0tHWWdrdS05eXVWNEhZUzdsTnZScVZEMHJnM2QyTnh2RFpaZG0tTHYyVjFvUTRhZ3hPVmVUc2MyaWUzb3l2WDBqcUlvNjhNeG5hdFhXOFZHUWRlaUJ0WXNLZEoyd1dG?oc=5",
@@ -160,12 +161,8 @@
    "s": "X",
    "d": "2026-12-07T03:30:00+00:00",
    "lang": "en",
-   "t": "Mario Nawfal (@MarioNawfal) on X",
-   "u": "https://x.com/MarioNawfal/status/2129780436859773176",
-   "img": "https://pbs.twimg.com/amplify_video_thumb/2129599309381349376/img/UAbEZDkeaAHBtqL6?format=webp&name=large",
-   "chapeau": "🎮 This GTA 6 player went deep diving into an underwater cave and came back up with hidden treasure.\n\nThe deeper you go in GTA 6, the better it gets.\n\nWriter: Daniyal",
-   "txt": "",
-   "pub": "2026-12-07T03:30:00.000Z"
+   "t": "🎮 This GTA 6 player went deep diving into an underwater cave and came back up with hidden treasure. The deeper you go in GTA 6, the better it gets. Writer: Daniyal",
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZURBNTZuUDRDeU9XWnh3Wmg5TmNmM3VaSjdvMWQ1Qnp3NFk2WGQ0MVFrdWJFUmJPVkdYdVI2SEc1aFNGOV9fX0pkdVFvVzlPdDVncG9pWEl5TU9sbFNiZHdPRUdHRHVKcmZsUlQxMzFOOUNzSUlDOE80ai1JMEpmLQ?oc=5",
@@ -204,6 +201,14 @@
    "pub": "2026-12-07T02:00:18Z"
   },
   {
+   "gn": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNHFCYnBwQVQtS0xNZFd4VG1LTE9BYXQ2Ym93R005a3J3TnhRUWRYTFA4MDMzX0FGZFdvX1RpTDVNRkpnQU1fOFpUR2hQWU1mVUZZdU95VWNOdWppX1VQUFFqMVhMVHZiSVhacUtSOC1pd3pHUVhNTUxhMjNZNHZZRl9SeVBQZw?oc=5",
+   "s": "Video Games Chronicle",
+   "d": "2026-12-07T01:28:52+00:00",
+   "lang": "en",
+   "t": "GTA 6 Close Surveillance walkthrough",
+   "erreur": "429 : passage suivant"
+  },
+  {
    "gn": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdC1OY2xRZmpYTzhvZVhrWWdQRnE1enNhbXk3UVY3U05PMjNhT1FTdUdoVmJRMUNNLWlfMnVJak1vRDBWRDExYmdIOVg5WnpYaHUzeXFHX19ENTdTMFdkMTdQOWJ0MXRNd1d6OVZEWi1wUDctX0pYLXMwbzJqVWV2TW9TVQ?oc=5",
    "s": "SVG",
    "d": "2026-12-07T01:00:00+00:00",
@@ -214,30 +219,6 @@
    "chapeau": "\"GTA 6\" has Lucia joke about \"GTA 5's\" worst mission in Chapter 3 of the game. Here's what you need to know about this nod to the previous title.",
    "txt": "Rockstar Games/Zak Wojnar Follow SVG on Google: Add to favorites Contains minor spoilers for \"GTA 6.\"\nThe \"Grand Theft Auto\" franchise has always been a satire of American culture. It pokes fun at all corners of the political spectrum and offers a whimsical mix of crude, lowbrow humor with scathingly critical commentary on capitalism and contemporary events.\nWith \"Grand Theft Auto 6,\" this proud tradition continues but with an even broader scope. This time, the team at Rockstar Games was willing to look inward and poke fun at themselves, throwing shade at a particularly infamous mission from \"Grand Theft Auto 5.\"\nDuring the \"Meet the Heders\" mission in Chapter 3 of \"GTA 6,\" protagonist Lucia finds herself infiltrating a Vice City dockyard loaded with shipping containers. She's looking for a car hidden away in a container. But which one? Lucia comments, \"You're trippin' if you think I'm gonna do some dumb s*** like move these containers around.\" Her contact replies, \"You're not.\" After a beat, Lucia responds with a self-satisfied declaration: \"Good.\" Fans of \"GTA 5\" surely interpreted this exchange as a not-so-subtle jab at \"Scouting the Port,\" one of the worst missions in \"GTA\" history .\nRockstar Games/YouTube In \"Grand Theft Auto 5,\" one of the protagonists, Trevor, endeavors to pull off a major heist against the private military company Merryweather Security. Trevor takes up residence with the soft-spoken Floyd, cousin to Trevor's \"assistant,\" Wade. Floyd works at the docks, and Trevor uses him to gain access to and scout the port in a mission titled, appropriately enough, \"Scouting the Port.\"\nThis is a unique event within the \"Grand Theft Auto\" series in that it's one of just a few missions where the player doesn't actually commit noteworthy crimes. Instead, you have to do dockyard work like moving shipping containers with a specialized reach stacker vehicle and even a massive crane. Unfortunately, it's not terribly fun, though that's arguably the point.\nTrevor is the most overtly psychopathic of the three \"GTA 5\" protagonists, so putting him in a situation where he has to literally work a blue-collar job adds a particularly strong dissonance compared to the rest of the game. The mission shows that, at least for Trevor, a normal life working a 9-to-5 simply is not an option. Of course, that doesn't make the mission fun or compelling at all.\nRockstar Games/Zak Wojnar And that brings us to \"GTA 6\" and the mission \"Meet the Heders.\" As previously alluded to, Lucia is tasked with searching a dockyard full of shipping containers for the one housing a car. When she asks if she'll have to move the containers around and calls such a thing \"dumb,\" it's an obvious nod towards \"Scouting the Port\" and its infamous reputation.\nThankfully for Lucia, she doesn't have to remain undercover for long. She gets to use a power tool to cut through the locks on the crates and search their interiors. Eventually, it's revealed that the shipping container has already been loaded onto a truck, so Lucia blows her cover in favor of a high-speed chase sequence to progress the mission.\nGoing back to \"Grand Theft Auto 5,\" the \"Scouting the Port\" mission sticks out so much because \"GTA 5\" is so otherwise silly and wild that its brief foray into workday simulation stands out like a sore thumb. On the other hand, \"GTA 6\" features cinematic pacing that allows its simulation aspects to feel naturally integrated into the story. Even then, Lucia's brief undercover stint on the docks doesn't overstay its welcome. In this way, \"GTA 6\" does what it's supposed to: it makes a deliberate pacing decision based on lessons learned from the previous game. The fact that Rockstar chose to make a cheeky joke about \"GTA 5\" along the way is just icing on the cake.",
    "pub": "2026-12-07T01:00:00+00:00"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQekdldUFHVF9vRXI5YjgwclY2Rjk5UlUzSlllLTRkWVZUZzROTzMwZVRMWDVYV0ZGbm5YV1YwNTloempxZGxpZ1ZKektlcUN4amRVVlpONDhQdEl0c2hTekctWGRySG9tZVhkOWluZThiRnJzUURGa2V6TkRtYTdibXQtRlNnZExmaWFXNkxZLU5mYkYz?oc=5",
-   "s": "shattered.io",
-   "d": "2026-12-07T00:58:54+00:00",
-   "lang": "en",
-   "t": "GTA 6 Actor Hid His Role 5 Years, Told His Son",
-   "u": "https://shattered.io/gta-6-actor-eddie-martinez-tells-son-andres-de-leon-five-years-dec-7/",
-   "img": "https://shattered.io/wp-content/uploads/2026/12/gta-6-actor-eddie-martinez-tells-son-andres-de-leon-five-years-dec-7-img13.webp",
-   "chapeau": "GTA 6 actor J. Eddie Martinez, who plays Andrés de León, filmed telling his son after about five years of secrecy. Here is what is confirmed.",
-   "txt": "Photo: Tima Miroshnichenko / Pexels An actor who kept a Grand Theft Auto VI role quiet for about five years finally told his son, and he filmed the moment. According to Meristation, the gaming arm of Diario AS , J. Eddie Martinez posted the clip, and the line that travelled furthest was his own: he had been waiting five years to say it.\nMartinez plays Andrés de León, a Megamundo executive in the game, according to the reports. His son was playing the game when Martinez broke the news. That detail is why the clip works. It is a parent, a living room and a game that millions of people are talking about, all in one short video.\nThis is a small story with a big audience, and it deserves a careful read. The reports agree on the core facts, but several details people keep repeating are not confirmed. Rockstar’s launch has already dominated the sales charts, as our earlier Circana coverage showed , so even a family video now gets pulled into the larger GTA VI news cycle. Below, we separate what the outlets report from what remains open.\nGoogle · Preferred Sources Don't miss new tech stories on Google\nAdd Shattered once in the Google app and our stories show up in your news suggestions.\nThe story rests on a short list of facts that several outlets repeat. J. Eddie Martinez is identified as the actor who plays Andrés de León in Grand Theft Auto VI. He filmed and posted a video of himself telling his son that he is in the game. The reports say he held the role back for about five years under a non-disclosure agreement.\nThat is the whole verified spine. Everything else in the coverage is color, context or commentary. The reports say the son was playing the game at the moment of the reveal. They also say the son later recognized the character’s voice from a Grand Theft Auto VI trailer, which gives the story a second beat after the initial surprise.\nSeveral outlets ran the story under near-identical angles. Meristation led with the five-year quote. GamesRadar framed it around the NDA and the recorded moment. Smaller fan sites such as Joking Joystick and 6Updates focused on the role and the family reaction. The agreement across headlines matters, because it shows the facts did not drift much as the story spread.\nWhat the reports do not give us is just as clear. No outlet in our verified set confirms the date Martinez started working on the game. None publishes the terms of his agreement. And no source can prove what his son knew before the camera started rolling. We return to each of those gaps below.\nThe reports describe Andrés de León as a Megamundo executive, with some outlets calling the character its CEO. We stick to the fact sheet wording and call him a Megamundo executive. Beyond that role, we have no verified details about his storyline, his screen time or how often players meet him. Any claim about the size of the part would be a guess.\nThe identity link itself is well covered. 6Updates published a report headlined that Martinez reveals the Andrés de León role to his son, and Meristation, GamesRadar and Joking Joystick all tie the actor to the same character. A named actor, a named character and a named company make this one of the easier cast attributions to check.\nCast questions have followed this game for a long time. Fans track voices, compare trailer lines and argue about which performer sits behind which character, and we covered one such thread in our report on older Jason and Lucia appearing in the game with zero Rockstar statements . The Martinez clip lands in that same appetite for cast information, but with a human story attached.\nCorporate figures give open-world crime games their satirical edge, so an executive character draws attention. Players who already know the name Megamundo from the game now have a face and a voice to attach to it. That is an inference from the reports, not a statement from Rockstar, and we flag it as analysis.\nThe strongest number in the story is the five-year silence. Reports attribute it to Martinez himself, and it appears in the headline of the Meristation piece. We can say that he described waiting about five years. We cannot say when the clock started, because the exact date he began working on the game is unconfirmed.\nThe terms of the agreement are also unconfirmed. We do not know its duration, its exact wording or its expiration date. Some reports describe the secrecy as a Rockstar-linked arrangement, but the fact sheet we work from does not confirm who signed what, so we do no",
-   "pub": "2026-12-07T00:55:10+00:00"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB1VEtuOENnUUdscXFJTDRDTzU4Rlc1QWhZWUhQYWo2Zzd5em5NZ2JDeUl2WVNhNkdyaklNdElQOXk2Ym4yVlRZZzNKTzBrTVZBZWNjMXI5VlNBazVJVmdPMnlRZFgxTkVNWG8yUU9KY0lxeGF4dW81cWluaw?oc=5",
-   "s": "Video Games Chronicle",
-   "d": "2026-12-07T00:11:24+00:00",
-   "lang": "en",
-   "t": "GTA 6 Dirty Work walkthrough | VGC",
-   "u": "https://www.videogameschronicle.com/guide/gta-6-dirty-work-walkthrough/",
-   "img": "https://www.videogameschronicle.com/files/2026/12/gta-6-dirty-work-walkthrough-8.jpg",
-   "chapeau": "Here’s how to complete Dirty Work in GTA 6…",
-   "txt": "Dirty Work is a story mission in GTA 6 Chapter 4. The mission sees Jason and Lucia work together to undermine Raina’s position in Kordell’s criminal crew. Here’s how to complete the mission.\nDo you need more GTA 6 guides? Check out our GTA 6 walkthrough hub for everything you need to know about GTA 6.\nGuides: If you're playing Grand Theft Auto 6, make sure to check out our complete walkthrough hub , featuring beginner tips , navigation experience explained , GTA 6 cheats , and more.\nDirty Work becomes available after completing the Too Much Baggage and Cash Injections missions in Chapter 4.\nOnce both missions are complete, head to the planning room at the Stockyard as either Jason or Lucia.\nSpeak to Andrea, who will explain her plan for dealing with Raina. After the conversation, you’ll be instructed to travel to the Velvet Palm Motel.\nGet into a vehicle and follow the GPS marker to the Velvet Palm Motel in Tequesta.\nOnce you arrive, the game switches control to Lucia, who needs to find a suitable vantage point overlooking the motel.\nJason will point out some nearby shipping containers that provide a clear view of the motel windows.\nClimb onto the containers and position yourself so you can see inside the room. This is the recommended vantage point, as it gives you a direct line of sight for the upcoming photography section. There’s also a collectible card here.\nControl switches to Jason, who must pretend to be a client meeting Raina.\nDuring the encounter, you’ll need to press the on-screen button whenever prompted to resist her. Keep responding to the prompts until Jason manages to open the motel window.\nDon’t worry if you miss a prompt. Continue following the instructions until the window opens.\nControl switches back to Lucia, who must photograph the encounter through the open window.\nPoint your phone camera towards the room and make sure both Jason and Raina are visible in the frame.\nTake several photographs until the objective is complete. Lucia will automatically leave the area once she has collected enough evidence.\nHead around the motel building and follow the marker to find Lucia waiting in the alley.\nAfter the two characters regroup, the mission moves forward to the following day.\nHead upstairs and make your way outside towards the swimming pool. Look for Nate sitting on one of the pool loungers.\nApproach him and start a conversation to complete Dirty Work. It’s almost time for the big Vice City airport job.",
-   "pub": "2026-12-07T00:11:24+00:00"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRWVObTZMVmV5aS1PMXVxNEhFbDl0eE02bGY5VVpRLVRBQk5wby01bXJBeUJiRUo2WEhaejJOanFLQW5ta0hCVEFiQ213Mlh2dko2Sk93Z2JYNTFzSE1qQ3pWb3RkX216VkxIcXJtYVN1Y1E5MUV2VV9RNkYzNVVsNHBjWEUteG5BN0E?oc=5",
@@ -256,12 +237,8 @@
    "s": "JVFrance",
    "d": "2026-12-06T22:51:03+00:00",
    "lang": "fr",
-   "t": "Pour Rockstar, GTA 6 reste fidèle à l'esprit de la licence, mais élève ses enjeux",
-   "u": "https://www.jvfrance.com/rockstar-gta-6-fidele-esprit-licence-enjeux-286527/",
-   "img": "https://www.jvfrance.com/wp-content/uploads/2026/06/GTA_6_Jason_Lucia_Heros.jpg",
-   "chapeau": "Est-ce que GTA 6 est une trahison ou reste fidèle à la licence ? Pour Rockstar, il s'agit en tout cas d'une étape voulue pour la série.",
-   "txt": "",
-   "pub": "2026-12-06T22:50:09+00:00"
+   "t": "Pour Rockstar, GTA 6 reste fidèle à l’esprit de la licence, mais élève ses enjeux",
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOMjJGTVJIQnlQeDkxNk41MEM5b2VRbks2UmZYUUFRMWxNSElXdHVpUjBsMFJtM1VPZjRKLWJhb2lGSkJubEVFWXpTejJtZnBnLVVBakU1WXZ4SDl1Um85VTlDblhsZkFmUC1sT0dnM1NXcXBOZFdlNVdmRElkTGNvWjdTaG9qOHVfY081LTlfM1lrTEwxeWlPZUg4ekxOSXRzZi13dVkxZ0FUT0d1OGd3RV9IeGxIM3ZOTnV4QkdYelp4ZWZCOGdkblNvNDltNTZPdlI4dEFROGR1Um8zMHdnb2c1UkZHbjJzaDdnR0FWaFY1QXU4MFhHZGRiWlBBQVpqb2pxcGREcGw0aDhCLTFxS3ZtQkFCY0NLQlBndUV1Z0N4TlA1WFNnSzVIdTNIUWVqLVhBNTVlU2xHQ21DWUE?oc=5",
@@ -269,7 +246,7 @@
    "d": "2026-12-06T21:26:05+00:00",
    "lang": "fr",
    "t": "C’est confirmé, ce site débloque de nouveaux exemplaires de GTA 6 ce lundi matin : les magasins en rupture de stock sont pris de vitesse",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQcXpHSTlsZVFPWnZ3WkFOSGktYzJBcnRld3c1ODF4Q3VzREwwbVowSmJjRUJOQVROS1Nqa2dLWmJPbDRwNkpjZmtuTFU5dUFjUGNkd08tb3lMeDBWSGFVUjF0Q2VabEFQNS1DVnlYSVkzVUQ1dHQ2dzA2YnBPVFYyZHBMeWd5UTlEQTUwTXVoN0VHWkk2UlplNXU2OTYxSXB3a1loNWxFTlQ5WGJlMHB0MXlaRGRjeUs2Smx6STFuMFZkdHREZk5hOWVGZERhS3JkZ1E2WHpoaVpzYlVsM01lclpjdGZCcU0tQ1VjcTVMWkRmWk5DWnYxRkc4STBaNjFUeXJTLVJfSGI3blo0?oc=5",
@@ -289,7 +266,7 @@
    "d": "2026-12-06T21:04:52+00:00",
    "lang": "fr",
    "t": "Insider a révélé comment fonctionne le système immobilier dans GTA 6 Online et a partagé d'autres détails sur le gameplay",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUWY2N1FsUUdVOFdkdVlpQTd6OGowYjdZekhELWJxZ2FKSVNrQVgwVXprZDMzZ3RvOXVTaUlKd2lrRlVjZHdYTktOMWVTUGpRM3NlZldobkpWZ1dLbTQzM3puVk45Vm9mR09jSHYxTDBMVzVrZ2ZKczltTGNKZUY2QlBxVWY2NTJaUWk2bExoRlc0QjExYkE2RndXV2s0SzdOOUFVZ09nVzVyZTBRY0MyWVdGNWFsNHZ0YWI4MDdXOUc?oc=5",
@@ -341,16 +318,12 @@
    "pub": "2026-12-06T19:00:21+00:00"
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRVNBeWNVUEREaTNQenpncTMtbmd0YVZLR2FpZDk3czRRNHY5cVlpZU9aaWJYRFZGSHl3OUNnakRSWmh3VmlqV2ExcDFrWkpBMlp0YzBtbVVIeFVBOWJyR2FHVWFlRmVTQjU4cEpkc2UzOFE4U0VzOEI1WkROMnRJdXFCUEM4NlZtSkh3U2ZobkpIM0dlRVFqaUFxUkwxeHUwT3h1YVJySUEzOWo0UGdBUlBLS3dNNE05TlpjMU5GVmJWRFg5dVhjcThnVQ?oc=5",
+   "gn": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPeE4zTnQ1WUFMNmhkTE9FSWs4NGRyYWIzcHM0ZkRWckhUVkJoR24yMldlZk9HRlhUSG11Zlg3Q0NobFVoc3ZFSVZNME45TGliT19IVXE1R0hERnp6V3NVWGpXZlZFN1pxQWxTYVptQjRIb016YWd2ZzNZVUVHQlBEZUJMYUJGLS1icWxMck94WGV5QkFRbllTR3c3NTByWHFCaktlUXNOdzBYUkFDTWxodmJLQjN4THNIc1BtNXJiRURvWDZJYTl3WUdiUlNwRXA3cnRXckZ2UlB3ZXdYQVhaVV9XZ3hsWm9XY1RiMEtlUF80Wm0tYVV6eEZiSTF5S3AtcUJ6ZE8wSVY5Z2N2S01XaEVuczY5WUE?oc=5",
    "s": "La Crème Du Gaming",
    "d": "2026-12-06T14:30:43+00:00",
    "lang": "fr",
    "t": "GTA 6 Online : une fonctionnalité majeure fuite et impressionne les joueurs",
-   "u": "https://www.lacremedugaming.fr/jeux/gta/gta-6/gta-6-online-une-fonctionnalite-majeure-fuite-et-impressionne-les-joueurs-237129.html",
-   "img": "https://sf.lacremedugaming.fr/wp-content/uploads/creme-gaming/2026/12/gta-6-online-une-fonctionnalite-majeure-fuite-et-impressionne-les-joueurs-1200x660.jpg",
-   "chapeau": "Une fuite GTA 6 Online révèle un dispatch de police capable de cibler les avatars jusque dans les moindres détails physiques. Entre build PC non officielle et rêves de poursuites plus immersives, que prépare vraiment Rockstar Games ?",
-   "txt": "Une fuite GTA 6 Online révèle un dispatch de police capable de cibler les avatars jusque dans les moindres détails physiques. Entre build PC non officielle et rêves de poursuites plus immersives, que prépare vraiment Rockstar Games ?\nDepuis la sortie de GTA 6 le 19 novembre 2026 sur PS5 et Xbox Series , les joueurs explorent Leonida en solo en attendant patiemment GTA 6 Online . Une nouvelle fuite venue d’une build PC non officielle fait déjà parler : la police y décrit à la radio l’apparence précise du joueur, comme si le dispatch avait été pensé pour des avatars entièrement personnalisables.\nPartagée le 3 décembre 2026 sur X par l’utilisateur ivygaminggta6 , cette séquence issue du projet Darner fork a immédiatement été interprétée comme une fonctionnalité cachée de GTA 6 Online . Rockstar Games n’a toujours pas annoncé son multijoueur ni la version PC, ce qui rend chaque fuite GTA 6 Online encore plus scrutée. Voici ce que montre réellement la vidéo et ce que cela pourrait changer pour les poursuites dans Vice City.\nPoussée par la communauté, la build modifiée fait tourner la version console de Grand Theft Auto VI sur PC et permet de remplacer Jason ou Lucia par d’autres modèles. Dans la séquence virale, le joueur choisit une femme au teint foncé, commet un crime à Leonida, puis déclenche une alerte. À la radio, le dispatcher décrit une « black female » aux « long black hair », soit une « femme noire aux longs cheveux noirs », parfaitement conforme au personnage affiché à l’écran.\nCe type de description n’apparaît jamais dans la campagne classique, où le casting jouable est limité à Jason et Lucia. La communauté en déduit que ces lignes audio ont été pensées pour le futur GTA 6 Online , dans lequel chaque avatar pourra combiner visage, couleur de peau, coiffure et tenue. Le simple fait que ces callouts soient déjà intégrés au code du jeu renforce l’idée d’une fonctionnalité prête à l’emploi, simplement désactivée dans le solo.\nSur GTA Online , la radio de la police se contente le plus souvent de répéter quelques lignes génériques, quel que soit votre skin. Dans GTA 6 , Rockstar Games a déjà installé un nouveau système de « Heat » , qui ne se base plus seulement sur les étoiles de recherche, mais aussi sur votre apparence, votre véhicule et la présence éventuelle de votre partenaire. Concrètement, le jeu « retient » à quoi vous ressemblez et ajuste la traque en conséquence.\nLa fuite GTA 6 Online suggère que le dispatch audio est directement branché sur ces données, capable de résumer en temps réel votre profil pour toutes les unités de Leonida. Pour les joueurs, cela promet des poursuites plus lisibles et plus intenses, où l’on sent réellement la police identifier un suspect précis plutôt qu’un simple point sur la mini-carte.\nPour l’instant, seul constat : ces lignes de dispatch sont bien présentes dans la version finale de GTA 6 éditée par Take-Two Interactive . Rien ne garantit toutefois qu’elles seront utilisées telles quelles dans GTA 6 Online , ni même au lancement du mode.",
-   "pub": "2026-12-06T14:30:43+00:00",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -364,6 +337,15 @@
    "chapeau": "An unverified seven-part leak claims GTA 6 Online could launch separately for $40, with civilian jobs, pets, raidable homes, and 100-player lobbies.",
    "txt": "An unverified leak claims GTA 6 Online may launch as a standalone $40 purchase on day one, alongside features such as civilian jobs, pets, raidable properties, and 100-player lobbies. The detailed claims have no verifiable evidence, and Rockstar has not commented on its multiplayer plans.\nAs an Amazon Associate, we earn from qualifying purchases. TweakTown may also earn commissions from Newegg, Best Buy, and Walmart and other affiliate partners at no extra cost to you.\nGrand Theft Auto 6 has been out for just over two weeks, and the rumour mill is already running wild about its eventual Online multiplayer. A lengthy, seven-part leak circulating on X under an account called Florgus claims to detail everything from civilian jobs and pets to raidable houses and a brand-new Hunt 1v1 mode.\nOne detail that stands out across the recent rumour wave is the idea that GTA 6 Online will be available as a standalone $40 purchase from day one for people who do not own the main game.\nThe claim feels plausible because Rockstar has spent more than a decade turning GTA Online into a money-printing machine. Offering the multiplayer side as a more affordable entry point for new players while still rewarding people who purchased the full game would be classic Rockstar business sense.\nAs for the rest of the gameplay leaks, much of it seems optimistic thinking right now. There is zero verifiable evidence behind any of the claims. The posts claim the information comes from an early build and an alleged former Rockstar employee, but there is no proof whatsoever.\nThe leaks describe ordinary jobs such as bank teller, fast-food worker, garbage collector, taxi driver, and mechanic, each built around minigames that pay cash and XP. Players could apparently purchase and customize properties that other people (and the police) can raid.\n2 Two armed characters sit in a convertible in a nighttime scene from Grand Theft Auto 6. VIEW GALLERY - 2 IMAGES You can also own enterable RVs as mobile bases, keep pets, and jump into 100-player public lobbies for absolute mayhem. The game also features a level cap of 250 and a stalker-style Hunt mode where one player gets night vision and armor while the other starts at ground zero.",
    "pub": "2026-12-06T01:08:06-06:00",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUTd4WWtVNnBQYTJwa29iZUFYMm5WOVp4OF82LTRuaFVicWw5RUNfbzBaZUtZNnlnaXByRDNNOEFDazFROEVUWFE2dXBscFJ6M1k1U2xJd3RyVmxsVWx0M0hiSllEbXJOeXpqd3RmWi11VmJkZUU1a3FiQVBNOExZM2dmNkMwNl85T2RJSE96Tm0?oc=5",
+   "s": "pro-gamer.fr",
+   "d": "2026-12-06T05:58:09+00:00",
+   "lang": "fr",
+   "t": "Batman Arkham en 2028 et Superman par WB Montréal : la double fuite qui relance Warner Bros Games",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -385,7 +367,7 @@
    "d": "2026-12-05T13:48:19+00:00",
    "lang": "en",
    "t": "These ‘GTA 6 Online’ Leaks Can’t Be Trusted But Do Raise A Key Question",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -485,11 +467,7 @@
    "d": "2026-12-04T08:56:00+00:00",
    "lang": "en",
    "t": "GTA 6 almost had three protagonists like GTA 5, new leak reveals scrapped character",
-   "u": "https://timesofindia.indiatimes.com/sports/esports/gta/gta-6-almost-had-three-protagonists-like-gta-5-new-leak-reveals-scrapped-character/articleshow/136446868.cms",
-   "img": "https://static.toiimg.com/thumb/msid-136446956,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-   "chapeau": "@Slant_Magazine) https://t.co/V5GBL04yHL",
-   "txt": "",
-   "pub": "",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -589,7 +567,16 @@
    "d": "2026-12-01T18:52:39+00:00",
    "lang": "en",
    "t": "CyberLeek USD (CYBERLEEK-USD) price history and historical data",
-   "erreur": "HTTP Error 404: Not Found",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVUlIZmxoNzJjOHE2dEpqU2NsX3Z2WkpvdGlaQ0pfMU9mRXdXVmRFMGIzeUdSQVBYYm95Sng2S3FDVXZ0SVhPZjBQS3pyX29BQkhxTGZqYXlDV05lc1dJcGpKWFZHNS1SNHIwNk5sOGNEdkFPbFp6ZEk5RkVsUzlweC1hV2ZwWGFMbW9LazE0QjJCcEF5bTVleFdPc0M5SkpRV3pvalduSTlfTzNkQ1ZiSA?oc=5",
+   "s": "Clubic.com",
+   "d": "2026-12-01T15:12:00+00:00",
+   "lang": "fr",
+   "t": "iPhone 18e : une nouvelle fuite laisse entrevoir la fin de l’encoche",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -715,7 +702,7 @@
    "d": "2026-11-27T08:00:00+00:00",
    "lang": "fr",
    "t": "GTA 6 : Rob Nelson « priait » pour éviter une fuite",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -742,32 +729,6 @@
    "chapeau": "Des fichiers issus de GTA 6 révèlent les réglages graphiques de la PS5 et des Xbox. En croisant la fuite avec les analyses de Digital Foundry, elle donne",
    "txt": "D’après le dataminer Tex2, qui a fouillé les fichiers du jeu, et le site MP1st qui a relayé sa liste ce mercredi 25 novembre, la PS5 et la Xbox Series X utiliseraient les mêmes réglages, surtout en « moyen » et « élevé ». La PS5 Pro ajoute des ombres calculées en ray tracing, ce que Rockstar a confirmé, tandis que la Xbox Series S baisserait la qualité des textures et réduirait même la foule dans les rues. Nous avons détaillé cette fuite ici . Rockstar n’a pas commenté le reste de la liste.\nPour un PC, la conséquence est simple : les cartes graphiques de notre guide de configuration visent ces réglages de console. Pour jouer avec une image plus belle que sur PS5, il faudra davantage de puissance.\nPour l’instant, GTA 6 n’existe que sur PS5 et Xbox Series, où il est sorti le 19 novembre. Rockstar n’a annoncé aucune version PC, mais GamesBeat affirme, sur la foi de quatre sources anonymes, qu’elle est prévue pour le premier trimestre 2027 ; le studio n’a pas commenté. Ce serait bien plus rapide que pour GTA 5 , arrivé sur PC en avril 2015, soit environ un an et sept mois après sa sortie sur PS3 et Xbox 360.\nL’information la plus solide vient de Digital Foundry , qui a comparé le jeu sur les quatre consoles. Toutes utilisent le ray tracing, une technique qui simule le trajet de la lumière, pour l’éclairage et les reflets. Même la Xbox Series S, la moins puissante , le conserve, quitte à calculer son image en 720p et à passer souvent sous les 30 images par seconde.\nAucune console ne permet de couper le ray tracing. Cela ne dit pas encore ce que proposera la version PC.\nC’est un problème pour les PC équipés d’une carte sans circuits dédiés au ray tracing : GeForce GTX (séries 900, 10 et 16), Radeon RX 500 et RX 5000. Elles représentent encore plus de 13 % des PC du sondage Steam d’octobre 2026 . Certaines GTX savent faire du ray tracing grâce à leur pilote, sans circuits dédiés, mais rien ne garantit qu’elles seraient acceptées par GTA 6, ni assez rapides.\nJeux, manettes, accessoires : les meilleurs cadeaux PlayStation® Voler avec Astro Bot, se balancer dans les rues de New York avec Spider-Man, enfiler les griffes de Wolverine… Les jeux PlayStation Studios sont des cadeaux qui se vivent longtemps. Ajoutez une manette DualSense pour sentir chaque action au bout des doigts : il y en a pour tous les joueurs !\nTrois scénarios sont possibles, sans qu’on sache lequel Rockstar choisira.\nDes circuits de ray tracing obligatoires. Ces cartes seraient alors exclues. C’est le choix d’ Indiana Jones et le Cercle ancien et de Doom: The Dark Ages , qui exigent une carte équipée pour le ray tracing.\nUn ray tracing logiciel. Comme dans Star Wars Outlaws ou Avatar: Frontiers of Pandora , le jeu calcule alors le ray tracing sans circuits dédiés, et se lance donc sur ces cartes. Dans les tests de TechPowerUp en 1080p, une Radeon RX 5700 XT y fait jeu égal avec une RX 6600, équipée pour le ray tracing, alors qu’elle la devance d’environ 10 % dans les jeux sans ray tracing.\nUn mode PC sans ray tracing. Rockstar l’a fait pour GTA 5 Enhanced, la version modernisée de GTA 5 sur PC : le ray tracing y est facultatif, et une GeForce GTX 1630 suffit au minimum.\nSi un tel mode existait, le gain pourrait être important. Dans un test de GTA 5 Enhanced réalisé par le site polonais PurePC , activer le ray tracing fait perdre de 41 à 57 % des images par seconde en 1080p sur ces cartes courantes :\nSur 36 jeux testés en 4K, TechSpot mesure une perte moyenne plus modérée : de 22 à 32 % sur une GeForce RTX 4090, de 29 à 42 % sur une Radeon RX 7900 XTX, selon le niveau de ray tracing.\nCes mesures restent à prendre avec précaution, car GTA 5 est un jeu de 2013 auquel le ray tracing a été ajouté après coup, et PurePC ne l’a testé que sur une seule scène. Elles ne disent pas ce que gagnerait GTA 6 .\nDigital Foundry juge d’ailleurs l’éclairage en ray tracing de GTA 5 Enhanced relativement léger pour la carte graphique, mais lourd pour le processeur. Enfin, notre guide suppose le ray tracing activé, comme sur console : ces gains ne s’appliquent pas à ses recommandations.\nAvec les calculs de notre dossier , voici ce que donneraient des réglages au plus bas sur trois cartes graphiques très répandues. Ces projections reposent sur des gains mesurés dans d’autres jeux, souvent sur des cartes haut de gamme : ce ne sont que des ordres de grandeur.\nEn « bas », avec le ray tracing. Dans Red Dead Redemption 2 , du même moteur, ces réglages rapportent environ 13 à 26 % d’image",
    "pub": "2026-11-26T15:53:49+00:00",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYWNkbjYwOGotcEtkOHBMZnl4WXludEdQUTdmeHNjNUNqZnZIbkgzNjh4UGNGczZuTjMxRTliVndaNkZXbnhDRFZiRXg0V29BbGx2TG5IbTlDRUhKZFNQVERGU2ZpTURGRDVLaENLZlFjbmpoT0U3dFFHaW1oY1FUZHM0QUlaaElwMUViMkF2a3BkRjVJYTM3dzJQTzg1dWphYXRfaS00TFdzOENadEwwZTFObU80WDE1?oc=5",
-   "s": "Clubic.com",
-   "d": "2026-11-26T08:00:00+00:00",
-   "lang": "fr",
-   "t": "GTA 6 : une fuite détaille les écarts graphiques entre PS5, PS5 Pro et Xbox",
-   "u": "https://www.clubic.com/actualite-641164-gta-6-une-fuite-detaille-les-ecarts-graphiques-entre-ps5-ps5-pro-et-xbox.html",
-   "img": "https://pic.clubic.com/v1/images/2480494/raw",
-   "chapeau": "Une fuite des réglages graphiques de GTA 6 détaille plein de petits détails techniques sur les versions du jeu comme les ombres en ray tracing de la PS5 Pro. Sur Xbox Series S, les compromis iraient même jusqu’à réduire le trafic et le nombre de piétons dans Vice City.",
-   "txt": "Une fuite des réglages graphiques de GTA 6 détaille plein de petits détails techniques sur les versions du jeu comme les ombres en ray tracing de la PS5 Pro. Sur Xbox Series S, les compromis iraient même jusqu’à réduire le trafic et le nombre de piétons dans Vice City.\nSi toutes les versions de GTA 6 tournent à 30 images par seconde, la qualité des graphismes varie d'une console à l'autre. ©RichieSanders x Shutterstock Les différences entre les versions console de GTA 6 se verraient jusque dans les embouteillages de Vice City. Rockstar vise 30 images par seconde sur les quatre machines, et un relevé de réglages que le dataminer Tex2 dit avoir tiré des fichiers du jeu donne un aperçu des compromis faits pour tenir cette cadence.\nPartagé le 25 novembre sur X par Tex2, le document a depuis disparu du réseau social. Heureusement, certains sites comme MP1st, ont pu reproduire les tableaux des réglages graphiques de GTA 6 , console par console.\nQuels produits tech vous ont le plus marqué en 2026 ? Votez pour vos favoris aux Clubic Awards et participez au tirage au sort pour tenter de gagner la Nintendo Switch 2\nDans ces tableaux, la PS5 standard et la Xbox Series X partagent les mêmes réglages graphiques. Les textures et la tessellation, qui subdivise les surfaces pour affiner leur géométrie, y sont réglées sur « élevé ». L’illumination globale, le calcul des rebonds de la lumière entre les surfaces, reste sur « moyen ». Rockstar avait déjà précisé que les deux consoles calculent leur image en 1440p avant de la reconstruire en 4K avec le même algorithme maison d’anticrénelage temporel, ou TAA.\nLa PS5 Pro conserve les textures en qualité élevée et part elle aussi du 1440p. Elle s’appuie sur le PSSR 2 de Sony pour reconstruire l’image en 4K. Rockstar avait déjà confirmé qu’elle serait la seule à calculer des ombres en ray tracing .\nD’après le relevé, l’illumination globale passerait sur « élevé ». Le lancer de rayons servirait à calculer l’ombre d’un arbre au soleil aussi bien que celle d’un passant sous un lampadaire. Les réglages correspondants, pour les ombres directionnelles et les ombres liées aux sources de lumière locales, seraient tous deux sur « élevé ». Leurs équivalents calculés par rastérisation passeraient sur « faible ».\nSur Series S, Rockstar part d’une image en 720p que le FSR 4 d’AMD reconstruit en 1080p. Les développeurs disent avoir tenu à conserver l’illumination globale en ray tracing malgré la mémoire plus limitée de la console. D’après les tableaux, la qualité des textures et celle de la simulation de l’eau et des vagues reculeraient à « moyen ». La tessellation, elle, tomberait sur « faible ».\nL’écart se verrait aussi dans la rue. Sur Series S, la densité des piétons et celle du trafic seraient toutes deux réglées sur « moyen », contre « élevé » sur les trois autres consoles. Le même écart apparaît dans les réglages de la physique et dans plusieurs paramètres de l’IA. Comme quoi, même à Vice City, le diable se cache dans les détails.\nLa rastérisation calcule l’image en projetant des triangles sur l’écran, puis en appliquant des astuces (shadow maps, filtrage, biais) pour simuler les ombres à moindre coût. Le ray tracing, lui, lance des rayons dans la scène pour déterminer si un point est éclairé ou occulté, ce qui produit des ombres généralement plus cohérentes (contacts plus crédibles, pénombres mieux gérées). En pratique, le ray tracing est nettement plus gourmand en calcul et en bande passante mémoire, d’où des choix ciblés (activer certaines ombres RT et baisser d’autres réglages). Beaucoup de jeux combinent les deux : RT pour quelques effets « premium », rastérisation pour le reste afin de tenir une cadence stable.\nL’upscaling reconstruit une image de sortie (1080p/4K) à partir d’un rendu interne plus bas (720p/1440p) pour réduire la charge GPU tout en gardant une image détaillée. Le TAA (Temporal Anti-Aliasing) exploite plusieurs images successives et les vecteurs de mouvement pour lisser les bords et stabiliser le rendu, mais il peut introduire du flou ou des artefacts sur les fins détails. PSSR 2 (Sony) et FSR 4 (AMD) sont des techniques de reconstruction qui utilisent elles aussi des informations temporelles et spatiales, avec des approches et une qualité variables selon le contenu affiché. Le principe reste le même : économiser du calcul en rendu natif, puis « remonter » la définition pour viser une sortie 4K ou 1080p plus propre.\nLa densité de trafic et de piétons ne dépend pas seulement du",
-   "pub": "2026-11-26T12:21:00+01:00",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVVd6NTdsaVhlUnpqaWRXRjR0TEV6MjlXTXRicGFsZzlkaTNOTlU5Z3c5dVg5bGlEV1htLUhfTzNHdF81azRCMUdmc0N0aWtIZy1iUVNNOEpuWlR6dE9VcWY4Q3lIYXA5ZU5SblFwel9DNWQ4d1lYNjBMLUpGdjRSY1dqOGNFdFFMMFBGNEhNLU1yZ2UwR2tqQ3hWbVVzQkc5cHpYam5XakJ3NTBUR3poVmNLOXppUWxXUWNLZjh5M2JZZUVJbzJOcg?oc=5",
-   "s": "Frandroid",
-   "d": "2026-11-26T08:00:00+00:00",
-   "lang": "fr",
-   "t": "GTA 6 : les réglages graphiques cachés sur PS5, PS5 Pro et Xbox ont fuité — Frandroid",
-   "u": "https://www.frandroid.com/produits-android/console/3339763_gta-6-les-reglages-graphiques-caches-sur-ps5-ps5-pro-et-xbox-ont-fuite",
-   "img": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/11/4k-hdr-grand-theft-auto-6-analyse-technique-par-digital-foundry-le-jeu-de-la-generation-4-55-screenshot.png?resize=1600,900&key=430b9654",
-   "chapeau": "Les réglages graphiques de GTA 6 sur PS5, PS5 Pro et Xbox Series ont fuité ce mercredi 25 novembre, extraits des fichiers du jeu par un dataminer. Seule la",
-   "txt": "Sur console, GTA 6 n’affiche aucun menu graphique : le jeu de Rockstar, sorti le 19 novembre sur PS5 et Xbox Series, tourne à 30 images par seconde partout, sans dire ce que chaque machine sacrifie.\nUn dataminer surnommé Tex2, qui fouille les fichiers du jeu, a trouvé la liste de ces réglages console par console. Son message sur le forum GTAForums a été supprimé depuis, mais le site MP1st l’a recopié ce mercredi 25 novembre .\nPremier enseignement : la PS5 et la Xbox Series X utilisent exactement les mêmes réglages. Si la Xbox Series X tient mieux ses 30 images par seconde que la PS5 , la différence vient donc du matériel.\nLa PS5 Pro est la seule console à calculer les ombres en ray tracing, une technique qui simule le trajet de la lumière pour des ombres plus réalistes. Elle passe aussi l’éclairage global, c’est-à-dire la façon dont la lumière rebondit sur les surfaces, en « High » au lieu de « Medium ».\nPourtant, elle reste bloquée à 30 images par seconde, et aucun mode sans ray tracing ne permet d’échanger ces effets contre de la fluidité. Rockstar l’a justifié par le processeur de la PS5 Pro, trop juste pour faire tourner la simulation du jeu plus vite. Et comme la PS5 et la Series X mélangent déjà réglages moyens et élevés, un mode 60 images par seconde obligerait à les baisser encore , avec une image nettement moins belle.\nLa Xbox Series S, la moins puissante des quatre consoles, coupe plus large : textures, cheveux et eau perdent un cran. Surtout, la densité de piétons et de voitures passe de « High » à « Medium », comme la physique et le comportement des personnages.\nRockstar n’a toujours pas daté la version PC de GTA 6. En attendant, ces réglages donnent un repère pour estimer la configuration PC nécessaire pour faire tourner GTA 6 à 30 ou 60 images par seconde .\nRetrouvez un résumé du meilleur de l’actu tech tous les matins sur WhatsApp , c’est notre nouveau canal de discussion Frandroid que vous pouvez rejoindre dès maintenant !\nPour nous soutenir gratuitement, dites simplement à Google d’ ajouter Frandroid à vos sources préférées en cliquant ici .\nMicrosoft Xbox Series S Fiche technique 7/10 Lire le test Neuf 5 Reconditionné 1 Carrefour 499 , 99 € 499,99 € 499 , 99 € 499,99 € Voir l'offre Voir Cdiscount 569 , 68 € 569,68 € 569 , 68 € 569,68 € Voir l'offre Voir Fnac Marketplace 288 , 99 € 288,99 € 288 , 99 € 288,99 € Meilleur prix Voir l'offre Voir Voir plus d’offres à partir de 663 , 66 € 663,66 € Les meilleures consoles Toutes les consoles Microsoft Signaler une erreur dans le texte Sources : MP1st , Notebookcheck Partager\nHugo Clery Journaliste et Chef de rubrique PC, Hardware & Gaming\nPassionné de tech, d'optimisation Windows, de jeux narratifs indéprimant, ainsi que de fast FPS, j'ai rejoint Frandroid en 2023 pour communiquer mes passions à l'écrit dans les univers PC, hardware et gaming. Je parle aussi bien actualités GPU, CPU, PC portables que des frasques de Windows 11 ou du DLSS.\nCe contenu est bloqué car vous n'avez pas accepté les cookies et autres traceurs. Ce contenu est fourni par Disqus. Pour pouvoir le visualiser, vous devez accepter l'usage étant opéré par Disqus avec vos données qui pourront être utilisées pour les finalités suivantes : vous permettre de visualiser et de partager des contenus avec des médias sociaux, favoriser le développement et l'amélioration des produits d'Humanoid et de ses partenaires, vous afficher des publicités personnalisées par rapport à votre profil et activité, vous définir un profil publicitaire personnalisé, mesurer la performance des publicités et du contenu de ce site et mesurer l'audience de ce site (en savoir plus)\nEn cliquant sur « J’accepte tout », vous consentez aux finalités susmentionnées pour l’ensemble des cookies et autres traceurs déposés par Humanoid et ses partenaires .\nVous gardez la possibilité de retirer votre consentement à tout moment. Pour plus d’informations, nous vous invitons à prendre connaissance de notre Politique cookies .",
-   "pub": "2026-11-26T08:57:36+00:00",
    "cyberleek": true
   },
   {
@@ -828,7 +789,7 @@
    "d": "2026-11-24T08:00:00+00:00",
    "lang": "fr",
    "t": "Cyberleek publie le .exe de la version Xbox de GTA 6, augmentant les chances de voir un portage jouable sur PC",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   }
  ]
