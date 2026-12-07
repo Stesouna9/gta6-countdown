@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-07T16:12:46+01:00",
+  "updated_at": "2026-12-07T17:00:00+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -9646,6 +9646,11 @@
       "at": "2026-12-07T16:12:46+01:00",
       "label": "Passage Claude Haiku (Matière X, veille 2 h)",
       "summary": "Aucun sujet ajouté. data/x_alertes.json ne contient toujours aucun post (posts : [], maj 05/12 16 h 02 UTC : relevé périmé, à relancer depuis le Mac). data/presse.json (maj 07/12 14 h 58 UTC) ne fournit que des articles de presse, pas de publication sociale vérifiable : rien retenu pour Buzz."
+    },
+    {
+      "at": "2026-12-07T17:00:00+01:00",
+      "label": "Passage Codex (veille permanente, étapes 1–7)",
+      "summary": "Aucun sujet ajouté. data/x_alertes.json ne contient aucun post (posts : []) et son relevé date du 05/12 16 h 02 UTC, donc il est périmé. Newswire Rockstar vérifié : les publications GTA VI les plus récentes restent celles du 03 et 04/12, déjà couvertes. Recherche publique X/Instagram/TikTok : aucune publication sociale GTA6 récente à la fois ouvrable, inédite et accompagnée d’une vraie image vérifiable ; TikTok et certains résultats sociaux restent difficilement consultables. Articles récents de presse consultés comme pistes, mais non retenus sans publication primaire vérifiable. Aucun nouvel item ni métrique ajoutés ; images/crédits existants conservés. Aucun post X ni message à un tiers."
     }
   ],
   "coverage": {
