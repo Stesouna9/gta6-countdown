@@ -1,6 +1,14 @@
 {
- "maj": "2026-12-07T15:40:11+00:00",
+ "maj": "2026-12-07T16:00:25+00:00",
  "articles": [
+  {
+   "gn": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSmhnTGhTSWtlSy1NN2E3MEc0Qk5mYng0Y0tYaGJtU3ptY2hlUG53TXpXbXF5end1aW5tTjczY1JCZHc3RTc3cTRSYVZkOUJXWjMzSHUxejRnRUJnRTQxTWF0UnpodDIwU3N6My1ZYkg2VzNlTnZLb2cwVHR5RVE5Tk1RMVZiSE9t?oc=5",
+   "s": "destroy all fanboys!",
+   "d": "2026-12-07T15:39:01+00:00",
+   "lang": "en",
+   "t": "GTA 6 Can't Beat Clair Obscur's Game Awards Record",
+   "erreur": "429 : passage suivant"
+  },
   {
    "gn": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTTJJSnV4a3JfZDFySUxuYm54clBTWVhtN002WmE5SEZrUXY4SnB4MmJvUUl1ZngwcnN5NWFzV1ZGNVlBb2dNUTJIUGdqelY2WTJrMWx3TWU3QUxNVXFmdTFhWW94OVhNbE13VTZpbklFVDQ2Z3FYVzBUNzZJcnpRTURfd1F3NmVQeXExam9oUkN5cl9EM1hZWjhLWWk?oc=5",
    "s": "GamingBolt",
@@ -19,15 +27,7 @@
    "d": "2026-12-07T15:29:00+00:00",
    "lang": "fr",
    "t": "Chronique : Le réalisme GTA 6 va BEAUCOUP plus loin que ce que vous pensez...",
-   "erreur": "HTTP Error 403: Forbidden"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOb0xJaW9ySU51Y3VIMWZ2Q3hjOVdvRXFKNlg3dXB3TFgtTFVRM1k4MzdvOS1wV1p5Zm5DTUJleW42MC1qUDhTVnR2eHBZX0w2THVjSHNwMlVhamhIdEcwRTM1a05nRDZQeTMwN1VzbjlQeDZvLTBOS3JubzA1QU0xN3VQVEx3M3dJd0hoYk1MUUY1eTBqZGRGalZIWU9uSlNYLWFjTERBZGJCMEFKci1PMEs4cS0?oc=5",
-   "s": "JeuxVideo.com",
-   "d": "2026-12-07T15:26:53+00:00",
-   "lang": "fr",
-   "t": "Chronique : TEST TENEBRAE LUX : le jeu indé de l'année est-il dans GTA 6",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "HTTP Error 429: Too Many Requests"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdnNtRzJHLXFPdERkQldybjI5YndPU0p0dW91aVBDX2Eyc2s0ek8xeDB0aG9OR1V1eXRySVVuQ09RVUtiN1hrVVJhVDJ5MEVzLTZlYjFsaEp1WUNiVHA3NUNEajJMTkFZSmI1RVJ5TnpjY29tM3loTUlIakFBT0JUaTVTeldEWXpLU1YxVXlR?oc=5",
@@ -35,7 +35,7 @@
    "d": "2026-12-07T15:25:29+00:00",
    "lang": "fr",
    "t": "Chronique : GTA 6 : Le problème des touches...",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OV2lmeWJpSDFSUWxUVXJOSzhBa0VlNW5TQTVnTV9JVTV0WXJwYi1LZXI4d05VQzZzbktwOUQ1MjI0S3otV0tNU3hRbTBUbzZnV1d4V3hVX1dyQXNWN2d1eWV2eWxrQU5kd1VybDYtTFM?oc=5",
@@ -110,12 +110,20 @@
    "pub": ""
   },
   {
+   "gn": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcEZMbWdfMlR4QzdjaU52cklyRmN2M0duZHl3cXpYYmQ1enliZ3Foei1uYW1KYmdraHNLbjJKNzFGRmk5OHpsUnFZeEhabXVGTEotSVhEYUhxamU5UTdVaWRpZWhmZlB3SjlyNjctNFRGcFFCZDA4Z3BYZDBkREMyMlRpN2FxRnZsY2JVZ3BNVVNiUVRPSzZmQ1JR?oc=5",
+   "s": "Begeek",
+   "d": "2026-12-07T15:00:43+00:00",
+   "lang": "fr",
+   "t": "GTA 6 : cette quête annexe pourrait bien remplir votre portefeuille",
+   "erreur": "429 : passage suivant"
+  },
+  {
    "gn": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSDk3TTR6SWhfU2JnMEk0Rk42RVJ5aF81NGZOOXFfbVowZnplS0JfU3ozVVhDaXNWbFkxMFAwSW55WWxaelp2bkN1MnNJb09OSHR3b2dCQ3FzcW5kbUFJYThOVDV6U3lWSjM3TzNHV1lNNklTUklZeFNDNWxxUlNCelZXbjdndlE?oc=5",
    "s": "destroy all fanboys!",
    "d": "2026-12-07T14:58:37+00:00",
    "lang": "en",
    "t": "GTA 6 Takedowns and Gaming's Most Damaging Leaks",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -171,24 +179,16 @@
    "s": "The Times of India",
    "d": "2026-12-07T14:25:00+00:00",
    "lang": "en",
-   "t": "After GTA 6’s release, North Carolina town's police say calls for robberies and fights fell by half; the department has a theory - The Times of India",
-   "u": "https://timesofindia.indiatimes.com/technology/tech-news/after-gta-6s-release-north-carolina-police-say-calls-for-robberies-and-fights-fell-by-half-the-department-has-a-theory/articleshow/136532867.cms",
-   "img": "https://static.toiimg.com/thumb/msid-136532916,width-1280,height-720,imgsize-136870,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-   "chapeau": "GTA 6 has caught the attention of Greensboro police.",
-   "txt": "",
-   "pub": ""
+   "t": "After GTA 6’s release, North Carolina town's police say calls for robberies and fights fell by half; the",
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRUhxUkQ0UFVRM2JCZ1NnLXRnOUw5bXY2U0V3d0QyUy1rekY5OWd3VFM5djFPS2xpaG1tZzlfdEdKN1JjVzRBZUJKc3ZmSWthU0VXbllIUURpWEFxLTAwWG5aUnhEMnhFbG9VQXdnTHkzMlBRWG9VLWN0NUIyUF9jaW0tYl9NVzNTc2E4eFpOUWFNaFEtdHFReUxySW5rRG4xTWRydGYyWWNxNElsTjZ4aDBtWGUzT0tBMkRjcQ?oc=5",
    "s": "Mac4Ever",
    "d": "2026-12-07T14:15:00+00:00",
    "lang": "fr",
-   "t": "GTA 6 : se faire enlever par les aliens rend votre personnage plus fort pour de bon",
-   "u": "https://www.mac4ever.com/gaming/199529-gta-6-se-faire-enlever-par-les-aliens-rend-votre-personnage-plus-fort-pour-de-bon",
-   "img": "https://img-api.mac4ever.com/1200/0/49e3e77274_gta-6-se-faire-enlever-par-les-aliens-rend-votre-personnage-plus-fort-pour-de-bon.webp",
-   "chapeau": "Les joueurs de GTA 6 continuent de retourner Leonida dans tous les sens, et une quête annexe très bien cachée vient de refaire surface sur les forums.…",
-   "txt": "",
-   "pub": "2026-12-07T15:15:00+01:00"
+   "t": "GTA 6 : se faire enlever par les aliens rend votre personnage plus fort pour de bon",
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11VGUxU2x0WlpwYnpzNTNUQ29GcFEtUDBFZ3BhU3drZ2FhTFNEUXo1NlNuZlVKalQ3dzBjSmoxc0lNM2F5RERNeHQ3UnFRVzltRjF4UlFQeE02TFlwUFlSb3hTQkg5U2lnQmc?oc=5",
@@ -208,11 +208,7 @@
    "d": "2026-12-07T13:56:29+00:00",
    "lang": "en",
    "t": "GTA 6: First in-game GTA 7 'hints' discovered",
-   "u": "https://www.indy100.com/gaming/gta-7-release-date-hints",
-   "img": "https://www.indy100.com/media-library/an-official-screenshot-of-lucia-caminos.jpg?id=68854300&width=1200&height=600&coordinates=0%2C137%2C0%2C47",
-   "chapeau": "GTA 6 has only just released, yet GTA 7 mentions continue to crop up online - this time as it's claimed on social media Rockstar Games has included hints about the new game in its latest release.GTA 6 released on 19 November on PS5 and XBOX Series X/S - and some fans are already hungry for news abou...",
-   "txt": "",
-   "pub": "2026-12-07T13:53:53+00:00"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVFp6TXFUVnlLT2sxRGNad1B0Zk5xcW1TcmlaYS1aMUkzaWRvbnlPSlVTNXd4VzROdnhxUEZDX2o1c1lrOUFJcDZzRzQtZkc5Yk1VZVlqWWxzeEFKTGZEcE5nY29HOElSa1VlR1NTUm5DOXNVc2RLWVBvdWhqZWJGc044U3QxSG52ZVdJMXJucFFRUQ?oc=5",
@@ -256,7 +252,7 @@
    "d": "2026-12-07T13:34:19+00:00",
    "lang": "en",
    "t": "10 Best Ways To Role-play in GTA 6",
-   "erreur": "<urlopen error [SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1129)>"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSzdJaGF6d0MyWWdLR1RLelVldjZ3bm5HbklHZnEzQTFkNURjNnp2WHUwYnVScXJCSFZ1c1B0eGVrbDJYdTExeGJiSi1FdmFQS0w4aVJncERVUHYtRkxHZDVaS2ttU08xWG5SQjRac0pYcHFVYVJLZFQwR3VHSnNEc2hIcDFTM0VmRk1kdHRsdjhFSkRJbUEtRHNIMWZyeFkzY1dud3BTeTlkSFdZNUx3NzhtcmZsR0ZuQjNES2xDaE1rMFRsVDRqQjk4RWYyMS1HTGZmanRFXzdER19JSEtoRENsZFNObHkxYTc2dGRiVG0?oc=5",
@@ -271,16 +267,12 @@
    "pub": "2026-12-07T13:30:22+00:00"
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeThJSHBJZzVTNjNkc0JoclRtS2lzMDhwa2JLMFdPbVo5R1pKa3QyY1JTd2p5aDdveEEybFNxQmJHVTJtdnp1ZVVrSTZiT196Yk5UbmFienNSNGtxRHlIMlM3bUhiZHNhdVZRWTVZR3B5RE15dnpBTkZVeUR1RGFrdWZXVVVERE92dkEwcm1CendpNDV3OHlTdDVKa2Ftb3I2Z05rcWNzNDI2cE1pQXhrcUlPSDl6N19tOGc?oc=5",
-   "s": "NME",
-   "d": "2026-12-07T13:07:30+00:00",
-   "lang": "en",
-   "t": "'GTA 6's CircoLoco Radio will be available to stream in 2027",
-   "u": "https://www.nme.com/news/gaming-news/circoloco-records-radio-grand-theft-auto-6-album-release-tracklist-stream-3977995",
-   "img": "https://www.nme.com/wp-content/uploads/2026/12/Vice-City-Dreamin-artwork.jpg",
-   "chapeau": "'Vice City Dreamin' is out in March",
-   "txt": "All the music from Grand Theft Auto 6 ’s CircoLoco Records Radio is getting released next year as the ‘Vice City Dreamin’ album.\nCircoLoco Records Radio is one of Grand Theft Auto 6 ’s 24 in-game radio stations and plays the best of house and techno, curated by the Rockstar Studios co-founded label.\nWhile most of the original music for Grand Theft Auto 6 was released as part of ‘The Album’ last month, fans will have to wait until next year to hear the 27 tracks created for CircoLoco Records Radio.\n“Arriving March 2027, ‘Vice City Dreamin’ is a new album featuring the complete collection of tracks heard on CircoLoco Records Radio – the home of the best underground house and techno in Grand Theft Auto 6,” reads a press release .\n“The compilation presents the full spectrum of dance music from CircoLoco Records’ past, present, and future”, including the official debut of ‘Addicted’ from Larry Latenight and tracks from Skream, Prospa, ANOTR, Jimi Jules, PAWSA, Jamback and more. You can pre-save it here .\n‘Silver Lines’ – ANOTR ft. Emily Warren ‘Positive’ – Jamback ‘Turbo Rosso’ – Jimi Jules ‘MYSTERY OF RAW’ – Michael Bibi & KETTAMA ‘COLLECT THE COMMAS’ – PAWSA ‘This Rhythm’ – Prospa ft. RAHH ‘Baby’ – Prospa & Murda Beatz ‘The Attention Deficit Track’ – Skream & Jackmaster ‘Floral’ – Skream ‘Home Now’ – Aline Umber & Krol ft. Tillmann Ostendarp ‘Coming Back To Life’ – Aline Umber, Maxime dB ft. André Baum ‘Bickering (Max Dean Remix)’ – Black Lounge ‘Last Night’ – Carlita & Bakar ‘I FEEL LOVE’ – Chloé Caillet & MYD ‘We On This Ride’ – Chris Stassy ‘Never Look Back’ – DJ Tennis ft. Tomike ‘Don’t Break My Heart’ – Jimi Jules ‘Addicted’ – Larry Latenight ‘ROCKMI’ – Map.ache ‘Rhythm of the Night’ – Michael Bibi ‘Let It Go’ – Mind Against ‘Body Rock FM’ – PAWSA & Fast Eddie ‘CeeSeeMee’ – Pional ‘The Church (DJ Lag & Palms Trax Remix)’ – Rampa ‘Deep n Sexy’ – Rossi. & Demi ‘Bootlicker’ – Seth Troxler\nLast week, a report claimed that Rockstar Games had spent between $11million and $16million on the 800 licensed songs in the game , while Justice shared two new tracks from their official score ahead of the full album’s release later this week.",
-   "pub": "2026-12-07T13:01:06+00:00"
+   "gn": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaU9UZWtLWGZFb2hvaGF2cmNkZDdfSmpCSmtwdFRDbExsSUJDT205Tjh1dUhwXzB0TFMzd3F4UlBFSjFGbTBIdmxoUXNOelg5TEpFWEFvMUZ0UTlpdWYtd2ZCcF9VQWZpOThldHJhOVRFZlNObHQtejU1T292WXU1a0UzWjd5eE5QZm9FOUkxXzZjejdNQkdGbWc1VTZMeC1HX0lz?oc=5",
+   "s": "Begeek",
+   "d": "2026-12-07T13:00:35+00:00",
+   "lang": "fr",
+   "t": "GTA 6 : une streameuse fait polémique après avoir demandé un remboursement",
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNR21Uc0ZXeDdrYkRiY3ZOOEIxaWo1dHZMdGF2bnVac09xazVFcEhEdWFWUDRMeXZ6RXc1dmRQVFRybFZoamNWa1VyWDMyZHdKWU9BNG1kaldrdHRLMW55ZE1EZi0xeWF4UW12aWFwM2ZXT2UwbWxGNzg2TmhLaHo3bEZocHNaa1FlU01PRXpIOWZGUkRncDJhTXVYZGMyNXVpUWh3MTdVME5FV2J0NnNzQ3N6a1NCVURoZnZ1TjNtSjJRWGlBR1NOcFhxYUZ5NmlOT3BYdUFwSXphY1ZYUWtnTTBydnJKd3Rt?oc=5",
@@ -324,27 +316,15 @@
    "d": "2026-12-07T11:57:48+00:00",
    "lang": "fr",
    "t": "Une comparaison des graphismes de GTA 6 sur PlayStation 5 Pro et GeForce RTX 5080 a suscité la controverse en ligne.",
-   "erreur": "HTTP Error 403: Forbidden"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQkgwdzBxYWs5dHpOYUhHTDFBM0lqVjE4TV9pNEpBNnQ3ZDUwYTVRWEJqZTRIc0JoY25rRU1DMGFubzNWd0lHREFxUVpVX3FpRGFnVEdDRHY3SmUwUXg2dEdDeFU0ZHZUbmxxTFJDdFhJbTFiRjVRemlTeUY3TlF1aFJST0F1U1ZEbDhnMmpGdTRMQ2tZdHFPY0xsZTN1N1FPMUlRQkZOZ2c5LUpya0pnTUdlS3l2VXRzN2FnTTJWcWYyQTVGV3ZYZnpKemFJWXMxNHJ5ZVNZblhWSjRYVEVndTRxMHd4OUt4cmc?oc=5",
-   "s": "JeuxVideo.com",
-   "d": "2026-12-07T11:50:07+00:00",
-   "lang": "fr",
-   "t": "Award du jeu de l'année : les cotes des paris en ligne entre GTA 6, Zelda Ocarina of Time et Resident Evil Requiem",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQU0tpNk9GUkZXTXhwNHVNNmtnSExxQVpGM21WMXpVSnBjOXlCWC1EVzVkTkhMM3E2WFhkQzFmb1BEUEViYkVWTFo3NkNHb2xISXpTeFQ0Z1M0QWthLVRXRlEyR1BnMVRKVUUwdGNlcE5QX1N5WlltMHk2REE1elFUQ042UVFpNm91TVE3enJNRkZCSktRM0dyRURzUU9SSGpwUzJRZnhia0liOTZZRXNDQTRiZjhfUnppVHZaX3RKX1BuRDdzckFR?oc=5",
    "s": "Facebook",
    "d": "2026-12-07T11:30:52+00:00",
    "lang": "fr",
-   "t": "3 K vues · 13 réactions | Depuis la sortie de “GTA VI”, les joueuses et joueurs se sont pris de passion pour le style de l'héroïne, Lucia. Décryptage dans “Veille sanitaire”, la chronique de Marion Mariani dans Zoom Zoom Zen.\n\nPour en savoir plus ➡️ https://l.franceinter.fr/L9O | France Inter",
-   "u": "https://www.facebook.com/franceinter/videos/lucia-le-personnage-f%C3%A9minin-de-gta-vi-une-ic%C3%B4ne-de-mode-/2521178701749447/",
-   "img": "https://scontent-cdg4-2.xx.fbcdn.net/v/t15.5256-10/944701061_2521178741749443_1354536686153058182_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=gD4Cib4SffgQ7kNvwFxV-xo&_nc_oc=AdrPB3hcgVB3Lzj3Gb2xM83m9bLtpszhGVEeAYQFaIbrfi5A7J6lTvCe6g8pkX7ZSyorywuWJt4M_35O2senUNC0&_nc_zt=23&_nc_ht=scontent-cdg4-2.xx&_nc_gid=8aZG92dFhYS6QRofQ9jXCw&_nc_ss=7030f&oh=00_AQX8L1Ii_dEQJPgQVwzgd1ty4oRn2cRwIdZdyFR3JBb0XQ&oe=6B1CB8D6",
-   "chapeau": "Depuis la sortie de “GTA VI”, les joueuses et joueurs se sont pris de passion pour le style de l'héroïne, Lucia. Décryptage dans “Veille sanitaire”, la chronique de Marion Mariani dans Zoom Zoom Zen....",
-   "txt": "",
-   "pub": ""
+   "t": "France Inter. . Depuis la sortie de “GTA VI”, les joueuses et joueurs se sont pris de passion pour le style de l'héroïne, Lucia. Décryptage dans “Veille sanitaire”, la chronique de Marion Mariani dans Zoom Zoom Zen.\n\nPour en savoir plus ➡️ https://l.franceinter.fr/L9O",
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNb1ZYbEg5ekFrcWxLX0pOa0hzdTZXeXM5MjQ3YkZCb3BEeHlqdmhfdE1hUzd6U3I0dDJ6UUlVNXZfSkRkbkI5VDlTLTBSLVhFSEt0ZVVFT0ZsMkI1MkE0TW1hNnZZWjZUMDdKNl9wZ2o4c19MWmJXcEF5RjdVX25pa3FoUm95STByQkNEVS00NUV0ZU9wal9GLXpDUWJvei1qRUwtc1RvSExmRG1zWFNPZVEzSnRWM1RfWF94YW5R0gHLAUFVX3lxTE1OUXVLMVpGbEFUYW1jTnZXU3ZLTVkzMkxvcUlYdjZFQ000NzJ4ZlM3RWZ4NVZ0YVdJbFVlVEs5aC1ucWZhdmJUSTY1dmVvM1VYQzc3emNyNTdjTUVnM0pBYUxHR2JocTFzOVVJekx0NUttNFM3OF9mdTVKSGxReTY0VjJVRTV6Vm5MSjNGR05INi1ERHpETXdvYjQ5VXNMTWdoMWt6bmdXOFZhOWtFM3pFRUE3Zzk4Q0pKd0JOZDRWcEk4S3dJVkIyaTFj?oc=5",
@@ -365,7 +345,7 @@
    "d": "2026-12-07T08:34:37+00:00",
    "lang": "fr",
    "t": "Des fans recréent la carte de GTA 6, y compris les zones supprimées, d'après la fuite de 2022",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -434,6 +414,15 @@
    "cyberleek": true
   },
   {
+   "gn": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQmJLM3A0aWxMNmtHX1RyZlV6cVRhWFEwbmJpZXdOUlhnalhDYlFsaFRjSEM2N3p1d3JsS3FzNDRjQ0hMbzhiLW9TU1BhVEk2VE5IQV84QlFjMnFWWkQyRmVmUmR1ek1RWmdvTldpWkJQdG1jYXpRU0RWS3FIbHZYejdyX2tVRHpBWlZGQ1h0RTA2VDRYMFppUURld0h6WnBTcWMyek9oQnVSRTNra3c?oc=5",
+   "s": "JournalArta",
+   "d": "2026-12-06T09:06:21+00:00",
+   "lang": "en",
+   "t": "These ‘GTA 6 Online’ Leaks Can’t Be Trusted But Do Raise A Key Question",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
    "gn": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOa0tkM043MmZIZzUzNGduQmxTdnZBclo0UHMzV0VYa0pmeVRpSTl5WkM1NU1JcnhFVk5HMlgtdHVfVk9FeGlvVnlYUG9PcUtnazRPbzRrbjNGR2lxWTc0aWcxZXU5MnJZd0JiQUFrLWxORGNmdll0TzdwWGpwNzRiT2dxY05XODZiZ3pVcllrT3RCODB1OVl6Y3dKeTdkLVl5allnNl93NXBRdzl3cW9wVmZ0TVR1Z2tURVJjdlphLUltMnZXNEw0dmhlTHAxbWpvVktYTE5FVE11UQ?oc=5",
    "s": "TweakTown",
    "d": "2026-12-06T07:08:06+00:00",
@@ -465,7 +454,7 @@
    "d": "2026-12-05T15:04:11+00:00",
    "lang": "fr",
    "t": "GTA 6 lie les gains à l'histoire de Jason et Lucia",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -474,20 +463,7 @@
    "d": "2026-12-05T13:48:19+00:00",
    "lang": "en",
    "t": "These ‘GTA 6 Online’ Leaks Can’t Be Trusted But Do Raise A Key Question",
-   "erreur": "HTTP Error 403: Forbidden",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUUZhWENUVHZUaXBpMEVPMW84N3ZxRlVFX193Z01iSHNrVThtS0h0dXkxNjU5alVpUHdfTmtmQUplYkFDbzFJeGw5WkEtRExpRi01V1lFeFEzU3FybzVqOG1SSjBNQzhTeGF5cWVMV3BDeE1BV2daOEwtNEJBMDBJRTMwcjY0VXZSRlpXQVdBZ3RWeVZfVDlFZXNHZ3FuazA0Z25ONlNuWW9BUmZo?oc=5",
-   "s": "eGamers.io",
-   "d": "2026-12-05T10:55:36+00:00",
-   "lang": "en",
-   "t": "Is Key West Coming To GTA 6? A Building Cut From The Trailer Has Fans Eyeing An Expansion - EGamers.io - P2E NFT Games Portal",
-   "u": "https://egamers.io/is-key-west-coming-to-gta-6-a-building-cut-from-the-trailer-has-fans-eyeing-an-expansion/",
-   "img": "https://egamers.io/wp-content/uploads/2026/12/is-key-west-coming-to-gta-6-a-building-cut-from-the-trailer-has-fans-eyeing-an-expansion.jpg",
-   "chapeau": "A building sits in the top right corner of a screenshot from the second GTA 6 trailer, and it doesn't exist in the game's current build.",
-   "txt": "A building sits in the top right corner of a screenshot from the second GTA 6 trailer, and it doesn’t exist in the game’s current build.\nSome fans believe it belongs to Key West. Rockstar’s map has no version of the southernmost Florida Key, and with post-launch expansions being discussed, a number of players suspect the area is being held back for later.\nAll of this is fan speculation. Rockstar has not confirmed any of it.\nOn X, the accounts Saukko505 and Synth Potato shared side-by-side comparisons they say reveal sections of the city seen in the second trailer. The centerpiece of their case is the SFUWO School, visible in the upper right part of the trailer frame. The building is absent from the GTA 6 release date build.\nFans don’t all read the image the same way. One group argues the structure is the Mile Zero Air Station , a military base players can already visit in Goose Key on the existing map. If that group is correct, nothing was removed at all.\nFlorida is the model for Rockstar’s map. The Leonida Keys island chain stands in for the real Florida Keys, but Key West, which sits at the bottom of the real chain, has no place in it.\nA Key West stand-in has shown up in a build before. Rockstar was hit by a security breach in 2022, and assets from that breach later leaked. The files included an alternate version of Leonida, along with an image of a cruise ship sailing close to what looked like Key West.\nAccording to reports, the developers at one point planned a far bigger world that stretched to South America. A separate theory suggests they also trimmed parts of Florida to avoid pushing the release date back again. That remains a theory, and nobody at Rockstar has said it happened.\nTalk of an expansion traces back to Bloomberg insider Jason Schreier. Appearing on the Pablo Torre Finds Out podcast, he talked about a possible “sideways expansion” and said he thinks Rockstar could announce single-player DLC alongside an online mode. His reporting indicates Rockstar intends to put out content at a faster pace than in the past, with some of it possibly aimed at single player.\nThat would stack plenty of extra content on a campaign reportedly longer than 50 hours, and that’s before counting the time needed to explore the rest of the map.\nThe nearest thing to an official clue came from VP of Design Stephen Donkin during an interview in November. He said nothing about Key West or any new location, though his remark was enough to get fans speculating about added map areas.\n“The map has been built for the long term and with many factors in mind,” Donkin said.\nBecause the tools were made specifically for this Grand Theft Auto, DLC should be easier to build. If Rockstar’s artists have already rendered the scenery of Key West, the area would be a natural backdrop for future missions, and that’s why fans keep zooming in on that corner of the trailer.",
-   "pub": "2026-12-05T12:55:36+02:00",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -587,11 +563,7 @@
    "d": "2026-12-04T06:52:00+00:00",
    "lang": "fr",
    "t": "Cours du CyberLeek aujourd’hui | Cours du CYBERLEEK en direct, graphique et données de marché",
-   "u": "https://www.binance.com/fr/price/cyberleek",
-   "img": "",
-   "chapeau": "",
-   "txt": "",
-   "pub": "",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -613,7 +585,7 @@
    "d": "2026-12-03T23:26:00+00:00",
    "lang": "fr",
    "t": "Une fuite sur GTA 6 révèle des éléments du jeu liés à un troisième protagoniste qui a failli rejoindre Lucia et Jason",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -648,7 +620,7 @@
    "d": "2026-12-01T18:52:39+00:00",
    "lang": "en",
    "t": "CyberLeek USD (CYBERLEEK-USD) price history and historical data",
-   "erreur": "HTTP Error 404: Not Found",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -670,7 +642,7 @@
    "d": "2026-11-30T23:24:00+00:00",
    "lang": "fr",
    "t": "Un joueur de GTA 6 réussit une fuite digne d’un film de Ryan Gosling",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -692,7 +664,7 @@
    "d": "2026-11-30T03:02:00+00:00",
    "lang": "fr",
    "t": "Le nombre impressionnant de joueurs de GTA 6 sur PS5 fuite du PSN et continue d’augmenter après la sortie",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -727,7 +699,7 @@
    "d": "2026-11-28T05:52:00+00:00",
    "lang": "fr",
    "t": "Une fuite du Xbox GDK pourrait faciliter le portage de GTA 6 sur PC en révélant les secrets du développement sur console",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -762,7 +734,7 @@
    "d": "2026-11-27T08:00:00+00:00",
    "lang": "fr",
    "t": "GTA 6 : Rob Nelson « priait » pour éviter une fuite",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
