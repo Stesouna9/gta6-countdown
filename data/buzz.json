@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-07T22:12:46+01:00",
+  "updated_at": "2026-12-08T00:12:49+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -9676,6 +9676,11 @@
       "at": "2026-12-07T22:12:46+01:00",
       "label": "Veille permanente · Matière X (passage Haiku 07/12, 2e)",
       "summary": "data/x_alertes.json vide (0 post, maj 05/12/2026 16:02 UTC) : aucune source X fraîche à vérifier. data/presse.json (maj 07/12 21:08 UTC) lu : aucune publication sociale nouvelle citée avec url ; les articles de presse seuls ne créent pas d'entrée. Aucun sujet ajouté."
+    },
+    {
+      "at": "2026-12-08T00:12:49+01:00",
+      "label": "Veille permanente · Matière X (passage Haiku 08/12)",
+      "summary": "data/x_alertes.json vide (0 post, maj 05/12/2026 17:02 CET) : aucune source X fraîche à vérifier. data/presse.json (maj 07/12 23:11 UTC) lu : aucune URL de publication sociale citée ; les articles de presse seuls ne créent pas d entrée. Aucun sujet ajouté. Relevé X à remettre en marche sur le Mac."
     }
   ],
   "coverage": {
