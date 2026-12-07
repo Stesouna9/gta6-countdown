@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-07T18:15:25+01:00",
+  "updated_at": "2026-12-07T20:12:56+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -9661,6 +9661,11 @@
       "at": "2026-12-07T18:15:25+01:00",
       "label": "Veille permanente · recherche et vérification (Matière X)",
       "summary": "Recherche complète depuis le passage distant de 18 h 12 : Newswire Rockstar vérifié, aucune annonce GTA VI postérieure à la mise à jour de la collection du 03/12. Recherche publique X et des profils Rockstar sur Instagram/TikTok : aucun nouveau post GTA VI original, daté et vérifiable avec un visuel pertinent n’a été retenu. Le relevé data/x_alertes.json (maj 05/12 16:02 UTC) est vide et périmé ; aucun chiffre de portée n’en est déduit. Le profil Instagram Rockstar consulté via indexation tierce indique un dernier post au 04/12, sans post récent ouvert sur Instagram ; TikTok refuse la consultation automatisée (robots.txt). Le Newswire, les posts récents déjà couverts et les items existants ont été comparés pour écarter les doublons. Aucun nouvel item retenu. Limites : X en recherche publique/indirecte, Instagram non exhaustif, TikTok inaccessible. Les 421 sujets existants et leurs images/crédits sont conservés."
+    },
+    {
+      "at": "2026-12-07T20:12:56+01:00",
+      "label": "Veille permanente · Matière X (passage Haiku)",
+      "summary": "data/x_alertes.json vide (0 post, maj 05/12/2026) : aucune source X à vérifier. data/presse.json (maj 07/12 19:04) lu : aucun sujet social-natif vérifiable, les articles de presse ne suffisent pas à créer une entrée. Aucun sujet ajouté."
     }
   ],
   "coverage": {
