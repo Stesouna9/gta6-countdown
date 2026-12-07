@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-07T18:12:35+01:00",
+  "updated_at": "2026-12-07T18:15:25+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -9656,6 +9656,11 @@
       "at": "2026-12-07T18:12:35+01:00",
       "label": "Passage Claude Haiku (Matière X, veille 2 h)",
       "summary": "Aucun sujet ajouté. data/x_alertes.json ne contient aucun post (posts : [], maj 05/12 16 h 02 UTC : relevé périmé, à relancer depuis le Mac). Presse data/presse.json consultée : articles de presse uniquement (GameSpot, GamingBolt, Mashable, Rock Paper Shotgun, Polygon, pro-gamer.fr, Actu.fr, Mac4Ever, Pèse sur start), aucune publication sociale primaire à ouvrir ; non retenus. Rien de neuf à ajouter."
+    },
+    {
+      "at": "2026-12-07T18:15:25+01:00",
+      "label": "Veille permanente · recherche et vérification (Matière X)",
+      "summary": "Recherche complète depuis le passage distant de 18 h 12 : Newswire Rockstar vérifié, aucune annonce GTA VI postérieure à la mise à jour de la collection du 03/12. Recherche publique X et des profils Rockstar sur Instagram/TikTok : aucun nouveau post GTA VI original, daté et vérifiable avec un visuel pertinent n’a été retenu. Le relevé data/x_alertes.json (maj 05/12 16:02 UTC) est vide et périmé ; aucun chiffre de portée n’en est déduit. Le profil Instagram Rockstar consulté via indexation tierce indique un dernier post au 04/12, sans post récent ouvert sur Instagram ; TikTok refuse la consultation automatisée (robots.txt). Le Newswire, les posts récents déjà couverts et les items existants ont été comparés pour écarter les doublons. Aucun nouvel item retenu. Limites : X en recherche publique/indirecte, Instagram non exhaustif, TikTok inaccessible. Les 421 sujets existants et leurs images/crédits sont conservés."
     }
   ],
   "coverage": {
