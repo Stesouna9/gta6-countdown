@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-07T12:20:00+01:00",
+  "updated_at": "2026-12-07T12:25:00+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -9607,6 +9607,11 @@
       "at": "2026-12-07T12:20:00+01:00",
       "label": "Passage Claude Haiku (Matière X, veille 2 h)",
       "summary": "Aucun sujet ajouté. data/x_alertes.json ne contient toujours aucun post (posts : [], maj 05/12 16 h 02 UTC : relevé périmé de plus de 40 h, à relancer depuis le Mac). data/presse.json (maj 07/12 10 h 53 UTC) relate des publications sociales (PC, Take-Two DMCA, Online) sans url de post vérifiable : presse seule, pas de sujet retenu. Pas de navigateur, aucun post X ni message à un tiers. Aucune portée ni statistique inventée."
+    },
+    {
+      "at": "2026-12-07T12:25:00+01:00",
+      "label": "Passage Codex (veille permanente, étapes 1–7)",
+      "summary": "Aucun sujet retenu. data/x_alertes.json est vide (posts : []) et daté du 05/12 16:02 UTC, donc aucun nouveau post X à vérifier. Le Newswire Rockstar officiel a été consulté : la dernière publication GTA VI reste celle du 03/12, déjà couverte. Recherche publique X/Instagram/TikTok : aucune publication GTA6 récente avec source primaire ouvrable et image pertinente vérifiable ; les résultats X sont limités et TikTok bloque la consultation des publications (robots.txt). Presse seule non retenue comme sujet Buzz. 420 items existants et leurs images/crédits conservés ; aucune statistique ajoutée."
     }
   ],
   "coverage": {
