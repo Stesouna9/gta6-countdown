@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-07T20:12:56+01:00",
+  "updated_at": "2026-12-07T20:14:15+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -9666,6 +9666,11 @@
       "at": "2026-12-07T20:12:56+01:00",
       "label": "Veille permanente · Matière X (passage Haiku)",
       "summary": "data/x_alertes.json vide (0 post, maj 05/12/2026) : aucune source X à vérifier. data/presse.json (maj 07/12 19:04) lu : aucun sujet social-natif vérifiable, les articles de presse ne suffisent pas à créer une entrée. Aucun sujet ajouté."
+    },
+    {
+      "at": "2026-12-07T20:14:15+01:00",
+      "label": "Veille permanente · Matière X (passage Codex)",
+      "summary": "data/x_alertes.json vide (0 post, relevé du 05/12/2026 périmé) : aucune source X récente à vérifier. Rockstar Newswire consulté : dernière annonce GTA VI du 03/12, déjà couverte ; site et compte social accessibles via indexation indirecte, sans post GTA VI neuf confirmé. Recherche X/Instagram/TikTok : aucun post récent vérifiable avec média réel ; Instagram non exhaustif, TikTok inaccessible (robots.txt), sources X retrouvées indirectement sans preuve exploitable. Article GamesRadar du 06/12 sur propos de Rob Nelson dans The Washington Post lu, sujet de presse et non publication sociale nouvelle : non ajouté. Aucun nouveau sujet retenu."
     }
   ],
   "coverage": {
