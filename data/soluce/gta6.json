@@ -1,7 +1,7 @@
 {
  "game": "gta6",
  "title": "GTA VI",
- "maj": "2026-12-06",
+ "maj": "2026-12-07",
  "note": "Fiches GTA 6 (schéma data/soluce/schema.json). Rempli par la routine gtavifrance-solutions : uniquement des infos vérifiées (2 sources ou officiel). Missions d'histoire = spoiler (masquées par défaut sur missions.html). Noms de missions : liste officielle des trophées PSN. Chapitres : au moins 4 + mission finale (trophées).",
  "chapitres_connus": 4,
  "etrangers_total": 8,
@@ -569,9 +569,46 @@
     "d": "Dr Merle side mission: permanent stamina increase.",
     "h": ""
    }
+  },
+  {
+   "id": "gta6-s-killer-karen-lake-bonner",
+   "game": "gta6",
+   "type": "side",
+   "order": null,
+   "chapter": null,
+   "nom": "Killer Karen (Lake Bonner)",
+   "trophee": null,
+   "spoiler": 1,
+   "missable": false,
+   "verifie": false,
+   "updated": "2026-12-07",
+   "steps": [
+    "Aller à Lake Bonner (près de Waning Sands) après minuit en jeu ; pas de marqueur, un carillon signale un corps.",
+    "Trouver les 4 victimes : White Wash (sud, mur rouge), Garden Waste (nord, garage), Filthy Fornicator (sud-ouest, piscine, carnet), Noise Pollution (chantier, conteneur SCOOP, outil de coupe).",
+    "Maison de Karen au nord-ouest, porte latérale ; prendre le carnet du règlement de copropriété sur le panneau pour déclencher l'affrontement.",
+    "Affrontement : spray au poivre puis couteau. Équiper une arme avant le carnet, garder la distance, frapper jusqu'à la chute."
+   ],
+   "tips": [
+    "Aucune récompense annoncée ; la moto de Karen peut être prise. Ordre des victimes 3 et 4 : VGC seul."
+   ],
+   "sources": [
+    "https://www.videogameschronicle.com/guide/gta-6-killer-karen-mission-guide/",
+    "https://www.noobfeed.com/articles/gta-6-serial-killer-karen-easter-egg"
+   ],
+   "fr": {
+    "t": "Killer Karen (Lake Bonner)",
+    "d": "Easter egg nocturne : 4 victimes après minuit à Lake Bonner, puis Karen.",
+    "h": ""
+   },
+   "en": {
+    "t": "Killer Karen (Lake Bonner)",
+    "d": "Night-time Easter egg: 4 victims after midnight in Lake Bonner, then Karen.",
+    "h": ""
+   }
   }
  ],
  "hub_articles": [
+  "2026-12-07-killer-karen-lake-bonner-gta6",
   "2026-12-06-the-final-flush-stamina-gta6",
   "2026-12-06-easter-eggs-skunk-ape-tour-radio-gta6",
   "2026-12-05-pay-abes-fee-vice-city-gta6",
