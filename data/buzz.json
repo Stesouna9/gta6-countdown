@@ -1,8 +1,27 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-07T14:12:41+01:00",
+  "updated_at": "2026-12-07T15:00:00+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
+    {
+      "id": "ig-f0nzel-hyperlapse-jason-phone-2026-11-26",
+      "title": "GTA 6 : un timelapse de Vice City filmé depuis le téléphone de Jason",
+      "summary": "Le photographe Fons de Haan, connu sous le nom @f0nzel, a assemblé image par image un hyperlapse monochrome de Vice City avec le téléphone en jeu de Jason. Le résultat détourne cet appareil rudimentaire en outil de photographie virtuelle : cadrage constant, points de vue choisis et montage manuel. Digital Camera World a présenté la création le 5 décembre ; la publication Instagram originale date du 26 novembre.",
+      "url": "https://www.instagram.com/f0nzel/reel/DgNbGDIoDj6/",
+      "platform": "Instagram",
+      "author": "@f0nzel · Fons de Haan",
+      "status": "Création de fan",
+      "published_at": "2026-11-26",
+      "checked_at": "2026-12-07T15:00:00+01:00",
+      "evidence": "Publication Instagram originale ouverte : sa métadonnée indique le 26 novembre 2026, 17 000 mentions J’aime et 119 commentaires au moment de la consultation (7 décembre 2026). Digital Camera World décrit le montage comme une séquence réalisée image par image au téléphone de Jason et renvoie vers cette publication. Image réelle extraite de la balise og:image de l’original ; URL de l’image vérifiée en HTTP 200 (JPEG).",
+      "visual": "Vice City",
+      "image": "https://scontent-cdg4-3.cdninstagram.com/v/t51.71878-15/932084870_29266714426314832_1595770376584204226_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=zowSzx5pPcoQ7kNvwHDnoVT&_nc_oc=AdrRG9_j3JRXshhNX5KVOcc7Pz62E6bADP-8Qak-i58D0pO3feceqIwpsDOjxVBAgOUEhzCfpueRWnbkjD2owte3&_nc_zt=23&_nc_ht=scontent-cdg4-3.cdninstagram.com&_nc_gid=pYSGbWL594C5mnBVNEyelg&_nc_ss=7070f&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQXfbOusA24cWE7K3dFruAcUZvDsCZ1fdedz1-3LqpGKJQ&oe=6B1C8134",
+      "image_alt": "Vue monochrome de Vice City réalisée dans GTA VI au téléphone de Jason",
+      "image_credit": "@f0nzel sur Instagram",
+      "embed_type": "instagram",
+      "cta": "Voir le Reel Instagram ↗",
+      "corroboration": "https://www.digitalcameraworld.com/tech/gaming/i-thought-this-timelapse-was-real-but-it-was-actually-captured-in-gta-vi-using-the-protagonists-in-game-camera-phone"
+    },
     {
       "id": "x-2129191556275962142-projecteur-police-gtavi-countdown",
       "title": "GTA 6 : le projecteur de la voiture de police est utilisable, selon @GTAVI_Countdown",
@@ -9617,6 +9636,11 @@
       "at": "2026-12-07T14:12:41+01:00",
       "label": "Passage Claude Haiku (Matière X, veille 2 h)",
       "summary": "Aucun sujet ajouté. data/x_alertes.json ne contient toujours aucun post (posts : [], maj 05/12 16 h 02 UTC : relevé périmé de plus de 40 h, à relancer depuis le Mac). data/presse.json (maj 07/12 12 h 56 UTC) ne contient aucune URL de publication X, Instagram ou TikTok à corroborer : presse seule, pas de sujet retenu. Pas de navigateur, aucun post X ni message à un tiers. Aucune portée ni statistique inventée."
+    },
+    {
+      "at": "2026-12-07T15:00:00+01:00",
+      "label": "Passage Codex (veille permanente, étapes 1–7)",
+      "summary": "1 sujet ajouté : le Reel Instagram de @f0nzel, un hyperlapse monochrome de Vice City réalisé au téléphone de Jason (publication du 26/11, 17 000 mentions J’aime et 119 commentaires relevés le 07/12). Publication originale ouverte, image réelle de l’og:image vérifiée en HTTP 200 ; corroboration par Digital Camera World (05/12). Newswire Rockstar consulté : aucune annonce GTA VI postérieure au 03/12. x_alertes.json vide et périmé depuis le 05/12 16:02 UTC ; recherche X/YouTube sans sujet récent confirmé. Pas de métrique inventée, aucun post X ni message à un tiers."
     }
   ],
   "coverage": {
