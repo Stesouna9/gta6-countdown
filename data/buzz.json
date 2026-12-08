@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-08T12:16:00+01:00",
+  "updated_at": "2026-12-08T14:13:00+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -9750,6 +9750,11 @@
       "at": "2026-12-08T12:16:00+01:00",
       "label": "Veille permanente · passage complet (étapes 1 à 7)",
       "summary": "Recherche et vérification terminées sur Rockstar Newswire, les posts publics X et les résultats publics Instagram/TikTok. Un nouveau sujet officiel retenu : Rockstar a partagé le 7 décembre six photos du dirigeable Goodyear aux couleurs de Vice City et remercié Goodyear ; post X ouvert directement, texte et date vérifiés, photo originale HTTP 200, sans métriques inventées. La publication sur la qualification de GTA VI pour la finale Players’ Voice était déjà présente, donc aucun doublon. Le Newswire ne présente pas d’annonce GTA VI plus récente que le 3 décembre. data/x_alertes.json est vide et périmé depuis le 5 décembre 16:02 UTC ; recherche X indirecte limitée, Instagram non exhaustif, aucun post TikTok nouveau vérifié. Un sujet ajouté, doublons contrôlés."
+    },
+    {
+      "at": "2026-12-08T14:13:00+01:00",
+      "label": "Veille permanente · passage complet (étapes 1 à 7)",
+      "summary": "Sources relues : data/x_alertes.json vide et figé depuis le 5 décembre 16:02 UTC, donc aucune publication X nouvelle à retenir ; data/presse.json (70 articles du 4 au 8 décembre) ne contient aucun lien vers une publication sociale, et les liens Google News ne donnent pas de post X/Instagram/TikTok vérifiable sans navigateur. Aucun sujet ajouté ; doublons non concernés. Le relevé X horaire du Mac semble à l'arrêt : à relancer."
     }
   ],
   "coverage": {
