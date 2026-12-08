@@ -1,8 +1,28 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-08T08:12:32+01:00",
+  "updated_at": "2026-12-08T14:42:00+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
+    {
+      "id": "x-rockstar-players-voice-final-round-2026-12-08",
+      "title": "GTA VI atteint la finale du vote Players’ Voice",
+      "summary": "Rockstar annonce que GTA VI a franchi le dernier tour du vote Players’ Voice des Game Awards. Le studio remercie les joueurs et indique que le scrutin communautaire reste ouvert jusqu’au 9 décembre à 21 h, heure de l’Est. La publication accompagne l’annonce d’une affiche officielle montrant Jason et Lucia pour la troisième manche.",
+      "url": "https://x.com/RockstarGames/status/2130034971037364673",
+      "platform": "X",
+      "author": "Rockstar Games (@RockstarGames)",
+      "status": "Officiel",
+      "published_at": "2026-12-08",
+      "checked_at": "2026-12-08T14:40:00+01:00",
+      "evidence": "Publication du compte officiel Rockstar Games vérifiée sur un miroir public de X : texte, date relative (« 10 h » lors du contrôle) et visuel accessibles. Instagram @rockstargames confirme le même texte et la date du 7 décembre. Le miroir X affichait au contrôle environ 630 529 vues, 1 480 reposts et 78 citations ; métriques instantanées relevées le 8 décembre 2026 à 14 h 40, non récupérées via l’API officielle. Image originale du post contrôlée en HTTP 200 (JPEG).",
+      "visual": "Finale TGA",
+      "image": "https://pbs.twimg.com/media/HY9ng4CX0AA-mBI.jpg?name=orig",
+      "image_alt": "Affiche des Game Awards avec Jason et Lucia, Players’ Voice Round Three, vote jusqu’au 9 décembre",
+      "image_credit": "Rockstar Games (@RockstarGames) sur X",
+      "embed_type": "x",
+      "post_text": "Grand Theft Auto VI has advanced to the final round of the Players’ Voice award. Rockstar remercie la communauté ; vote ouvert jusqu’au 9 décembre à 21 h ET.",
+      "cta": "Voir le post Rockstar sur X ↗",
+      "corroboration": "https://www.instagram.com/rockstargames/"
+    },
     {
       "id": "ig-f0nzel-hyperlapse-jason-phone-2026-11-26",
       "title": "GTA 6 : un timelapse de Vice City filmé depuis le téléphone de Jason",
@@ -9691,6 +9711,11 @@
       "at": "2026-12-08T08:12:32+01:00",
       "label": "Veille permanente · passage complet (étapes 1 à 7)",
       "summary": "data/x_alertes.json ne contient toujours aucun post (maj 05/12/2026 16:02 UTC) : aucune source X fraîche ni métrique à reprendre. data/presse.json (70 articles) ne contient aucune publication sociale récente ; le seul article du 08/12 (nominations aux Game Awards) est de la presse, pas une publication sociale, donc non retenu comme Buzz. Aucun sujet ajouté, aucun doublon. Les 421 sujets existants sont conservés."
+    },
+    {
+      "at": "2026-12-08T14:42:00+01:00",
+      "label": "Veille permanente · passage complet (étapes 1 à 7)",
+      "summary": "data/x_alertes.json contient 0 post (maj du 05/12 16:02 UTC), relevé périmé ; recherche publique récente sur X et Instagram : une publication officielle Rockstar du 7 décembre annonce la qualification de GTA VI pour la finale Players’ Voice. Texte recoupé sur les profils publics Rockstar X et Instagram ; image originale Players’ Voice Round Three vérifiée en HTTP 200 (JPEG). Le miroir public X affichait 630 529 vues, 1 480 reposts et 78 citations au contrôle, métriques instantanées non officielles. TikTok et le flux direct X restent partiellement inaccessibles ; Newswire Rockstar n’affiche aucune annonce GTA VI plus récente. Aucun autre sujet social nouveau et vérifiable retenu."
     }
   ],
   "coverage": {
