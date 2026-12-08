@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-08T10:15:00+01:00",
+  "updated_at": "2026-12-08T12:12:50+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -9721,6 +9721,11 @@
       "at": "2026-12-08T10:15:00+01:00",
       "label": "Veille permanente · passage complet (étapes 1 à 7)",
       "summary": "data/x_alertes.json vide (maj du 05/12 16:02 UTC, posts : []) : aucune publication X nouvelle à relever. data/presse.json (maj 08/12 09:04 UTC) ne contient que des articles de presse, sans publication sociale à corroborer ; plusieurs flux renvoient 429. Aucun sujet nouveau retenu ; le sujet Players’ Voice du 08/12 est déjà publié."
+    },
+    {
+      "at": "2026-12-08T12:12:50+01:00",
+      "label": "Veille permanente · passage complet (étapes 1 à 7), Claude Haiku",
+      "summary": "data/x_alertes.json vide (maj du 05/12 16:02 UTC, posts : []) : aucune publication X à relever, et le relevé semble arrêté depuis le 05/12. data/presse.json (maj 08/12 11:07 UTC) ne contient que des articles de presse, sans publication sociale nouvelle à corroborer. Aucun sujet nouveau retenu."
     }
   ],
   "coverage": {
