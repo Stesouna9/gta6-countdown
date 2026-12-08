@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-08T14:18:00+01:00",
+  "updated_at": "2026-12-08T16:12:47+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -9760,6 +9760,11 @@
       "at": "2026-12-08T14:18:00+01:00",
       "label": "Veille permanente · passage complet (étapes 1 à 7)",
       "summary": "Recherche complémentaire menée sur Rockstar Newswire, les posts publics X et les résultats publics Instagram/TikTok. Aucun sujet GTA VI nouveau vérifiable avec publication sociale et vraie image ; le post officiel Rockstar du 7 décembre sur le dirigeable Goodyear est déjà présent (image originale JPEG HTTP 200, corroboration GTA BOOM et TalkEsport). Newswire sans annonce GTA VI plus récente que le 3 décembre. data/x_alertes.json reste vide et figé depuis le 5 décembre 16:02 UTC. X direct et Instagram/TikTok ne sont pas accessibles de façon exhaustive via les outils publics ; les recoupements consultés ne révèlent pas d’autre publication à retenir. Aucun doublon ni sujet ajouté."
+    },
+    {
+      "at": "2026-12-08T16:12:47+01:00",
+      "label": "Veille permanente · passage complet (étapes 1 à 7)",
+      "summary": "Sources relues : data/x_alertes.json vide et figé depuis le 5 décembre 16:02 UTC (aucun post X relevé), donc pas de sujet X à retenir. data/presse.json (70 articles, maj 8 décembre 14:59) : un seul candidat social, le post X de Jess Yin (localhostbarbie) sur une app de « missions » pour son copain, relayé par Frandroid le 8 décembre. Non retenu : aucune URL du post X dans la presse, aucun chiffre de vues ni second compte relevé. Aucun sujet ajouté."
     }
   ],
   "coverage": {
