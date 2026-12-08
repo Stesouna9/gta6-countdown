@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-08T00:14:25+01:00",
+  "updated_at": "2026-12-08T08:12:32+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -9686,6 +9686,11 @@
       "at": "2026-12-08T00:14:25+01:00",
       "label": "Veille permanente · recherche et vérification (Matière X)",
       "summary": "Passage complet : data/x_alertes.json contient 0 post (maj 05/12/2026 16:02 UTC), donc aucune source X fraîche ni métrique à reprendre. Newswire Rockstar vérifié : dernier sujet GTA VI repéré, « Shop New Additions to the Grand Theft Auto VI Collection », daté du 03/12 ; aucune annonce plus récente. Recherche publique X, profils Instagram et TikTok : aucun nouveau post GTA VI récent, original et vérifiable avec visuel pertinent n’a été retenu ; les résultats accessibles sont des reprises presse ou des sujets déjà présents. X consulté indirectement et sans flux complet ; Instagram non exhaustif ; TikTok inaccessible via l’outil de recherche (robots.txt). Comparaison avec les items existants : aucun doublon ajouté. Les 421 sujets et leurs images/crédits sont conservés ; relevé X à remettre en marche sur le Mac."
+    },
+    {
+      "at": "2026-12-08T08:12:32+01:00",
+      "label": "Veille permanente · passage complet (étapes 1 à 7)",
+      "summary": "data/x_alertes.json ne contient toujours aucun post (maj 05/12/2026 16:02 UTC) : aucune source X fraîche ni métrique à reprendre. data/presse.json (70 articles) ne contient aucune publication sociale récente ; le seul article du 08/12 (nominations aux Game Awards) est de la presse, pas une publication sociale, donc non retenu comme Buzz. Aucun sujet ajouté, aucun doublon. Les 421 sujets existants sont conservés."
     }
   ],
   "coverage": {
