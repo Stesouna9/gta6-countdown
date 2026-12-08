@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-08T12:12:50+01:00",
+  "updated_at": "2026-12-08T12:16:00+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -22,6 +22,25 @@
       "post_text": "Grand Theft Auto VI has advanced to the final round of the Players’ Voice award. Rockstar remercie la communauté ; vote ouvert jusqu’au 9 décembre à 21 h ET.",
       "cta": "Voir le post Rockstar sur X ↗",
       "corroboration": "https://www.instagram.com/rockstargames/"
+    },
+    {
+      "id": "x-rockstar-vice-city-blimp-2026-12-07",
+      "title": "GTA 6 : Rockstar partage les photos du dirigeable Vice City",
+      "summary": "Rockstar publie six photos du dirigeable Goodyear aux couleurs de Vice City et remercie la compagnie pour le vol. Le message « high above Leonida » joue sur le rapprochement entre le sud de la Floride et l’État fictif du jeu ; le post ne précise ni lieux ni dates des prises de vue.",
+      "url": "https://x.com/RockstarGames/status/2129953340712731110",
+      "platform": "X",
+      "author": "Rockstar Games (@RockstarGames)",
+      "status": "Officiel",
+      "published_at": "2026-12-07T14:57:03Z",
+      "checked_at": "2026-12-08T12:16:00+01:00",
+      "evidence": "Post du compte officiel Rockstar Games consulté directement sur X : texte, date du 7 décembre et six photos confirmés ; l’identifiant du post situe sa publication au 7 décembre à 14:57 UTC. L’image principale intégrée au post répond HTTP 200 (JPEG). Le sujet est également corroboré par GTA BOOM (7 décembre) et TalkEsport (8 décembre). Aucun chiffre de portée n’a été relevé. Le flux data/x_alertes.json reste vide et périmé depuis le 5 décembre à 16:02 UTC.",
+      "visual": "Vice City",
+      "image": "https://pbs.twimg.com/media/HY8aLflboAAwZZB?format=jpg&name=large",
+      "image_alt": "Dirigeable Goodyear noir marqué Vice City volant au-dessus de la Floride",
+      "image_credit": "Rockstar Games (@RockstarGames) sur X",
+      "embed_type": "x",
+      "post_text": "The Vice City Blimp, high above Leonida. Thank you @GoodyearBlimp for an amazing ride.",
+      "cta": "Voir les photos de Rockstar sur X ↗"
     },
     {
       "id": "ig-f0nzel-hyperlapse-jason-phone-2026-11-26",
@@ -9726,6 +9745,11 @@
       "at": "2026-12-08T12:12:50+01:00",
       "label": "Veille permanente · passage complet (étapes 1 à 7), Claude Haiku",
       "summary": "data/x_alertes.json vide (maj du 05/12 16:02 UTC, posts : []) : aucune publication X à relever, et le relevé semble arrêté depuis le 05/12. data/presse.json (maj 08/12 11:07 UTC) ne contient que des articles de presse, sans publication sociale nouvelle à corroborer. Aucun sujet nouveau retenu."
+    },
+    {
+      "at": "2026-12-08T12:16:00+01:00",
+      "label": "Veille permanente · passage complet (étapes 1 à 7)",
+      "summary": "Recherche et vérification terminées sur Rockstar Newswire, les posts publics X et les résultats publics Instagram/TikTok. Un nouveau sujet officiel retenu : Rockstar a partagé le 7 décembre six photos du dirigeable Goodyear aux couleurs de Vice City et remercié Goodyear ; post X ouvert directement, texte et date vérifiés, photo originale HTTP 200, sans métriques inventées. La publication sur la qualification de GTA VI pour la finale Players’ Voice était déjà présente, donc aucun doublon. Le Newswire ne présente pas d’annonce GTA VI plus récente que le 3 décembre. data/x_alertes.json est vide et périmé depuis le 5 décembre 16:02 UTC ; recherche X indirecte limitée, Instagram non exhaustif, aucun post TikTok nouveau vérifié. Un sujet ajouté, doublons contrôlés."
     }
   ],
   "coverage": {
