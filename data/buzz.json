@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-08T18:13:00+01:00",
+  "updated_at": "2026-12-08T20:13:33+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -9770,6 +9770,11 @@
       "at": "2026-12-08T18:13:00+01:00",
       "label": "Veille permanente · passage complet (étapes 1 à 7)",
       "summary": "data/x_alertes.json toujours vide (maj 5 décembre 16:02 UTC, aucun post relevé depuis) : pas de matière X. data/presse.json (70 articles, maj 8 décembre 17:06 UTC) : aucun lien de post X, Instagram, TikTok ou YouTube, et aucune mention de publication sociale précise. Aucun sujet retenu. Le post de Jess Yin cité au passage précédent n a pas été retrouvé dans presse.json."
+    },
+    {
+      "at": "2026-12-08T20:13:33+01:00",
+      "label": "Veille permanente · passage complet (étapes 1 à 7, Haiku)",
+      "summary": "Aucun sujet ajouté. data/x_alertes.json reste vide, figé depuis le 5 décembre 2026 à 16 h 02 UTC : aucune publication X à retenir. data/presse.json (maj 8 décembre 18 h 28 UTC) ne contient que des articles d'actualité sans publication sociale ; ils ne sont pas retenus comme buzz. Relevé X à remettre en service pour que la veille reprenne."
     }
   ],
   "coverage": {
