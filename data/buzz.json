@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-09T16:15:14+01:00",
+  "updated_at": "2026-12-09T18:13:00+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -9845,6 +9845,11 @@
       "at": "2026-12-09T16:15:14+01:00",
       "label": "Veille permanente · passage complet (étapes 1 à 7)",
       "summary": "1 sujet officiel ajouté : Asha Sharma, CEO de Xbox (@asha_shar), annonce le jeu en streaming sur certains téléviseurs Samsung ; post X vérifié via miroir public, 1 033 231 vues vers 16 h 15 (Paris), image originale HTTP 200 (JPEG 1920 × 1080), corroboration par Samsung et Xbox Wire. Distinct de l’annonce Xbox Cloud Gaming du 11 novembre (Xbox One), déjà dans la rubrique. Recherche complémentaire sur Rockstar Newswire, X, Instagram, TikTok et YouTube ; aucune autre publication sociale nouvelle avec source et image authentiques n’a passé la vérification. data/x_alertes.json reste vide et périmé depuis le 5 décembre à 16 h 02 UTC. Aucun doublon, aucune portée inventée, aucun post X ni message à un tiers."
+    },
+    {
+      "at": "2026-12-09T18:13:00+01:00",
+      "label": "Veille permanente · passage complet (étapes 1 à 7)",
+      "summary": "Aucun sujet ajouté. data/x_alertes.json ne contient aucun post (0 entrée, maj 2026-12-05T16:02Z) : source X vide et figée depuis quatre jours, donc rien de vérifiable à reprendre. Presse (data/presse.json, maj 2026-12-09T17:07Z) non utilisée seule : elle ne sert qu à corroborer une publication sociale. Relevé x_alertes à relancer côté Chrome du Mac."
     }
   ],
   "coverage": {
