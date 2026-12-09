@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-09T12:12:48+01:00",
+  "updated_at": "2026-12-09T14:12:00+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -9805,6 +9805,11 @@
       "at": "2026-12-09T12:12:48+01:00",
       "label": "Veille permanente · passage complet (étapes 1 à 7, Haiku)",
       "summary": "Aucun sujet ajouté. data/x_alertes.json toujours vide (posts: []), maj 5 décembre 2026 à 16 h 02 UTC : aucune matière X depuis cette date. data/presse.json (maj 9 décembre 10 h 59 UTC) ne contient aucun titre décrivant une publication sociale à corroborer. Aucun doublon ni post X ni message envoyé."
+    },
+    {
+      "at": "2026-12-09T14:12:00+01:00",
+      "label": "Veille permanente · passage complet (étapes 1 à 7)",
+      "summary": "Aucun sujet ajouté. data/x_alertes.json reste vide, relevé du 5 décembre 2026 à 16:02 UTC : aucune matière X récente à vérifier. Recherche publique effectuée sur X, Instagram, TikTok, YouTube et Rockstar : les publications Rockstar Games sur le dirigeable et la finale Players’ Voice sont déjà couvertes ; la publication officielle CircoLoco Records sur Vice City Dreamin’ (4 décembre), repartagée par Rockstar, est également déjà présente. Newswire consulté, sans nouvelle annonce GTA VI depuis le 4 décembre. Les pages X sont consultables seulement via un miroir public, Instagram via un indexeur tiers, TikTok n’a pas révélé de nouveau post vérifiable. Aucun nouvel item avec image authentique n’a été trouvé ; doublons contrôlés, aucune portée inventée. Aucun post X ni message à un tiers."
     }
   ],
   "coverage": {
