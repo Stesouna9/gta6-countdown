@@ -1,8 +1,28 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-09T16:12:38+01:00",
+  "updated_at": "2026-12-09T16:15:14+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
+    {
+      "id": "x-asha-sharma-gta-vi-samsung-smart-tvs-2026-12-08",
+      "title": "GTA 6 arrive en streaming sur les téléviseurs Samsung",
+      "summary": "Asha Sharma, PDG de Xbox, annonce que GTA VI peut désormais être diffusé sur certains téléviseurs Samsung via Xbox Cloud Gaming, sans console branchée. Les modèles Samsung compatibles datent de 2021 ou plus tard ; le jeu reste à acheter et le streaming passe par le temps de jeu cloud disponible.",
+      "url": "https://x.com/asha_shar/status/2130361653564993837",
+      "platform": "X",
+      "author": "ASHA (@asha_shar), CEO @XBOX",
+      "status": "Officiel",
+      "published_at": "2026-12-08T17:59:33Z",
+      "checked_at": "2026-12-09T16:15:14+01:00",
+      "evidence": "Post du compte X vérifié ASHA (@asha_shar), dont la bio indique CEO @XBOX, contrôlé via le miroir public fxTwitter ; le contenu et l’URL X originale concordent. Compteurs relevés le 9 décembre 2026 vers 16 h 15 (heure de Paris) dans ce miroir : 1 033 231 vues, 40 068 J’aime, 2 752 republications et 1 187 réponses. L’image originale du post répond HTTP 200 et mesure 1920 × 1080 (JPEG). Déploiement corroboré par le communiqué Samsung du 8 décembre et Xbox Wire ; certains téléviseurs Samsung 2021+ sont concernés, avec achat du jeu requis.",
+      "visual": "Cloud Samsung",
+      "image": "https://pbs.twimg.com/media/HZCNk3wbQAAh9Cx.jpg?name=orig",
+      "image_alt": "Visuel officiel de GTA VI partagé par la PDG de Xbox dans son annonce sur les téléviseurs Samsung",
+      "image_credit": "ASHA (@asha_shar) sur X · visuel Grand Theft Auto VI",
+      "embed_type": "x",
+      "post_text": "Starting today, you can play GTA VI on Samsung Smart TVs through XBOX Cloud Gaming. The biggest game in the world, with more ways to play on XBOX than anywhere else: Series X, Series S, XBOX One and millions of Samsung Smart TVs.",
+      "cta": "Voir le post d’ASHA sur X ↗",
+      "corroboration": "https://news.samsung.com/us/grand-theft-auto-vi-now-playable-on-samsung-smart-tvs-no-console-required/"
+    },
     {
       "id": "x-rockstar-players-voice-final-round-2026-12-08",
       "title": "GTA VI atteint la finale du vote Players’ Voice",
@@ -9820,6 +9840,11 @@
       "at": "2026-12-09T16:12:38+01:00",
       "label": "Veille permanente · passage complet (étapes 1 à 7, Haiku, clé API)",
       "summary": "Aucun sujet ajouté. data/x_alertes.json toujours vide (posts: [], maj 5 décembre 2026 à 16 h 02 UTC) : aucune matière X à retenir. data/presse.json (maj 9 décembre 2026 15 h 05 UTC, 70 articles) ne contient aucune publication sociale (X, Instagram, TikTok) à corroborer ; les trois mentions de réseaux sont des articles de presse seuls, non repris. Doublons contrôlés, aucune portée ni chiffre inventé. Aucun post X ni message à un tiers."
+    },
+    {
+      "at": "2026-12-09T16:15:14+01:00",
+      "label": "Veille permanente · passage complet (étapes 1 à 7)",
+      "summary": "1 sujet officiel ajouté : Asha Sharma, CEO de Xbox (@asha_shar), annonce le jeu en streaming sur certains téléviseurs Samsung ; post X vérifié via miroir public, 1 033 231 vues vers 16 h 15 (Paris), image originale HTTP 200 (JPEG 1920 × 1080), corroboration par Samsung et Xbox Wire. Distinct de l’annonce Xbox Cloud Gaming du 11 novembre (Xbox One), déjà dans la rubrique. Recherche complémentaire sur Rockstar Newswire, X, Instagram, TikTok et YouTube ; aucune autre publication sociale nouvelle avec source et image authentiques n’a passé la vérification. data/x_alertes.json reste vide et périmé depuis le 5 décembre à 16 h 02 UTC. Aucun doublon, aucune portée inventée, aucun post X ni message à un tiers."
     }
   ],
   "coverage": {
