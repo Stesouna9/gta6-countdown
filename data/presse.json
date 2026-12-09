@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-09T06:53:50+00:00",
+ "maj": "2026-12-09T07:14:04+00:00",
  "articles": [
   {
    "gn": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPMlBZUlZPRzRyS2R4bV9fTEZKUFpyUWRDMDFZbGpNNy12NVMwRERicy1pelhzdE9nQkhlQjZjZnBoODlWejc3a2V2Q2hSRU1ibjFrMlNjUGxyVE1rR1Z0ZDFSN1J6SE1Oc0pkVER2eE5XS3daaWhhZ08tRFFQTmpHRG5lMW9WbWdwbnRRemwwSTBSNVhINE16VTJRa3pPaVVBQnFqdWFxRDc0ZDlLbHFTcFhmdllqQ2tUQnFEUWVRbjhKNW5ybXg4cDBjanVHRWpqQ2NGOG0yS014TFgwam5Zb1IyWUtlMV9sZlBJVWQ2WXRsZTZiSkVXMTVQVHE3REk3UVgw?oc=5",
@@ -19,7 +19,7 @@
    "d": "2026-12-09T06:04:59+00:00",
    "lang": "fr",
    "t": "GTA 6 : Rockstar aurait une surprise pour les joueurs à Noël",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "HTTP Error 429: Too Many Requests"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOOTZkajNkWkpFSkp0TlBPVFRLWkpqWTRqU0tIRmdVTlJ4U2tRVkNrUFotb2RmREJNOWt2amVQWFpiWFNUWFctY2U3eElSNWs1cm9EdGVjSlRoem5aQlVqamxzSWhLT2pjN0VEQkttaFgtX1ZpMmRfUlZ3VFR4S2s2YTZycXF3T1Z1bllhLXROMk9VekkybzZ1VDJLUUVZOWp1aGxxelZaOFR2TjlIMEZyX2JfZ3dzRk5na20wUXB4VzhZN28tNjFIaWRQenRRbkxaSEVqVjF4Nll5ZHhGS295UUdzalhqNzVhU3JsOThuU2REMHNsaVptUUwteC1pSWkyUDZUaVZWamZlejVXYzBuM3k2QQ?oc=5",
@@ -51,7 +51,7 @@
    "d": "2026-12-09T05:26:26+00:00",
    "lang": "en",
    "t": "GTA 6 Cuts Call of Duty PlayStation Players by 56%",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNSFJyMldyNHZqWlNQMkhVQnV6WGI2Wm5BenNjOVZ4TVRidFdDVElqdzBCOWZWYWdCTWlYX0ZsbllnMDF4QUFSSUdJUjJqTC1FVGItOHdLaE5mY1dIbEFQYUg5ZWJWMzVVamVncXB4eGRwYUpYWGppdmNzVjAtSHlXb21NOWZWRTMzdDBwYjhtNFBGREtFMUg2R2ZsRDhEWDRGamdKSVlyMmo2LTRkX2ZKUzVEeTBQbi1wVHdZb0NqMmdLZU5DOTE4MmFBQk9QWUZHRndPeFpJaV8tdVRiRDY3aGt4SGxIYXB0OFVHQS1WaGYwTXVSX09Ceno0TGcyRnc?oc=5",
@@ -143,11 +143,7 @@
    "d": "2026-12-09T03:01:29+00:00",
    "lang": "en",
    "t": "You Can Now Play GTA 6 Directly On Samsung TVs Using Xbox Cloud Gaming",
-   "u": "https://press-start.com.au/news/xbox/2026/12/09/you-can-now-play-gta-6-directly-on-samsung-tvs-using-xbox-cloud-gaming/",
-   "img": "https://press-start.com.au/wp-content/uploads/2026/12/Xbox-Cloud-Gaming-GTA.jpg",
-   "chapeau": "You Can Now Play GTA 6 Directly On Samsung TVs Using Xbox Cloud Gaming",
-   "txt": "",
-   "pub": "2026-12-09T00:08:25+00:00"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5BbFdrd3VGUVpkVnZacEhrcTZXYVFrYUN5NFZBZTZ2eVMyV01WYjZPd0lGazhyZWczaU0xak91eGFCU1MxdGR2bE4zdEN2UXFBNVpXWlVyaWJCX25kcVIw?oc=5",
@@ -235,6 +231,14 @@
    "pub": "2026-12-09T01:00:00+00:00"
   },
   {
+   "gn": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcktXNVN2bXNrQ3dtTFpFYjVOVHJoMzlybFdYYy0tYUxPT0xTOFpqNG0tZGlNaVFSYkltUlZmeEdaSkZUX3l0LXBsQ1hPVS1MODlRTHY5SzE0enB3bmlCeGNkNFVIVUQ5TXlNeWIxRm13QjNPUF9jNnpNdVBPQ2dDT09lR2liSG95ZEJmRnh5anROTUxCN09aTWZXVk9YNDFpOF9SU25teURHdw?oc=5",
+   "s": "Push Square",
+   "d": "2026-12-09T01:00:00+00:00",
+   "lang": "en",
+   "t": "GTA 6 Missions App Lets You Make Quests for Your Real-Life Partner",
+   "erreur": "429 : passage suivant"
+  },
+  {
    "gn": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5pLTBIelltclppVjJiWWZ6dzRacHV3VjZsMzRHeFFiSTRNZ3Z2SXVHWnBFMG9ibWVXT05QZHZrT2l5em1ZZFV0cGRaM1ZzX19RS0MwWmEwb2tJUXBySXU2a2RtMXBWSkNaXzFoLXd0bF95SVQ3VFE0QmVDeUU?oc=5",
    "s": "Insider Gaming",
    "d": "2026-12-09T00:54:11+00:00",
@@ -288,19 +292,7 @@
    "d": "2026-12-08T23:09:55+00:00",
    "lang": "fr",
    "t": "Rumeur: GTA 6 Online se concentrera sur des éléments RPG, mais le jeu restera quand même un « bac à sable",
-   "erreur": "HTTP Error 403: Forbidden"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXWFliOWE3Q0FFbW81X2lvZy1ia2JLMTA1SVI3bkV5X3RFYm1lZkVNbW9NWXMzQl9BUURqM21FQjkyanY2ZzRTT0w5NHRXeWN5cEJUcGNyckxiMk80Sno3NXlkRm94ME1LTGhVcmx1aE0?oc=5",
-   "s": "SVG",
-   "d": "2026-12-08T23:00:00+00:00",
-   "lang": "en",
-   "t": "One Fast Travel Trick In GTA 6 Could Save You Hours - SVG",
-   "u": "https://www.svg.com/2338550/gta-6-fast-travel-trick-save-hours/",
-   "img": "https://www.svg.com/img/gallery/one-fast-travel-trick-in-gta-6-could-save-you-hours/l-intro-1796674791.jpg",
-   "chapeau": "There's a lot of realism in \"Grand Theft Auto 6,\" and some of it can be annoying. But we've got a solution to trim the travel time out of a late game safehouse.",
-   "txt": "Rockstar Games Follow SVG on Google: Add to favorites Contains spoilers for \"GTA 6\"\nThe fast travel system in \"Grand Theft Auto 6\" isn't one that you traditionally see in video games. While you can call a RydeMe car to come pick you up at your current location and then instantly drive you somewhere, this costs added time and money. It's also frustrating that some safehouses in \"GTA 6,\" like the one at the Y Hotel in Chapter 4 , force you to walk outside to then call a RydeMe or get in your own car.\nWhile both of the end game safehouses in \"GTA 6\" share this problem, players are notably annoyed with the Y Hotel in particular. You can't run in the hotel and are required to take an elevator and walk through the lobby before getting outside. However, unbeknownst to many players, there's actually a much faster way of leaving the Y Hotel in \"GTA 6,\" and this little fast travel trick might just save you hours by the time you roll the credits on the game.\nRockstar Games At the start of Chapter 4 in \"GTA 6,\" Jason and Lucia will move into a luxury suite at the Y Hotel, a five-star resort on Washington Beach. While your room is absolutely incredible, you quickly realize that it might be more of a hassle than anything. To get out of the Y Hotel, you need to walk out of your room, down the hall to an elevator, take the elevator to the lobby, walk through the lobby, and then exit through the front door. To make matters worse, your character can't run, forcing you to walk at a snail's pace during this entire ordeal.\nWhile you might have already wasted precious minutes or even hours walking out of the Y Hotel so far in \"GTA 6,\" it doesn't have to continue. In Jason and Lucia's room, you can head over to the kitchen table area and turn to the long cabinet on the wall below some abstract paintings (as seen in the screenshot above). There is a tablet on the far right side of the cabinet that you can interact with.\nIf you approach the tablet, you'll see a few options come up. Two of those options relate to vehicles: \"Call My Vehicle\" and \"Call Car Service.\" If you choose \"Call My Vehicle,\" you can then pick which of your vehicles you want to drive. Once you decide, you'll be near-instantly teleported inside of your car outside the Y Hotel. If you choose \"Call Car Service,\" you'll teleport outside the Y Hotel inside of a luxury car that will take you wherever you wish to go. The cherry on top of this option is you can fast travel to your destination , and it's completely free. It's a small feature in \"GTA 6,\" but one that save you dozens of minutes.",
-   "pub": "2026-12-08T23:00:00+00:00"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYmFlVDZUd1pKeGVnU3N0VlUwYlZaZXpJWXpteWk3VE1PV01aVmR3NDZmal9EMzlUWnlKN05KcFl4Q0hVRm5HdUtjMWh0TWZ3Z3VqbkZEdEVDTXUwanlLNTRNVy11anJ5SmUzeV9FVVdCZi15b3M5THY0OXJHSVpJSWJyVjg2VXpFM1FhdExDWmxTSlFKaGNzaW53?oc=5",
@@ -356,7 +348,7 @@
    "d": "2026-12-08T21:20:07+00:00",
    "lang": "fr",
    "t": "L'absence de voix françaises dans GTA 6 est un problème : Rockstar réagit",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWE85UmRDcUh3dVhuVUg1YVJ0REYyZkNvamZQUmtHczFkUWdrdlVTRGhGQjdBVVhPdWk0T0pwd0kwdnh0VHMwWEk3WElpTlJ3eHVKRFRiVGJQNVhaYnctdXRqYVR3Q18tR3FrUnIyWjJLRWVsMGpnT3pNVG8tQTFYOEpsa0JIdUxBQi1rblhueVFvdw?oc=5",
@@ -390,7 +382,7 @@
    "d": "2026-12-07T14:58:37+00:00",
    "lang": "en",
    "t": "GTA 6 Takedowns and Gaming's Most Damaging Leaks",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -412,7 +404,7 @@
    "d": "2026-12-07T08:34:37+00:00",
    "lang": "fr",
    "t": "Des fans recréent la carte de GTA 6, y compris les zones supprimées, d'après la fuite de 2022",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -538,7 +530,7 @@
    "d": "2026-12-05T13:48:19+00:00",
    "lang": "en",
    "t": "These ‘GTA 6 Online’ Leaks Can’t Be Trusted But Do Raise A Key Question",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -604,19 +596,6 @@
    "chapeau": "Lucia's iconic blue and pink 'leak outfit' from GTA 6 can be bought in a cheap and easy store, but where is it? Find out here.",
    "txt": "In 2022, Grand Theft Auto 6 suffered major , unparalleled leaks, with more than 100 GB of files being dropped online by malicious operators. The leaks revealed all kinds of content from the game, including cutscenes, mission sequences, the two playable characters, and more. The co-lead, Lucia, was seen wearing an outfit that became iconic in the months and years that followed, and it featured later in marketing materials.\nWell, time passed, and GTA 6 eventually hit the market. In November 2026, actually. Imagine our surprise when users ventured into a particular store in Leonida and found that, rather than scrubbing the notorious outfit from the game, Rockstar kept it in .\nHere’s where you can find Lucia’s ‘original’ outfit from the GTA 6 leaks.\nIf you want to pick up the legendary blue camouflage pants and pink crop top clothing items that Lucia was caught wearing in the GTA 6 leaks years ago, you don’t need to go far. You can actually get these items from the very start of the game (more or less), assuming you’ve taken control of Lucia by the time you get there.\nI’m talking about Hamlet Thrift, the cut-price, budget clothing store in the first town you’re likely to visit outside Key Lento:\nWhen you get to Hamlet Thrift, head inside, and immediately go to the right side of the store. If you have a sharp eye, you’ll actually see the blue pants hanging near the ceiling. This is a good indicator of where to go for these items.\nPick up the blue camouflage pants and then, to the right of them, you’ll see a rack with crop tops on it. Interact with that and scroll through until you find the iconic pink top that Lucia wore in the GTA 6 leaks and the earliest marketing materials.\nThat’s it! Have fun exploring Leonida in the first outfit we ever saw Lucia wearing.\nIf you need to know anything else about Grand Theft Auto 6, make sure you stop by our full guides hub . It contains everything you could need to learn about the most important game release of all time!\nAlso, you can buy Grand Theft Auto 6 here if you haven’t already!\nLet us know if you’re enjoying GTA 6 on the Insider Gaming Discord server .\nFor more Insider Gaming coverage, check out the best locations for early cash in GTA 6 , and don’t forget to sign up for our free weekly newsletter\nGrant has been gaming for 30+ years and in the industry for 10+. You'll probably find him playing a post-apocalyptic game or an extraction shooter somewhere.",
    "pub": "2026-12-04T11:02:22+00:00",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsSkxwNGJfNV9PekVORkFJYlp3MThycndoenJWSW1iV3dhZUVURC1jYUxTcTFzUTlvZDJlbW8yeHd6NnF5dVFjWlVuMWRHOHdhR2ViSA?oc=5",
-   "s": "Binance",
-   "d": "2026-12-04T06:52:00+00:00",
-   "lang": "fr",
-   "t": "Cours du CyberLeek aujourd’hui | Cours du CYBERLEEK en direct, graphique et données de marché",
-   "u": "https://www.binance.com/fr/price/cyberleek",
-   "img": "",
-   "chapeau": "",
-   "txt": "",
-   "pub": "",
    "cyberleek": true
   },
   {
@@ -793,12 +772,8 @@
    "s": "IGN",
    "d": "2026-11-25T08:00:00+00:00",
    "lang": "en",
-   "t": "Client Challenge",
-   "u": "https://www.ign.com/articles/take-two-appears-to-be-trying-to-scrub-gta-6-pc-ports-from-the-internet-as-vibecoders-race-toward-controversial-world-first",
-   "img": "",
-   "chapeau": "",
-   "txt": "",
-   "pub": "",
+   "t": "Take-Two Battles Unofficial GTA 6 PC Port Work",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -841,16 +816,21 @@
    "cyberleek": true
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVXNpV1YwSjJIX0xBMjVQLVY1R0lEYzh1bTYxbnBRVjVlaHZhVE1CT3ZGbHNlQTBoMDgyOEZaRHo0Ni1fMXJpeFNZMjlibjFjVjllM29jUXV6WTBBNGJadkJGcExsaTJURDV6WnlZbHhVMzZCb09WRmpyM1Uwd05NTW1nMkJJQkp0UUdLd2hiQ1ZJajNNcHZRMnJaQl8waG4yaFp6N0VjRnhMMjMyWWtTTUptdlZScGd3UUtsN1hEV3lhdmwwamFwZmJpczJ0TXVjNFJxUzJqODRYNThKTXRjWTh4M0JDcGtK?oc=5",
-   "s": "Notebookcheck.fr",
+   "gn": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLWdwSHRyMk81NWhEWE5RaGpyXzh6azhnWWVva2ZoaFFZN3RqNGU3cWpjSHVuWnBFd2RlWlhxWU5JSThBRGFNS1E1Z2Q3M0RCTklUQmxlcU9CWnVLNGxLdHhveF9MY0MtZHVtN2RCdEdZamdvb3EwU2hmUjduZkhhS2M4cnVlMWpyNjY4WXgwYXZHWUUxZnV3cXE2SQ?oc=5",
+   "s": "Polygon.com",
    "d": "2026-11-24T08:00:00+00:00",
-   "lang": "fr",
-   "t": "Cyberleek publie le .exe de la version Xbox de GTA 6, augmentant les chances de voir un portage jouable sur PC",
-   "u": "https://www.notebookcheck.biz/Cyberleek-publie-le-exe-de-la-version-Xbox-de-GTA-6-augmentant-les-chances-de-voir-un-portage-jouable-sur-PC.1458292.0.html",
-   "img": "https://www.notebookcheck.biz/fileadmin/Notebooks/News/_nc5/GTA6PCBannerNewest.jpg",
-   "chapeau": "La date de sortie du portage PC de GTA 6 étant encore inconnue, une version Xbox ayant fuité pourrait aider à patienter. Cyberleek a désormais diffusé un fichier exécutable qui pourrait permettre de jouer. Plusieurs groupes ont tenté d’adapter la version console pour qu’elle se lance sur des ordinateurs de bureau et des portables sous Windows.",
-   "txt": "Le sulfureux Cyberleek a diffusé une version Xbox de GTA 6 de 209 Go le 19 novembre, mais il y manquait un fichier essentiel. Il a désormais publié l’exécutable en avance sur le calendrier prévu et donné des nouvelles d’un projet secret. C’est une bonne nouvelle pour les groupes qui travaillent à l’adaptation de cette version en un portage jouable sur PC .\nPour débloquer une publication anticipée , Cyberleek avait demandé à ses partisans de faire grimper la capitalisation de son memecoin à 15 millions de dollars. L’objectif fixé pour cette cryptomonnaie a ensuite été ramené à 6 millions de dollars. Quoi qu’il en soit, il avait promis de diffuser le fichier .exe une fois passée l’échéance du 23 novembre. Juste avant la fin du compte à rebours, le fichier a commencé à apparaître sur des sites de piratage .\nCyberleek avait prédit que la version Xbox de GTA 6 déboucherait en moins d’une semaine sur une version capable de démarrer sur PC. Parmi les pistes figurait un émulateur , bien qu’aucune application n’émule actuellement la console. Des projets sur GitHub comme Leonida ont également tenté de modifier les fichiers pour permettre au jeu de tourner nativement sous Windows. Le processeur de la Series X repose sur l’architecture bien connue x86-64, mais de nombreux obstacles subsistent.\nMalheureusement, pour les utilisateurs de Steam qui soutiennent aussi le piratage, l’exécutable ne permet pas de jouer immédiatement. Les hackers doivent encore résoudre des problèmes comme la conversion des shaders et la gestion de la mémoire. Les développeurs peuvent néanmoins étudier le fichier dans l’espoir de créer des couches de compatibilité pour Windows.\nCyberleek a joint à l’exécutable .exe de la version Xbox un fichier texte dans lequel le groupe réaffirme ses intentions. Il explique que les précédentes fuites de séquences de jeu ne révélaient rien de l’intrigue pour ne pas gâcher l’expérience des joueurs. Le groupe vise plutôt Take-Two Interactive et Rockstar , qui ont repoussé la date de sortie du portage PC de GTA 6 .\nLes fonds collectés en cryptomonnaie seraient destinés à financer un projet « pour les joueurs ». Si les détails sont rares, le projet est présenté comme plus important que n’importe quelle fuite concernant Grand Theft Auto .\nMalgré une note moyenne de 99 sur Metacritic , qui égale le record, le projet de Rockstar a subi une vague de notes négatives . La note des utilisateurs tourne autour de 5,7/10 après plus de 100 000 évaluations. Si la plupart des notes de 0 sont peut-être injustifiées, les limites de performances reviennent souvent dans les critiques. Pour Cyberleek, le plafond de 30 images par seconde pourrait donner à une éventuelle version PC de GTA 6 un avantage de taille.",
-   "pub": "",
+   "lang": "en",
+   "t": "Catastrophic GTA 6 leak officially kickstarts race for PC port",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYVc1ZmdkX0JXSFVTUkZSa3VrSGl3QVFwaWhCVkozU2VMSE90ejBJQUlRUmpMaFlzVjlqdU1LVHJKUVJrcThtNExWR2ltZV93SzdOeVdlSE5jc055MWswT1NucUhSRDViLWFDRmRocVM4N0pZeFkyck5kWXpuNnRscTlKZzZjT2RjU0lhQg?oc=5",
+   "s": "80 Level",
+   "d": "2026-11-24T08:00:00+00:00",
+   "lang": "en",
+   "t": "Leaker Cyberleek Releases The Xbox Build Executable for GTA 6",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   }
  ]
