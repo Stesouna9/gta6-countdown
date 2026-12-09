@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-09T14:12:32+01:00",
+  "updated_at": "2026-12-09T16:12:38+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -9815,6 +9815,11 @@
       "at": "2026-12-09T14:12:32+01:00",
       "label": "Veille permanente · passage complet (étapes 1 à 7)",
       "summary": "Aucun sujet ajouté. data/x_alertes.json toujours vide (maj 5 décembre 2026 à 16:02 UTC) : aucune matière X nouvelle à retenir. data/presse.json ne contient aucune publication sociale (X, Instagram, TikTok) à corroborer ; aucun article presse seul n'est ajouté, la rubrique ne reprend que des publications. Doublons contrôlés, aucune portée ni chiffre inventé. Aucun post X ni message à un tiers."
+    },
+    {
+      "at": "2026-12-09T16:12:38+01:00",
+      "label": "Veille permanente · passage complet (étapes 1 à 7, Haiku, clé API)",
+      "summary": "Aucun sujet ajouté. data/x_alertes.json toujours vide (posts: [], maj 5 décembre 2026 à 16 h 02 UTC) : aucune matière X à retenir. data/presse.json (maj 9 décembre 2026 15 h 05 UTC, 70 articles) ne contient aucune publication sociale (X, Instagram, TikTok) à corroborer ; les trois mentions de réseaux sont des articles de presse seuls, non repris. Doublons contrôlés, aucune portée ni chiffre inventé. Aucun post X ni message à un tiers."
     }
   ],
   "coverage": {
