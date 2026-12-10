@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-10T10:12:00+01:00",
+  "updated_at": "2026-12-10T10:14:04+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -9890,6 +9890,11 @@
       "at": "2026-12-10T10:12:00+01:00",
       "label": "Veille permanente · passage complet (étapes 1 à 7)",
       "summary": "Aucun sujet ajouté. data/x_alertes.json contient toujours 0 post (maj 5 décembre 2026 à 16:02 UTC, relevé à l’arrêt depuis cette date) : aucune matière X nouvelle. data/presse.json (maj 10 décembre 2026) : les publications X de presse (@MarioNawfal, 7 h 05 et 3 h 00 UTC) sont des posts sans métriques vérifiables ni contenu GTA VI annoncé ; pas de seuil de 20 000 vues ni de deuxième compte confirmé, non retenues. Articles de presse sans publication sociale : pas de corroboration retenue. Aucun doublon, aucune portée inventée. Aucun post X ni message à un tiers."
+    },
+    {
+      "at": "2026-12-10T10:14:04+01:00",
+      "label": "Veille permanente · passage complet (étapes 1 à 7)",
+      "summary": "Aucun sujet ajouté. data/x_alertes.json contient 0 post (maj 5 décembre 2026 à 16:02 UTC, relevé toujours figé) : aucune matière X vérifiable. Recherche du 10 décembre sur le Rockstar Newswire, X, Instagram, TikTok et YouTube : le Newswire ne présente aucune annonce GTA VI postérieure au 3 décembre ; aucune publication sociale nouvelle n’a été vérifiée avec son post original et une image authentique. Les résultats de presse seuls ne constituent pas une publication sociale ; consultation directe de TikTok limitée par robots.txt, résultats X/Instagram non exhaustifs. Aucun doublon ni chiffre de portée inventé. Aucun post X ni message à un tiers."
     }
   ],
   "coverage": {
