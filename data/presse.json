@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-10T23:26:42+00:00",
+ "maj": "2026-12-10T23:35:23+00:00",
  "articles": [
   {
    "gn": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KbXNCYnFvcmk1bFhlbXNoaE0zTDVJU0tyNnpmalhCZE9fcWEzVkl1WXNiRzRfeGxLeUdRcy10eFBoWldDMnJIeks5bExqUDJrWHU2a3Y1b2dvY0g5ZWVHRnNwUjFtcXFyQkE?oc=5",
@@ -86,6 +86,14 @@
    "pub": ""
   },
   {
+   "gn": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaEh1UFA4ZUFZNWx5LUkwZFg2SkhqYUJxQWt4dGwtMjFRSWFlMFN1a1ZrMzdGVWNELXVHNm9EZzVLbVZKZEZwNU1hakZjTzh5dGM1Q19GaVZWcmFMWXR3YWUxTGpPY3F5VkRxUFA3bjZtYkxTVHIzUEtSRDd1NmtQcTBtZ2RZd3pPWkZ0dWIzWUJFZkRhV0RsVQ?oc=5",
+   "s": "GTA BOOM",
+   "d": "2026-12-10T21:41:28+00:00",
+   "lang": "en",
+   "t": "GTA 6 Is Estimated to Have Sold 60 Million Copies in Three Weeks",
+   "erreur": "429 : passage suivant"
+  },
+  {
    "gn": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBSSGt4NTloUWxYZnh2dXVIY0VPbnlyN1hjeUhwc2lOa2ZWRzlZaV9USHA0SmVYRXhPWm9Bb2dfYWh6WXVKQW1sU0VkN0FuT1pQSE1OWlpkSHlWSVAxdmt0b1VQcXQxbS1VeXliaVVnbDlCNVp1RjdONFpUVmJ6QQ?oc=5",
    "s": "Mashable",
    "d": "2026-12-10T21:36:41+00:00",
@@ -103,7 +111,7 @@
    "d": "2026-12-10T21:11:02+00:00",
    "lang": "fr",
    "t": "Carrefour vend à la pelle le nouveau pack PS5 Pro + GTA 6 ce vendredi 11 décembre, et cette fois il inclut la manette édition limitée",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "HTTP Error 429: Too Many Requests"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYktJVUdzQTBZUmVOTDkwbmtjVEV6RjRDRFVnUWhCQnRoMll2T1NrOXJWWndaWHFPaE9TeWhtMFViTGUzaDVhTnNCWmFTRFJIVUgtX1VFR3N6OWxpYnRnMTRaYU9MN282R0Z3Q21IVHhuZzVWSmZ6eWtqT3U3RHhjUERqRGNMZ054THdNRTZxNURPQnkteGpvNHlQbE82TEdUOF8ybnRVcWc3RHdYbmtKMDJn?oc=5",
@@ -123,11 +131,7 @@
    "d": "2026-12-10T20:23:55+00:00",
    "lang": "fr",
    "t": "L'Irak interdit GTA VI à cause de son contenu jugé \"dangereux\"",
-   "u": "https://www.bfmtv.com/international/moyen-orient/irak/video-l-irak-interdit-gta-vi-a-cause-de-son-contenu-juge-dangereux_VN-202612100866.html",
-   "img": "https://io-fsly-bfmtv.cdn.nextradiotv.com/UPJroUVKblL7CCW5bN6Y7fZCKlc=/0x0:1280x720/1280x0/images/L-Irak-interdit-GTA-VI-a-cause-de-son-contenu-juge-dangereux-2399570.jpg",
-   "chapeau": "VIDÉO - L'Irak a interdit mercredi le jeu vidéo phénomène Grand Theft Auto VI, invoquant son contenu \"dangereux\", notamment des scènes de violence et des éléments contraires aux \"valeurs morales et sociales\".",
-   "txt": "",
-   "pub": ""
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMickFVX3lxTE5kT3VZZmNTYkdkZVB5eTVXOTNSWUZLNk80VDdMOEFuYVQ3cVFEdlJhSHdscXloTnNZMkh6c1ZtV2xYUWs0U2xUbkNxNnZoOTNqckotSVlLYmxMNGpyY2lJMFZ5UzNWZFNkalFhRTc3c3BuZw?oc=5",
@@ -202,18 +206,6 @@
    "pub": "2026-12-10T19:17:07.03+00:00"
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSTAzNFdGQkJUQ25DTW45bmtWTXJ0QkZqWjVQc1ZuajhIelY3SnpFbnA1bjhyZXgtT2c5dGFNTndLRkREdlozcU5wbkRZcXN6eUtvdVlvZTBDZC10emVQRzhXZG9ZYS1pakpISU14R1hOcE1ldVNQN0R2TlVzQnFPWGdsNE5IQ3hXNE16dUdCRW5JQzl1bWhjQWE3MDR4UXFWNmp0TTNRR1lyc1E1UXk2NV9xY3RvdTFfMHd1Q1Bad2VCXzRoT2RB0gHbAUFVX3lxTFB6b0lSbmxoNkZ3eG56UkNwNzQ1aHJob0dKNkpqRTAwLWRMeDA1NlRZSkVqV3BWNEhzdG1Qd0FQV0oydnFWVHFpVE5xd2Z0ZjBLbXpNSlpvWTlDY092b0FDMjcwMlRRSmtUVkZrTUY1YzV5UlR2a0NOTENvblhRaEsycHZURnMxM0Jja2lERTFnTGtGWU1FNmVDMXZuX2V5LXZfUGZqWUZITURsdF9CMUsyRnRjWWhacnlBdFZjOFEwY0kxMjllTkRpbHdkc2NlTlp2Y3VwbmNBa2VUNA?oc=5",
-   "s": "Diario AS",
-   "d": "2026-12-10T19:06:08+00:00",
-   "lang": "en",
-   "t": "Who is the favorite to win GOTY 2026: From GTA 6 to Zelda and Resident Evil Requiem",
-   "u": "https://en.as.com/meristation/news/who-is-the-favorite-to-win-goty-2026-from-gta-6-to-zelda-and-resident-evil-requiem-f202612-n/",
-   "img": "https://img.asmedia.epimg.net/resizer/v2/3OFCBKCF6RAHXNHZDCRBFBCB4Y.png?auth=1c8b424e7846b260e7f9c2318dbad77a60f20c634e65dd5dbe29810de82cdd36&width=1472&height=828&smart=true",
-   "chapeau": "Rockstar arrives with eight nominations, Capcom already has one Game of the Year trophy in the bag.",
-   "txt": "A month ago, on Nov. 11, Resident Evil Requiem kicked off the year’s awards race by claiming the first major Game of the Year trophy of 2026. Capcom’s survival-horror hit took home the top prize at the Golden Joystick Awards, where star Angela Sant’Albano (Grace Ashcroft) also won Best Lead Performer. History might have repeated itself at tonight’s The Game Awards were it not for one minor detail: eight days after that ceremony, Grand Theft Auto VI hit store shelves.\nWith all six nominees on the table, there is little doubt that GTA 6 enters the night as the overwhelming favorite to win Game of the Year 2026. Rockstar’s eight jury-voted nominations (nine overall, including Players’ Voice) speak for themselves—the most of any game this year, putting it in position to tie Clair Obscur: Expedition 33 ’s record haul, though not surpass it. Major outlets that published their year-end lists ahead of Geoff Keighley’s show have pointed in the same direction, too. TIME named GTA 6 its top game of the year, and GamesRadar+ reached the exact same verdict —echoing the game’s historic 99 score on Metacritic, with much of the same gaming press making up The Game Awards’ voting jury.\nSo what do the odds say? On Kalshi, the popular U.S. prediction market, GTA 6 holds a 94% chance of taking home the top prize. The Legend of Zelda: Ocarina of Time remake trails far behind at 4.5% , followed by Resident Evil Requiem at 1.5%. Traders on the platform give virtually zero chance to the remaining three contenders in the headline category—effectively writing off Control Resonant (an unapologetically trippy ride, as MeriStation noted in its review), Phantom Blade Zero (a crowning moment for China’s game industry) and 007 First Light (the second-best James Bond game adaptation ever made).\nStill, if the past decade of The Game Awards has taught fans anything, it is that heavy favorites do not always cross the finish line unscathed. Consider It Takes Two ’s stunner over Metroid Dread and Resident Evil Village , or Overwatch ’s upset win over Uncharted 4 and the Doom reboot. And then there is the cautionary tale closest to home: Red Dead Redemption 2 . As we recently noted, the very night Arthur Morgan swept more trophies than any other game in the building was the same night Rockstar suffered one of its biggest heartbreaks—losing Game of the Year itself. What do you think will happen tonight?\nFollow MeriStation USA on X (formerly known as Twitter). Your video game and entertainment website for all the news, updates, and breaking news from the world of video games, movies, series, manga, and anime. Previews, reviews, interviews, trailers, gameplay, podcasts and more! Follow us now!",
-   "pub": "2026-12-10T20:06:08+01:00"
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONmxYOUpFUEtWOWVMRk1fNXVOejJpOF9lSUJCbi1ucDQtc1pGRFZoZ0tuUmlhMWFVeHZJQUdrRDNJNmk5VGdod1dPYUp4YktBWE85d0VMdnFjUUxFVi1oWkRzdjZ2NE9SdU9HekQzWTFaRE45NU5jX05Pb0cwQWVxVjBSeGYwNmNVb0RRYXJObXEwclp0ZTZQSlFn?oc=5",
    "s": "Polygon.com",
    "d": "2026-12-10T19:00:18+00:00",
@@ -250,6 +242,14 @@
    "pub": "2026-12-10T19:00:02+01:00"
   },
   {
+   "gn": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQZDZ6cExlVVlzM1huV0dhbklWMjc0R1c1QVpuSGw0aWtsanR0YlE1WVVSd3J4M3g4WmlFVkV1QkVXWmVncy12VWRabTRFSDdtU2w5cEdOQW9xdkhaTDN2T25TR3lYYW9SZjdHQjd4bnU4OEVWUVlxTkhPWTVJUUItNDNmM3YzQWJvT29SbGt5QkFVRTM5bHFVZE8xX2tncjNjQlR6NnRRMTZRNGhvUU15RlJ1eDRraVBoaXZrLVJ0eG5laW9iRFVQVDdqdEw0QzFsTVFRakhrekRjY214dVkwS1FKZFloaDNyc2hSM2ZIcmEtZjljb2dxWU8wb3VLSkpzS3FZOUpLRDFDb24waVE1TlVWajF1OXJNRzI0VUFiRTkwa2kyakRVTk03WGZaZw?oc=5",
+   "s": "Ouest-France",
+   "d": "2026-12-10T17:58:29+00:00",
+   "lang": "fr",
+   "t": "Notre top 10 des jeux vidéo de l’année 2026 : lesquels choisir pour offrir à Noël ? Découvrez notre sélection, de Zelda à GTA VI",
+   "erreur": "429 : passage suivant"
+  },
+  {
    "gn": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeUYxV1gtajVBNnRUSmEteURvXzM2Ym8wU3lnaUFXaFBDbzJOeXRXUFBWcGM0SXlwVFFLdUN4UVdyRk1ZUDN1eFFET2llcFpxREtad0tpbVo2dHZtbkxTRG1sNlJ0ZE5hamkwdU93cWYwcHhVVWpSY0VtUGp2VWJjNlF6TTBsZnplRkxyTVRjZUNsZlJyOEx5enFsVlNuUFlxQWxWTEpB0gGrAUFVX3lxTFBfNURsNXhaWC1MRjdoazN4Vk5jbUxQWlR1Y19IWGxZVndsR1NaZGZFc2FtaEsxZjF1ZExwWk9ZcTZ1c2hLTFR1VTVnVjVETWNqNmJJU0NKWWJQMlVIekQxWUZPYUp1ZG9ONGwwYi1fT3JMOEpBZ0J5VmF0WnZKY3hOZ3A1V29fb21aQnBGU0ZrVnFaMEtNdzAwb29Bd1JidGZpWG5sQV9EWWEwOA?oc=5",
    "s": "Génération NT",
    "d": "2026-12-10T17:51:48+00:00",
@@ -267,7 +267,15 @@
    "d": "2026-12-10T17:45:20+00:00",
    "lang": "fr",
    "t": "GTA 6 : Alors que je conduisais tranquillement, un PNJ est entré dans ma voiture et a déclenché un événement surprenant",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPd2tZTXp2Tm83UXhsZDBYOUlnc19KMWpxeTFsU0paazBsQ29nRTJqZUcweHBlMzhaMkRoTzVOYnk0bExZaWxVMy1EcUpHR3RmSjVmR3pySm1DeGxJd0gtWnZOS0ttV3QwS1Q3NlFsbEVTNVA2dFNVWmNsQUhQbVhfYlNXNXlia19TbDZkSzJSUko4NDVkODA3RzVDZw?oc=5",
+   "s": "games.gg",
+   "d": "2026-12-10T17:42:29+00:00",
+   "lang": "fr",
+   "t": "GTA 6 Online : sortie possible à l’été 2027 ou après",
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeGwtSUcxZ1pxZmhLN3kwTnpnNVY3RkltY1NKS1lwM2NTMEwzVm5lX01HektzUk12VW4wUGNDTGZtcnN5T2VLdXl5NGprTFo0OHVocTZfVDNsNkptSlhPLVFrT2lOMFUycktCXy03YUNjcGNpM29zdFhqTXdaNkJTOTZlWGhJUldFeFNaVUp6aldmSUk?oc=5",
@@ -287,7 +295,7 @@
    "d": "2026-12-10T17:13:24+00:00",
    "lang": "fr",
    "t": "GTA 6 sur PC : un fan veut rendre le jeu événement accessible à tous",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPN0M4WjROQndGZlI3c2ZxdG9DTEdsMUVBd0dUNDBSa2Z4b0hESTduR2NjVmpNOHFWVmY0YzBZVTZLNFlNd1JBcW9Za0h2c2MzWmF4MmljOUJUYUc4eldaUElVcVRhczlqZnBUMDhtdUFUS2dwSXFMLS0yUGtaajlEWi1mQlFvdEVzVW9TVC1KLXY2UUhISjZmeVR1dzlyVnc?oc=5",
@@ -295,7 +303,15 @@
    "d": "2026-12-10T17:12:50+00:00",
    "lang": "fr",
    "t": "Alinea Analytics : Les ventes de GTA 6 ont atteint 60 millions d'exemplaires",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQelZZUExxY1Fta1VQQmdsbDZPUFkwSUI2RmRoVm81dUNnbE5ldkVCbmhGUmFDempsM1FmazR1ak1WQVBCREZlLXVKQ2dYdVBVdHNXOXkxWmhJOWY3M1BJemFUU19pclYxaDhqTnFNVW9SVGNZNWhGdldReFIySi15V1Jub3ZZNUZEam85MHh3Y2l4dTd2b2dnWmNuLW4xZEVLTTRQM0N1WlNOSkJOMHVzTjlYWko?oc=5",
+   "s": "Pèse sur start",
+   "d": "2026-12-10T17:00:05+00:00",
+   "lang": "fr",
+   "t": "Votre bilan PlayStation Wrap-Up 2026 est arrivé, voici comment le consulter",
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcFpXbm9kWUtySXBvUGo5a21DaEkxaXZ2cDQtZzRSZWVKNFJNQVRfYXl2dmRuazJlU0dWejNONzM3RkVUdHVGZmtzZXZ6cEdVZ1FNS1JQeF9DVEtZaTJ2SU5kd3NNTld4N0xXbndnQzR5S09xX2ZGZDRSYUJaNERGTHVQUVd2c0tlRmdtUVhmY2xmRTNndjBocmllcTBvNUFBWTJWSFJlSERQRHZiV0QyM0s3WkxGU1JxbkRJNlRFcGNkRU9kd2ZSNTU1R2tKNVl1ODlpTjVYVnlWZw?oc=5",
@@ -308,42 +324,6 @@
    "chapeau": "Une mission bloquée, une sauvegarde capricieuse, un personnage invisible ? GTA 6 vient de recevoir un nouveau patch. Que corrige-t-il vraiment, et quels problèmes restent en suspens ? On fait le point.",
    "txt": "Trois semaines après sa sortie, Grand Theft Auto VI (GTA 6) continue de passer entre les mains des mécaniciens de Rockstar Games . Le studio a déployé le 8 décembre 2026 une nouvelle mise à jour sur PS5 et Xbox Series , la troisième depuis le lancement, après celles de fin novembre.\nPlus légère que la précédente, qui alignait plus d'une centaine de correctifs, elle s'attaque à une poignée de bugs particulièrement agaçants, dont plusieurs empêchaient tout simplement de terminer certaines missions. Mais elle fait aussi des mécontents, entre une astuce pour gagner de l'argent qui disparaît discrètement et un problème de météo toujours pas réglé. Que change ce patch, et que reste-t-il à corriger ? Voici ce qu'il faut savoir.\nIl s'agit de la version 1.003.001 sur PS5, et 1.0.3.1 sur Xbox Series. Déployée le 8 décembre 2026 , elle ne pèse que quelques centaines de mégaoctets à un peu plus d'un gigaoctet selon les consoles. Le déploiement s'est fait par vagues : si elle ne s'est pas encore installée chez vous, lancez une recherche manuelle depuis l'icône du jeu. Comme les précédentes, elle n'apporte aucun nouveau contenu : pas de mission, pas de véhicule, uniquement des correctifs.\nC'est le cœur de la mise à jour. Trois missions qui pouvaient bloquer votre progression ont été réparées :\nSi l'une de ces missions reste bloquée malgré l'installation du patch, commencez par relancer complètement le jeu. Si le problème persiste, il faudra le signaler à l'assistance de Rockstar.\nLe reste du patch règle une série de petits soucis du quotidien :\nLe correctif sur le niveau de recherche intéressera les habitués des courses-poursuites.\nÉtoiles GTA 6 : comment perdre son niveau de recherche et semer la police ? Les sirènes hurlent, les étoiles s'allument et la police de Leonida ne vous lâche plus ? Dans GTA 6, foncer droit devant ne suffit plus à vous faire oublier. Comment effacer votre avis de recherche ? On vous explique. [Lire la suite]\nOui, même si Rockstar Games n'en dit pas un mot dans ses notes. Depuis l'installation du patch, de nombreux joueurs constatent que l'astuce la plus populaire du moment ne fonctionne plus. Elle consistait à lâcher puis ramasser un sac de butin pour en dupliquer le contenu. Désormais, le sac garde le même montant. Le bug du téléphone qui permettait de récupérer en avance la Thrax bleue d' Andrew Node a lui aussi été corrigé.\nLa communauté n'a pas tardé à réagir : à peine 24 heures plus tard, une nouvelle astuce exploitant les courses de drones circulait déjà en ligne. Mais rien ne dit qu'elle survivra au prochain patch. Pour s'enrichir sans risque, mieux vaut s'en tenir aux méthodes prévues par le jeu.\nGTA 6 : comment gagner de l’argent rapidement ? Comment remplir son compte en banque dans GTA 6 sans y passer des heures ? Tout dépend de votre avancée dans l’histoire. Voici les méthodes qui rapportent vraiment, chapitre par chapitre. [Lire la suite]\nLe principal sujet de mécontentement concerne la météo . Depuis la sortie du jeu, une partie des joueurs se plaint d'un ciel désespérément bleu, sans la moindre goutte de pluie pendant des semaines de jeu. La mise à jour de fin novembre devait régler le problème, mais certains continuent de signaler des journées de soleil sans fin. Le patch du 8 décembre ne mentionne pas la météo, et les réseaux sociaux ironisent déjà sur la \"sécheresse\" de Leonida. À noter, le problème ne touche pas tout le monde : d'autres joueurs voient bien passer orages et averses.\nAutre souci encore signalé : des tenues de l'édition Ultimate qui n'apparaissent pas dans le jeu. Rockstar n'a pas encore communiqué sur une date pour ces correctifs. En attendant, un conseil s'impose : multipliez les sauvegardes manuelles, surtout avant une mission importante.\nEt pour ceux qui rêvent de voir Leonida autrement qu'en plein soleil, sachez que la neige se cache déjà dans les fichiers du jeu.\nGTA 6 sous la neige : Leonida se couvre de blanc grâce à une météo cachée dans le jeu De la neige sur les palmiers de Leonida ? C'est ce que montrent des vidéos de GTA 6 qui affolent les réseaux sociaux. Mais d'où vient cette météo hivernale, et pourra-t-on un jour en profiter ? On fait le point. [Lire la suite]\nCette page peut contenir des éléments assistés par IA, plus d’information ici .\nRéférencez votre établissement, cliquez ici Communiquez sur votre évènement, cliquez ici",
    "pub": ""
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9QdWpLaGk4ZG9UNWF1cHQtQnBGNWJULWNnX3I1UmNsN1E2ZGowMmh4Z3lkdERmOWpDVEtSUllkeFBTd2IzbTd1eDBybFQzZXhkbTZfX1hoMjZ5aXdmRjExa1Ewb3FHS202Z0ZObkZB?oc=5",
-   "s": "overclocking.com",
-   "d": "2026-12-10T15:35:28+00:00",
-   "lang": "fr",
-   "t": "GTA 6 désormais jouable sur Smart TV Samsung via le cloud  - overclocking.com",
-   "u": "https://overclocking.com/gta-6-cloud-gaming-samsung-smart-tv/",
-   "img": "https://overclocking.com/wp-content/medias/2026/12/SAmsung-TV-GTA-6.jpg",
-   "chapeau": "Microsoft étend l'accès à GTA 6 en permettant le streaming du titre directement sur certains téléviseurs Samsung, rendant l'achat d'une console Xbox optionnel pour les utilisateurs compatibles.",
-   "txt": "L’accès aux productions de Rockstar Games s’élargit. Depuis le 8 décembre 2026, il n’est plus indispensable de posséder une console de salon classique pour profiter de GTA 6 . Microsoft a officiellement déployé le support de ce titre via son service de cloud gaming sur une sélection de téléviseurs connectés Samsung.\nGrâce à l’intégration de l’application Xbox, les utilisateurs peuvent désormais streamer l’univers open-world de GTA 6 directement sur leur écran sans avoir besoin de télécharger le jeu localement. Cette fonctionnalité permet de s’affranchir de l’achat d’une PlayStation ou d’une Xbox, à condition de disposer du matériel compatible et d’une connexion internet stable.\nPour profiter de cette expérience, les joueurs doivent passer par le Samsung Gaming Hub, se connecter à leur compte Xbox et appairer une manette Bluetooth compatible. Afin de garantir une transmission fluide, Microsoft préconise un débit internet minimal de 20 Mbit/s, en privilégiant une connexion filaire ou le Wi-Fi sur la bande 5 GHz.\nMicrosoft propose trois modalités différentes pour accéder au streaming de GTA 6 sur les téléviseurs Samsung. Les abonnés au Game Pass peuvent utiliser leur quota mensuel de temps de jeu dans le cloud. Pour ceux qui ne souhaitent pas s’abonner, il est possible d’acheter du temps de streaming supplémentaire. Enfin, une option de Xbox Cloud Gaming financée par la publicité est disponible, supprimant les frais liés au streaming lui-même.\nIl est toutefois crucial de noter que le streaming ne remplace pas l’achat du jeu. Une licence valide est impérativement requise pour lancer le titre, même avec l’option de streaming gratuite. Les joueurs possédant déjà GTA 6 sur Xbox peuvent utiliser leur licence actuelle sans avoir à racheter le jeu.\nLe service est disponible sur certains modèles de Smart TV Samsung à partir de l’année 2021. Cependant, l’accès n’est pas automatique pour tous les appareils de cette génération, car il dépend du modèle spécifique et de la disponibilité régionale. À l’heure actuelle, aucune liste exhaustive des modèles compatibles n’a été communiquée.\nUn point important concerne la continuité de l’expérience : Samsung confirme que les sauvegardes et la progression sont synchronisées via le profil Xbox entre les consoles compatibles et l’offre cloud. Outre GTA 6, le service a également intégré GTA 5 et Red Dead Redemption 2 depuis le 8 décembre.",
-   "pub": ""
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeEdJRmRlSXdtRFY1czRneU83ZXIzODNHWFBKekw3NnBDeEM2RUo3TXl2TGt6NlNDQ2s3eUxQblVTYlM1MmJ3ek5HQjJXaldHVURPbnNJeE40ajBscExGRDNIZnREVm1zQ3V4QlRBMnFfeXFaa2o3cndZTEdMRnJlYXdVaHh6aDVr?oc=5",
-   "s": "Fredzone",
-   "d": "2026-12-10T15:30:00+00:00",
-   "lang": "fr",
-   "t": "GTA 6 online repoussé bien au-delà du lancement initial",
-   "u": "https://www.fredzone.org/gta-6-online-repousse-bien-au-dela-du-lancement-initial/",
-   "img": "https://www.fredzone.org/wp-content/uploads/2026/12/GTA-6-1-1.jpg",
-   "chapeau": "Les amateurs de multijoueur attendent avec impatience la nouvelle itération de GTA Online liée au sixième opus. Cependant, les dernières informations disponibles indiquent un délai conséquent pour le mode en ligne. Rockstar n’a toujours pas officialisé de date précise, mais des sources internes suggèrent une disponibilité lointaine. Cette attente prolongée s’explique par l’ampleur des tâches",
-   "txt": "Les amateurs de multijoueur attendent avec impatience la nouvelle itération de GTA Online liée au sixième opus. Cependant, les dernières informations disponibles indiquent un délai conséquent pour le mode en ligne . Rockstar n’a toujours pas officialisé de date précise, mais des sources internes suggèrent une disponibilité lointaine.\nCette attente prolongée s’explique par l’ampleur des tâches techniques restantes. Les joueurs doivent donc patienter encore longtemps avant d’explorer les fonctionnalités sociales tant espérées. De quoi recentrer l’attention sur le contenu solo actuel tout en maintenant une forte anticipation communautaire pour la future expérience connectée .\nDes rapports récents éclairent désormais le flou entourant le déploiement du multijoueur . Des informateurs proches du développement affirment que GTA Online ne verra pas le jour avant la fin de l’année prochaine au plus tôt. Certaines estimations repoussent même cette échéance après l’été 2027, tandis que d’autres sources ne distinguent aucune fenêtre de lancement définie. Rockstar doit encore accomplir un travail colossal sur l’infrastructure réseau , ce qui justifie pleinement ces délais étendus.\nL’absence de communication officielle du studio renforce d’ailleurs cette hypothèse d’un calendrier encore mouvant. Le développeur garde en effet un silence inhabituel concernant ses projets connectés, contrairement à ses habitudes passées lors des précédents opus. Ce mutisme stratégique laisse présager une phase de production complexe nécessitant encore de nombreux mois d’optimisation technique pour garantir la stabilité des serveurs .\nÀ LIRE AUSSI : Une astuce méconnue pour livrer les véhicules de Randy dans GTA 6\nL’éditeur brise ici ses propres codes promotionnels établis depuis plus d’une décennie. Par le passé, le studio présentait systématiquement ses modes en ligne avant même la sortie du jeu principal. Red Dead Online et la version originale de GTA Online bénéficiaient ainsi d’une visibilité précoce et d’un marketing dédié bien en amont. Aujourd’hui, l’approche diffère radicalement et surprend la communauté des joueurs . Cette discrétion absolue signale clairement que le produit n’est pas prêt pour une présentation publique imminente. Les équipes privilégient manifestement la qualité finale plutôt qu’une annonce prématurée risquant de décevoir.\nIl faut aussi noter que l’expérience solo offre déjà une densité remarquable pour occuper les passionnés durant cette période transitoire. De nombreuses découvertes émergent quotidiennement au sein de cet univers vaste, ce qui permet de maintenir l’engagement des joueurs malgré l’absence temporaire de composante sociale.\nÀ LIRE AUSSI : Gta 6 accessible sans console grâce au cloud gaming\nLe titre propose effectivement un volume de contenu inédit dans l’histoire de la franchise. Les explorateurs uncovernt régulièrement des secrets enfouis, des quêtes cachées ou des références subtiles disséminées partout sur la carte. Ces trouvailles hebdomadaires alimentent les discussions et prolongent naturellement la durée de vie individuelle . Bien sûr, rien ne remplace véritablement le plaisir partagé entre amis dans un bac à sable urbain dynamique. Néanmoins, la profondeur actuelle du monde ouvert compense partiellement ce manque provisoire. Les fans disposent ainsi d’un terrain de jeu suffisamment riche pour patienter sans frustration excessive jusqu’à l’arrivée du volet connecté.\nRockstar semble vouloir peaufiner chaque aspect technique avant d’ouvrir les vannes, une prudence qui profitera in fine à la longévité du service . La promesse d’une refonte complète mérite assurément ce sacrifice temporel supplémentaire pour garantir une expérience durable et exempte de défauts majeurs au moment fatidique du lancement mondial.",
-   "pub": "2026-12-10T15:30:00+00:00"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWVVndHhKY1NDNUd3YTktaGlWWjdhckNSUGh3WlVpWXVCSHZfbkw2THJyYm9ROWN2ZUZkZFl2TTZiTnBPcWpEdTl6ZzNsQTA5VUN3VUx6ZGhhR2hXZnVEek1UOUVsRENvTVlsR29BMG1uNEV3Mi1YaFhJbkEyN2oxbFFYYWlqa3FfUHVBdmRR?oc=5",
-   "s": "L'Éclaireur Fnac",
-   "d": "2026-12-10T15:28:39+00:00",
-   "lang": "fr",
-   "t": "Le mode en ligne de GTA 6 ne serait pas attendu avant l'été 2027",
-   "u": "https://leclaireur.fnac.com/article/704047-mode-en-ligne-de-gta-6-pas-avant-ete-2027/",
-   "img": "https://leclaireur.fnac.com/wp-content/uploads/2026/12/gta-vi-online-rockstar-1024x576.jpg",
-   "chapeau": "Sorti le 19 novembre sans la moindre composante multijoueur, GTA 6 pourrait rester une aventure solo pendant de longs mois. Chez Rockstar, le successeur de GTA Online serait loin d'être prêt.",
-   "txt": "Sorti le 19 novembre sans la moindre composante multijoueur, GTA 6 pourrait rester une aventure solo pendant de longs mois. Chez Rockstar, le successeur de GTA Online serait loin d’être prêt.\nLes joueurs qui comptaient parcourir GTA 6 à plusieurs avant la fin de l’année vont devoir revoir leurs plans. D’après plusieurs sources interrogées par Kotaku , le volet multijoueur du jeu de Rockstar Games est toujours en développement et ne verrait probablement pas le jour avant l’été 2027, voire plus tard. Les bruits de couloir qui promettaient une ouverture dès la fin décembre seraient, eux, totalement infondés.\nL’information n’a toutefois rien d’officiel. Rockstar n’a jamais annoncé de mode en ligne pour son dernier-né , lancé le 19 novembre dernier comme un jeu solo en monde ouvert et resté tel quel depuis. Le studio n’a ni confirmé ni commenté ce calendrier, qu’il faut donc lire au conditionnel.\nLe plan de départ aurait consisté à lancer le mode en ligne environ six mois après la sortie du jeu, ce qui nous amène à l’été prochain compte tenu d’un lancement en novembre. Cette première mouture pourrait prendre la forme d’une bêta, comme l’avait fait Red Dead Online à ses débuts.\nUne bonne partie des sources de Kotaku jugent cette fenêtre estivale probable. D’autres tablent sur une arrivée plus tardive encore, quand certaines n’avancent aucune échéance. L’une d’elles laissait entendre, il y a environ trois mois, que le travail restant était considérable et qu’il faudrait du temps avant que le mode soit prêt. Autant vous dire que l’été 2027 est donc la fenêtre de tir la plus optimiste.\nSur le contenu lui-même, les éléments tangibles sont rares. Des documents judiciaires indiquent toutefois que les équipes de GTA 6 planchent sur un mode multijoueur pensé pour au moins 32 joueurs, qui prendrait vraisemblablement la relève de GTA Online . Son nom définitif n’est pas connu, « GTA Online 2 » n’étant qu’une appellation provisoire.\nGTA IV , le premier Red Dead Redemption et Max Payne 3 embarquaient tous leur multijoueur dès le premier jour. GTA V a fait patienter les joueurs deux semaines, puis la bêta de Red Dead Online est arrivée 30 jours après Red Dead Redemption 2 . Avec un semestre au minimum, GTA 6 changerait d’échelle.\nRappelons également qu’en 2013, le lancement de GTA Online avait alors été chaotique, et il avait fallu plus d’un an pour que le mode soit véritablement amélioré. Il reste par ailleurs très populaire et très rentable.\nDans GTA 6 , des immeubles d’appartements arborent des bannières annonçant une ouverture prochaine, et l’une d’elles au moins mentionne l’été. Le rapprochement avec le futur mode en ligne est tentant, puisque GTA Online permettait justement d’acheter des logements, mais il ne s’agit là que d’une supposition.\nRockstar, de son côté, a indiqué en novembre avoir conçu la carte de GTA 6 en pensant à l’avenir. La formule peut s’entendre comme une allusion au multijoueur, voire à d’éventuelles extensions scénarisées qui relèvent à ce stade de la rumeur, sans que le studio ait rien précisé de tel.",
-   "pub": "2026-12-10T15:26:02+00:00"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hVjhGUE5zYm5GM1B4WHZvd3lLMFhKTE5fcGphVF9ISU5keFkxRk5HcTBXUHV5ZTctd2hjbHphc3JFbnNORVZ4RzlYQnhla2dNWURpN3ZFR2Q0cmVyenNSbUg5OXhfM01URmlldg?oc=5",
@@ -429,11 +409,7 @@
    "d": "2026-12-08T16:57:16+00:00",
    "lang": "en",
    "t": "GTA 6 on PC Rumors: What to Expect and What's Just Hype",
-   "u": "https://uk.pcmag.com/pc-games/168452/gta-6-pc-rumors-what-to-expect-whats-just-hype",
-   "img": "https://sm.pcmag.com/t/pcmag_uk/news/g/gta-6-on-p/gta-6-on-pc-rumors-what-to-expect-and-whats-just-hype_uebv.1200.jpg",
-   "chapeau": "PC gamers won't be shut out of Vice City forever, but that's little consolation for those without an Xbox or PS5. Here's what we know so far about a PC launch for GTA 6.",
-   "txt": "",
-   "pub": "2026-12-08T16:57:16+00:00",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -455,7 +431,7 @@
    "d": "2026-12-07T20:57:26+00:00",
    "lang": "en",
    "t": "CYBERLEEK Token Crashes 40% as GTA 6 Leaker Makes New Threats",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -464,7 +440,7 @@
    "d": "2026-12-07T14:58:37+00:00",
    "lang": "en",
    "t": "GTA 6 Takedowns and Gaming's Most Damaging Leaks",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -473,7 +449,7 @@
    "d": "2026-12-07T08:34:37+00:00",
    "lang": "fr",
    "t": "Des fans recréent la carte de GTA 6, y compris les zones supprimées, d'après la fuite de 2022",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -495,7 +471,7 @@
    "d": "2026-12-06T20:01:00+00:00",
    "lang": "en",
    "t": "CyberLeek Price Today, Historical Data & Market Cap",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -522,19 +498,6 @@
    "chapeau": "Cyberleek released the missing GTA 6 executable. The VIctory project says the leaked Xbox build boots on Windows, but the world runs at about 1 FPS.",
    "txt": "Image: Rockstar Games Cyberleek, the name reporters use for the anonymous leaker behind the leaked 209GB GTA 6 Xbox build , released the missing executable on 23 November 2026. An open source project called VIctory now says the game boots on Windows. According to Make Tech Easier and NoobFeed, the project’s README describes menus running at 30 FPS and the game world running at approximately 1 FPS. Nobody would call that playable.\nThe number reads like a failure, but it works better as a progress marker. A leaked console build that reaches the prologue on a PC is a real step for the unofficial porting scene. An earlier VIctory fork test on different hardware also landed in single-digit frame rates, which we covered in our report on the VIctory fork running GTA 6 at 3 FPS . The new claim moves the needle only slightly on speed, yet it changes the story on whether the files can start at all.\nEvery claim here comes with a caveat. Reporting describes the files as an alleged Xbox build, not an officially released product. The 209GB size traces to Cyberleek’s own claim. Reports also say the Windows boot, the prologue access and the frame rates have not been independently verified. This analysis separates what outlets reported from what anyone has actually confirmed, and it explains why the gap between the two matters for players, for Rockstar Games and for the wider modding community.\nGoogle · Preferred Sources Don't miss new tech stories on Google\nAdd Shattered once in the Google app and our stories show up in your news suggestions.\nThe core news is narrow. Reports, including IGN, date the release of the missing executable to 23 November 2026, and GTABase identified the build executable as version 1.0.2.1 on that same day. That file completed a package that had been circulating since 19 November without it. Without an executable, a build is a pile of data. With one, a technical community can at least try to launch it, which is exactly what happened within days.\nThe Cyberleek GTA 6 executable matters because of what it signals about the leak’s structure. PC Gamer reported that Cyberleek had set a $15 million token market-cap target before the 23 November 2026 release, which suggests the missing file was treated as a bargaining chip. Console builds ship as a set of assets, engine libraries and a main binary that ties them together. Release only the first two and the community can browse textures, audio and scripts, but it cannot watch anything run. Release the binary and the question changes from what is inside to whether it moves.\nReports tie the leaked material to Rockstar Games and to files from its RAGE engine. They also describe the archive as an Xbox version, not a retail PC product. That distinction frames everything that follows. A PC cannot run an Xbox binary natively, so any boot on Windows implies translation work rather than a simple double-click.\nCyberleek remains a label rather than a person. Reporting identifies no individual, and this article does not suggest otherwise. Readers should treat the name as shorthand for whoever posted the archive and the executable, nothing more.\nRelated guides: From the same topic area, our evergreen pick is PS5 Pro vs Xbox Series X , a page we keep current rather than a story that dates; the Shattered guides hub groups it with the other setup guides and comparisons we maintain, each listed with a one-line description written for it.\nThe sequence is short, and the dates come straight from the reporting. The build appeared first, minus its executable. Four days later the executable followed. Then the open source side moved quickly. Our own earlier coverage of the executable leak and the missing playable PC build captured the mood before the boot claims arrived, when the community had a binary in hand but no proof it could run.\nLook at the last column. Not one row in that table carries a confirmation from Rockstar or from a neutral technical reviewer. The story rests on a leaker’s word, a project’s README and a handful of outlets relaying both. That is enough to report, but not enough to treat as settled fact.\nVIctory is the open source project at the center of the story. Reports say its README makes three specific claims. The game boots. It reaches the prologue. Menus run at 30 FPS, while the game world runs at approximately 1 FPS. The project itself labels that last result as unplayable.\nThat honesty deserves credit. Plenty of leak-adjacent projects oversell their progress with ",
    "pub": "2026-11-27T15:27:56+00:00",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQmJLM3A0aWxMNmtHX1RyZlV6cVRhWFEwbmJpZXdOUlhnalhDYlFsaFRjSEM2N3p1d3JsS3FzNDRjQ0hMbzhiLW9TU1BhVEk2VE5IQV84QlFjMnFWWkQyRmVmUmR1ek1RWmdvTldpWkJQdG1jYXpRU0RWS3FIbHZYejdyX2tVRHpBWlZGQ1h0RTA2VDRYMFppUURld0h6WnBTcWMyek9oQnVSRTNra3c?oc=5",
-   "s": "JournalArta",
-   "d": "2026-12-06T09:06:21+00:00",
-   "lang": "en",
-   "t": "GTA 6 Online: Unverified $40 Launch Leak Raises Key Question",
-   "u": "https://journalarta.com/en/2026/12/06/these-gta-online-leaks-can-be-trusted-but-do-raise-key-question-6-leak/",
-   "img": "https://journalarta.com/wp-content/uploads/2026/12/these-gta-6-online-leaks-cant-be-trusted-but-do-raise-a-k-ja-discover-1200x675.jpg",
-   "chapeau": "An unverified leak claims Rockstar would sell GTA 6 Online for $40 at launch while including access for players who buy Grand Theft Auto 6.",
-   "txt": "An unverified leak claims Rockstar would sell GTA 6 Online for $40 at launch while including access for players who buy Grand Theft Auto 6. Rockstar has yet to acknowledge the multiplayer mode, and the person behind the posts says they cannot provide evidence for the claims.\nFollow us on Google An unverified leak claims Rockstar would sell GTA 6 Online for $40 at launch while including access for players who buy Grand Theft Auto 6. Rockstar has yet to An unverified GTA 6 Online leak claims Rockstar would sell access to multiplayer for $40 at launch and include it with Grand Theft Auto 6. The claim raises a practical question for players who only want multiplayer. Could they buy it on its own?\nRockstar has yet to acknowledge Grand Theft Auto 6 Online. The posts on X have drawn millions of views, and the person behind them says they cannot provide proof. The $40 figure comes from those posts.\nThe alleged plan gives players two ways to get GTA 6 Online. People who own Grand Theft Auto 6 would get multiplayer access with the base game. Players interested only in the online mode could buy it separately for $40 on launch day.\nRelated analysis: AI Startup Valuations Surge as Search Startup Exa Raises $500M at $7B Valuation and Palantir Alumni Startup Hits $1.35B on AI Code Security\nUnder that claim, buyers of the $80 or $100 base game would face no separate multiplayer charge. The standalone price would apply to players who choose to skip the base game. They would be paying for the online mode alone.\nMany ongoing multiplayer games let people start playing for free. The alleged standalone offer would put a price on entry for anyone without the base game. For those players, access would begin with a $40 purchase if Rockstar adopted the terms in the posts.\nThe claims about GTA 6 Online span seven parts and a few thousand words, but the person posting them has offered no footage or other evidence. The posts point to an older build of the game and claim contact with a former Rockstar employee.\nFurther reading: Allstate Hit by Recurring Website and System Outages, Paralyzing Nationwide Agent Operations\nPricing is one part of a much longer list. The posts also describe supposed jobs and story details for the online mode. The claimed contact with a former employee is the only source of information the posts identify.\nAn earlier Grand Theft Auto 6 leak included footage from a playable build. That gave viewers something they could see for themselves. The person behind the new posts has supplied no comparable footage to back up the multiplayer claims.\nThe posts also name May 1 as a planned announcement date. Rockstar has yet to announce a date for revealing the online mode.",
-   "pub": "2026-12-06T09:06:21+00:00",
    "cyberleek": true
   },
   {
@@ -595,7 +558,7 @@
    "d": "2026-12-05T13:48:19+00:00",
    "lang": "en",
    "t": "These ‘GTA 6 Online’ Leaks Can’t Be Trusted But Do Raise A Key Question",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -617,11 +580,7 @@
    "d": "2026-12-04T06:52:00+00:00",
    "lang": "fr",
    "t": "Cours du CyberLeek aujourd’hui | Cours du CYBERLEEK en direct, graphique et données de marché",
-   "u": "https://www.binance.com/fr/price/cyberleek",
-   "img": "",
-   "chapeau": "",
-   "txt": "",
-   "pub": "",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -690,6 +649,15 @@
    "cyberleek": true
   },
   {
+   "gn": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KdGFSMXE0OHRvdWlRZ0tyT1lhakVJM3lzbmlibjJ0Nm8ydDNOWlgydVJxcWd2SHQ1cUtoeUtmNnFUem9kcUFlcVJnVGpTZ1Zpa25IYjVhUVkycTg?oc=5",
+   "s": "BBC",
+   "d": "2026-11-28T08:00:00+00:00",
+   "lang": "en",
+   "t": "GTA 6: The AI race to clone the world's biggest video game for PC",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
    "gn": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNkZhcmtaQk5nSUItQVRYOGt0SU9LQXhvRFdoaDN3ckFUQ2JGT3NCUnVXdjZHaV8zTy01cU9TQ1prdmpJbmNESTVtV1JfcFlrN29ORlgwZ2tpQlF3NUthR2hpem9reVA2cUFtNm01eFI5LVVFM3pYZXhMRzRaaV9hVzEydXFqSVVaNUtzTW1GUm9jYTJnWlcyY1MxZHlqRzlPQWNGSExuTi10bTV5U1NxWHctZ28ydGREcFZYVGRYMTRnVkpnVGFKN0xrcGxDMkpzaHp5empYUDV5WC1mbmc?oc=5",
    "s": "La Crème Du Gaming",
    "d": "2026-11-28T08:00:00+00:00",
@@ -742,19 +710,6 @@
    "cyberleek": true
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZeGdsS3p5MzEzSVJVSWVuUlQ4SkZ2cW5nZ2VwSWNVaWpJWHA1VFhQWngxa2JtU3RNM20xNFowekNITlZ4M3hpRnBDenlZcnlQMDJaQjFhLVpVWm9SYzNYSS1uUUE0OUdnZHlLeGR4THFWMWQ4OFZDY0dhc3I1T0E?oc=5",
-   "s": "Blog-Moteur",
-   "d": "2026-11-27T08:00:00+00:00",
-   "lang": "fr",
-   "t": "Meilleure voiture pour fuir la police dans GTA 6 : Jugular, Neon, Raiden… le classement des guides",
-   "u": "https://www.blog-moteur.com/60640/meilleure-voiture-fuir-police-gta-6.html",
-   "img": "https://www.blog-moteur.com/wp-content/uploads/2026/11/gta-6-police-vice-city-pont-poursuite.jpg",
-   "chapeau": "Quelle voiture pour semer la police dans GTA 6 ? Ocelot Jugular, Pfister Neon, Coil Raiden : notes du jeu et guides convergent.",
-   "txt": "Pour semer la police dans GTA 6, les guides convergent vers trois voitures vives au démarrage : l’Ocelot Jugular, inspirée de la Jaguar XE SV Project 8, la Pfister Neon, clin d’œil à la Porsche Taycan, et la Coil Raiden, calquée sur la Tesla Model S. Toutes dépassent 7 sur 10 en accélération dans le carnet de véhicules du jeu. Pour encaisser les chocs, le pick-up Truth & Justice Caracara fait référence.\nQuelques jours après la sortie de Grand Theft Auto VI , les guides de fuite se recoupent. Sportskeeda (liste mise à jour le 24 novembre) privilégie l’accélération et la maniabilité pour slalomer dans le trafic. GTA Six Guides ajoute la robustesse et déconseille les supercars fragiles. Des critères cohérents avec la physique de conduite de GTA 6 .\nCôté chiffres, Dexerto a relevé pour 126 voitures les cinq notes sur 10 affichées en jeu : vitesse, accélération, tenue sur asphalte, tenue hors piste et solidité. Ce sont ces valeurs que nous reprenons, à distinguer des impressions de conduite des guides.\nLes quatre voitures rapides plafonnent à 3 sur 10 en solidité : mieux vaut éviter tout contact avec les voitures de police.\nAlexander Migl, CC BY-SA 4.0, via Wikimedia Commons Jaguar XE SV Project 8 : la vraie berline derrière l’Ocelot Jugular GTABase et le GTA Wiki s’accordent : la Jugular s’inspire directement de la Jaguar XE SV Project 8. Dévoilée en juin 2017 et montrée au Festival of Speed de Goodwood, cette XE radicale a été préparée par la division Special Vehicle Operations de Jaguar Land Rover : V8 5.0 à compresseur de 600 ch, panneaux en carbone, aileron arrière et disques carbone-céramique de 400 mm.\nProduite à 300 exemplaires, elle a signé un temps record de 7 min 21 s 23 sur la boucle Nord du Nürburgring. Les deux autres voitures du trio ont des modèles tout aussi parlants, comme nous l’avons vu avec les voitures électriques de GTA 6 inspirées de Tesla et Porsche .\n© Rockstar Games Un classement appelé à bouger Ces choix reposent sur les notes du jeu et les essais de la première semaine : ils évolueront avec les mises à jour et les tests de la communauté. La plus rapide n’est pas forcément la meilleure pour fuir : la Truffade Thrax, reine de la vitesse de pointe , est une hypercar basse peu à l’aise hors du bitume. Sur deux roues, Sportskeeda cite la Maibatsu Manchez pour le tout-terrain ; pour la route, voyez notre classement des meilleures motos de GTA 6 .\nLes guides citent surtout l’Ocelot Jugular, la Pfister Neon et la Coil Raiden, toutes au-dessus de 7 sur 10 en accélération.\nLe Truth & Justice Caracara : 6,3 sur 10 en solidité et la meilleure note hors piste du jeu.\nLa Jaguar XE SV Project 8, berline de 600 ch produite à 300 exemplaires.\nNon, il peut changer avec les mises à jour du jeu et les nouveaux tests des joueurs.\nCrédit photos : © Rockstar Games (photo à la une et muscle car à Vice City) ; Jaguar XE SV Project 8 : Alexander Migl, CC BY-SA 4.0, via Wikimedia Commons .",
-   "pub": "2026-11-27T09:46:48+00:00",
-   "cyberleek": true
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4ydmpITXZtb2hsYjMxZ3lha0s0WlJ3YUhkc1JmeG1wSC0ySzJLSmZnVTR0b2xvM3NOUmYxdFM1S3M1aVdyWVdBUmtKTnBIMS1OU3JRQlFBdEJyNkRRdllrWC0yaXpOWGFKVGtjc3I4dXhORjZOMDRN?oc=5",
    "s": "Make Tech Easier",
    "d": "2026-11-26T08:00:00+00:00",
@@ -778,6 +733,15 @@
    "chapeau": "Des fichiers issus de GTA 6 révèlent les réglages graphiques de la PS5 et des Xbox. En croisant la fuite avec les analyses de Digital Foundry, elle donne",
    "txt": "D’après le dataminer Tex2, qui a fouillé les fichiers du jeu, et le site MP1st qui a relayé sa liste ce mercredi 25 novembre, la PS5 et la Xbox Series X utiliseraient les mêmes réglages, surtout en « moyen » et « élevé ». La PS5 Pro ajoute des ombres calculées en ray tracing, ce que Rockstar a confirmé, tandis que la Xbox Series S baisserait la qualité des textures et réduirait même la foule dans les rues. Nous avons détaillé cette fuite ici . Rockstar n’a pas commenté le reste de la liste.\nPour un PC, la conséquence est simple : les cartes graphiques de notre guide de configuration visent ces réglages de console. Pour jouer avec une image plus belle que sur PS5, il faudra davantage de puissance.\nPour l’instant, GTA 6 n’existe que sur PS5 et Xbox Series, où il est sorti le 19 novembre. Rockstar n’a annoncé aucune version PC, mais GamesBeat affirme, sur la foi de quatre sources anonymes, qu’elle est prévue pour le premier trimestre 2027 ; le studio n’a pas commenté. Ce serait bien plus rapide que pour GTA 5 , arrivé sur PC en avril 2015, soit environ un an et sept mois après sa sortie sur PS3 et Xbox 360.\nL’information la plus solide vient de Digital Foundry , qui a comparé le jeu sur les quatre consoles. Toutes utilisent le ray tracing, une technique qui simule le trajet de la lumière, pour l’éclairage et les reflets. Même la Xbox Series S, la moins puissante , le conserve, quitte à calculer son image en 720p et à passer souvent sous les 30 images par seconde.\nAucune console ne permet de couper le ray tracing. Cela ne dit pas encore ce que proposera la version PC.\nC’est un problème pour les PC équipés d’une carte sans circuits dédiés au ray tracing : GeForce GTX (séries 900, 10 et 16), Radeon RX 500 et RX 5000. Elles représentent encore plus de 13 % des PC du sondage Steam d’octobre 2026 . Certaines GTX savent faire du ray tracing grâce à leur pilote, sans circuits dédiés, mais rien ne garantit qu’elles seraient acceptées par GTA 6, ni assez rapides.\nUn jeu vidéo sous le sapin ? Game Over pour l’hésitation Micromania mets les jeux vidéos à l’honneur pour Noël ! Action, aventure, partage : il y a un cadeau pour chaque joueur. Foncez, choisissez, emballez. Bref, la liste au père Noël, c’est réglé !\nTrois scénarios sont possibles, sans qu’on sache lequel Rockstar choisira.\nDes circuits de ray tracing obligatoires. Ces cartes seraient alors exclues. C’est le choix d’ Indiana Jones et le Cercle ancien et de Doom: The Dark Ages , qui exigent une carte équipée pour le ray tracing.\nUn ray tracing logiciel. Comme dans Star Wars Outlaws ou Avatar: Frontiers of Pandora , le jeu calcule alors le ray tracing sans circuits dédiés, et se lance donc sur ces cartes. Dans les tests de TechPowerUp en 1080p, une Radeon RX 5700 XT y fait jeu égal avec une RX 6600, équipée pour le ray tracing, alors qu’elle la devance d’environ 10 % dans les jeux sans ray tracing.\nUn mode PC sans ray tracing. Rockstar l’a fait pour GTA 5 Enhanced, la version modernisée de GTA 5 sur PC : le ray tracing y est facultatif, et une GeForce GTX 1630 suffit au minimum.\nSi un tel mode existait, le gain pourrait être important. Dans un test de GTA 5 Enhanced réalisé par le site polonais PurePC , activer le ray tracing fait perdre de 41 à 57 % des images par seconde en 1080p sur ces cartes courantes :\nSur 36 jeux testés en 4K, TechSpot mesure une perte moyenne plus modérée : de 22 à 32 % sur une GeForce RTX 4090, de 29 à 42 % sur une Radeon RX 7900 XTX, selon le niveau de ray tracing.\nCes mesures restent à prendre avec précaution, car GTA 5 est un jeu de 2013 auquel le ray tracing a été ajouté après coup, et PurePC ne l’a testé que sur une seule scène. Elles ne disent pas ce que gagnerait GTA 6 .\nDigital Foundry juge d’ailleurs l’éclairage en ray tracing de GTA 5 Enhanced relativement léger pour la carte graphique, mais lourd pour le processeur. Enfin, notre guide suppose le ray tracing activé, comme sur console : ces gains ne s’appliquent pas à ses recommandations.\nAvec les calculs de notre dossier , voici ce que donneraient des réglages au plus bas sur trois cartes graphiques très répandues. Ces projections reposent sur des gains mesurés dans d’autres jeux, souvent sur des cartes haut de gamme : ce ne sont que des ordres de grandeur.\nEn « bas », avec le ray tracing. Dans Red Dead Redemption 2 , du même moteur, ces réglages rapportent environ 13 à 26 % d’images par seconde par rapport aux réglages « moyen » et « élevé ». La GeForce RTX 3060 et la RTX 4060, qui suff",
    "pub": "2026-11-26T15:53:49+00:00",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYWNkbjYwOGotcEtkOHBMZnl4WXludEdQUTdmeHNjNUNqZnZIbkgzNjh4UGNGczZuTjMxRTliVndaNkZXbnhDRFZiRXg0V29BbGx2TG5IbTlDRUhKZFNQVERGU2ZpTURGRDVLaENLZlFjbmpoT0U3dFFHaW1oY1FUZHM0QUlaaElwMUViMkF2a3BkRjVJYTM3dzJQTzg1dWphYXRfaS00TFdzOENadEwwZTFObU80WDE1?oc=5",
+   "s": "Clubic.com",
+   "d": "2026-11-26T08:00:00+00:00",
+   "lang": "fr",
+   "t": "GTA 6 : une fuite détaille les écarts graphiques entre PS5, PS5 Pro et Xbox",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -825,7 +789,7 @@
    "d": "2026-11-25T08:00:00+00:00",
    "lang": "en",
    "t": "CyberLeek Coin Down 96% From Peak: GTA 6 Leak Token Risk",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
