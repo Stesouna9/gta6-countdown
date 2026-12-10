@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-10T20:13:51+01:00",
+  "updated_at": "2026-12-10T22:12:58+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -9925,6 +9925,11 @@
       "at": "2026-12-10T20:12:39+01:00",
       "label": "Veille permanente · passage complet (étapes 1 à 7), Haiku",
       "summary": "Aucun sujet ajouté. data/x_alertes.json est toujours vide (posts: [], maj 5 décembre 2026 16:02 UTC) : aucune matière X vérifiable. data/presse.json (maj 10 décembre 19:10 UTC, 70 articles) ne contient aucune publication X, Instagram, TikTok ou YouTube identifiable : la seule mention X est un lien t.co sans auteur ni vues, dans un article bloqué. Rien à corroborer. Aucun doublon, aucun chiffre de portée inventé. Aucun post X ni message à un tiers."
+    },
+    {
+      "at": "2026-12-10T22:12:58+01:00",
+      "label": "Veille permanente · passage complet (étapes 1 à 7), Haiku",
+      "summary": "Aucun sujet ajouté. data/x_alertes.json toujours vide (posts: [], maj 5 décembre 2026 16:02 UTC) : aucune matière X vérifiable à retenir. data/presse.json (maj 10 décembre 2026 20:52 UTC, 70 articles) ne contient aucun lien vers une publication X, Instagram, TikTok ou YouTube : rien à corroborer. Les articles de presse seuls (PC confirmé via takedown GitHub, fuite Bitsight, ScreenRant) ne sont pas retenus comme publications sociales. Aucun doublon, aucun chiffre de portée inventé. Aucun post X ni message à un tiers."
     }
   ],
   "coverage": {
