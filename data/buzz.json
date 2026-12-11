@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-11T10:13:58+01:00",
+  "updated_at": "2026-12-11T12:12:29+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -9950,6 +9950,11 @@
       "at": "2026-12-11T10:13:58+01:00",
       "label": "Veille permanente · passage complet (étapes 1 à 7), Codex",
       "summary": "Aucun sujet ajouté après recherche des publications GTA VI sur X, Instagram, TikTok, YouTube et Rockstar. Le relevé data/x_alertes.json est vide (posts: []) et périmé depuis le 5 décembre 2026 à 16:02 UTC ; il ne permet pas de confirmer de nouveaux posts ni leurs métriques. Les pistes presse récentes sont corroboration seulement ou renvoient à des sujets déjà couverts ; aucune publication originale nouvelle avec vraie image vérifiable retenue. TikTok direct bloqué par robots.txt ; résultats X/Instagram publics non exhaustifs. Les 424 cartes existantes disposent d’une image, d’un texte alternatif et d’un crédit."
+    },
+    {
+      "at": "2026-12-11T12:12:29+01:00",
+      "label": "Veille permanente · passage complet (étapes 1 à 7), Haiku",
+      "summary": "Aucun sujet ajouté. data/x_alertes.json toujours vide (posts: [], maj 5 décembre 2026 16:02 UTC) : aucune matière X vérifiable. data/presse.json (maj 11 décembre 2026 11:10 UTC) ne contient que de la presse (Game Awards, GOTY, fuites) sans publication sociale citée avec métriques à corroborer, donc rien retenu."
     }
   ],
   "coverage": {
