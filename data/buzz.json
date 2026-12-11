@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-11T22:12:26+01:00",
+  "updated_at": "2026-12-12T00:20:00+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -10003,6 +10003,11 @@
       "at": "2026-12-11T22:12:26+01:00",
       "label": "Veille permanente · passage complet (étapes 1 à 7), Claude Haiku",
       "summary": "0 sujet ajouté. data/x_alertes.json toujours vide (posts : []), figé depuis le 5 décembre 2026 16:02 UTC : aucune publication X à relever (seuil 20 000 vues ou reprise par deux comptes). data/presse.json (maj 11 décembre 21:05 UTC, 70 articles) ne contient aucun lien vers une publication sociale : rien à corroborer. Aucune recherche navigateur ni web."
+    },
+    {
+      "at": "2026-12-12T00:20:00+01:00",
+      "label": "Veille permanente · passage complet (étapes 1 à 7), Claude Haiku",
+      "summary": "0 sujet ajouté. data/x_alertes.json toujours vide (posts : []), figé depuis le 5 décembre 2026 16:02 UTC : aucun relevé X à corroborer (seuil 20 000 vues ou reprise par deux comptes). data/presse.json (maj 11 décembre 23:08 UTC, 70 articles) : deux liens Facebook seulement (1,7 K et 11 K vues, plateforme hors périmètre, sujet Justice déjà publié) : aucun sujet retenu. Aucune recherche navigateur ni web."
     }
   ],
   "coverage": {
