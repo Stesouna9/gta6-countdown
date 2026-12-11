@@ -1,8 +1,26 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-12T00:20:00+01:00",
+  "updated_at": "2026-12-12T00:15:05+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
+    {
+      "id": "youtube-game-awards-gta6-goty-2026-12-11",
+      "title": "GTA 6 remporte le jeu de l’année aux Game Awards 2026",
+      "summary": "La chaîne officielle des Game Awards publie la séquence de la victoire de Grand Theft Auto VI au prix du jeu de l’année. La vidéo montre l’annonce et les réactions dans la salle.",
+      "url": "https://www.youtube.com/watch?v=A5RCZHIkXuM",
+      "platform": "YouTube",
+      "author": "The Game Awards (chaîne YouTube officielle)",
+      "status": "Officiel",
+      "published_at": "2026-12-11T06:25:57+00:00",
+      "checked_at": "2026-12-12T00:15:05+01:00",
+      "evidence": "Vidéo trouvée sur la chaîne YouTube vérifiée The Game Awards ; identifiant vidéo A5RCZHIkXuM. Métadonnées vérifiées directement avec yt-dlp le 2026-12-12T00:15:05+01:00 : 292 857 vues et 6 532 j’aime. Miniature originale de cette vidéo contrôlée en HTTP 200 : JPEG 1280 × 720 ; elle montre le public pendant la séquence des Game Awards.",
+      "visual": "GTA 6 GOTY",
+      "image": "https://i.ytimg.com/vi/A5RCZHIkXuM/maxresdefault.jpg",
+      "image_alt": "Le public applaudit pendant la séquence officielle des Game Awards montrant la victoire de GTA VI",
+      "image_credit": "The Game Awards · miniature de la vidéo YouTube officielle",
+      "embed_type": "youtube",
+      "cta": "Voir la victoire sur YouTube"
+    },
     {
       "id": "youtube-justice-the-nights-coming-djo-2026-12-11",
       "title": "GTA 6 : Justice publie « The Night’s Coming » avec Djo",
@@ -10008,6 +10026,11 @@
       "at": "2026-12-12T00:20:00+01:00",
       "label": "Veille permanente · passage complet (étapes 1 à 7), Claude Haiku",
       "summary": "0 sujet ajouté. data/x_alertes.json toujours vide (posts : []), figé depuis le 5 décembre 2026 16:02 UTC : aucun relevé X à corroborer (seuil 20 000 vues ou reprise par deux comptes). data/presse.json (maj 11 décembre 23:08 UTC, 70 articles) : deux liens Facebook seulement (1,7 K et 11 K vues, plateforme hors périmètre, sujet Justice déjà publié) : aucun sujet retenu. Aucune recherche navigateur ni web."
+    },
+    {
+      "at": "2026-12-12T00:15:05+01:00",
+      "label": "Veille permanente · passage complet (étapes 1 à 7)",
+      "summary": "1 sujet ajouté : la vidéo officielle des Game Awards sur la victoire de GTA VI au jeu de l’année, miniature d’origine vérifiée. X : x_alertes.json vide et figé depuis le 5 décembre ; recherche publique sans nouveau post original contrôlable. Instagram : compte accessible, résultats publics incomplets et Stories non exhaustives. TikTok : recherche web bloquée par robots.txt. Newswire Rockstar : aucune nouvelle annonce GTA VI après le 4 décembre. Aucun autre sujet avec publication originale et vraie image vérifiables."
     }
   ],
   "coverage": {
