@@ -1,8 +1,26 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-11T14:12:34+01:00",
+  "updated_at": "2026-12-11T14:16:03+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
+    {
+      "id": "youtube-justice-the-nights-coming-djo-2026-12-11",
+      "title": "GTA 6 : Justice publie « The Night’s Coming » avec Djo",
+      "summary": "Le clip officiel de Justice met en ligne « The Night’s Coming », avec Djo, issu de Grand Theft Auto VI: Original Score. La description du clip indique la sortie de l’album au 11 décembre ; la vidéo permet d’écouter le morceau complet sur YouTube.",
+      "url": "https://www.youtube.com/watch?v=OJLnmTRMNF0",
+      "platform": "YouTube",
+      "author": "Justice (chaîne officielle)",
+      "status": "Officiel",
+      "published_at": "2026-12-10T23:00:33+00:00",
+      "checked_at": "2026-12-11T14:16:03+01:00",
+      "evidence": "Vidéo publiée sur la chaîne officielle YouTube de Justice le 10 décembre 2026 à 23:00 UTC ; sa description la rattache à Grand Theft Auto VI: Original Score et indique une sortie le 11 décembre. Au contrôle du 11 décembre 2026 à 14 h 15 (Paris), YouTube affichait 93 167 vues et 3 720 j’aime (relevé via yt-dlp). Miniature originale de la vidéo contrôlée : HTTP 200, JPEG 1280 × 720.",
+      "visual": "JUSTICE & DJO",
+      "image": "https://i.ytimg.com/vi/OJLnmTRMNF0/maxresdefault.jpg",
+      "image_alt": "Visuel officiel de Grand Theft Auto VI: Original Score utilisé pour le clip The Night’s Coming de Justice et Djo",
+      "image_credit": "Justice · miniature de la vidéo YouTube officielle",
+      "embed_type": "youtube",
+      "cta": "Écouter sur YouTube"
+    },
     {
       "id": "x-asha-sharma-gta-vi-samsung-smart-tvs-2026-12-08",
       "title": "GTA 6 arrive en streaming sur les téléviseurs Samsung",
@@ -9960,6 +9978,11 @@
       "at": "2026-12-11T14:12:34+01:00",
       "label": "Veille permanente · passage complet (étapes 1 à 7), Haiku",
       "summary": "Aucun sujet ajouté. data/x_alertes.json toujours vide (posts: [], maj 5 décembre 2026 16:02 UTC) : aucune matière X vérifiable. data/presse.json ne contient que des articles de presse (Game Awards, GOTY, PNJ, Bibliothèque nationale) sans publication sociale citée avec métriques, donc rien retenu."
+    },
+    {
+      "at": "2026-12-11T14:16:03+01:00",
+      "label": "Veille permanente · passage complet (étapes 1 à 7), Codex",
+      "summary": "1 sujet ajouté : le clip officiel de Justice « The Night’s Coming » avec Djo, publié sur YouTube et sorti le 11 décembre, avec miniature originale vérifiée (1280 × 720) et métriques relevées à 14 h 15. Aucun autre sujet n’a passé la vérification d’une publication originale récente et d’une vraie image. data/x_alertes.json est vide et périmé depuis le 5 décembre à 16:02 UTC ; la presse GTA VI à jour au 11 décembre 13:12 UTC sert de piste/corroboration mais n’apporte pas d’autres publications sociales originales. Recherche publique X/Instagram non exhaustive ; TikTok direct bloqué par robots.txt ; Newswire Rockstar sans nouvelle annonce GTA VI pertinente depuis le 4 décembre. Les archives BnF sont déjà couvertes."
     }
   ],
   "coverage": {
