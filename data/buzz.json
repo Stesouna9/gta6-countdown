@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-11T00:12:34+01:00",
+  "updated_at": "2026-12-11T08:12:48+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -9935,6 +9935,11 @@
       "at": "2026-12-11T00:12:34+01:00",
       "label": "Veille permanente · passage complet (étapes 1 à 7), Haiku",
       "summary": "Aucun sujet ajouté. data/x_alertes.json toujours vide (posts: [], maj 5 décembre 2026 16:02 UTC) : aucune matière X vérifiable à retenir depuis six jours. Relevé X probablement à l'arrêt, à vérifier côté Mac. data/presse.json (maj 10 décembre 2026 22:54 UTC) ne sert qu'à corroborer, aucun sujet social nouveau à partir de lui."
+    },
+    {
+      "at": "2026-12-11T08:12:48+01:00",
+      "label": "Veille permanente · passage complet (étapes 1 à 7), Haiku",
+      "summary": "Aucun sujet ajouté. data/x_alertes.json toujours vide (posts: [], maj 5 décembre 2026 16:02 UTC) : aucune matière X à retenir. data/presse.json (maj 11 décembre 2026 07:04 UTC) ne contient que de la presse (Game Awards, GOTY, fuites relayées par la presse) : pas de publication sociale à corroborer, donc rien d'ajouté. Relevé X toujours à l'arrêt côté Mac, à vérifier."
     }
   ],
   "coverage": {
