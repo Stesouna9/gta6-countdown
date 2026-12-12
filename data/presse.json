@@ -1,6 +1,14 @@
 {
- "maj": "2026-12-12T07:19:26+00:00",
+ "maj": "2026-12-12T07:39:41+00:00",
  "articles": [
+  {
+   "gn": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVEZvcGstTE9ISERmcnZhLTF5MGVPaUswekZMWHlWb1NDOThQU1F5Wmx5em43cE9NS2p3NXF4NFdUUGFzdTUtVFh5cE5QdENlYUpwVGV4ODRReWpZd1pGd2h1S09HMUlVY3dIZERkYi1GZGdlM2FqcGdmY3ZELUNvLUlxcE1OUWtWY0NxbTRZTDVzb0lNalQ2ZnE0bVM3NHZxMUNDamFMVDlLeTdGMWE4X1lKeGtqWEw2Y1ljdWlvTFhicS1TaXl5WWUxR3l4TV9ORlhqQnFR?oc=5",
+   "s": "Purebreak",
+   "d": "2026-12-12T07:30:00+00:00",
+   "lang": "fr",
+   "t": "GTA 6 : on a classé les feats de la bande originale signée Justice, du plus anecdotique au banger absolu",
+   "erreur": "HTTP Error 429: Too Many Requests"
+  },
   {
    "gn": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTkNERW5adlR5LXh4Q1BFYzV1aDlaVkJfZDZOOW1rLUJVOGFxSThJSHhWeF9EQzg5Y2M0NW85Yi1aanNOc3BsbFlpMFlxRG5SUzVXWnF0dkc5Nkh2STRWdmdYNDdfQ1o1cm16SmVfMjRScEJwR1pMeEtuOWRzZmxmc0wyZnFleTczX3hwMmZSeDREakpnQ2Vva2JZSnJ2OGtmUEFJMW9PWnpxNXJGNGJGSQ?oc=5",
    "s": "Caradisiac",
@@ -35,7 +43,8 @@
    "img": "https://shattered.io/wp-content/uploads/2026/12/gta-6-leak-grand-theft-torrent-90-videos-rockstar-statement-dec-11-img13.webp",
    "chapeau": "GTA 6 leak recap: what Rockstar confirmed, the 90 videos reported, and which Grand Theft Torrent claims remain unverified.",
    "txt": "Photo: Kevin Malik / Pexels Rockstar Games confirmed that an unauthorized third party got into its network and downloaded confidential information, including early development footage for the next Grand Theft Auto, according to IGN’s report on the company’s statement . The footage appeared online on September 18, 2022, and reports put the haul at roughly 90 videos. The GTA 6 leak is back in front of readers because security firm Bitsight has published a look at the BitTorrent traffic around the material, and we use the label Grand Theft Torrent here for that file-sharing side of the story.\nThe timing matters for anyone tracking how stolen game data moves. Leaks of unfinished work now travel through torrents, chat servers and mirror sites within hours, and publishers can do very little once a file is seeded. Our own reporting on the Portal 2 source code leak showed the same pattern this week, with plenty of excitement and very little that players could actually run.\nA word on method before we go further. Rockstar’s own statement is thin, and the details that make for viral headlines are mostly not confirmed by it. Bitsight’s BitTorrent write-up is a useful lens on how swarms behave, yet its specific counts, file names and timings are not verified by Rockstar, so this article does not repeat them as fact. What follows separates what Rockstar said from what outsiders have claimed.\nGoogle · Preferred Sources Don't miss new tech stories on Google\nAdd Shattered once in the Google app and our stories show up in your news suggestions.\nThe confirmed record is short. Rockstar said it suffered a network intrusion. An unauthorized third party accessed and downloaded confidential information from that network, and the stolen material included early development footage for the next Grand Theft Auto. The leaked material appeared online on September 18, 2022, and reports from outlets covering the story counted about 90 videos.\nRockstar also drew a boundary around the damage. The company said the intrusion would not affect its ongoing live game services or the development of its projects. That sentence did a lot of work in 2022, because it told players their online games were safe and told investors that the schedule was not at risk. Rockstar never claimed the leak was harmless. It said the leak was not operationally disruptive.\nEverything else, from game settings to character names to build sizes, comes from third parties. Those claims may be right or wrong, and Rockstar has not confirmed them through its breach statement. Treating them as settled is how rumors turn into false facts in search results.\nThe sequence is simple. The footage surfaced publicly on September 18, 2022. Within days, TechCrunch reported that Rockstar had confirmed the leak , and other outlets followed with their own versions of the confirmation. Eurogamer headlined the moment as Rockstar acknowledging a gargantuan GTA 6 leak, while Kotaku covered what it called the messy aftermath, including the company’s description of the leak as illegal.\nEnforcement came fast. PC Gamer reported that Take-Two cracked down on the leaked footage at the same time Rockstar confirmed the network intrusion. Takedown notices can clear clips from large platforms, but they cannot recall files that already sit on strangers’ drives. That gap is exactly where torrent analysis becomes interesting.\nIn the opening days of any big leak, three things happen in parallel. Fans re-upload clips faster than rights holders can remove them. Journalists try to verify authenticity without amplifying stolen material. The victim company decides how much to say. Rockstar chose a short confirmation and a promise to talk about the game on its own terms, a choice we examine in the response-models section below.\nBitsight is a cyber risk intelligence firm, and its interest in a game leak is professional rather than recreational. A torrent swarm is a public record of who connected to a file and when. By watching a swarm over time, an analyst can see how fast interest builds, which regions join, and what kinds of networks show up. Those patterns say a lot about how any stolen dataset spreads, whether it holds game footage or customer records.\nThe post is titled around what BitTorrent data reveals about the swarm, and its structure follows the logic of observation: how a swarm is measured, how it grows over a span of days, and who takes part. We are deliberately not reproducing its figures, because the numbers ",
-   "pub": "2026-12-12T06:19:31+00:00"
+   "pub": "2026-12-12T06:19:31+00:00",
+   "cyberleek": true
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOWVg2Qm1qZk42X2VER3ZZMDhIZGNOaF9nNWM0SGdqdWZQamxyMTlNelo4N1ZWZ0dFMkhGazhnMlRSNEFXQ2JCTUdwR0gwNG8tVjVLaDZ2SUlfSlpvX2ZBWFFrWWxVQ21xM05tNXdBckxOaVpCcVMybGZVNmN5djdNQVNTWjBDQXFOY01aVkNDM1piQzhFS3FrR09UVERsMTNfY25WWVYtbGdpNndTNXRFMFpoRHV4Z1dhTmVEVkRXU0hKUXpqbUhMbzB6RHF2cGNHcHAtM3BVQWFvRXRGZ2N6N01scWFDbldadVNtUlBISXZOVndU?oc=5",
@@ -79,7 +88,7 @@
    "d": "2026-12-12T03:09:00+00:00",
    "lang": "en",
    "t": "‘Injustice 3’ May Cost Fans More Money Than ‘GTA 6’",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVG5COTZQcE5EVEI4WndVLXZtbTdkNlNSUkRNNE5KQm5sSml1Qi11VURESk5ITkVVY3kyeGg4SE1JTDZVb1dPVjJQSEV5MjFFeERwcnh0ZmNYQm5kX19BTFhYU2I1RklBN3kzcDY4dlNHdlVVTkFyMXFUYnV0MVRsYXhtVWQtU1E5Zmd4VGNKZkNkR3hIRWwxTXBBZVJ4endvR2VaYzRlc29hMGN1VUVjS1ZnNEgxeEZLMzBSYzRXLWtCRU5EUkdEaFBjc01tQ05nNDNlaTZTU3A3ZVNJMUdNeGh6cm56R2lRQVpsT2pCS0xIbmUxZ3RRdk1nckpmVzc3WXQwUEo0U3Y?oc=5",
@@ -220,7 +229,7 @@
    "d": "2026-12-11T21:45:51+00:00",
    "lang": "en",
    "t": "Grand Theft Auto 6 No Longer Has A 99 On Metacritic And That’s Fine",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Ja0tMYXpnbktnRi1sbTRuWG9xakpXanNHcGVRSVRUaEs3cVZKckhIdzdQZFRZUkJPbHJTTWZWMlBYNUlBRXEwZTBzdWtKVmkzU2dkTklrbU9nT3hC?oc=5",
@@ -228,7 +237,7 @@
    "d": "2026-12-11T21:25:57+00:00",
    "lang": "en",
    "t": "CYBERLEEK-USD Interactive Stock Chart | CyberLeek USD Stock - Yahoo Finance",
-   "erreur": "HTTP Error 404: Not Found",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -237,19 +246,23 @@
    "d": "2026-12-11T21:20:11+00:00",
    "lang": "fr",
    "t": "Quand les Game Awards spoilent GTA 6 dès le début de la cérémonie : les joueurs furieux",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMVZ1SnNsZEZ4MTB2aWFTaWNOSzQ3SnFScEhldy1CWG9nbUlCOFZsZU1zU2FHNWg4TmhLaEFRek80ZWU5ZjFFOTN1bEk0MWdMLV92cEZXUXdjaUROOFNGdjg2VVVQTnZ6N0tmc044dnBwZDZJV2tqQTJEUW1jdVhZNmdZXzRISDhpOG12QkJLMmo1RjRa?oc=5",
+   "s": "VICE",
+   "d": "2026-12-11T21:19:53+00:00",
+   "lang": "en",
+   "t": "GTA 6 Is Turning Decade-Old Pop Songs Into Billboard Hits",
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNHhOMEZ1am1xUXJwRWhjeU9qVEVIODVMT3pJU0NCNFl1U2FHX2hfYlFQUjZaWkExQl90RHV2dmxWSV9uZVlJSGVHMGZmeUVrVWxFa0hsZXpraTk2T3NVVlRDYURBNGRFTXBrdUw5cE9SVEFYUm9NdEdEOVNyTTdoanJfbGNFTzBFV0QxdUdkbFhlUWp5UUJlWFlnMjNBQmQxZTljSXRn?oc=5",
    "s": "Facebook",
    "d": "2026-12-11T21:00:09+00:00",
    "lang": "fr",
-   "t": "2,9 K vues | Avec un chiffre d'affaires dépassant les 5 milliards de dollars en seulement une semaine le lancement de Grand Theft Auto VI illustre le basculement majeur de l'industrie du divertissement. Cet opus met en scène pour la première fois un couple d'anti-héros, offrant aux joueurs un monde ouvert où le sens du détail culmine dans le foisonnement d'éléments ordinaires et de choix moraux. https://l.franceinter.fr/GzX | France Inter",
-   "u": "https://www.facebook.com/franceinter/videos/gta-permet-de-saffranchir-des-r%C3%A8gles/1675601744037088/",
-   "img": "https://scontent-cdg4-2.xx.fbcdn.net/v/t15.5256-10/958159737_1675601774037085_8713370855020924471_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=-0H-4cPlkYIQ7kNvwHVStmt&_nc_oc=AdrOT-f-4aGfv1WfvhQbBYHcFCka58qP_mQhd424YFLIXW_vGV8X7G8mh-l1VCO75jgSb-j8rmOoS7TVpCyaIUpr&_nc_zt=23&_nc_ht=scontent-cdg4-2.xx&_nc_gid=Bpl5raxvq3w4-smoa15M3w&_nc_ss=7030f&oh=00_AQXLdPhj8jBav46fXDl0PiBLTwzrGfh0ZKHYQmP6Rhh4Cg&oe=6B22C6E7",
-   "chapeau": "Avec un chiffre d'affaires dépassant les 5 milliards de dollars en seulement une semaine le lancement de Grand Theft Auto VI illustre le basculement majeur de l'industrie du divertissement. Cet opus...",
-   "txt": "",
-   "pub": ""
+   "t": "France Inter. . Avec un chiffre d'affaires dépassant les 5 milliards de dollars en seulement une semaine le lancement de Grand Theft Auto VI illustre le basculement majeur de l'industrie du divertissement. Cet opus met en scène pour la première fois un couple d'anti-héros, offrant aux joueurs un monde ouvert où le sens du détail culmine dans le foisonnement d'éléments ordinaires et de choix moraux. https://l.franceinter.fr/GzX",
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVWFSMlJ2cC10by1sTEw4dFJYMUVEYmpuQVlrbjRzZkw4TUE1VzNHaF9vWVVvMnlhMFVUWm5VOG9HeFhFM2ZTLUpudllWemdpdGl4aXBCSFJMQW5fUmh4SmwzYVFXWVFhYVplaXVpTmxTb1B5cHVIWlVWVzhQQ1htS2dVX2FScnF0TllRQXZ4UjVUN0pPcmw0RTZhWUVWLTU2VUVSQWpqZzhZeE1fM25DcWV6TXAwOWFBbi00?oc=5",
@@ -257,7 +270,7 @@
    "d": "2026-12-11T20:40:11+00:00",
    "lang": "fr",
    "t": "GTA 6 est un vrai tuto pour devenir une meilleure personne : le jeu m'a changé",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQk90LU1PcldFVkZfMHhZQnpQV0drSjFFaG42enQ3OWdYLUdKSDE5OEJTNFVjQ3A2X2dVdXhsanFTelJDLWZrMlFhRkJKREtsQkNOQ2dEUnB3YVgyZ1R4OU1BUVRENlI4MkRUQ19PWlROOUhmMEdxaTNXTVBEbDJiQ1RMbktZTkJ6Z0w3bGZSY0ZWVFlMMGF3bkdWTWhXNkw2VnFz?oc=5",
@@ -276,12 +289,8 @@
    "s": "Facebook",
    "d": "2026-12-11T19:30:09+00:00",
    "lang": "fr",
-   "t": "22 K vues · 133 réactions | Le cinquième album de Justice, composé pour pour GTA VI, est disponible depuis ce vendredi 11 décembre, tout comme l'interview de Gaspard Augé et Xavier de Rosnay par Mehdi Maïzi autour de cet énorme projet.\n➡️ https://l.franceinter.fr/bAD | France Inter",
-   "u": "https://www.facebook.com/franceinter/videos/rockstar-connaissait-tr%C3%A8s-bien-justice-avec-la-bo-de-gta-6/1208150395191644/",
-   "img": "https://scontent-cdg6-1.xx.fbcdn.net/v/t15.5256-10/957389115_1208150408524976_268282144530400312_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=y07FpbWlOmkQ7kNvwFEnlBy&_nc_oc=Adomwyx71UIytwsrulIf0sjHgs60uwM2uckBmN21PJ0RqAZqch7IiOLp5vS3Z5rNF6dW94plPYhIxTA_3-I9KUdy&_nc_zt=23&_nc_ht=scontent-cdg6-1.xx&_nc_gid=ppFZi0nnz7Sa8HVP8KM1Rg&_nc_ss=7030f&oh=00_AQUyMhhPHoOx0L6mUX4eebgfNycRD_9DNQ7RFnPnGHfXwA&oe=6B22B91C",
-   "chapeau": "Le cinquième album de Justice, composé pour pour GTA VI, est disponible depuis ce vendredi 11 décembre, tout comme l'interview de Gaspard Augé et Xavier de Rosnay par Mehdi Maïzi autour de cet énorme...",
-   "txt": "",
-   "pub": ""
+   "t": "France Inter. . Le cinquième album de Justice, composé pour pour GTA VI, est disponible depuis ce vendredi 11 décembre, tout comme l'interview de Gaspard Augé et Xavier de Rosnay par Mehdi Maïzi autour de cet énorme projet.\n➡️ https://l.franceinter.fr/bAD",
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUTFlaEt0SWoxUnB6c0dRb2tpQkRWbWpCa3BFQ1ZadFI4bHRxNmRYWG5RRVRGaEVKX0hiMjdxQmp0OVV5OTZuQlZqQ2hFTVZQc1hHSDI2bm94ejMyRDVBa0pzMWpZMWRERi1DczNJaXN1RDZqV0E1Ym8xUUFhZEJTWnVoV2ZYZWZoR3pCelRuM2lGcll2UUhNVXN1eWNQd0xIVHQtdkZwYXk0VzF3UjByc245RU9zS2ctMkVDVFM3aEt4bFotSFNQaHdncDJ0S29CbEtF?oc=5",
@@ -289,7 +298,7 @@
    "d": "2026-12-11T19:10:08+00:00",
    "lang": "fr",
    "t": "Sans le savoir, les développeurs de GTA 6 ont rendu un hommage vibrant à 176 personnes en deuil",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQT2s0OTluTm1YYkZ6NVRhcENPRkpiZ2gyU3hHdmc1Y1c4Z2QxNUdTNC1iWHNrWkstaHZJX3ctck5KUU5oTHBsM0FLYmVqZEhtc3JRYkgxejFZWTgydjBRYklCM1Q1blZkQUx3WjZrdWVlWktNN29GQzVmVzloU0NoRFFnb3hzTWxHZ2NBMEpVZzlXNF9qaGlWY3hMSndUSUVlWlJpNExuMDlHYlFLanRTZmRhcmt0ZXV4LU9Xa0wtNnpQcFRXWUNVS3E4U044R2YxSmI4TDF2eDZKMmhmX3c0aUFpVks?oc=5",
@@ -309,7 +318,7 @@
    "d": "2026-12-11T18:15:07+00:00",
    "lang": "fr",
    "t": "Easter Eggs GTA 6 : Liste des références de films, de séries et de jeux vidéo",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeUhhQTExZWg1WnY2anRLd0tWZ0tMczNybXllc3F1OW5mTjdpZEluR2tlQ2syRGp0MHo0QUFvODVBd1JWVzQtc3dvR29seVFyaC1xMTBjX20xUnRXXzR6b003azM3anNJRnp4QWw3VDJDYTFpVzhJd0dubTRMUG5WOW0wUjNWYlFDYlpOMGJ4U2JaLUhUMlpUQTlIREJTdkpEeGFKZ0oybHUtNE0xQ2Flajc5a0xQTnVwRWRoTTJWNGdhREk?oc=5",
@@ -322,30 +331,6 @@
    "chapeau": "Le développeur Ethan Aldrich a mis au point un moteur de recherche pour que les joueurs de GTA 6 fassent apparaître à volonté près de 15 000 véhicules,",
    "txt": "Le développeur Ethan Aldrich a mis au point un moteur de recherche pour que les joueurs de GTA 6 fassent apparaître à volonté près de 15 000 véhicules, personnages et objets du jeu. Le moddeur a aussi prévu un garage pour retrouver ses véhicules avec toutes les personnalisations effectuées depuis son menu.\nLe développeur Ethan Aldrich a mis au point un moteur de recherche pour que les joueurs de GTA 6 fassent apparaître à volonté près de 15 000 véhicules, personnages et objets du jeu. Le moddeur a aussi prévu un garage qui mémorise jusqu’à dix véhicules avec leurs personnalisations. ViceHook fonctionne avec la version Xbox Series de GTA 6 que les joueurs font tourner sur PC et exclusivement dans le mode histoire hors ligne. Voilà maintenant trois semaines que Rockstar Games a commercialisé GTA 6 sur consoles et les premières missions du jeu sont déjà jouables sur PC . Les développeurs ne se contentent plus de faire tourner le jeu puisque certains travaillent déjà sur des mods . Speclizer a notamment réussi à transformer un mini-jeu de GTA 6 en survival horror avec Jason et Lucia .\nEthan Aldrich, connu sous le pseudonyme 0x000NULL sur GitHub , a publié la version 0.6.0 de ViceHook . Son menu ViceMenu permet de faire apparaître les 325 véhicules de base de GTA 6 , environ 13 500 objets de décor et 1 000 personnages. On trouve aussi bien les passants que les membres des gangs de Leonida ou encore les protagonistes de l’histoire.\nRappelons que les différences de taille et de morphologie entre les personnages de GTA 6 ont demandé énormément de travail à Rockstar . Les joueurs ont donc de quoi faire s’ils souhaitent réunir plusieurs personnages du jeu au même endroit.\nMais comment retrouver un élément précis parmi les milliers que propose ViceMenu ? Il suffit de saisir une partie de son nom dans le moteur de recherche sans connaître son identifiant dans les fichiers du jeu. Le menu affiche jusqu’à 200 résultats par recherche. Les joueurs retrouvent aussi les 20 éléments qu’ils ont fait apparaître le plus récemment et ont la possibilité de créer une liste de favoris.\nEthan Aldrich a surtout pensé aux joueurs qui passent du temps à personnaliser leurs véhicules . Le garage de ViceMenu mémorise jusqu’à dix véhicules que l’on fait réapparaître avec les modifications effectuées depuis le menu.\nEn revanche, le logiciel ne sait pas récupérer toutes les personnalisations antérieures d’une voiture. Le moddeur a aussi intégré les noms des 20 teintes de vitres et des quatre couleurs de néons pour faciliter leur choix.\nEthan Aldrich permet aussi aux joueurs de choisir individuellement parmi 117 armes du jeu classées par catégorie. ViceMenu mémorise les réglages, les favoris et le garage lorsque l’on quitte GTA 6 . Même les raccourcis clavier sont personnalisables pour les joueurs dont le clavier n’a pas de pavé numérique.\nIl faut préciser que ViceHook fonctionne avec la version Xbox Series de GTA 6 que les joueurs font tourner sur PC grâce aux logiciels VIctory ou larp. D’autres développeurs travaillent de leur côté sur un portage non officiel du jeu de Rockstar sous Windows .\n© Rockstar Ethan Aldrich a testé les nouvelles fonctionnalités de ViceMenu sous VIctory et larp. Le développeur a notamment retrouvé une Banshee avec sa peinture personnalisée après l’avoir enregistrée dans le garage. Il a aussi vérifié que la téléportation fonctionne correctement sous les deux logiciels alors que le jeu plantait auparavant sous larp.\nMais attention puisque ViceHook fonctionne avec la version 1.0.2.1 de GTA 6 et exclusivement dans le mode histoire hors ligne. Sauf que Rockstar a déployé la troisième mise à jour de son jeu le 8 décembre qui fait passer la version Xbox Series à 1.0.3.1.",
    "pub": "2026-12-11T18:00:00+00:00"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUHFUZlB1QldJQThKcVFON0d0ZkVqeEJkTVpGNjJlZzZRZGNpUFR3MGtLQlRwUk9qYkoxcXJFNnpkWWpiaXA0OXZ3VXppUTcxWklxak5pLVVGSnB0V1pTS3VCUncxMVZuamZ5R0FiMUY0d1N5RkM5eVFyLU1KbjEzajZWeHpNYWU2bkVXMGVINkY4Q0c3SFFFNHAyVnZwOTJERDNTdkdPVnY?oc=5",
-   "s": "The Guardian",
-   "d": "2026-12-11T18:00:00+00:00",
-   "lang": "en",
-   "t": "GTA VI sweeps the board at Game Awards 2026 with eight wins",
-   "u": "https://www.theguardian.com/games/2026/dec/11/gta-vi-sweeps-the-board-at-game-awards-2026-with-eight-wins",
-   "img": "https://i.guim.co.uk/img/media/89937696d47d4abc649849ac5d9afb4594c6c660/21_0_1781_1425/master/1781.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=3790859523ab7fe68ae80a724195cb82",
-   "chapeau": "Rockstar’s smash hit won in eight categories including the overall game of the year, with further British success for Star Wars: Galactic Racer, which took best sports/racing game",
-   "txt": "Crime pays … Manni L Perez accepts the award for best performance for GTA VI. Photograph: Daniel Cole/Reuters View image in fullscreen Crime pays … Manni L Perez accepts the award for best performance for GTA VI. Photograph: Daniel Cole/Reuters GTA VI sweeps the board at Game Awards 2026 with eight wins Rockstar’s smash hit won in eight categories including the overall game of the year, with further British success for Star Wars: Galactic Racer, which took best sports/racing game\nBioShock, The Simpsons and … Lady Gaga? The biggest trailers and announcements from the Game Awards 2026\nThere was only likely to be one big winner’s at this year’s Game Awards, and as expected, Grand Theft Auto VI dominated the proceedings, winning in eight categories, including game of the year.\nThe ceremony, taking place at the Peacock theatre in downtown Los Angeles and live streamed to around 1.7 million viewers across multiple digital platforms, began with a live GTA VI musical performance featuring the Weeknd strutting around Vice City, blending into a real-life performance with eerie verisimilitude as Michael McDonald played piano on stage.\nBut there was a rare moment of political activism too. When Australian developer House House won the games for impact award with Big Walk, co-founder Jake Strasser gave a speech in which he declared “free Palestine”, receiving long applause from the audience, and then urged viewers to boycott Xbox. Microsoft has been accused of supplying the Israeli military with technology used for the mass surveillance of Palestinians in Gaza and the West Bank.\nMicrosoft noticed the online reaction and quickly issued a statement: “We respect the right of creators and players to express their views. We take human rights seriously, including how our technology is used around the world.” The company went on to claim that it had investigated the use of its technology by the Israeli ministry of defence and had discontinued certain cloud storage and AI services to the ministry.\nBut for the rest of the evening, GTA was in charge. Other awards that went home with Rockstar included best action-adventure game, best narrative and best audio design. Best performance was won by Manni L Perez, the actor behind GTA VI’s Lucia. Electronic music duo Justice also picked up the award for best score and music for their work on the game’s soundtrack.\nElsewhere, Nintendo’s Pokopia won for best sim and best family game, and the aforementioned Big Walk took best multiplayer. And GTA VI wasn’t the only British success; Star Wars: Galactic Racer, by Guildford studio Fuse Games , took best sports/racing game.\nBut the night belonged to GTA VI, which became the most decorated game in the event’s history with 10 awards, including its two previous wins for most anticipated game. The next stop will be the Bafta games awards, taking place in April 2027, where GTA VI has been nominated in 12 of the 17 categories.\nBest art direction: The Legend of Zelda: Ocarina of Time Remake Best sports/ racing game: Star Wars: Galactic Racer Best debut indie game: Orbitals Innovation in accessibility: Wolverine Best eSports game : League of Legends Best eSports athlete: Yatoro Best eSports team: Team Vitality Best user creation: A Dream of Silence: Revamped Content creator of the year: IShowSpeed Best VR/AR game: Little Nightmares: VR Altered Echoes Best ongoing game: The Witcher 3: Wild Hunt Best performance: Manni L Perez for Lucia in Grand Theft Auto VI Best action game: Phantom Blade Zero Best score and music: Grand Theft Auto VI Games for impact: Big Walk Best fighting game: Marvel Tokon – Fighting Souls Best audio design: Grand Theft Auto VI Best sim/ strategy Game: Pokopia Best independent game: Mina the Hollower Best community support: Crimson Desert Best mobile game: Where Winds Meet Best family game: Pokopia Best narrative: Grand Theft Auto VI Best RPG: Blood of Dawnwalker Best game direction: Grand Theft Auto VI Best multiplayer game: Big Walk Best action- adventure game: Grand Theft Auto VI Most anticipated game: The Witcher 4 Players’ voice: Grand Theft Auto VI Best adaptation: Resident Evil Game of the year: Grand Theft Auto VI",
-   "pub": "2026-12-11T11:14:40.000Z"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWU11OTlvcXVQcTNLQjlIVzBrbE4zV19zZG42TmZwWTllS2FFOTQxbE1yVUhPR0JtTFJrZjRTaExJUV9UZHlhVFJicjlTazdKOEs4a01vNXBNYzdfZ3Jqa205d3ZRTFdrUEFYcDRDUldoN2ItaGdXUXlxcTBuYWRJc3lReFl1OVdiU1RiOXdJaGhyYkRaVkc0N1h5d1U5Z20zN1JlMWJ1bzhxZ0lGMlRqRmw5UGZfRVNQbk9HN2pDeGg?oc=5",
-   "s": "ActuGaming",
-   "d": "2026-12-11T17:48:21+00:00",
-   "lang": "fr",
-   "t": "GTA 6 devient techniquement le jeu le plus titré des Game Awards, mais en trichant un peu",
-   "u": "https://www.actugaming.net/gta-6-devient-techniquement-le-jeu-le-plus-titre-des-game-awards-mais-en-trichant-un-peu-841967/",
-   "img": "https://static.actugaming.net/media/2026/08/gta-6-jason-lucia-3-889x500.jpg",
-   "chapeau": "Sans grande surprise, c’est GTA 6 qui a presque ramené toutes les récompenses à la maison lors des Game Awards 2026. Si l’on fait [...]",
-   "txt": "Sans grande surprise, c’est GTA 6 qui a presque ramené toutes les récompenses à la maison lors des Game Awards 2026. Si l’on fait exception de la catégorie de la meilleure direction artistique, avec un trophée remporté par le remake de Zelda: Ocarina of Time , le jeu de Rockstar a remporté la mise dans chacune des catégories où il a été nommé. De quoi lui permettre d’établir un record, certes un peu tiré par les cheveux.\nLa vraie couronne revient toujours à Clair Obscur: Expedition 33 Avec ses 8 statuettes remportées hier aux Game Awards, GTA 6 a bien entendu fait sensation, mais cela lui permet aussi de marquer un record pour la cérémonie. Si l’on combine ces huit récompenses aux deux autres trophées du « jeu le plus attendu » décrochés lors des précédentes éditions de la cérémonie, cela fait monter le total à 10 récompenses, ce qui fait de lui le seul jeu à être parvenu à cet exploit .\nMais c’est forcément un peu de la triche dans la mesure où il profite ici du fait qu’il a longtemps été en développement, au point d’apparaitre plusieurs années de suite dans la catégorie des jeux attendus. Même sans chauvinisme, c’est bien Clair Obscur: Expedition 33 qui reste le champion avec neuf statuettes remportées au cours de la même soirée , pour un jeu qui ne pouvait pas vraiment décrocher la palme du jeu le plus attendu d’une année dans la mesure où il s’agissait là du premier jeu d’un studio relativement inconnu.\nReste que Rockstar pourra se targuer du fait que GTA 6 a techniquement remporté 10 statuettes. Qu’il le mérite ou non, ça, c’est une autre histoire.\nAjoutez-nous à vos favoris Cet article peut contenir des liens affiliés",
-   "pub": "2026-12-11T18:48:21+01:00"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUDN1ZE9EaDltWlQ0ME1vMDZyNlh2WThpMUJ6d2o5LTlpUDZOUFpxdERtWXNxLWxzQmRqd0Q3MS1NZDhaQnJyZGZ1U1Y5RUVWUTgtWkFNNjRKVXM2SHlwQ0JuMnNBT3ZIN1h2eFlXdWU5c3lNUU1YNjQ3T2U2cEZDZFYxbzFOUmIyU3pkbW9LcllHQlltRzNKLVltdEhOeG8?oc=5",
@@ -405,7 +390,7 @@
    "d": "2026-12-10T13:59:22+00:00",
    "lang": "en",
    "t": "GTA VI Release Sparks a New Wave of Malware",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -479,11 +464,7 @@
    "d": "2026-12-08T16:57:16+00:00",
    "lang": "en",
    "t": "GTA 6 on PC Rumors: What to Expect and What's Just Hype",
-   "u": "https://uk.pcmag.com/pc-games/168452/gta-6-pc-rumors-what-to-expect-whats-just-hype",
-   "img": "https://sm.pcmag.com/t/pcmag_uk/news/g/gta-6-on-p/gta-6-on-pc-rumors-what-to-expect-and-whats-just-hype_uebv.1200.jpg",
-   "chapeau": "PC gamers won't be shut out of Vice City forever, but that's little consolation for those without an Xbox or PS5. Here's what we know so far about a PC launch for GTA 6.",
-   "txt": "",
-   "pub": "2026-12-08T16:57:16+00:00",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -492,7 +473,7 @@
    "d": "2026-12-07T08:34:37+00:00",
    "lang": "fr",
    "t": "Des fans recréent la carte de GTA 6, y compris les zones supprimées, d'après la fuite de 2022",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -535,21 +516,12 @@
    "cyberleek": true
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcTRRblRpYXRGd3hYRk5udWx0SUdjdzl6SzljbmUyTHVaaTNNaUVRR0V4bW5IcUNmektHa1pZemJsek9oQ05TUG1NR0NReDFla3NTcUdZLTJCQ1FKTE95Vk9LeEplT2x0cW1BSUdETzl1X3NkQ3JEdFFfUXZFM1BoQXp0R2xla1ZUNjJHNVpqdlVRa1FaVjBB?oc=5",
-   "s": "games.gg",
-   "d": "2026-12-05T15:04:11+00:00",
-   "lang": "fr",
-   "t": "GTA 6 lie les gains à l'histoire de Jason et Lucia",
-   "erreur": "HTTP Error 403: Forbidden",
-   "cyberleek": true
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQ0VIaWt3VHIwdFpNTHJQRFA3REsxUTUyR3YwdWtKQ2JNdjE0QjZjX0ROSV9hZnBMWFQxd3hzREYtZjhEMTBBUFNSZ29IbzVMTnNlY1ktZXVHTzN2Uk5sU1pPQXRoT0RFRkNFeHFndzlOVFE2Y1J1anRyS0lQMC1sMHhfT0RvYTJjdlpNdDJZeGVid2E3dHNBUl9KekFJdUJiOS1UUDJtUzM0a2Nhc2I4NEIwakdKbzJZT1Vj?oc=5",
    "s": "Forbes",
    "d": "2026-12-05T13:48:19+00:00",
    "lang": "en",
    "t": "These ‘GTA 6 Online’ Leaks Can’t Be Trusted But Do Raise A Key Question",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -558,7 +530,7 @@
    "d": "2026-12-05T10:04:51+00:00",
    "lang": "en",
    "t": "Licensable picture: GTA IV, Cyberleek And Netflix Photo Illustrations",
-   "erreur": "HTTP Error 401: Unauthorized",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -580,11 +552,7 @@
    "d": "2026-12-04T06:52:00+00:00",
    "lang": "fr",
    "t": "Cours du CyberLeek aujourd’hui | Cours du CYBERLEEK en direct, graphique et données de marché",
-   "u": "https://www.binance.com/fr/price/cyberleek",
-   "img": "",
-   "chapeau": "",
-   "txt": "",
-   "pub": "",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -809,16 +777,21 @@
    "cyberleek": true
   },
   {
+   "gn": "https://news.google.com/rss/articles/CBMifkFVX3lxTE43YVduZFp5S2pYTlFQa09CZEQxaXRVNDY1cHBOWXlTVjdiRzBQZE5WMXVZV2R2SVZzRXhwd0VQZzk0MWZ1cldGY0xybC1ld2VtTkE4YnFVa1lDakdSVnpPTk43UU1fYXAwYjN0YVNIWmlnTmFFTlJIdEQ3RFlLdw?oc=5",
+   "s": "HardwareCooking",
+   "d": "2026-11-25T08:00:00+00:00",
+   "lang": "fr",
+   "t": "GTA 6 sur PC en mars 2027 avec GTA 6 Online ? Une fuite l’affirme, mais Rockstar n’a rien confirmé",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
    "gn": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1YOVFVR0hJdW1sZUR3bWZfemQ4WU9YZ25uR0tBQ05lOFR0cDA5N203XzFvLXRod2YwdEIwTjJqdTNkVkUyYlduUlVCQmNTaVBoX25DNG1ZLTUtVGFUaEJVcWpWWVNyUkhWVnZIOTVZWkRRalRDNzBUQUxpMTI?oc=5",
    "s": "space4games",
    "d": "2026-11-24T08:52:08+00:00",
    "lang": "en",
    "t": "GTA 6 on PC: What Is Behind the Cyberleek Leak",
-   "u": "https://space4games.com/en/games-en/gta-6-pc-version-cyberleek-exe-leak/",
-   "img": "https://space4games.com/wp-content/uploads/gta-6-pc-cyberleek-header.jpg",
-   "chapeau": "GTA 6 PC: Cyberleek released the missing EXE for the leaked Xbox build. What is known, why it does not run and what we warn you about.",
-   "txt": "",
-   "pub": "2026-11-24T08:31:00+00:00",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
