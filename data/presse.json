@@ -1,13 +1,17 @@
 {
- "maj": "2026-12-12T15:08:58+00:00",
+ "maj": "2026-12-12T15:30:01+00:00",
  "articles": [
   {
-   "gn": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTi15ZWxmazltMXFLS1FpZUs0SklDUGhaR0U0ZFFMS3JFbXdmNkNZSjBSNE9mY0hmbVRBSW1EYThGWERCMGlyUmRxVEN3RGZPTFVrai1MaUlVT0NhV3gzX3lkV1doX0lQMUVrTERNRThHUGhUS2Z3SFp5VGNyTjFiN0pWRHdDeFVabXZNTHVxMXJZTGMzc2s0Y2g4OGhNZ0ZlQlR5alV2cVo5Z3VhVUFuag?oc=5",
-   "s": "IGN Southeast Asia",
-   "d": "2026-12-12T15:03:19+00:00",
-   "lang": "en",
-   "t": "GTA 6 Is Nothing Like GTA 5 – and I Love It for That",
-   "erreur": "429 : passage suivant"
+   "gn": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSVozRnd0czV1WXRXa1FBWlRfelpVOXNTUlhuVy1JMU1vNGZVd3VreVFvN2xLUnpadmJXaFhXMjgydE9sMm1zLTBjRmIzTTFwX21qb1pXdkM2SHNvenk4SlJzWDRVUU9lZTBhRjhSS0dESmZvcW4tUVpVSnVZY0czRzlJd0g4NXg2MUNKVGNpZWlsT2NhOEl3?oc=5",
+   "s": "Clubic.com",
+   "d": "2026-12-12T15:10:00+00:00",
+   "lang": "fr",
+   "t": "Ce faux GTA 6 pour PC vole vos mots de passe et vos sessions Steam",
+   "u": "https://www.clubic.com/actualite-644125-faux-gta-6-pc-github-logiciels-espions-huntress.html",
+   "img": "https://pic.clubic.com/v1/images/2486722/raw",
+   "chapeau": "Les chercheurs de l'entreprise de cybersécurité Huntress ont analysé trois faux GTA 6 pour PC publiés sur GitHub. Derrière ces téléchargements se cachaient deux logiciels espions, conçus pour voler vos mots de passe et vos sessions de jeu, ainsi qu'une porte dérobée prête à recevoir d'autres programmes.",
+   "txt": "Les chercheurs de l'entreprise de cybersécurité Huntress ont analysé trois faux GTA 6 pour PC publiés sur GitHub. Derrière ces téléchargements se cachaient deux logiciels espions, conçus pour voler vos mots de passe et vos sessions de jeu, ainsi qu'une porte dérobée prête à recevoir d'autres programmes.\n©miss.cabul / Shuttertstock Être sacré meilleur jeu 2026, ça porte son lot de succès mais aussi d'infortunes. Rockstar Games a sorti GTA 6 le 19 novembre sur PS5 et Xbox Series, mais toujours pas sur PC. Forcément, ça affûte l'impatience des joueurs, mais aussi les convoitises des hackers. Dès le lendemain, une version Xbox du jeu a fuité, mise en ligne par le pirate Cyberleek, puis son fichier exécutable quelques jours plus tard. Des moddeurs ont alors tenté de faire tourner cette copie sous Windows. Sur Discord , la communauté du projet le plus suivi, Leonida , comptait près de 180 000 membres. Take-Two, la maison mère de Rockstar, a obtenu sa suppression de GitHub avec toutes ses copies, soit 3 007 dépôts au total. Mais d'autres projets de portage sont encore hébergés sur la plateforme, et les pirates ont publié leurs logiciels malveillants à côté, sous des noms de portages ou d'émulateurs.\nLes meilleurs produits tech de 2026 par la rédaction Clubic Après une année de tests, la rédaction a tranché. Retrouvez les lauréats et les raisons de nos choix, catégorie par catégorie.\nLes chercheurs Grant Wilsey et Matt Poto, de Huntress, ont trouvé de faux GTA 6 pour PC sur des sites de piratage , sur YouTube et dans les résultats de Google. Sur GitHub, les pirates ont créé ces faux dépôts à la chaîne, depuis plusieurs comptes. « GitHub est un domaine de confiance, ce qui permet aux pirates de se passer d'un lien à l'allure douteuse », expliquent les chercheurs.\nLe premier dépôt, intitulé GTA-6-Switch-Version--PC-Emulator-2026, contient un lien vers une archive Dropbox protégée par un mot de passe. L'installateur est en fait gVim, un éditeur de texte légitime et signé, accompagné d'un fichier vim64.dll piégé. Au lancement de gVim, ce fichier malveillant est chargé à son tour. Les droits d'administrateur vous sont alors demandés en boucle, jusqu'à ce que vous les accordiez, et une fausse « Erreur d'application » apparaît pour vous faire croire à un échec de l'installation. Pendant ce temps, les pirates installent un logiciel espion , relancé à chaque démarrage de Windows, et récupèrent les mots de passe et les cookies de votre navigateur, ainsi que vos sessions Steam et Roblox .\nLes pirates ont caché leur deuxième programme sous deux déguisements, une fausse version de KytyPS5, un véritable émulateur de PS5 en open source, et un installateur de GTA 6 pour PC protégé par un mot de passe. Une demande d'autorisation au nom de PowerShell s'affiche ensuite, avec Microsoft en éditeur vérifié. Si vous acceptez, une partie des protections de Microsoft Defender est désactivée, puis une porte dérobée est installée sous le nom de RuntimeBroker.exe, un vrai processus de Windows. Les pirates peuvent alors lui envoyer d'autres modules. Huntress a analysé la porte dérobée sans récupérer ces modules, et le programme final des pirates est donc inconnu.\nLe troisième piège tient dans une archive de 104 Mo, dont environ 90 Mo de données inutiles. Une fois l'installateur lancé, une copie signée de Node.js est installée, puis REVSTEALER est déchiffré en mémoire. Elastic Security Labs avait documenté ce logiciel espion en septembre, et les pirates l'avaient jusque-là diffusé avec de fausses triches et de faux menus de mods pour jeux vidéo. Avec lui, les pirates récupèrent vos identifiants et vos cookies de navigateur, vos portefeuilles de cryptomonnaies, les fichiers de votre gestionnaire de mots de passe, vos sessions de messagerie et de jeu, vos accès VPN et vos documents. Pour Huntress, ces trois campagnes viennent probablement de groupes différents, aidés par l'IA générative pour rendre leurs offres plus convaincantes.\nÀ découvrir GTA VI réalise une première pour le jeu vidéo : sa musique entre dans l’histoire 01 décembre 2026 à 12h25 News Les indices d'un faux GTA 6 pour PC sur GitHub GitHub a supprimé rapidement les quatre dépôts liés à ces trois pièges, mais d'autres sont apparus depuis, d'après Huntress. Les chercheurs ont aussi relevé de fausses pages GitHub, où les pirates vous demandent de suspendre la protection en temps réel de Microsoft Defender puis de coller une commande dans PowerShell. On vous a déjà parlé de cette technique Click",
+   "pub": "2026-12-12T16:10:00+01:00"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10b2ZoREJQeHBzV25qZFNmTFg1SUZ5c1V4VllXcjhBT0RXcElWTFJTR19nLTZTa3NzcEpueXhYMm9hWUZvQ1FkY2V4aE9Xc181dWhfQkdZNXhIQ3I3OEx6Qm8wTFFmNTY2Z2RzTFI0c2ZaZmJYOGhmOU12Z2NXdTg?oc=5",
@@ -15,7 +19,7 @@
    "d": "2026-12-12T15:00:53+00:00",
    "lang": "en",
    "t": "Where To Find All Space Debris For The GTA 6 Powdered Sugar Cheat",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbVZ4WFVTOERnMmoxaGJ0eEcydHJfeUxRNE1JcU4wV3AzSEQwTXRmaGJBODRkNExjTlprbURxN1Z2czhWdldCOTRWTWg4UmZfTF8wbVN5LTFDTE1QbzJqN0xGS0dscmQyWmJBX1NaaDNWU28xbjcyek1Ec1VxU1J6NVViUzNBYkhBY2xBSmViOFlnbXd2aXQzeHJsbFg2b3QyY2N1UTlwNUVnakdqY1RLWkF6QVpuZFo4dWE5dHloR1ExSkxFOEgtTWp2eV9kWnUxMG12YUh1Z2dsdjg?oc=5",
@@ -23,15 +27,7 @@
    "d": "2026-12-12T15:00:07+00:00",
    "lang": "fr",
    "t": "Ils me rendent fou ! Les PNJ de GTA 6 ne se laissent plus faire, et ça change complètement l'expérience",
-   "erreur": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT3VmM21sQzVkNmwtdmpVQ3l3TmtVRTRLeXVmMkQ3Z2pHX3E3dXJMalphSXAzdlBzaUVQNWVXY0FnNFJxM1NGb3ZtQU1RSHdwcVd6OGVXRXdoSi05RnFvV2FMY2oxZHdoVlRaMk1MWnFMUEdya1VFemdSVS1GZ0wtcUo1cGRRdlA0R24zSmtzUHI5bVZvZDJvMElQNV9KZ2JI?oc=5",
-   "s": "IGN",
-   "d": "2026-12-12T15:00:00+00:00",
-   "lang": "en",
-   "t": "GTA 6: How to Perform a Perfect Cartel Heist | How to Save Nicole (Chapter 3)",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeEhDdGlqbDJwVWlnemJIdzNMSjZXdFNwLTZyTmhOV1hvaWJ3TFhkZGxETmdINHFEQnJ0TldnTmZ5clhvdnBOX05MMHJ6VFdfcUNaRkh3bm5iZU1fNE1sUFFOQlJaSUw5T3U0UkJpRDhMb1NFNVNDSWtFb0lDeXNiU1VB?oc=5",
@@ -39,15 +35,51 @@
    "d": "2026-12-12T14:58:18+00:00",
    "lang": "en",
    "t": "All Fences In GTA 6 And What To Sell Them",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNHFTdnFLNVBIWUlRM0lGM1ZZbDh1QmJFOV9mLVNkV2dMTGg2dVgtWC1TRTFNdXBweGVQOGYtbUlRQkViNUxsNlZOZ2pyQmFUVnEwSDk4eXFDQnR6WGNLa0xFT2lLdTl2MDBxUmpQY3RtemVPaFNnY2ZZOUxUSTJXWU9PbGtnY3A0bXA1dFUzWkczbTJ3aTNBa1Z0RFZBQkNsWTJvem8yOHlsY2ZzWlJmbzVJWFU4WmM?oc=5",
+   "s": "OpenCritic",
+   "d": "2026-12-12T14:55:06+00:00",
+   "lang": "en",
+   "t": "GTA 6 Drops To 98 On Metacritic After Review Jabs “Zelnick’s Sweaty Little Pockets”",
+   "u": "https://opencritic.com/news/41337/gta-6-drops-to-98-on-metacritic-after-review-jabs-zelnick-s-sweaty-little-pockets-",
+   "img": "https://img.opencritic.com/article/o/EOj97kGaEP3o6RSLAuxHRZUjYGKxwPVs.jpg",
+   "chapeau": "GTA 6 is no longer tied with Ocarina of Time as the highest-rated game, with one review dropping it to 98/100 on Metacritic.",
+   "txt": "GTA 6 Drops To 98 On Metacritic After Review Jabs “Zelnick’s Sweaty Little Pockets” From TheGamer (Written by James Lucas) on December 12, 2026 | OpenCritic\nGTA 6 launched to an almost perfect Metacritic score of 99/100 , briefly sitting above The Legend of Zelda: Ocarina of Time by mere decimals despite having significantly more reviews, making it the highest-rated game in history.\nHowever, as reported by Forbes , nearly a month after launch, a new review has been filed that has dropped its score to 98, tying it with SoulCalibur , Super Mario Galaxy 2, and GTA 4 in second place.\nThe review in question was penned by The Jimquisition, scoring the game a 7 out of 10 — the lowest so far. Titled \"a vulgar display of power,\" the review recognizes that GTA 6 is a \"landmark achievement,\" but takes aim at the layoffs and...",
+   "pub": ""
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVkRtNC13RjY3YXpPV2s3eGRfRDU5SWxWd2VGY0tGdE12N1N3eHVyTEJaYi1jaXNwLWNDUmZ5dnpGYjdfZEp3cmVSSnV5WmNVZTRhR2xzVnExbE9qVXhMSkROeGYwQU9ER1JHbWhZOUw5eDJOLXZZVjJKY3R3N2xnN2M4aG5iTlR1XzZyWmZiNklGM0tNU3M4ejlrRnRrYmtwVGc?oc=5",
+   "s": "IGN Nordic",
+   "d": "2026-12-12T14:43:41+00:00",
+   "lang": "en",
+   "t": "GTA 6 Is Nothing Like GTA 5 – and I Love It for That",
+   "u": "https://nordic.ign.com/grand-theft-auto-vi/116850/gta-6-is-nothing-like-gta-5-and-i-love-it-for-that",
+   "img": "https://sm.ign.com/t/ign_nordic/feature/g/gta-6-is-n/gta-6-is-nothing-like-gta-5-and-i-love-it-for-that_un2g.1200.jpg",
+   "chapeau": "Rockstar shifted formula again, and it's for the better.",
+   "txt": "This is an opinion piece from writer Tim Brinkhof. IGN's opinion columns represent the personal viewpoints of the writer, drawing on their own experiences and research to explore the exciting world of video games. There’s been a lot of discussion about how GTA 6 compares to GTA 5 , just as there once was a lot of discussion about how GTA 5 compared to GTA 4 . As then, opinions are polarized – largely because GTA 5 was itself a highly polarizing game. People either love it and are sad to see Grand Theft Auto 6 move into a radically different direction, or hate it and are happy for the exact same reason. Personally, I’m with the second group, though not because I have a bone to pick with GTA 5. Actually, there’s a lot about the game I really like – especially now that I have played GTA 6. I like the idea of Trevor being this character that thinks and acts like a typical GTA player, and while Los Santos and the surrounding San Andreas area often feels more like a playground for GTA Online than a real, lived-in place, the game itself is fun and full of personality.",
+   "pub": "2026-12-12T14:30:00+00:00"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSXJRSW9aZDRWWkJ1ZXhrNlctRDFlVGlaVS1Ga0dRaFNOZEJvamJxdEYwWXMxcFFoc1F0ZW1hUDFiNWEzUVJHLVdoeXYzbHNEdk5rbXhvbDlLQlVjMjBpOVBWNDJMM0JGZEJaLXM0LV9hQzR0Sk1hMHRpd2RFV0RxWXNB?oc=5",
    "s": "VICE",
    "d": "2026-12-12T14:39:58+00:00",
    "lang": "en",
-   "t": "GTA 6 Permanent Stat Boosts for Both Characters – How to Upgrade Jason and Lucia",
-   "erreur": "429 : passage suivant"
+   "t": "GTA 6 Permanent Stat Boosts for Both Characters - How to Upgrade Jason and Lucia",
+   "u": "https://www.vice.com/en/article/gta-6-permanent-stat-boosts-both-characters/",
+   "img": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/GTA-6-Permanent-Stat-Boosts-for-Both-Characters-How-to-Upgrade-Jason-and-Lucia.jpg?w=1280",
+   "chapeau": "Learn how to get GTA 6 permanent stat boosts for both characters and which side quests permanently increase Jason and Lucia's Health, Stamina and Focus.",
+   "txt": "X Share on Facebook (Opens in new window) Facebook Share using Native tools Share Copied to clipboard Add Us On Google In Grand Theft Auto VI , certain side quests can permanently increase your maximum Health, Stamina, and Focus. However, depending on which character you complete them with, you could miss out on upgrading your other protagonist. Here is how to get GTA 6 permanent stat boosts for both characters and which activities you should complete with Jason and Lucia together.\nYes, you can get permanent stat boosts for both Jason and Lucia in GTA 6 by completing certain side quests together. However, some permanent upgrades will only apply to the character you are controlling when you receive the reward.\nFor example, if you bring both Jason and Lucia to the final section of the Alien Abduction quest, both characters can receive a permanent increase to their Health, Stamina, and Focus. Unfortunately, the same strategy doesn’t work for every secret encounter in Grand Theft Auto VI .\nSome activities will only reward one character, regardless of whether you bring your partner along. To make things easier, we’ve broken down which permanent stat boosts can be obtained by both characters below.\nWhile some of these activities reward both protagonists simultaneously, others require a little more work to get the permanent upgrade for both characters.\nThe GTA 6 Alien Abduction quest is arguably the best permanent stat boost in Grand Theft Auto VI , as it increases all three of your character’s core stats at once. However, before completing the final section of the secret quest, make sure you bring both Jason and Lucia with you .\nHere is how to get the Alien Abduction stat boost for both characters:\nI’d highly recommend making a manual save before entering the facility. While players have reported successfully upgrading both characters during the rescue, there have also been conflicting reports about how much the reward applies to both protagonists.\nInterestingly, if you’ve already completed the No Flushers questline in GTA 6 , you might have missed out on a second permanent Stamina upgrade. That is because when you initially take on the mission, its locked to either Jason or Lucia can’t be done together.\nDuring The Final Flush mission, players can enter the flushing chamber themselves after flushing Dr. Merle. Doing so triggers a rather disturbing sequence that permanently increases your maximum Stamina.\nHowever, players have since discovered that you can actually return to the location with your other character after the quest and repeat the process to the permanent stat upgrade.\nIn case you forgot where its located here is the exact location of the Final Flush chamber Sewage plant in GTA 6 on the Leonida map :\nHere is how to get the permanent Stamina boost for both Jason and Lucia.\nSo, if you originally completed the No Flushers quest as Jason, you can potentially return to the facility and give Lucia the exact same upgrade without having to reload an earlier save.\nOne of the easiest ways to permanently increase Focus for both characters is by completing all the meditation locations in GTA 6 scattered throughout Leonida. According to player testing, completing every meditation spot rewards both Jason and Lucia with a permanent Focus increase.\nHowever, there is another method to upgrade both characters that requires a little bit of planning. There are two shooting ranges in GTA 6 that reward you with permanent Focus upgrades.\nYou will need to earn a Gold Medal on every course at each shooting range to unlock the permanent Focus upgrade.\nSince each shooting range has its own reward, you can split the challenges between both protagonists. It doesn’t matter which shooting range you assign to Jason or Lucia, as long as you complete them with different characters.\nUnfortunately, several of the best permanent stat upgrades in GTA 6 can only be obtained by a single character. Even if you bring Jason and Lucia together, only one of them will receive the reward.\nBased on current player testing, here are the activities that appear to reward only one protagonist.\nFor a full breakdown of where to find each of these encounters, check out our GTA 6 permanent stat boosts guide. Although you will need to decide which character you want to buff as the above quests only work for one of them.\nPersonally, I’d recommend prioritizing the Alien Abduction quest and meditation locations before tackling the remaining one-time upgrades. That way, y",
+   "pub": "2026-12-12T14:39:58+00:00"
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWXBNQ1VnU3gwQmNVdWVMaEpFUlFXYS1YZF9MZ0d4UG9FQUdlSWpMV0N3M053a0p6MFJDVXdXdGp2eTFYVU85OWZXT0J4UmpLcWdhVTNyZEtRVHA1UnZIVkRRVjhFZnVHdGlBMUE1TzhydlR1U2NKUUpkRjExZm5Gb3hyU3BYYTllNHQwX3VCQVBJUjVXeWhSMThyRG9FTVI5SVM1bWdHWjZpVGFJaTJfMVpTSGk3aHJmVGR0Y1g5VXJUdEE?oc=5",
+   "s": "World Is Small",
+   "d": "2026-12-12T14:33:49+00:00",
+   "lang": "fr",
+   "t": "GTA 6 devient le jeu le plus récompensé de l'histoire des Game Awards, mais avec une nuance",
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNT0ZKcG1MMVBHam9FSVVSRHZtaDFGNGtCMXZMaUJQVWJQb0RfVEszYUhweVM3TUY2bk9jb2o1SzBKbi1EQlk2eXZZX2FFUEFtb2VfSzgyTVJYVVExbk5iMEhmdko0dkRCbFBXTWo0bXVUU0FIbXBRcllfNjVFbmhURGR2QVBlY05FU1c2YlhXa3RlQ2g5QTMxalduMnluRWNMSFdKWXlHVDNnd2hkQU1CLUxocWM2ZDYwdWRGQkIxRXFyVXJyaEpkeHViT002VEFTeUlEMGNjaGRuYTNMZTc3N3J3MHc?oc=5",
@@ -55,7 +87,11 @@
    "d": "2026-12-12T14:33:44+00:00",
    "lang": "fr",
    "t": "GTA 6 : une légende du metal provoque la colère de milliers de joueurs – les fans veulent que Rockstar agisse",
-   "erreur": "429 : passage suivant"
+   "u": "https://www.notebookcheck.biz/GTA-6-une-legende-du-metal-provoque-la-colere-de-milliers-de-joueurs-les-fans-veulent-que-Rockstar-agisse.1475941.0.html",
+   "img": "https://www.notebookcheck.biz/fileadmin/Notebooks/News/_nc5/GTA-6-Metal-Radio.jpg",
+   "chapeau": "Les goûts musicaux ne se discutent pas, comme le découvre en ce moment Kerry King, le guitariste de Slayer. Le musicien a eu une grande influence sur le choix des morceaux de metal pour GTA 6 et a visiblement parfois laissé ses préférences personnelles prendre le dessus.",
+   "txt": "Quiconque aime écouter du metal en sillonnant Vice City a probablement déjà réglé son poste sur The Chamber 106.6. La station est animée par deux figures de proue de la scène metal : Kerry King, guitariste de Slayer, et Tom Araya, son compère au sein du groupe. Comme King l’a révélé dans une interview accordée à la station de radio colombienne Radioacktiva publiée le 7 décembre, il ne s’est pas contenté d’animer la station : il a aussi contribué à élaborer sa playlist.\nLa liste de titres proposée par Rockstar a fait l’objet de plusieurs révisions au fil des échanges entre King et les développeurs. Le guitariste n’a visiblement guère caché ses aversions pendant le processus, reconnaissant avoir écarté certaines propositions simplement parce qu’il n’aimait pas les groupes en question. Il n’a toutefois pas révélé quels groupes il avait écartés.\nDe nombreux fans estiment que la playlist de The Chamber fait la part trop belle aux classiques du metal des années 1980. En reconnaissant que ses goûts musicaux personnels avaient pesé sur le choix des groupes retenus, King n’a fait qu’accentuer cette frustration, suscitant l’indignation au sein de la communauté de GTA 6 .\nSi ces absences sont particulièrement criantes aux yeux de nombreux fans, c’est que la Floride, dont s’inspire l’État fictif de Leonida, est réputée pour sa scène death metal. Des groupes comme Death, Obituary et Morbid Angel brillent par leur absence dans la playlist, alors que de nombreux fans les considèrent comme incontournables. À l’inverse, des poids lourds du metal comme Metallica y figurent avec plusieurs titres. Certains joueurs demandent désormais à Rockstar d’ajouter une station de radio proposant une sélection de metal plus variée, qui réponde aussi aux goûts des jeunes générations de fans. Rockstar n’a pas encore réagi à ces critiques.",
+   "pub": ""
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVlRIWkhHbmVQM0dma1I2cDE4MDFHR2wybTZ4Mmc1S3Vld2dfeGxCenNYRUlxLTZjRi1zSkhZX2VUeUZKbjU1OUNldGRKTmNRU3Y4ZVB6VU54NU52Mi01RHhrVWVjLXljeWFQQ0xsWGRpRHF4eWtTUUUwUUFMNTFLM3Z3TGEtUzJhcVU2X3BfREFQRmtZYUN4blM4ejB1WGlqVGc?oc=5",
@@ -63,7 +99,7 @@
    "d": "2026-12-12T14:25:26+00:00",
    "lang": "en",
    "t": "‘GTA 6’ Needs To Let Jason And Lucia Rest, Literally",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZE13R01uV3JWMlhPZUxfcDRQaW85SzQ5eWFoWjFsZTFuMHlUcGNHYW53V2tReTlHRGkwTkxfeGxRUXJIallFZG55T1poZlNqYzM5cEFnVjNpX2MwRWZ2ZFVvX0hFZFBPSmUzQkNaLTBsY0VmWUUtcEVDOGtHNDhBczRCZWdiQ0x4VVhLYnZoZnV4ZFBJemozQnVlbVlkNUlGMnB2YnlnOGtpa3JiQnRERzBwQ0pvTFBEcXU5SjFkRQ?oc=5",
@@ -71,7 +107,11 @@
    "d": "2026-12-12T14:15:25+00:00",
    "lang": "fr",
    "t": "GTA 6 Online : le multijoueur pourrait attendre 2027",
-   "erreur": "429 : passage suivant"
+   "u": "https://karlobag.eu/fr/technologie/gta-6-online-pourrait-arriver-a-l-ete-2027-ou-plus-tard-rockstar-poursuit-le-dev-d06an/",
+   "img": "https://karlobag.eu/images/upload/5d0ma.jpg",
+   "chapeau": "Selon des sources citées par Kotaku, GTA 6 Online est toujours en développement et pourrait arriver à l'été 2027 ou plus tard. Rockstar n'a rien confirmé.",
+   "txt": "",
+   "pub": ""
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rY1Q3aFhUTklyWm5ZM2ZjcVBCamoxVEdPZVpNLXZTRzZiTWN6TGE5cnVFQ0dmSGZ0bWdFNHZLb19LMHlteF9ySnhfcF9wcmNNeUIxUm54c0lYa0xxRENoR2tZRGpKUzkxSV9XWnk3NHphQWZ6YmJvUVNjSGJ3ZWM?oc=5",
@@ -79,7 +119,11 @@
    "d": "2026-12-12T14:15:14+00:00",
    "lang": "en",
    "t": "GTA 6's Bugatti Has A Problem, And It's An $850 Sedan",
-   "erreur": "429 : passage suivant"
+   "u": "https://www.hotcars.com/gta-6s-bugatti-has-a-problem-and-its-an-850-sedan/",
+   "img": "https://static0.hotcarsimages.com/wordpress/wp-content/uploads/2026/12/gta-vi-cheapest-vs-most-exepnsive-cars00003.jpeg?w=1600&h=900&fit=crop",
+   "chapeau": "It looks like scrap and drives like it, too. But after one trip to the mod shop, it's the Bugatti driver who should be nervous.",
+   "txt": "By Hari Krishnan Published Dec 12, 2026, 9:15 AM EST Hari is an automotive journalist and MA Automotive Journalism student at Coventry University, whose passion for cars began long before it became a profession. Born and raised in Kerala, India, he spent years immersed in car culture before channelling that obsession into a career built on storytelling, research, and genuine enthusiasm for machines that move people.\nHe cut his teeth in automotive media at Flywheel — the platform founded by Hani Musthafa, the most prominent automotive journalist from South India and the only journalist from the region to serve on the World Car of the Year jury panel. Over two years, Hari produced and managed over 1,000 pieces of digital content across Instagram, YouTube, and other platforms, covered OEM press events for brands including Mercedes-Benz, Kia, Tata Motors, and MG Motor India, and built the visual and editorial framework that brought the platform back to life from scratch.\nAlongside his studies, Hari runs Living Metals Media, an independent automotive blog covering everything from exotic hypercars to motorsport history, where his voice as a writer has been sharpened one article at a time.\nPicture it. You're sitting at a red light in the Truffade Thrax, the closest thing Grand Theft Auto 6 has to a Bugatti Divo, feeling pretty untouchable. Then a ratty old four-door rolls up next to you. It's an Emperor Sultan, it looks like it escaped from a scrapyard, and you're already laughing. Don't. Underestimate this thing and you could end up eating its dust.\nGTA VI cheapest vs the most expensive car Yuvaro YouTube Stock, the Sultan is nobody's idea of a threat. It's worth all of $850, with a speed rating of 4.9 out of 10 and acceleration of 6.1. You'd steal one by accident.\nThen Vice Auto Customs gets hold of it. The Elite street racing build costs around $25,620, and it drags speed all the way up to 8.4 and acceleration to 8.7. Throw in the car's value, and you've got about $26,500 of sleeper.\nNow for the hypercar. A stock Thrax scores 8.7 for speed and 8.6 for acceleration . Read that second number again. On paper, the beat-up sedan gets off the line quicker than the Bugatti.\nThe catch? Roads keep going. The Sultan's 8.4 can't hang with the Thrax's 8.7 once the highway opens up, and the Thrax can get an Elite kit of its own. That's 9.3 speed and 9.1 acceleration, and the Sultan's cooked.\nThese are mod shop bars , though, not stopwatch times, so the actual drag race is yours to settle in. Still, a car this cheap getting this close to a hypercar is ridiculous, and we're here for it.\nMaybe you'd still rather have the Thrax. Fair enough. Registering the regular one costs $100,000, and that's before you've bolted on a single part.\nUntil you pay up, you're driving a snitch. A stolen Thrax carries an advanced tracker, so dawdle for a few seconds and it'll send the police your location, with two wanted stars on top. Remember that red light? Yeah, you shouldn't have stopped.\nThe Sultan has no tracker at all. Moses Watkins will even register your first car for free, although it's a one-time deal, and blowing it on an $850 sedan takes commitment.\nThere is a loophole. Andrew Node's hidden Thrax has no tracker, normally costs $70,000 to register, and packs enough acceleration, at 8.9, to put the Sultan back in its place. You just have to track down 10 graffiti toilets first. No, we're not joking. So sure, the Bugatti's faster. It's also the one with sirens in the mirror, while some clown in an $850 sedan cruises home at the speed limit.",
+   "pub": "2026-12-12T14:15:14Z"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaGVBRl9VelE2VndINnUtQUdaaE9ZeW1vd3NTZG5LTnoyblJZTk9FVUtyTVRodTY5bTVVMVBKQU5HSmFLV0NWa1JzMVUzT1h3SFcwLTdvQk5yVjlxSTItUG5BM0tGa2xnRWlRSXVodnJISl9wdWtUamM2aGc1SXoxY3QxdWZpdw?oc=5",
@@ -99,7 +143,7 @@
    "d": "2026-12-12T13:48:35+00:00",
    "lang": "en",
    "t": "‘GTA 6’ Loses Its All-Time Metacritic Score Record Due To One Review",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbEM4QkZrUEdMc25mLXJkT0lfTlZxdUFRLTZ6dEVOdzJCbVNrVzNNU2FfTmpWa3dpUkFoVUw1bTRfOFQ0SnpFcF9VRXdiN2ZPQ3NWWGo3VDlOaXFNcWN3eVJfZklNWnlmN1NaeFdXNmxHYWY2SFJ1S05yZlViWnVyUWFoUmRVMUdjMTBjVjQ5anEzNmw0bGU4WGxiZlNZT3c?oc=5",
@@ -107,7 +151,19 @@
    "d": "2026-12-12T13:40:18+00:00",
    "lang": "fr",
    "t": "La note de GTA 6 sur Metacritic tombe à 98 après un test noté 7/10",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSThjWWlxekxQQ2hRZFBSRE5ycXpuTGdGZFNybk93TWpHdjhsWUtUMUFTMlRRdHVRNC1PYmxNSUtLa1lpWGw5b2kzb2FZSGx6Q0Z3cFdSX0t4aTRtMXc1dzFvRkJhRUpiTTc2Q0RmWk1BRHRHazQ0MkpFSWJvRkU1Q1drRGNtbEVOWk1WSDdELTk5M2FUS19VajJEbUhXS2Fq?oc=5",
+   "s": "OpenCritic",
+   "d": "2026-12-12T13:28:56+00:00",
+   "lang": "en",
+   "t": "GTA 6",
+   "u": "https://opencritic.com/news/41331/gta-6s-overlooked-car-mechanic-is-perfect-for-cinematic-takedowns",
+   "img": "https://img.opencritic.com/article/o/AmxDGFmA7y1NcypAzlAXlYgjerOKnP2z.jpg",
+   "chapeau": "GTA 6 players can use a hidden brake-boosting trick with vehicles that lets them create incredibly cinematic takedowns and explosions.",
+   "txt": "GTA 6's Overlooked Car Mechanic Is Perfect for Cinematic Takedowns From GameRant (Written by Mohsen Baqery) on December 12, 2026 | OpenCritic\nGTA 6 has a hidden mechanic that lets players eliminate targets from afar by hitting them with a driverless vehicle. Players can pull off the stunt using both cars and motorcycles, creating cinematic moments during GTA 6 missions and free-roam activities.\nThe general idea is to brake-boost a vehicle and jump out just before it takes off, sending it flying into a target. Unlike jumping out of a moving car, this method doesn't hurt the player character. The staged crash is also unlikely to trigger GTA 6 's Heat system because NPCs can't identify who caused it.\nShortly after GTA 6's December 8 patch, players found a new glitch that lets them rob Leonida's banks without the cops ever showing up.\nWhile sitting in a parked GTA 6 vehicle, players can hold the gas and brake buttons simultaneously to preload the engine. This is already a fairly well-known trick. However, what's less obvious is that double-tapping the exit button while brake-boosting a car or motorcycle will send it speeding away, smashing into anything in its path. For even more cinematic flair, players can attach a few sticky bombs to the vehicle beforehand, making it explode as soon...",
+   "pub": ""
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9yM1EtdWY4Ymduc2ZjOXVkQmVqQ2RCcThWbWZnX3BUd2lNYngyX2NRemlyX3lDb0JYM1hLSkxodXY2TE9TV3kyaG1jZzA0RXc?oc=5",
@@ -120,6 +176,26 @@
    "chapeau": "Le champion du monde F1 2026 Kimi Antonelli a été photographié en train de jouer à GTA 6 dans son jet privé en route vers les FIA Awards à Shanghai.",
    "txt": "Formule 1 Classement Formule 1 2026 Foot en direct Scores en direct Programme TV Foot Top pronostics Cotes\nUne image du champion du monde de Formule 1 2026 Kimi Antonelli en train de jouer à Grand Theft Auto VI à bord d'un jet privé est devenue virale sur les réseaux sociaux. La photo, qui semble provenir d'une story Instagram, montre le pilote de 20 ans devant un écran portable et une console installés sur la table de la cabine. Le compte de fans Everything Formula l'a relayée avec la légende : « Kimi's schedule is so packed that the only time he gets to play GTA 6 is on his flight to Chine. » La publication a été vue plus de 110000 fois.\nLe pilote Mercedes a connu une fin de saison chargée. Il a été sacré au Mexique avec quatre courses d'avance, a terminé la saison à Abou Dhabi dimanche, puis est rentré à Bologne et Imola, où il a grandi et fait ses débuts en course. Il s'est ensuite rendu à Kuala Lumpur pour une célébration du titre avec son sponsor principal Petronas, avec des démonstrations devant les tours Petronas, avant de s'envoler pour Shanghai en vue des FIA Awards de samedi, où il recevra son premier trophée de champion du monde.\nTélécharger dans l'App Store Disponible sur Google Play Samedi, la FIA l'a également nommé ambassadeur de son programme de karting.\nGrand Theft Auto VI est sorti le 19 novembre et Rockstar Games indique qu'il a généré environ 3,79 milliards de dollars lors de ses premières 24 heures, ce qui en fait le plus grand lancement de l'histoire du divertissement. Plusieurs rivaux d'Antonelli, dont Max Verstappen et Lando Norris, connus pour le sim racing et les jeux vidéo, ont tous deux évoqué le fait d'y avoir joué pendant les dernières courses de la saison.\nLa trêve hivernale du champion n'a toutefois pas encore commencé. Une fois les récompenses remises, Antonelli pourra enfin profiter d'un peu de temps chez lui, et peut-être de quelques heures supplémentaires à Vice City.\nRédigé à partir d'un article de Motorsport.com : F1 champion Kimi Antonelli squeezes in \"GTA 6\" session on flight to FIA Awards",
    "pub": ""
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQY3RGdXlpdi1zaEZvaUI2UTJZcGU0cHlTZTYtR2g1dUdLSjJmX1VXaXJTS2lwZGdlZXI3emZIanNfc2NDQnJFSzNXZFdQS1p6aTJpbi1IN0thWFRTcXc0UXhPcmd1MzBGMlVkUDgtV2xIQnN2V1duQWpEN3N5c2Zrd0lfSEw2SVZDTnNsc0hvcExmdVJsRVJFcmdpQWZLMkJaRi10cHdUVjBnbzVYdlVOQkdZZEhxTGFjWUQtOEUzdkJyeFNEZWkteGRBWW90WjNkd0sxRw?oc=5",
+   "s": "www.levelup.com",
+   "d": "2026-12-12T13:04:03+00:00",
+   "lang": "en",
+   "t": "Grand Theft Auto 6 Breaks into Top 10 Best-Selling Video Games of All Time Less Than a Month After Launch | LEVEL UP",
+   "u": "https://www.levelup.com/en/news/grand-theft-auto-6-breaks-into-top-10-best-selling-video-games-of-all-time-less-than-a-month-after-launch/",
+   "img": "https://www.levelup.com/resizer/v2/RUHVY2TWMVBQTAQOGA4WAAH2PE.jpg?auth=eb06b2001f55f2f86caf809de3fb9188f615525d0abee04144b562a3973f30fb&height=630&width=1200&quality=70&smart=true",
+   "chapeau": "Rockstar Games’ blockbuster sequel keeps its foot on the gas, reportedly hitting a staggering new sales milestone.",
+   "txt": "Few doubted that Grand Theft Auto 6 would be a runaway hit. As one of the most anticipated releases in gaming history, selling millions of copies within days was a foregone conclusion. Even so, almost no one predicted the open-world juggernaut would reach such historic heights this quickly.\nOfficial statements from Take-Two Interactive and major console makers had already confirmed the game was a commercial triumph across the board. Now, new third-party data suggests the sequel is already among the highest-selling titles of all time.\nFollowing a wait of more than a decade, GTA 6 finally hit store shelves on November 19, 2026. True to expectations, its release sparked widespread workplace absences, drove a surge in hardware sales, and ignited international news debates over its content.\nEarly data hinted at massive demand, yet the official launch numbers still managed to stun the industry. Rockstar Games’ parent company confirmed that pre-orders alone accounted for 32.5 million copies sold, bringing in nearly $4 billion in revenue.\nWhile Grand Theft Auto 6 delivered the biggest launch in entertainment history, it still has ground to cover before claiming the all-time video game sales crown. According to the latest industry tracking, however, it has officially cracked the top 10.\nAnalytics firm Alinea Analytics estimates that GTA 6 has already moved roughly 60 million copies, which it achieved in just 21 days on the market. For perspective, 2013’s Grand Theft Auto 5 needed 863 days to hit that same mark, underscoring the sequel’s unprecedented commercial performance.\nNeither Take-Two Interactive nor Rockstar Games has released updated sales figures since their late-November announcement, meaning these third-party estimates should be viewed with some caution. Still, the feats this game has accomplished are undeniable.\nIf Alinea’s figures hold true, Grand Theft Auto 6 has already overtaken both Animal Crossing: New Horizons and The Elder Scrolls V: Skyrim to become the tenth best-selling video game ever made.\nGTA 6 still faces a steep climb to break into the top five. Nintendo’s Wii Sports sits in fifth place at 82.9 million units, trailed closely by Rockstar’s own Red Dead Redemption 2 at 89 million copies shipped.\nTetris holds the third spot, while Grand Theft Auto 5 remains a juggernaut in second place with 235 million units sold. Mojang and Microsoft’s Minecraft continues to dominate the industry at number one, boasting more than 425 million copies sold across all platforms.\nWhether GTA 6 eventually claims the top spot remains to be seen, but its sales run is far from finished. A PC version is reportedly already in the works for a potential 2027 release, while GTA Online 2 is also expected to roll out next year.\nSources familiar with Rockstar’s roadmap note that the studio is taking a measured approach to launching the new multiplayer mode, confident that the single-player campaign offers enough depth to keep players engaged for dozens of hours.\nMeanwhile, the original GTA Online continues to draw massive player numbers and receive major content updates.\nHave you picked up your copy of GTA 6 yet? Does it live up to the hype? Share your thoughts in the comments below.\nOpens in new window Opens in new window Opens in new window About the author Comentarios Publicar Inicia sesión desde el menú superior para dejar un comentario.",
+   "pub": "2026-12-12T13:00:00Z"
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPTzRqRE1TY1Z4SVBRZWRnZVpwU1RtQ3BaZXRRcktqREk2MnJ1NFVoRTZ5dzUzX3d2SnhXRHhsdkc0NGxEcl82b3MzUnNmMUhiTFZvQWZkX05DdVpPYmdvZGlMelJKQ3BLeW4weE8wOHJydGFlSHd1em1fTHJ4b1dGN005UU5ELWp2MndqWlFPRXdVckJNT3NybWlyNUZjV3RJbHdYT24yMjhlbktldFUxWmdwRGphaEozQS1WbEY5c2tGdzdpWUxESUN2RXlpbmhwVlZQYlpyams1b3hrOUJLWHpqTDk0cnF0S1VRU193LUFhZjhuZmZSVw?oc=5",
+   "s": "NDTV Sports",
+   "d": "2026-12-12T13:00:07+00:00",
+   "lang": "en",
+   "t": "\"I Ship Them\": HasanAbi Reacts To GTA 6 Stars Manni Perez And Dylan Rourke's Rumored Relationship In New Livestream Clip",
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcVJFUGhVTmxQMFhpU2ZPTEhRcjBldG1EWUVvS2xIdUVTQ3NFSkNPLVo3Q2x1YVVEdEh5eWJHYU1RNVZPbEIxZmEtMjJjbXl6LS1sZllUQmsxbXUxcUMzeGQ3a1ZzMHhBdEs4X1d4V1R0T2RBaHRNN1VvaUJxanVweEdWMG5kQlpWUXd1NUlSUEhmVUFSaHVDMUJRMTZ1YXpUbkpDa1d4S3NtWE5XM2pWNVQyN25GbFEzU3dndHpB?oc=5",
@@ -139,7 +215,7 @@
    "d": "2026-12-12T12:40:10+00:00",
    "lang": "fr",
    "t": "Mocassin d'eau GTA 6 : Où trouver cet animal à chasser pour Bret ?",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOb0t4am1SNVYwQmh5dks3X2hwUzE0SUhTY3BPQU9RMFA2MTV2djR3Z0dmS051ZFdXY2Fva1JCbWFRN1VCWlBQUGw5M3JnQlNlZWtfRDFJOUhDamVlcGtkejhuMURJMWxycThDYmQwY1djR3ZjZk5ZeFRHbUVDRFJBSlcwbEFGVkpNRkZQQTR4ZE1ObzNiaW9VNktKR1ZkNDJ2ZmlIUUx0RzY2MElSOW8zNGxZR2F6ZUQ5?oc=5",
@@ -158,8 +234,12 @@
    "s": "RTBF",
    "d": "2026-12-12T12:03:04+00:00",
    "lang": "fr",
-   "t": "Le jeu vidéo a-t-il atteint ses limites avec GTA 6 ?",
-   "erreur": "429 : passage suivant"
+   "t": "Le jeu vidéo a-t-il atteint ses limites avec GTA 6 ? - RTBF Actus",
+   "u": "https://www.rtbf.be/article/le-jeu-video-a-t-il-atteint-ses-limites-avec-gta-6-11828747",
+   "img": "https://static-content.rtbf.be/article/image/1920x1080/9/1/c/23f14ba024d8ff2096edf1a8afcafb75.jpg",
+   "chapeau": "Alors qu’il vient de décrocher le titre de jeu vidéo de l’année 2026 lors des Game Awards, GTA 6 soulève déjà de...",
+   "txt": "",
+   "pub": ""
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVmw5ckZKajg4X0Z3dF9yN1E5eEkyV2x5Nk51T2FiMFpPVHV3NGhwSGNBZ2djZEFKN0ZTWlNxZ2pvSDBKY2lqbkRndm53MWVXMjZZMzdEWlFHcjVoRjB1bVYyMEMtMnJaVUtDTjVXb2tPdjBnbF93c1VqX3p4Wi1zTVpsSFJmZkFsdFNKdDdJSk9CZUJRR1B0d09zS08tVWtJWTA3eW4xdFlOYXJibXJXTFhvS0VDN3IxTGc3TA?oc=5",
@@ -198,48 +278,12 @@
    "pub": ""
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMifEFVX3lxTE85cnQtZE9BcmxONjlRRzhmWUVhQXhjVnZjS2RaT3BmM0RqZmhrZENmRjZZUVd4SC0tVHZfUWJMQVdTajVmeWxicUxNSGxxOGVhTEhGQkdUYlpKdVpkX2JZLS02SE5pdWlkVGNTY3EtVGw2Nkk2c2c0dnVvajg?oc=5",
-   "s": "Insider Gaming",
-   "d": "2026-12-12T10:55:50+00:00",
-   "lang": "en",
-   "t": "How to Find and Complete Lake Tallaloko House in GTA 6—All Key Valuables",
-   "u": "https://insider-gaming.com/gta-6-lake-tallaloko-house-all-key-valuables/",
-   "img": "https://insider-gaming.com/wp-content/uploads/2026/12/GTA-6-Lake-Tallaloko-House-scaled.jpg",
-   "chapeau": "Here’s a detailed guide to finding the mysterious Lake Tallaloko House in GTA 6 and grabbing all its key valuables.",
-   "txt": "Check out this guide to learn how you need to access the Lake Tallaloko house in GTA 6 and grab all the loot from the place.\nLake Tallaloko House is a prime example of how the community collaborates to solve the various mysteries that Rockstar includes in its games. Deciphering the code for this GTA 6 location’s loot required a significant amount of teamwork and effort. With the help of this guide, you will be able to uncover the treasures that this place has to offer as well.\nYou need to visit two locations to complete the Tallaloko house in GTA 6: Popper’s Convenience Store in Watson Bay and the house itself in East Lummox County.\nGTA 6’s Tallaloko house isn’t one of those places you can just march into and grab everything you need; it takes an extra step to access the loot. The first location you need to visit is Popper’s Convenience Store . Go to the room adjacent to the store and access the laptop . You will find a mail from Marcus Fielding with symbols you need to decipher to get the safe code, and you need to press X/A to take a picture.\nOnce that is done, head to East Lummox County , where Lake Tallaloko is marked on the map. There are multiple houses in this area, but only one of them has the loot you are looking for, and it has seemingly been abandoned.\nHere are screenshots with the exact locations of Popper’s Convenience Store and the Tallaloko House in GTA 6, along with the mail you need to take a picture of:\nFollow the steps below to grab all key valuables from Lake Tallaloko House in GTA 6.\nKeep a few things in mind before visiting Lake Tallaloko House to gather all the loot and maximize your profits. To increase the loot, get Yasmani’s payout to the highest level , since you need to fence the jewelry you find at the location; doing so gives you $76,800 cash if you head to Yasmani’s place to fence it.\nOther key valuables that you need to keep an eye out for in this location are the Tallaloko Knife and a Vice City Club de Fútbol Collectible Card that you can find in one of the rooms. The house itself is completely unguarded, but the location isn’t, so you need to use the path provided below to get in and out without making a sound.\nHere are the steps you need to follow to complete Lake Tallaloko House in GTA 6 and gather all the key valuables :\nHave you visited Lake Tallaloko house in GTA 6? Leave your thoughts down in the comments, and join the official Insider Gaming Discord server .\nFor more from Insider Gaming, read about how to change your outfits without vehicles in GTA 6 . Don’t forget to sign up for our weekly newsletter .\nNOTE: Insider Gaming may earn affiliate commission if you purchase items through links on Insider Gaming. Read more about affiliate commission here .",
-   "pub": "2026-12-12T10:55:50+00:00"
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTVBMdnBSZFNfSkExYzB6dm9tY0FObDY4aXBNd1FVVl80U1JjVzFpNWZnOUR4NDNlMGFFSFgxeHg1NjlzdkN4UHBIQ3Y2UGpiMWVYa1R1M0lWN0V1Z0JjeGY5aWdNWTdRekVPVWEwZEFDSjAyQnZ5UUtHT2t0dTNIeWMwSEMwM3BGSktCNlZiS2w4Vnc?oc=5",
    "s": "JeuxVideo.com",
    "d": "2026-12-12T10:20:10+00:00",
    "lang": "fr",
    "t": "Principe Alvino V1 GTA 6 : Où trouver cette moto ?",
-   "erreur": "429 : passage suivant"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUVZOQXppcEg2ZzBLQTFkazNHSU5jUU9GRm5fa0lsVmt3enlWTnRVVGpqd2VtQk5udm44Y0E2RFVuNVdNNk8weE1lOXpNdDJFRTFZNEJkOW5FTEZLU1ZTemhPVVcxemtubjU5ZHNfZXZrNFZBWk1IMENMRENkck8zV01GcnJDQ1RmY3drTWRpM0hDS0pKRF9mMkEtS1FtQmQxRF9wOGpOYVNxZGlINHU0?oc=5",
-   "s": "Tom's Guide",
-   "d": "2026-12-12T09:45:00+00:00",
-   "lang": "en",
-   "t": "How to make GTA 6",
-   "u": "https://www.tomsguide.com/gaming/gta-6s-default-controls-are-secretly-holding-you-back-here-is-how-to-fix-them",
-   "img": "https://cdn.mos.cms.futurecdn.net/57ckZySAegAghfpKSYqQRo-2560-80.jpg",
-   "chapeau": "5 GTA 6 controller settings to change right now for better aim and faster reaction times.",
-   "txt": "(Image credit: Shutterstock) {alert('Link copied')}).catch(err => {console.error('Failed to copy: ', err)})\" data-platform=\"copy_link\" data-action=\"\" class=\"font-ui-heading py-2 text-sm text-neutral-700 hover:bg-neutral-100 transition-colors no-underline block cursor-pointer border-0 bg-transparent w-full text-left normal-case\" aria-label=\"Copy link\" role=\"menuitem\" data-analytics-id=\"article-social\" analytics-label=\"utility-bar-social-share-copy-link\" analytics-name=\"utility-bar-secondary\" data-mrf-recirculation=\"article-social\"> Copy link Facebook X Reddit Email Share this article 0 Join the conversation Follow us Add us as a preferred source on Google Newsletter Subscribe to our newsletter Rockstar loves burying granular control options deep inside its menus, and Grand Theft Auto 6 is no exception. Out of the box, the default controller setup can feel a little sluggish when you are trying to snap between targets in a chaotic firefight or react quickly on slick streets.\nYou do not, however, need to overhaul every slider to feel an immediate difference. By tweaking just five key settings across the Controller and Gameplay tabs, you can sharpen your aiming precision, eliminate accidental stick drift, and react faster when the action heats up.\nUnder Settings, Controller, and Aim & Look Sensitivity , you will find four independent sliders controlling how fast the right thumbstick moves your camera . Two handle regular horizontal and vertical camera speed while exploring, while the other two adjust horizontal and vertical speed specifically when you are aiming a weapon.\nSplitting these up lets you turn quickly when scanning a street without making your reticle fly wildly past enemies during a shootout. I found find umping up horizontal aim sensitivity helps you flick between multiple targets faster, while keeping vertical aim sensitivity slightly lower makes it easier to line up steady shots without overcorrecting.\nRight inside that same sensitivity menu sits one of the most impactful tweaks in the game: the Aim Response Curve . You can choose between Standard, Linear, Precision, and Aggressive , each changing how the game translates thumbstick movement into camera speed.\nIf you want predictable, one-to-one reactions where pushing the stick 10% moves your camera at 10% speed, Linear removes any artificial ramping so muscle memory kicks in faster. If you prefer fine control for micro-adjustments at close range, Precision slows down the initial stick movement for small nudges while still letting you spin around quickly when you push the stick all the way to the edge.\nGunfights in GTA 6 get hectic fast when enemies flank you from multiple angles, so it pays to tailor the auto-aim tools under Settings, Gameplay, and Combat . By default, the Partial targeting profile nudges your reticle loosely toward nearby enemies without fully locking on, whereas Lock-On snaps directly onto targets and Free Aim leaves everything in your hands.\nWhichever profile you choose, pay close attention to the Aim Assist Strength slider d irectly underneath. Increasing this setting slows your reticle movement slightly the moment your crosshairs pass over a target, giving you much steadier tracking even if you prefer playing in Free Aim.\nIf you decide to stick with the full Lock-On targeting profile, a bonus slider called Lock-On Time unlocks right alongside it. This controls how long the game keeps your aim anchored to an enemy before handing manual control back over to your thumbstick.\nTurning Lock-On Time up keeps your sights glued to sprinting or driving targets for longer , saving you from having to constantly re-acquire enemies when chaos breaks out. If you feel like the auto-lock is sticking to the wrong person in a crowd, dialing it back slightly lets you break away and switch targets quicker.\nNothing ruins a clean shot or a sharp corner faster than subtle thumbstick drift pulling your reticle or steering wheel off center. Head to Settings, Controller and adjust your Left and Right Stick Deadzones , which set the tiny circular buffer around the center of each stick where minor accidental inputs are ignored.\nKeeping your deadzone as low as your controller allows without drifting gives you instant response the second you touch the stick, while nudging it up slightly stops worn thumbsticks from wandering on their own.\nIf you are playing on PS5, scroll down to DualSense Wireless Controller Features in that same menu and toggle off the Adaptive Sp",
-   "pub": "2026-12-12T09:45:00Z"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVUJUNHNoSUpvcDhNNFJJQmlucGpHYXFMZUdyY2ZPR3NScUxWeWNuREg0SVNIRTJqUm9vYzFwUkNIQzdZUmNYaFpIZ2JULWItRGEtMnBFeUJwSXdRQ3k5M0VKU0hmSlZDSGxYcEVjbWRVVU8tUjYzU0NmeHVqREwzRzJDSzdnUm9jZmxrRHNtQkhzVk5zRWpWa21mLXZxSjVOLUJQVHdNa1p3dw?oc=5",
-   "s": "Notebookcheck",
-   "d": "2026-12-12T09:33:00+00:00",
-   "lang": "en",
-   "t": "GTA 6: Jason is apparently a man of few words in real life, too",
-   "u": "https://www.notebookcheck.net/GTA-6-Jason-is-apparently-a-man-of-few-words-in-real-life-too.1475732.0.html",
-   "img": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/GTA-6-Jason77.jpg",
-   "chapeau": "By now, most GTA 6 players will have noticed that Jason isn't much of a talker. Apparently, the same goes for Dylan Rourke, the actor who plays him. His reaction to this year's Game Awards has left thousands of GTA fans amused.",
-   "txt": "Long before GTA 6's release, fans had already noticed that Jason was considerably less talkative than previous GTA protagonists – and that's very much by design . As Rockstar recently revealed in an interview with Destructoid, the developers drew inspiration from Steve McQueen's performance in the crime thriller The Getaway . McQueen was known for stripping lines of dialogue from his scripts, preferring to let his screen presence do the talking. Dylan Rourke appears to have embraced that philosophy himself, even away from the camera.\nWhile Rourke did not receive a nomination at this year's Game Awards, his co-star Manni L. Perez took home the Best Performance award for her portrayal of Lucia in GTA 6 ( currently $80 on Amazon ). Rourke apparently didn't need a single word to congratulate her. According to a Reddit post , the actor responded to The Game Awards' Instagram post celebrating Perez's win with nothing more than an image of Jason playing basketball.\nRourke's apparent tendency to stay true to his character outside the game has struck a chord with the community . Reddit user u/sleepywalnnut jokes that Rourke has spent so many years playing Jason that he is now physically incapable of congratulating someone in more than three words – or, in this case, even one. Others have taken to channeling Jason themselves, posting comments such as \"Yeah,\" \"Ok\" and \"Nice Lu.\"\nWhether Rourke is deliberately staying in character or Jason's understated manner has simply rubbed off on him after years of playing the role is anyone's guess. For GTA fans, who clearly delight in these little parallels between fiction and reality, the distinction hardly seems to matter. Arthur Morgan's distinctive way of speaking in Red Dead Redemption 2 has already spawned countless memes. Jason's trademark short, deadpan responses seem to be well on their way to doing the same.",
-   "pub": ""
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcmhYZ3AzbWZ1UzhRTFBwYnZ5MjA4aUV0aUFCQXpSeTU5VzMyX0VhTzhiV0tTN2VRYVB5TlphS1d5dnV4VmxhcXBEck0zQ0tsTUVfUVdWWEdibm9yWUVFX01SMkNDSW9vczRvVEwwQkRoZG5OUy0zTlFZZ01KSVhKY2QtazhsMlItY1FMUVR6TWp3TU5nQVVJU1hpSjU3dWxJQ2JDa0o0cnExVXNkb0RXZ1FQVjlENGQ3bWlBS3Yxa0pCQVJxWEZSV3BQYTJPekE?oc=5",
@@ -247,7 +291,7 @@
    "d": "2026-12-12T09:30:07+00:00",
    "lang": "fr",
    "t": "Le secret caché dans les radios de GTA 6 : les joueurs à la recherche du mystère de Circoloco",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBLS3FnNUdiTGV6TFhMQklGcDR3S2V4bWtQRFNtZ1ZReVA4ek96MXB2NzFIT1VqMFR1R3F6VjNQTGEySDU4c0p0YWY5Sks0ZUQ4RzNvaGM0TEVobnJWTFJqaG1BM2RGMXNybXJJdFZsdUJ4Q0lNRF8zQnV3?oc=5",
@@ -272,22 +316,6 @@
    "chapeau": "Six nominations, zéro trophée : Resident Evil Requiem a tout perdu face à GTA 6 aux The Game Awards 2026, mais Capcom a dévoilé son DLC et Code Veronica.",
    "txt": "Hot Resident Evil Requiem The Game Awards 2026 : GTA 6 rafle huit prix, Resident Evil Requiem bredouille Resident Evil Requiem était nommé six fois aux The Game Awards 2026, dont pour le Jeu de l'année, et n'a décroché aucune récompense. Grand Theft Auto 6 a remporté huit prix pendant la soirée.\nSuis-nous sur Google (nouvel onglet) Partager Garder pour plus tard Gardé pour plus tard Grand Theft Auto VI 32 556 sur Twitch La vidéo est également à retrouver sur la chaîne officielle . Crédit : Rockstar Games Soirée à sens unique pour Resident Evil Requiem aux The Game Awards 2026. Le jeu de Capcom était nommé six fois, dont pour le Jeu de l'année, et il a perdu dans toutes ses catégories. En face, Grand Theft Auto 6 a remporté huit récompenses sur la soirée et a laissé le survival horror les mains vides.\nLa cérémonie a aussi été chargée en annonces, avec notamment le remake de Star Wars : Knights of the Old Republic et BioShock. Côté franchise Resident Evil, tout n'est pas perdu : le film live-action a remporté le prix de la meilleure adaptation.\nDans toutes les catégories où les deux jeux s'affrontaient, c'est le titre de Rockstar qui l'a emporté :\nGTA 6 est sorti sur PS5 et Xbox Series X|S , et son développement dure depuis plus de dix ans. Le jeu propose déjà des centaines d'heures de jeu sur ces machines. Le chapitre 2 de GTA 6 était par ailleurs prévu de manière très différente au départ.\nSelon un rapport, le mode en ligne GTA Online ne sortirait pas avant l'été 2027, voire plus tard.\nLe revers est rude pour un éditeur qui a connu une belle année. Resident Evil Requiem s'était d'ailleurs mieux sorti des Golden Joystick Awards 2026, où il a remporté quatre prix majeurs .\nCapcom regarde déjà devant. Le DLC narratif « Echoes of Spencer » a été présenté et sortira en mars 2027. Le remake de Code Veronica est confirmé pour l'automne 2027.\nSuivre Suivi Clips FR 9 de la semaine Pas encore de note · donne la tienne Jouer sur PS5 Jouer sur Xbox Series X|S Où jouer à Grand Theft Auto VI Jouer sur PS5 Jouer sur Xbox Series X|S Chaud 0 Utile 0 À retenir 0 Surprenant 0 Drôle 0 Rageant 0 Partager Partager Partager WhatsApp X Facebook Discord Copier le lien GTA 6 Grand Theft Auto VI Resident Evil Requiem Capcom Signaler une erreur Discussion Sois le premier à réagir Écris ton commentaire, sans compte Connexion Bons plans et sorties Nos jeux en promo, les nouveautés et les précommandes chez Gamesplanet Tous les bons plans Resident Evil Requiem − 49 % 35,99 € Hell Let Loose − 78 % 10,93 € Appulse Nouveauté 11,69 € Metro 2039 Précommande 62,99 € Le Briefing Chaque vendredi à 18 h Les articles les plus lus de la semaine, les patchs traduits et les dates à retenir, dans ta boîte mail.\nLe Discord FPSNews, 10 530 membres Les soirées sur nos serveurs, les équipes qui recrutent, les patchs commentés à chaud.",
    "pub": "2026-12-12T08:15:07.000Z"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVEZvcGstTE9ISERmcnZhLTF5MGVPaUswekZMWHlWb1NDOThQU1F5Wmx5em43cE9NS2p3NXF4NFdUUGFzdTUtVFh5cE5QdENlYUpwVGV4ODRReWpZd1pGd2h1S09HMUlVY3dIZERkYi1GZGdlM2FqcGdmY3ZELUNvLUlxcE1OUWtWY0NxbTRZTDVzb0lNalQ2ZnE0bVM3NHZxMUNDamFMVDlLeTdGMWE4X1lKeGtqWEw2Y1ljdWlvTFhicS1TaXl5WWUxR3l4TV9ORlhqQnFR?oc=5",
-   "s": "Purebreak",
-   "d": "2026-12-12T07:30:00+00:00",
-   "lang": "fr",
-   "t": "GTA 6 : on a classé les feats de la bande originale signée Justice, du plus anecdotique au banger absolu",
-   "erreur": "429 : passage suivant"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMifkFVX3lxTE01T1FTbndVMy0yYTBWYzEzM3ZUWUZUUEVwQ01vZUp3emNESUJtVGtRSHpSUy1mbU9BTF9JSm5YWUE3c0JBZG9pQ29JQUV4Q3pJYUhLVVE2UUtHMUZwWjdYMXBZNW5XU0JsNk5rQmNfYzA4VVNFM1NETEhleHdLUQ?oc=5",
-   "s": "Linformatique.org",
-   "d": "2026-12-12T07:11:25+00:00",
-   "lang": "fr",
-   "t": "GTA 6 pousse 350 000 joueurs PS4 à passer sur PS5 en deux semaines",
-   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZXlXcG5UNDdTcVVGd1NpSGNYTm51ajg4b2J6U1otUXV5dHhZYVZ5bGVMM1l2YzRlelNGODU1RGQ5UkF6WEp3U2RPV0pQdHZxODBJSmpjVEh1VzFqNEpEXzY1SzcxVkxzNW5NNGY4d2l3NndpTlB2THNma096cjFHQ3VWVzVOek5wZ2haVU8tZnk2Zw?oc=5",
@@ -321,7 +349,7 @@
    "d": "2026-12-11T21:25:57+00:00",
    "lang": "en",
    "t": "CYBERLEEK-USD Interactive Stock Chart | CyberLeek USD Stock - Yahoo Finance",
-   "erreur": "429 : passage suivant",
+   "erreur": "HTTP Error 404: Not Found",
    "cyberleek": true
   },
   {
@@ -369,7 +397,7 @@
    "d": "2026-12-10T13:59:22+00:00",
    "lang": "en",
    "t": "GTA VI Release Sparks a New Wave of Malware",
-   "erreur": "429 : passage suivant",
+   "erreur": "HTTP Error 403: Forbidden",
    "cyberleek": true
   },
   {
@@ -456,7 +484,11 @@
    "d": "2026-12-08T16:57:16+00:00",
    "lang": "en",
    "t": "GTA 6 on PC Rumors: What to Expect and What's Just Hype",
-   "erreur": "429 : passage suivant",
+   "u": "https://uk.pcmag.com/pc-games/168452/gta-6-pc-rumors-what-to-expect-whats-just-hype",
+   "img": "https://sm.pcmag.com/t/pcmag_uk/news/g/gta-6-on-p/gta-6-on-pc-rumors-what-to-expect-and-whats-just-hype_uebv.1200.jpg",
+   "chapeau": "PC gamers won't be shut out of Vice City forever, but that's little consolation for those without an Xbox or PS5. Here's what we know so far about a PC launch for GTA 6.",
+   "txt": "",
+   "pub": "2026-12-08T16:57:16+00:00",
    "cyberleek": true
   },
   {
@@ -504,7 +536,7 @@
    "d": "2026-12-05T15:04:11+00:00",
    "lang": "fr",
    "t": "GTA 6 lie les gains à l'histoire de Jason et Lucia",
-   "erreur": "429 : passage suivant",
+   "erreur": "HTTP Error 403: Forbidden",
    "cyberleek": true
   },
   {
@@ -513,7 +545,7 @@
    "d": "2026-12-05T13:48:19+00:00",
    "lang": "en",
    "t": "These ‘GTA 6 Online’ Leaks Can’t Be Trusted But Do Raise A Key Question",
-   "erreur": "429 : passage suivant",
+   "erreur": "HTTP Error 403: Forbidden",
    "cyberleek": true
   },
   {
@@ -522,7 +554,7 @@
    "d": "2026-12-05T10:04:51+00:00",
    "lang": "en",
    "t": "Licensable picture: GTA IV, Cyberleek And Netflix Photo Illustrations",
-   "erreur": "429 : passage suivant",
+   "erreur": "HTTP Error 401: Unauthorized",
    "cyberleek": true
   },
   {
@@ -557,7 +589,11 @@
    "d": "2026-12-04T06:52:00+00:00",
    "lang": "fr",
    "t": "Cours du CyberLeek aujourd’hui | Cours du CYBERLEEK en direct, graphique et données de marché",
-   "erreur": "429 : passage suivant",
+   "u": "https://www.binance.com/fr/price/cyberleek",
+   "img": "",
+   "chapeau": "",
+   "txt": "",
+   "pub": "",
    "cyberleek": true
   },
   {
@@ -670,7 +706,7 @@
    "d": "2026-11-27T08:00:00+00:00",
    "lang": "fr",
    "t": "GTA 6 : Rob Nelson « priait » pour éviter une fuite",
-   "erreur": "429 : passage suivant",
+   "erreur": "HTTP Error 403: Forbidden",
    "cyberleek": true
   },
   {
@@ -718,7 +754,11 @@
    "d": "2026-11-26T08:00:00+00:00",
    "lang": "fr",
    "t": "GTA 6 : une fuite détaille les écarts graphiques entre PS5, PS5 Pro et Xbox",
-   "erreur": "429 : passage suivant",
+   "u": "https://www.clubic.com/actualite-641164-gta-6-une-fuite-detaille-les-ecarts-graphiques-entre-ps5-ps5-pro-et-xbox.html",
+   "img": "https://pic.clubic.com/v1/images/2480494/raw",
+   "chapeau": "Une fuite des réglages graphiques de GTA 6 détaille plein de petits détails techniques sur les versions du jeu comme les ombres en ray tracing de la PS5 Pro. Sur Xbox Series S, les compromis iraient même jusqu’à réduire le trafic et le nombre de piétons dans Vice City.",
+   "txt": "Une fuite des réglages graphiques de GTA 6 détaille plein de petits détails techniques sur les versions du jeu comme les ombres en ray tracing de la PS5 Pro. Sur Xbox Series S, les compromis iraient même jusqu’à réduire le trafic et le nombre de piétons dans Vice City.\nSi toutes les versions de GTA 6 tournent à 30 images par seconde, la qualité des graphismes varie d'une console à l'autre. ©RichieSanders x Shutterstock Les différences entre les versions console de GTA 6 se verraient jusque dans les embouteillages de Vice City. Rockstar vise 30 images par seconde sur les quatre machines, et un relevé de réglages que le dataminer Tex2 dit avoir tiré des fichiers du jeu donne un aperçu des compromis faits pour tenir cette cadence.\nPartagé le 25 novembre sur X par Tex2, le document a depuis disparu du réseau social. Heureusement, certains sites comme MP1st, ont pu reproduire les tableaux des réglages graphiques de GTA 6 , console par console.\nLes meilleurs produits tech de 2026 par la rédaction Clubic Après une année de tests, la rédaction a tranché. Retrouvez les lauréats et les raisons de nos choix, catégorie par catégorie.\nDans ces tableaux, la PS5 standard et la Xbox Series X partagent les mêmes réglages graphiques. Les textures et la tessellation, qui subdivise les surfaces pour affiner leur géométrie, y sont réglées sur « élevé ». L’illumination globale, le calcul des rebonds de la lumière entre les surfaces, reste sur « moyen ». Rockstar avait déjà précisé que les deux consoles calculent leur image en 1440p avant de la reconstruire en 4K avec le même algorithme maison d’anticrénelage temporel, ou TAA.\nLa PS5 Pro conserve les textures en qualité élevée et part elle aussi du 1440p. Elle s’appuie sur le PSSR 2 de Sony pour reconstruire l’image en 4K. Rockstar avait déjà confirmé qu’elle serait la seule à calculer des ombres en ray tracing .\nD’après le relevé, l’illumination globale passerait sur « élevé ». Le lancer de rayons servirait à calculer l’ombre d’un arbre au soleil aussi bien que celle d’un passant sous un lampadaire. Les réglages correspondants, pour les ombres directionnelles et les ombres liées aux sources de lumière locales, seraient tous deux sur « élevé ». Leurs équivalents calculés par rastérisation passeraient sur « faible ».\nSur Series S, Rockstar part d’une image en 720p que le FSR 4 d’AMD reconstruit en 1080p. Les développeurs disent avoir tenu à conserver l’illumination globale en ray tracing malgré la mémoire plus limitée de la console. D’après les tableaux, la qualité des textures et celle de la simulation de l’eau et des vagues reculeraient à « moyen ». La tessellation, elle, tomberait sur « faible ».\nL’écart se verrait aussi dans la rue. Sur Series S, la densité des piétons et celle du trafic seraient toutes deux réglées sur « moyen », contre « élevé » sur les trois autres consoles. Le même écart apparaît dans les réglages de la physique et dans plusieurs paramètres de l’IA. Comme quoi, même à Vice City, le diable se cache dans les détails.\nGTA VI 79,99 € Foire aux questions Contenu généré par l’IA Quelle est la différence entre la rastérisation et le ray tracing pour calculer les ombres dans un jeu ? La rastérisation calcule l’image en projetant des triangles sur l’écran, puis en appliquant des astuces (shadow maps, filtrage, biais) pour simuler les ombres à moindre coût. Le ray tracing, lui, lance des rayons dans la scène pour déterminer si un point est éclairé ou occulté, ce qui produit des ombres généralement plus cohérentes (contacts plus crédibles, pénombres mieux gérées). En pratique, le ray tracing est nettement plus gourmand en calcul et en bande passante mémoire, d’où des choix ciblés (activer certaines ombres RT et baisser d’autres réglages). Beaucoup de jeux combinent les deux : RT pour quelques effets « premium », rastérisation pour le reste afin de tenir une cadence stable.\nL’upscaling reconstruit une image de sortie (1080p/4K) à partir d’un rendu interne plus bas (720p/1440p) pour réduire la charge GPU tout en gardant une image détaillée. Le TAA (Temporal Anti-Aliasing) exploite plusieurs images successives et les vecteurs de mouvement pour lisser les bords et stabiliser le rendu, mais il peut introduire du flou ou des artefacts sur les fins détails. PSSR 2 (Sony) et FSR 4 (AMD) sont des techniques de reconstruction qui utilisent elles aussi des informations temporelles et spatiales, avec des approches et une qualité variables selon le contenu affiché. Le principe reste le mêm",
+   "pub": "2026-11-26T12:21:00+01:00",
    "cyberleek": true
   },
   {
