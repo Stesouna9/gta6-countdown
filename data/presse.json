@@ -1,6 +1,22 @@
 {
- "maj": "2026-12-12T16:10:33+00:00",
+ "maj": "2026-12-12T16:30:51+00:00",
  "articles": [
+  {
+   "gn": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1MQ0dhbDJ0NjJ1TWFoS3lSR2NDVlZFemYyOC1SS1NSbVpGbXZ0LTVDMGhrYUVITTllSTdGSWd3bnlHdVB3bncybjM3QzRwVzN2enk3TDRPbjhtSFFEcnpjbzVDLWUwb1FkanlJVFpMRUdsQS14Z0FJUHFR?oc=5",
+   "s": "BGR",
+   "d": "2026-12-12T16:17:00+00:00",
+   "lang": "en",
+   "t": "GTA 6 Eating Up Your PS5's Storage? Try This Affordable Amazon Find",
+   "erreur": "429 : passage suivant"
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNmxrcTdfMnRUZ0hIbmZXMUxJWWRNWUxrQ0lQaW00a0tKR0NzTGxTVGFUVHpmRDNjOGNLNmlTZmpLMjZ0Mno2QTRKREFfUi1VbWlwemozbHh6SUlpMnFMaUtPa21fZTZoNUc4QThHUEYtQk45cXB6cVFkS1B2M1lxU0huTFY0dEV0cHpUSkt2WW9LOGt6RWROV0JlNmRtTFF0VEtvSzJoOUdQYWM3QUpGek1DYU8tNzRfbkhnNkk1TWFSLTJMMm1qd3Rn?oc=5",
+   "s": "JeuxVideo.com",
+   "d": "2026-12-12T16:15:09+00:00",
+   "lang": "fr",
+   "t": "Quel est cet étrange journal découvert par les joueurs dans GTA 6 ? Le mystère s'épaissit",
+   "erreur": "HTTP Error 429: Too Many Requests"
+  },
   {
    "gn": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FMFdOdEdsYWdPRUF5VWxqUDMxdm1FWEl0dV9VUi1TZDIzbUY0Y3VqeTRpcGRmNWdubkFxb1U3U1RXcmZXdDlOejA5SlRrb0Y1LTdkX0NSa0l1MkFWdkRfT19NWFdNajdaZHJ2U0g0ME1JenND?oc=5",
    "s": "Polygon.com",
@@ -15,7 +31,7 @@
    "d": "2026-12-12T15:46:00+00:00",
    "lang": "fr",
    "t": "Débris spatiaux GTA 6 : guide C0-B8 et code Powdered Sugar",
-   "erreur": "HTTP Error 429: Too Many Requests"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1scGZqMVVyazE5aWl5QWtjbmNDeVd0REtKRGthMmpYdmt6VnNOY2I2NkRULS16ZDZJWnZrQkZJOHRQTW16Z1cwWnh2UUJnS1BlYnkzTDdnYVJXOFJoTmpuMGNfSGlsd0RKaDRvdQ?oc=5",
@@ -60,14 +76,6 @@
    "chapeau": "Les chercheurs de l'entreprise de cybersécurité Huntress ont analysé trois faux GTA 6 pour PC publiés sur GitHub. Derrière ces téléchargements se cachaient deux logiciels espions, conçus pour voler vos mots de passe et vos sessions de jeu, ainsi qu'une porte dérobée prête à recevoir d'autres programmes.",
    "txt": "Les chercheurs de l'entreprise de cybersécurité Huntress ont analysé trois faux GTA 6 pour PC publiés sur GitHub. Derrière ces téléchargements se cachaient deux logiciels espions, conçus pour voler vos mots de passe et vos sessions de jeu, ainsi qu'une porte dérobée prête à recevoir d'autres programmes.\n©miss.cabul / Shuttertstock Être sacré meilleur jeu 2026, ça porte son lot de succès mais aussi d'infortunes. Rockstar Games a sorti GTA 6 le 19 novembre sur PS5 et Xbox Series, mais toujours pas sur PC. Forcément, ça affûte l'impatience des joueurs, mais aussi les convoitises des hackers. Dès le lendemain, une version Xbox du jeu a fuité, mise en ligne par le pirate Cyberleek, puis son fichier exécutable quelques jours plus tard. Des moddeurs ont alors tenté de faire tourner cette copie sous Windows. Sur Discord , la communauté du projet le plus suivi, Leonida , comptait près de 180 000 membres. Take-Two, la maison mère de Rockstar, a obtenu sa suppression de GitHub avec toutes ses copies, soit 3 007 dépôts au total. Mais d'autres projets de portage sont encore hébergés sur la plateforme, et les pirates ont publié leurs logiciels malveillants à côté, sous des noms de portages ou d'émulateurs.\nLes meilleurs produits tech de 2026 par la rédaction Clubic Après une année de tests, la rédaction a tranché. Retrouvez les lauréats et les raisons de nos choix, catégorie par catégorie.\nLes chercheurs Grant Wilsey et Matt Poto, de Huntress, ont trouvé de faux GTA 6 pour PC sur des sites de piratage , sur YouTube et dans les résultats de Google. Sur GitHub, les pirates ont créé ces faux dépôts à la chaîne, depuis plusieurs comptes. « GitHub est un domaine de confiance, ce qui permet aux pirates de se passer d'un lien à l'allure douteuse », expliquent les chercheurs.\nLe premier dépôt, intitulé GTA-6-Switch-Version--PC-Emulator-2026, contient un lien vers une archive Dropbox protégée par un mot de passe. L'installateur est en fait gVim, un éditeur de texte légitime et signé, accompagné d'un fichier vim64.dll piégé. Au lancement de gVim, ce fichier malveillant est chargé à son tour. Les droits d'administrateur vous sont alors demandés en boucle, jusqu'à ce que vous les accordiez, et une fausse « Erreur d'application » apparaît pour vous faire croire à un échec de l'installation. Pendant ce temps, les pirates installent un logiciel espion , relancé à chaque démarrage de Windows, et récupèrent les mots de passe et les cookies de votre navigateur, ainsi que vos sessions Steam et Roblox .\nLes pirates ont caché leur deuxième programme sous deux déguisements, une fausse version de KytyPS5, un véritable émulateur de PS5 en open source, et un installateur de GTA 6 pour PC protégé par un mot de passe. Une demande d'autorisation au nom de PowerShell s'affiche ensuite, avec Microsoft en éditeur vérifié. Si vous acceptez, une partie des protections de Microsoft Defender est désactivée, puis une porte dérobée est installée sous le nom de RuntimeBroker.exe, un vrai processus de Windows. Les pirates peuvent alors lui envoyer d'autres modules. Huntress a analysé la porte dérobée sans récupérer ces modules, et le programme final des pirates est donc inconnu.\nLe troisième piège tient dans une archive de 104 Mo, dont environ 90 Mo de données inutiles. Une fois l'installateur lancé, une copie signée de Node.js est installée, puis REVSTEALER est déchiffré en mémoire. Elastic Security Labs avait documenté ce logiciel espion en septembre, et les pirates l'avaient jusque-là diffusé avec de fausses triches et de faux menus de mods pour jeux vidéo. Avec lui, les pirates récupèrent vos identifiants et vos cookies de navigateur, vos portefeuilles de cryptomonnaies, les fichiers de votre gestionnaire de mots de passe, vos sessions de messagerie et de jeu, vos accès VPN et vos documents. Pour Huntress, ces trois campagnes viennent probablement de groupes différents, aidés par l'IA générative pour rendre leurs offres plus convaincantes.\nÀ découvrir GTA VI réalise une première pour le jeu vidéo : sa musique entre dans l’histoire 01 décembre 2026 à 12h25 News Les indices d'un faux GTA 6 pour PC sur GitHub GitHub a supprimé rapidement les quatre dépôts liés à ces trois pièges, mais d'autres sont apparus depuis, d'après Huntress. Les chercheurs ont aussi relevé de fausses pages GitHub, où les pirates vous demandent de suspendre la protection en temps réel de Microsoft Defender puis de coller une commande dans PowerShell. On vous a déjà parlé de cette technique Click",
    "pub": "2026-12-12T16:10:00+01:00"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTi15ZWxmazltMXFLS1FpZUs0SklDUGhaR0U0ZFFMS3JFbXdmNkNZSjBSNE9mY0hmbVRBSW1EYThGWERCMGlyUmRxVEN3RGZPTFVrai1MaUlVT0NhV3gzX3lkV1doX0lQMUVrTERNRThHUGhUS2Z3SFp5VGNyTjFiN0pWRHdDeFVabXZNTHVxMXJZTGMzc2s0Y2g4OGhNZ0ZlQlR5alV2cVo5Z3VhVUFuag?oc=5",
-   "s": "IGN Southeast Asia",
-   "d": "2026-12-12T15:03:19+00:00",
-   "lang": "en",
-   "t": "GTA 6 Is Nothing Like GTA 5 – and I Love It for That",
-   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10b2ZoREJQeHBzV25qZFNmTFg1SUZ5c1V4VllXcjhBT0RXcElWTFJTR19nLTZTa3NzcEpueXhYMm9hWUZvQ1FkY2V4aE9Xc181dWhfQkdZNXhIQ3I3OEx6Qm8wTFFmNTY2Z2RzTFI0c2ZaZmJYOGhmOU12Z2NXdTg?oc=5",
@@ -124,6 +132,14 @@
    "chapeau": "Les goûts musicaux ne se discutent pas, comme le découvre en ce moment Kerry King, le guitariste de Slayer. Le musicien a eu une grande influence sur le choix des morceaux de metal pour GTA 6 et a visiblement parfois laissé ses préférences personnelles prendre le dessus.",
    "txt": "Quiconque aime écouter du metal en sillonnant Vice City a probablement déjà réglé son poste sur The Chamber 106.6. La station est animée par deux figures de proue de la scène metal : Kerry King, guitariste de Slayer, et Tom Araya, son compère au sein du groupe. Comme King l’a révélé dans une interview accordée à la station de radio colombienne Radioacktiva publiée le 7 décembre, il ne s’est pas contenté d’animer la station : il a aussi contribué à élaborer sa playlist.\nLa liste de titres proposée par Rockstar a fait l’objet de plusieurs révisions au fil des échanges entre King et les développeurs. Le guitariste n’a visiblement guère caché ses aversions pendant le processus, reconnaissant avoir écarté certaines propositions simplement parce qu’il n’aimait pas les groupes en question. Il n’a toutefois pas révélé quels groupes il avait écartés.\nDe nombreux fans estiment que la playlist de The Chamber fait la part trop belle aux classiques du metal des années 1980. En reconnaissant que ses goûts musicaux personnels avaient pesé sur le choix des groupes retenus, King n’a fait qu’accentuer cette frustration, suscitant l’indignation au sein de la communauté de GTA 6 .\nSi ces absences sont particulièrement criantes aux yeux de nombreux fans, c’est que la Floride, dont s’inspire l’État fictif de Leonida, est réputée pour sa scène death metal. Des groupes comme Death, Obituary et Morbid Angel brillent par leur absence dans la playlist, alors que de nombreux fans les considèrent comme incontournables. À l’inverse, des poids lourds du metal comme Metallica y figurent avec plusieurs titres. Certains joueurs demandent désormais à Rockstar d’ajouter une station de radio proposant une sélection de metal plus variée, qui réponde aussi aux goûts des jeunes générations de fans. Rockstar n’a pas encore réagi à ces critiques.",
    "pub": ""
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbzRBd1FXTnBmbjdFTVNzU3I1d053MUFiQlk3MHMxdXJ5ZnF5SHVxRkhtNnJpRlcwOF9Tc1dscjc1dUkyZEdiZEpVRU5vNWdSTFBDME9mT2VGaG5oYzZMdDFwZlowdUpGYzhHdkNWWUNoQWJsSTBfZkVCRVlZbFRLc1d0RzJEQQ?oc=5",
+   "s": "IGN",
+   "d": "2026-12-12T14:30:00+00:00",
+   "lang": "en",
+   "t": "I Love That GTA 6 Feels Nothing Like Grand Theft Auto 5",
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVlRIWkhHbmVQM0dma1I2cDE4MDFHR2wybTZ4Mmc1S3Vld2dfeGxCenNYRUlxLTZjRi1zSkhZX2VUeUZKbjU1OUNldGRKTmNRU3Y4ZVB6VU54NU52Mi01RHhrVWVjLXljeWFQQ0xsWGRpRHF4eWtTUUUwUUFMNTFLM3Z3TGEtUzJhcVU2X3BfREFQRmtZYUN4blM4ejB1WGlqVGc?oc=5",
@@ -234,18 +250,6 @@
    "erreur": "429 : passage suivant"
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOb0t4am1SNVYwQmh5dks3X2hwUzE0SUhTY3BPQU9RMFA2MTV2djR3Z0dmS051ZFdXY2Fva1JCbWFRN1VCWlBQUGw5M3JnQlNlZWtfRDFJOUhDamVlcGtkejhuMURJMWxycThDYmQwY1djR3ZjZk5ZeFRHbUVDRFJBSlcwbEFGVkpNRkZQQTR4ZE1ObzNiaW9VNktKR1ZkNDJ2ZmlIUUx0RzY2MElSOW8zNGxZR2F6ZUQ5?oc=5",
-   "s": "Notebookcheck",
-   "d": "2026-12-12T12:05:00+00:00",
-   "lang": "en",
-   "t": "GTA 6: Metal legend angers thousands of players – fans want Rockstar to act",
-   "u": "https://www.notebookcheck.net/GTA-6-Metal-legend-angers-thousands-of-players-fans-want-Rockstar-to-act.1475733.0.html",
-   "img": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/GTA-6-Metal-Radio.jpg",
-   "chapeau": "There's no accounting for musical taste, as Slayer guitarist Kerry King is currently finding out. The musician had a considerable say in the selection of metal tracks for GTA 6 and apparently let his personal preferences get in the way on occasion.",
-   "txt": "Anyone who enjoys listening to metal while cruising through Vice City has probably already tuned into The Chamber 106.6. The station is hosted by two prominent figures in the metal scene: Slayer guitarist Kerry King and his bandmate Tom Araya. As King revealed in an interview with Colombian radio station Radioacktiva published on December 7, his involvement extended beyond hosting the station to helping shape its playlist.\nRockstar's proposed tracklist went through several rounds of revisions between King and the developers. The guitarist apparently made little secret of his personal dislikes during the process, admitting that he vetoed some suggestions simply because he didn't like the bands in question. He did not, however, reveal which bands he had rejected.\nMany fans feel that The Chamber's playlist relies too heavily on metal classics from the 1980s. King's admission that his personal musical preferences influenced which bands made the cut has only fueled that frustration, sparking outrage within the GTA 6 community .\nWhat makes the omissions particularly glaring in the eyes of many fans is that Florida, the real-world inspiration for the fictional state of Leonida, is renowned for its death metal scene. Bands such as Death, Obituary and Morbid Angel are conspicuously absent from the playlist, despite being considered essential listening by many fans. Meanwhile, metal heavyweights such as Metallica are represented by multiple tracks. Some players are now calling on Rockstar to introduce an additional radio station with a broader selection of metal music that also caters to younger generations of fans. Rockstar has yet to respond to the criticism.",
-   "pub": ""
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVmw5ckZKajg4X0Z3dF9yN1E5eEkyV2x5Nk51T2FiMFpPVHV3NGhwSGNBZ2djZEFKN0ZTWlNxZ2pvSDBKY2lqbkRndm53MWVXMjZZMzdEWlFHcjVoRjB1bVYyMEMtMnJaVUtDTjVXb2tPdjBnbF93c1VqX3p4Wi1zTVpsSFJmZkFsdFNKdDdJSk9CZUJRR1B0d09zS08tVWtJWTA3eW4xdFlOYXJibXJXTFhvS0VDN3IxTGc3TA?oc=5",
    "s": "Notebookcheck.fr",
    "d": "2026-12-12T11:56:00+00:00",
@@ -275,14 +279,6 @@
    "d": "2026-12-12T10:20:10+00:00",
    "lang": "fr",
    "t": "Principe Alvino V1 GTA 6 : Où trouver cette moto ?",
-   "erreur": "429 : passage suivant"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcmhYZ3AzbWZ1UzhRTFBwYnZ5MjA4aUV0aUFCQXpSeTU5VzMyX0VhTzhiV0tTN2VRYVB5TlphS1d5dnV4VmxhcXBEck0zQ0tsTUVfUVdWWEdibm9yWUVFX01SMkNDSW9vczRvVEwwQkRoZG5OUy0zTlFZZ01KSVhKY2QtazhsMlItY1FMUVR6TWp3TU5nQVVJU1hpSjU3dWxJQ2JDa0o0cnExVXNkb0RXZ1FQVjlENGQ3bWlBS3Yxa0pCQVJxWEZSV3BQYTJPekE?oc=5",
-   "s": "JeuxVideo.com",
-   "d": "2026-12-12T09:30:07+00:00",
-   "lang": "fr",
-   "t": "Le secret caché dans les radios de GTA 6 : les joueurs à la recherche du mystère de Circoloco",
    "erreur": "429 : passage suivant"
   },
   {
