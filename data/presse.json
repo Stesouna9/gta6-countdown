@@ -1,6 +1,14 @@
 {
- "maj": "2026-12-12T20:15:50+00:00",
+ "maj": "2026-12-12T20:36:07+00:00",
  "articles": [
+  {
+   "gn": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1qY2dnOUNYM3hRWnVJcjZidEg3LVlYTnJWTUNEMmpvWGl3VHY5VUt6ZXQwTGRjN21nbjAxQmV1d3R3bFdqcnJNaTR5ZWdPOU1VRFFlcms0UW9FRUFGR1hMUG1YeXZFclE?oc=5",
+   "s": "Pause Hardware",
+   "d": "2026-12-12T20:12:04+00:00",
+   "lang": "fr",
+   "t": "Un moddeur lance Vice City sur le téléphone de GTA 6, mais la fluidité reste à quai",
+   "erreur": "HTTP Error 429: Too Many Requests"
+  },
   {
    "gn": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9yQVdRRXllTC1ydWQ3VFlmem02TFZVY2Q0NUdneEFKSG8wR0FwUklVRWk5cVBRbVI5M3Rudkh3NW5KQ2hSSTVZVzQxelkxczg2ZldhLW1zc0dkUGs2VWZFT1Q0T2RVeDZlWGJpd2ln?oc=5",
    "s": "VICE",
@@ -15,7 +23,7 @@
    "d": "2026-12-12T19:50:02+00:00",
    "lang": "fr",
    "t": "GTA 6 : du bateau de Jason à la quête de Kirk, comment trouver le Skunk Ape",
-   "erreur": "HTTP Error 429: Too Many Requests"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVDBoTklRYVQwd2oxcjUwa213UEt4VVYyYTd3V3pTNDdqS256bFRSOFRWWUI1SDBYSF8wcm5Vd293S1lMM2s0dmxyTlAweHpQX2ZtVEtVYVhIMHY1M2lYQnRPX1lxZ0lGQmhJSUVybEdjRjJFcDYzM2p4SkJaVklxbEwzWQ?oc=5",
@@ -307,14 +315,6 @@
    "erreur": "429 : passage suivant"
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVmw5ckZKajg4X0Z3dF9yN1E5eEkyV2x5Nk51T2FiMFpPVHV3NGhwSGNBZ2djZEFKN0ZTWlNxZ2pvSDBKY2lqbkRndm53MWVXMjZZMzdEWlFHcjVoRjB1bVYyMEMtMnJaVUtDTjVXb2tPdjBnbF93c1VqX3p4Wi1zTVpsSFJmZkFsdFNKdDdJSk9CZUJRR1B0d09zS08tVWtJWTA3eW4xdFlOYXJibXJXTFhvS0VDN3IxTGc3TA?oc=5",
-   "s": "Notebookcheck.fr",
-   "d": "2026-12-12T11:56:00+00:00",
-   "lang": "fr",
-   "t": "GTA 6 : Jason est apparemment aussi un homme de peu de mots dans la vraie vie",
-   "erreur": "429 : passage suivant"
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZXlXcG5UNDdTcVVGd1NpSGNYTm51ajg4b2J6U1otUXV5dHhZYVZ5bGVMM1l2YzRlelNGODU1RGQ5UkF6WEp3U2RPV0pQdHZxODBJSmpjVEh1VzFqNEpEXzY1SzcxVkxzNW5NNGY4d2l3NndpTlB2THNma096cjFHQ3VWVzVOek5wZ2haVU8tZnk2Zw?oc=5",
    "s": "shattered.io",
    "d": "2026-12-12T06:20:49+00:00",
@@ -533,6 +533,15 @@
    "cyberleek": true
   },
   {
+   "gn": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcTRRblRpYXRGd3hYRk5udWx0SUdjdzl6SzljbmUyTHVaaTNNaUVRR0V4bW5IcUNmektHa1pZemJsek9oQ05TUG1NR0NReDFla3NTcUdZLTJCQ1FKTE95Vk9LeEplT2x0cW1BSUdETzl1X3NkQ3JEdFFfUXZFM1BoQXp0R2xla1ZUNjJHNVpqdlVRa1FaVjBB?oc=5",
+   "s": "games.gg",
+   "d": "2026-12-05T15:04:11+00:00",
+   "lang": "fr",
+   "t": "GTA 6 lie les gains à l'histoire de Jason et Lucia",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
    "gn": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQ0VIaWt3VHIwdFpNTHJQRFA3REsxUTUyR3YwdWtKQ2JNdjE0QjZjX0ROSV9hZnBMWFQxd3hzREYtZjhEMTBBUFNSZ29IbzVMTnNlY1ktZXVHTzN2Uk5sU1pPQXRoT0RFRkNFeHFndzlOVFE2Y1J1anRyS0lQMC1sMHhfT0RvYTJjdlpNdDJZeGVid2E3dHNBUl9KekFJdUJiOS1UUDJtUzM0a2Nhc2I4NEIwakdKbzJZT1Vj?oc=5",
    "s": "Forbes",
    "d": "2026-12-05T13:48:19+00:00",
@@ -735,19 +744,6 @@
    "chapeau": "Des fichiers issus de GTA 6 révèlent les réglages graphiques de la PS5 et des Xbox. En croisant la fuite avec les analyses de Digital Foundry, elle donne",
    "txt": "D’après le dataminer Tex2, qui a fouillé les fichiers du jeu, et le site MP1st qui a relayé sa liste ce mercredi 25 novembre, la PS5 et la Xbox Series X utiliseraient les mêmes réglages, surtout en « moyen » et « élevé ». La PS5 Pro ajoute des ombres calculées en ray tracing, ce que Rockstar a confirmé, tandis que la Xbox Series S baisserait la qualité des textures et réduirait même la foule dans les rues. Nous avons détaillé cette fuite ici . Rockstar n’a pas commenté le reste de la liste.\nPour un PC, la conséquence est simple : les cartes graphiques de notre guide de configuration visent ces réglages de console. Pour jouer avec une image plus belle que sur PS5, il faudra davantage de puissance.\nPour l’instant, GTA 6 n’existe que sur PS5 et Xbox Series, où il est sorti le 19 novembre. Rockstar n’a annoncé aucune version PC, mais GamesBeat affirme, sur la foi de quatre sources anonymes, qu’elle est prévue pour le premier trimestre 2027 ; le studio n’a pas commenté. Ce serait bien plus rapide que pour GTA 5 , arrivé sur PC en avril 2015, soit environ un an et sept mois après sa sortie sur PS3 et Xbox 360.\nL’information la plus solide vient de Digital Foundry , qui a comparé le jeu sur les quatre consoles. Toutes utilisent le ray tracing, une technique qui simule le trajet de la lumière, pour l’éclairage et les reflets. Même la Xbox Series S, la moins puissante , le conserve, quitte à calculer son image en 720p et à passer souvent sous les 30 images par seconde.\nAucune console ne permet de couper le ray tracing. Cela ne dit pas encore ce que proposera la version PC.\nC’est un problème pour les PC équipés d’une carte sans circuits dédiés au ray tracing : GeForce GTX (séries 900, 10 et 16), Radeon RX 500 et RX 5000. Elles représentent encore plus de 13 % des PC du sondage Steam d’octobre 2026 . Certaines GTX savent faire du ray tracing grâce à leur pilote, sans circuits dédiés, mais rien ne garantit qu’elles seraient acceptées par GTA 6, ni assez rapides.\nUn VPN gratuit, sans aucune surprise. Avast VPN ne demande pas de carte bancaire pour s’inscrire, ne vend jamais vos données et il n’y a pas de frais cachés. Pas de surprises. Il est vraiment gratuit.\nTrois scénarios sont possibles, sans qu’on sache lequel Rockstar choisira.\nDes circuits de ray tracing obligatoires. Ces cartes seraient alors exclues. C’est le choix d’ Indiana Jones et le Cercle ancien et de Doom: The Dark Ages , qui exigent une carte équipée pour le ray tracing.\nUn ray tracing logiciel. Comme dans Star Wars Outlaws ou Avatar: Frontiers of Pandora , le jeu calcule alors le ray tracing sans circuits dédiés, et se lance donc sur ces cartes. Dans les tests de TechPowerUp en 1080p, une Radeon RX 5700 XT y fait jeu égal avec une RX 6600, équipée pour le ray tracing, alors qu’elle la devance d’environ 10 % dans les jeux sans ray tracing.\nUn mode PC sans ray tracing. Rockstar l’a fait pour GTA 5 Enhanced, la version modernisée de GTA 5 sur PC : le ray tracing y est facultatif, et une GeForce GTX 1630 suffit au minimum.\nSi un tel mode existait, le gain pourrait être important. Dans un test de GTA 5 Enhanced réalisé par le site polonais PurePC , activer le ray tracing fait perdre de 41 à 57 % des images par seconde en 1080p sur ces cartes courantes :\nSur 36 jeux testés en 4K, TechSpot mesure une perte moyenne plus modérée : de 22 à 32 % sur une GeForce RTX 4090, de 29 à 42 % sur une Radeon RX 7900 XTX, selon le niveau de ray tracing.\nCes mesures restent à prendre avec précaution, car GTA 5 est un jeu de 2013 auquel le ray tracing a été ajouté après coup, et PurePC ne l’a testé que sur une seule scène. Elles ne disent pas ce que gagnerait GTA 6 .\nDigital Foundry juge d’ailleurs l’éclairage en ray tracing de GTA 5 Enhanced relativement léger pour la carte graphique, mais lourd pour le processeur. Enfin, notre guide suppose le ray tracing activé, comme sur console : ces gains ne s’appliquent pas à ses recommandations.\nAvec les calculs de notre dossier , voici ce que donneraient des réglages au plus bas sur trois cartes graphiques très répandues. Ces projections reposent sur des gains mesurés dans d’autres jeux, souvent sur des cartes haut de gamme : ce ne sont que des ordres de grandeur.\nEn « bas », avec le ray tracing. Dans Red Dead Redemption 2 , du même moteur, ces réglages rapportent environ 13 à 26 % d’images par seconde par rapport aux réglages « moyen » et « élevé ». La GeForce RTX 3060 et la RTX 4060, qui suffisent déjà pour le 1080p à 30 images par seconde a",
    "pub": "2026-11-26T15:53:49+00:00",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYWNkbjYwOGotcEtkOHBMZnl4WXludEdQUTdmeHNjNUNqZnZIbkgzNjh4UGNGczZuTjMxRTliVndaNkZXbnhDRFZiRXg0V29BbGx2TG5IbTlDRUhKZFNQVERGU2ZpTURGRDVLaENLZlFjbmpoT0U3dFFHaW1oY1FUZHM0QUlaaElwMUViMkF2a3BkRjVJYTM3dzJQTzg1dWphYXRfaS00TFdzOENadEwwZTFObU80WDE1?oc=5",
-   "s": "Clubic.com",
-   "d": "2026-11-26T08:00:00+00:00",
-   "lang": "fr",
-   "t": "GTA 6 : une fuite détaille les écarts graphiques entre PS5, PS5 Pro et Xbox",
-   "u": "https://www.clubic.com/actualite-641164-gta-6-une-fuite-detaille-les-ecarts-graphiques-entre-ps5-ps5-pro-et-xbox.html",
-   "img": "https://pic.clubic.com/v1/images/2480494/raw",
-   "chapeau": "Une fuite des réglages graphiques de GTA 6 détaille plein de petits détails techniques sur les versions du jeu comme les ombres en ray tracing de la PS5 Pro. Sur Xbox Series S, les compromis iraient même jusqu’à réduire le trafic et le nombre de piétons dans Vice City.",
-   "txt": "Une fuite des réglages graphiques de GTA 6 détaille plein de petits détails techniques sur les versions du jeu comme les ombres en ray tracing de la PS5 Pro. Sur Xbox Series S, les compromis iraient même jusqu’à réduire le trafic et le nombre de piétons dans Vice City.\nSi toutes les versions de GTA 6 tournent à 30 images par seconde, la qualité des graphismes varie d'une console à l'autre. ©RichieSanders x Shutterstock Les différences entre les versions console de GTA 6 se verraient jusque dans les embouteillages de Vice City. Rockstar vise 30 images par seconde sur les quatre machines, et un relevé de réglages que le dataminer Tex2 dit avoir tiré des fichiers du jeu donne un aperçu des compromis faits pour tenir cette cadence.\nPartagé le 25 novembre sur X par Tex2, le document a depuis disparu du réseau social. Heureusement, certains sites comme MP1st, ont pu reproduire les tableaux des réglages graphiques de GTA 6 , console par console.\nLes meilleurs produits tech de 2026 par la rédaction Clubic Après une année de tests, la rédaction a tranché. Retrouvez les lauréats et les raisons de nos choix, catégorie par catégorie.\nDans ces tableaux, la PS5 standard et la Xbox Series X partagent les mêmes réglages graphiques. Les textures et la tessellation, qui subdivise les surfaces pour affiner leur géométrie, y sont réglées sur « élevé ». L’illumination globale, le calcul des rebonds de la lumière entre les surfaces, reste sur « moyen ». Rockstar avait déjà précisé que les deux consoles calculent leur image en 1440p avant de la reconstruire en 4K avec le même algorithme maison d’anticrénelage temporel, ou TAA.\nLa PS5 Pro conserve les textures en qualité élevée et part elle aussi du 1440p. Elle s’appuie sur le PSSR 2 de Sony pour reconstruire l’image en 4K. Rockstar avait déjà confirmé qu’elle serait la seule à calculer des ombres en ray tracing .\nD’après le relevé, l’illumination globale passerait sur « élevé ». Le lancer de rayons servirait à calculer l’ombre d’un arbre au soleil aussi bien que celle d’un passant sous un lampadaire. Les réglages correspondants, pour les ombres directionnelles et les ombres liées aux sources de lumière locales, seraient tous deux sur « élevé ». Leurs équivalents calculés par rastérisation passeraient sur « faible ».\nSur Series S, Rockstar part d’une image en 720p que le FSR 4 d’AMD reconstruit en 1080p. Les développeurs disent avoir tenu à conserver l’illumination globale en ray tracing malgré la mémoire plus limitée de la console. D’après les tableaux, la qualité des textures et celle de la simulation de l’eau et des vagues reculeraient à « moyen ». La tessellation, elle, tomberait sur « faible ».\nL’écart se verrait aussi dans la rue. Sur Series S, la densité des piétons et celle du trafic seraient toutes deux réglées sur « moyen », contre « élevé » sur les trois autres consoles. Le même écart apparaît dans les réglages de la physique et dans plusieurs paramètres de l’IA. Comme quoi, même à Vice City, le diable se cache dans les détails.\nGTA VI 79,99 € Foire aux questions Contenu généré par l’IA Quelle est la différence entre la rastérisation et le ray tracing pour calculer les ombres dans un jeu ? La rastérisation calcule l’image en projetant des triangles sur l’écran, puis en appliquant des astuces (shadow maps, filtrage, biais) pour simuler les ombres à moindre coût. Le ray tracing, lui, lance des rayons dans la scène pour déterminer si un point est éclairé ou occulté, ce qui produit des ombres généralement plus cohérentes (contacts plus crédibles, pénombres mieux gérées). En pratique, le ray tracing est nettement plus gourmand en calcul et en bande passante mémoire, d’où des choix ciblés (activer certaines ombres RT et baisser d’autres réglages). Beaucoup de jeux combinent les deux : RT pour quelques effets « premium », rastérisation pour le reste afin de tenir une cadence stable.\nL’upscaling reconstruit une image de sortie (1080p/4K) à partir d’un rendu interne plus bas (720p/1440p) pour réduire la charge GPU tout en gardant une image détaillée. Le TAA (Temporal Anti-Aliasing) exploite plusieurs images successives et les vecteurs de mouvement pour lisser les bords et stabiliser le rendu, mais il peut introduire du flou ou des artefacts sur les fins détails. PSSR 2 (Sony) et FSR 4 (AMD) sont des techniques de reconstruction qui utilisent elles aussi des informations temporelles et spatiales, avec des approches et une qualité variables selon le contenu affiché. Le principe reste le mêm",
-   "pub": "2026-11-26T12:21:00+01:00",
    "cyberleek": true
   },
   {
