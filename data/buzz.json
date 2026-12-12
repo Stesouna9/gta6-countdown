@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-12T10:12:42+01:00",
+  "updated_at": "2026-12-12T12:15:00+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -10041,6 +10041,11 @@
       "at": "2026-12-12T10:12:42+01:00",
       "label": "Veille permanente · passage complet (étapes 1 à 7)",
       "summary": "0 sujet ajouté. X : data/x_alertes.json toujours vide (maj 5 décembre, posts : []), donc aucune matière X nouvelle. Presse : data/presse.json (70 articles) ne contient aucun lien vers une publication X, Instagram ou TikTok ; les articles seuls ne servent pas de source Buzz."
+    },
+    {
+      "at": "2026-12-12T12:15:00+01:00",
+      "label": "Veille permanente · passage complet (étapes 1 à 7)",
+      "summary": "0 sujet ajouté. X : data/x_alertes.json toujours vide (maj 5 décembre, posts : []). Presse : data/presse.json (70 articles, dont un récap « GTA 6 Leak Recap » de shattered.io) ne contient aucune publication X, Instagram, TikTok ou Rockstar vérifiable ; les articles seuls ne servent pas de source Buzz."
     }
   ],
   "coverage": {
