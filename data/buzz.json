@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-13T14:12:00+01:00",
+  "updated_at": "2026-12-13T14:12:50+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -10128,6 +10128,11 @@
       "at": "2026-12-13T14:12:00+01:00",
       "label": "Veille permanente · passage complet (étapes 1 à 7)",
       "summary": "0 sujet ajouté. X : data/x_alertes.json vide (posts : []) et figé au 5 décembre 2026 à 16:02 UTC, aucun relevé récent disponible. Rockstar : Newswire consulté le 13/12, page accessible mais sans nouvelle entrée GTA VI vérifiable ; la dernière nouveauté identifiée, le score de Justice, est déjà publiée. YouTube : chaîne officielle vérifiée, aucune vidéo GTA VI nouvelle identifiée ; Game Awards/Justice déjà couverts. Recherches publiques X et Instagram sans post original admissible ; résultats non exhaustifs. TikTok : accès direct limité par robots.txt, résultats publics sans publication originale datée et image d’origine contrôlables. Presse récente (data/presse.json, maj 13/12 10:53 UTC) consultée comme corroboration, aucun lien social/Rockstar/YouTube d’origine nouveau ; articles seuls non retenus. Aucune vraie image source nouvelle à associer ; aucun sujet ajouté."
+    },
+    {
+      "at": "2026-12-13T14:12:50+01:00",
+      "label": "Veille permanente · passage complet (étapes 1 à 7)",
+      "summary": "0 sujet ajouté. X : data/x_alertes.json figé au 5 décembre 2026 à 16:02 UTC, posts vides : aucune matière X utilisable. Presse : data/presse.json (maj 13/12 12:56 UTC, 70 articles) ne contient aucune publication sociale identifiable à reprendre ; un article de presse seul ne suffit pas. Aucun doublon, aucune publication ajoutée."
     }
   ],
   "coverage": {
