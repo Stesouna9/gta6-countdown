@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-12T23:40:33+00:00",
+ "maj": "2026-12-13T00:00:47+00:00",
  "articles": [
   {
    "gn": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUU5nQ1YzYVhGTFd0RVBxRWk5NGdSbzZVa0RueVVzdjlFQk1Na29LVXo2MWVTZVZodHd5S0xGVHprZFpRYmdEVDc0b0hadkdxbk1HcllvRDlJSElVcTRKcVJYdFJDSkowLUhXbWdJcHVRdlR0ekpOT3RoTC04dzFXZGpPbG5JQ3VvemV2LVNWZTE2dG90TEFUYTZhTlhhQzRHc1pyT295Q0l1cnQ5WnZZMDNMakpPQ1hqRlZXLXRFamlrUkNhRTlFeEdvUXp0V1pIUjhyaERqWndfSlUxVUE?oc=5",
@@ -7,7 +7,7 @@
    "d": "2026-12-12T23:03:02+00:00",
    "lang": "en",
    "t": "Final Fantasy 7 Revelation needs 250GB of SSD space, surpassing GTA 6's massive 212GB install size",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtRU1aVGFiVGlrOVktSTZiZFpVZ0w2S2FCYm00Q0xnRVRwU1RfMUhicmtnN2lBcjBaMVREOXljMFZ1ZkRPNWJDdE5yMjJ2aXhaNUNPMWhGRGZhQmVGcDlLSkNJUm0?oc=5",
@@ -27,7 +27,7 @@
    "d": "2026-12-12T22:02:03+00:00",
    "lang": "en",
    "t": "GTA 6 Is Just A Cozy Life Sim With Guns",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5CV0dOdnNFNVRDUE9RTThPZE1sUFhzX3BVLVZPY1NCRXBwSDgtZnAxdkpKR3J2TS1zdmMxYnRoVjhYOXZmZS0tZmg1WmJhMl9tVFFMbg?oc=5",
@@ -91,12 +91,28 @@
    "pub": ""
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMGNzdkN5UFEtMTVKeHlqWWZWbk0wellwSGIzTGRuWHp2amg3TmhPQ1A1eFFLY3BuLWJXMUM5UG1VaVh0czk5RWprUC1FLVBzOUVlaGhpMVRlZDlBcl9RTGFpdUlpcHRtdUxNY3BRemhyM0pSLV9Rc05MWVlZeFdBTVZMWVkxdEZRZm80Y0NtYlUtX0xzc2g2bllvNGNzSWpqY09KMFR4MUEyeDM0ei14RnBDeHFQdw?oc=5",
-   "s": "Men's Journal",
+   "gn": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdF9ucU93eVF1U3lKOXJHOFNWU2lOWWFQVGNoQVBFemZ4MjBiakUtZy15cG1ERElrQVk5a2RvV2tRVEw5b3RncV9qY0hRN24tLWp5cjJRLXRUXzZhRHhna2FzV2JrYmYyeFEzdFd5Nl9lZTEwcC05a1pDREFZc3hSYVQ5bGNlbjNraEJmNnBRUlBvX3dlM0lpY2ptSUNHRC03c3A4QUtFcU01TTg?oc=5",
+   "s": "Yahoo",
    "d": "2026-12-12T20:36:40+00:00",
    "lang": "en",
-   "t": "Def Leppard’s Phil Collen Plays Guitar Solo on Justice’s GTA 6 Score Closer",
-   "erreur": "HTTP Error 403: Forbidden"
+   "t": "Def Leppard's Phil Collen Plays Guitar Solo on Justice's GTA 6 Score Closer",
+   "erreur": "429 : passage suivant"
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1JVlNfS1ZyZzJLcENfeUJ3NmFoMVVpTU1xUVhSN3BHb2ppcTBxd1pzeUxOV3J1NWNiSzZEUWRYOEh6aEQ4Z0p2d1I0S1h4Rkp3ZlpUT0N2QWZ3SVdFUC1FX0pGTWNwQ2FrMFZFVmRSYjRrNVk3b05nM0x4Wko?oc=5",
+   "s": "AOL.com",
+   "d": "2026-12-12T20:36:40+00:00",
+   "lang": "en",
+   "t": "GTA 6 Fans Are Getting a Nostalgic Rock Treat From Def Leppard in the Game's Finale",
+   "erreur": "429 : passage suivant"
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOa3UxaEpXdEVGQThfUGNLa1hfZTdLWnpzT1ZLeXpNRC0wYWZRRE0tdlJUTEpGcDNCalljcUsyT2hLUmZnSks0TkYxdTQ0bTBhSnJaNk1SYlNpRm5xWi1DSy1iQUFyYS1sbF9rWE5icXlXQWRGZWU1dHRnejE2SEdaT0l5cGhpZS03R1E?oc=5",
+   "s": "OpenCritic",
+   "d": "2026-12-12T20:15:00+00:00",
+   "lang": "en",
+   "t": "GTA 6 Has Its Own Version of the Swingset Glitch",
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1qY2dnOUNYM3hRWnVJcjZidEg3LVlYTnJWTUNEMmpvWGl3VHY5VUt6ZXQwTGRjN21nbjAxQmV1d3R3bFdqcnJNaTR5ZWdPOU1VRFFlcms0UW9FRUFGR1hMUG1YeXZFclE?oc=5",
@@ -140,7 +156,7 @@
    "d": "2026-12-12T19:39:28+00:00",
    "lang": "en",
    "t": "How is a Metacritic score calculated? Why one 7/10 dropped GTA 6 from 99 to 98",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUkd4V0Uya3pDdGJRWXhOdFVnNmtVaV9LOXljZmY3SU5xeG03MVFfaDYxSzFYdFJOeXNzUnIxSXlZT3NfMzVBaUxJakpqMmpEakZ2VEk5dzBSMlVLV0QxaWRZVGhyb1FaOFhzWGJhRjZKczdnaEh0eURVLTNQdDN2STNB?oc=5",
@@ -203,36 +219,12 @@
    "pub": "2026-12-12T18:08:34Z"
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcnN0cnFNbHVVTVVlbTdSR1FSOUV6RjV6QlBtQTlNZkpKM1FxYlBKNGVyTGIyb3poc3ExN2JpWkdtMHByLWQ2ZHlzM0hPR1JSMklPUzlfLVVoVGs5LTAwNVJ6eGpVZmo1bHlGY0pIYU9wWjZMek5GWTNmSG4xa3dSQ1BacVgtXy1pLXZ4b2pyMWplS1ZDWVlhbzlFNkdjcktBanh4cVdZOEtGa1hD?oc=5",
-   "s": "finchannel",
-   "d": "2026-12-12T17:54:24+00:00",
-   "lang": "en",
-   "t": "GTA 6 Metacritic Score Falls to 98 After a Single Mixed Review - FINCHANNEL",
-   "u": "https://finchannel.com/gta-6-metacritic-score-falls-to-98-after-a-single-mixed-review/144965/gaming/2026/12/",
-   "img": "https://finchannel.com/wp-content/uploads/2026/11/Rockstar-Games-published-new-GTA-6-patch.jpeg",
-   "chapeau": "GTA 6 Metacritic Score Falls to 98 After a Single Mixed Review",
-   "txt": "",
-   "pub": "2026-12-12T17:47:13+00:00"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1EN3ZuME83bzNTbTh0N0ItQWg3dkJqSzZwWEFuRmdSUzBFQXZPdmV1WkR0LUNraTlndlgwZllmUnhEWTNsV1pSOUZOcTdDVUtyMWZDTHJLbzNoVzVYRnNBQUVubW1VOVdBLVA1SmJ0THY?oc=5",
-   "s": "SVG",
-   "d": "2026-12-12T17:00:00+00:00",
-   "lang": "en",
-   "t": "5 Best Lucia Hairstyles In GTA 6, Ranked - SVG",
-   "u": "https://www.svg.com/2339441/best-lucia-hairstyles-gta-6-ranked/",
-   "img": "https://www.svg.com/img/gallery/5-best-lucia-hairstyles-in-gta-6-ranked/l-intro-1796746758.jpg",
-   "chapeau": "We think Shoulder Length Swept Back is the best Lucia hairstyle in \"GTA 6.\" Check out our ranked list for why, alongside other top picks.",
-   "txt": "Rockstar Games/Zak Wojnar Follow SVG on Google: Add to favorites Back in the 2000s, \"Grand Theft Auto: Vice City\" had a commercial for Sissy Spritz that stated, \"The key to feeling great is looking great, and the way to look great is to have great hair.\" That game, released in 2002, was commenting on the culture of 1986, but that message still rings true, even today.\nIn \"Grand Theft Auto 6,\" the action returns to a rebooted version of Vice City in the present day. The protagonists this time around are Jason Duval and Lucia Caminos , a pair of thieves looking to raise enough money to get out of the criminal lifestyle forever.\nRegardless of how their quest plays out over the course of the game and its multiple endings , Jason and Lucia are going to do it with style. You can visit barbershops and hair salons dotted all over the state of Leonida to customize their hairdos. Some styles are only available at certain shops, which adds extra incentive to explore the world and experiment. With that in mind, let's take a break from \"GTA's\" usual cops-and-robbers madness. Instead, let's get creative and take a look at some particularly chic hairstyles for Lucia.\nRockstar Games/Zak Wojnar Sometimes, a little accessory can go a long way, even if it's something as simple as a nondescript hairpin. The Wavy Side Part & Gold Pin style is a shoulder-length 'do with a great, voluminous wave across one side, but with a gold hairpin adding asymmetry and flair. It can be found at any Oomph! hair salon.\nIf you adorn Lucia with gold hoop earrings, they pair particularly well with the gold pin. The wave covers just a little bit of her face, giving her the allure of a film noir moll from the 1940s. It's also not a tremendously high-maintenance haircut by Lucia's standards and quite easy to replicate in real life.\nThis style also plays well with the advanced hair physics of \"GTA 6.\" If one of Lucia's hairstyles is too long, it can get a little bit janky with Rockstar's next-gen hair tech, but that's not a problem with this haircut. It's just the right length to flow wildly in the wind while still retaining its shape. Just like in real life, voluminous hair is the best hair.\nRockstar Games/Zak Wojnar Without getting into spoilers, \"GTA 6\" has some of the best Latin American representation ever seen, not just in a video game, but in popular fiction in general. Lucia's actor, Manni L. Perez, has absolutely earned all the praise she's received for her performance, including an acting nomination from The Game Awards.\nThat representation doesn't stop with Lucia's acting, writing, and interactions with other characters. It also extends to her hair. Latin hair can run the gamut, but Lucia's head is a dense field of thick strands of dark hair. Contrast her with Jason, who has visibly thinner strands of lighter-colored hair. While thicker hair can sometimes be a bit unwieldy, it's also versatile and capable of great feats, like the Clasped Bun & Wavy Bangs style, which can be purchased at any Oomph! salon.\nThis style is a lot of fun and effortlessly walks the line between casual and formal. The bangs are wild, but deliberate, and the pulled-back mass of hair behind them is loosely gathered in a bulky claw clip that offers the control but not the rigidity of a ponytail. Plus, the way the bangs frame the ears makes it a great style to pair with some expensive earrings.\nRockstar Games/Zak Wojnar \"Grand Theft Auto 6\" is predominantly set in Vice City, but Lucia isn't a Leonida native; she's from Bohan, Liberty City. If you're a \"GTA\" enthusiast, you know that Liberty City, featured in 2008's \"Grand Theft Auto 4,\" is Rockstar Games' stand-in for New York. Bohan is analogous to The Bronx, which explains Lucia's accent.\nThere are a couple of hairstyles that lean into Lucia's Liberty City roots, most notably the Loose Bun & Stray Curls, available at Au Courant barbershops. While the abundance of hair product and subsequent glossiness might be a little too much for some, it fits Lucia's character perfectly. Throw in the wispy-but-deliberate loose locks that beautifully frame her face, and the result is one of Lucia's best looks.\nIn the story, Lucia has been locked up in jail for a few months due to armed robbery. When she gets out, she's effectively stuck in the greater Vice City era. It makes sense for her to rock a classic Bohan hairdo to remind her of home while she strives to build a better future ... Or at least scrape a few dollars together.\nRockstar Games",
-   "pub": "2026-12-12T17:00:00+00:00"
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNmxrcTdfMnRUZ0hIbmZXMUxJWWRNWUxrQ0lQaW00a0tKR0NzTGxTVGFUVHpmRDNjOGNLNmlTZmpLMjZ0Mno2QTRKREFfUi1VbWlwemozbHh6SUlpMnFMaUtPa21fZTZoNUc4QThHUEYtQk45cXB6cVFkS1B2M1lxU0huTFY0dEV0cHpUSkt2WW9LOGt6RWROV0JlNmRtTFF0VEtvSzJoOUdQYWM3QUpGek1DYU8tNzRfbkhnNkk1TWFSLTJMMm1qd3Rn?oc=5",
    "s": "JeuxVideo.com",
    "d": "2026-12-12T16:15:09+00:00",
    "lang": "fr",
    "t": "Quel est cet étrange journal découvert par les joueurs dans GTA 6 ? Le mystère s'épaissit",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "HTTP Error 429: Too Many Requests"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mV0JyZFMyVFhqTXpydk5MVVFlWkE1aFlnNVZFb29Db3F0NkYxemJQbG9jWWl3VW1fTFp2cTI4MjMwVW1JNUo2Q1lOT2Z1aDRVX3dWU2FfdW90amtreXZZakJkZE1jZkVWQnc?oc=5",
@@ -289,7 +281,7 @@
    "d": "2026-12-12T15:00:07+00:00",
    "lang": "fr",
    "t": "Ils me rendent fou ! Les PNJ de GTA 6 ne se laissent plus faire, et ça change complètement l'expérience",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZE13R01uV3JWMlhPZUxfcDRQaW85SzQ5eWFoWjFsZTFuMHlUcGNHYW53V2tReTlHRGkwTkxfeGxRUXJIallFZG55T1poZlNqYzM5cEFnVjNpX2MwRWZ2ZFVvX0hFZFBPSmUzQkNaLTBsY0VmWUUtcEVDOGtHNDhBczRCZWdiQ0x4VVhLYnZoZnV4ZFBJemozQnVlbVlkNUlGMnB2YnlnOGtpa3JiQnRERzBwQ0pvTFBEcXU5SjFkRQ?oc=5",
@@ -297,11 +289,7 @@
    "d": "2026-12-12T14:15:25+00:00",
    "lang": "fr",
    "t": "GTA 6 Online : le multijoueur pourrait attendre 2027",
-   "u": "https://karlobag.eu/fr/technologie/gta-6-online-pourrait-arriver-a-l-ete-2027-ou-plus-tard-rockstar-poursuit-le-dev-d06an/",
-   "img": "https://karlobag.eu/images/upload/5d0ma.jpg",
-   "chapeau": "Selon des sources citées par Kotaku, GTA 6 Online est toujours en développement et pourrait arriver à l'été 2027 ou plus tard. Rockstar n'a rien confirmé.",
-   "txt": "",
-   "pub": ""
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbEM4QkZrUEdMc25mLXJkT0lfTlZxdUFRLTZ6dEVOdzJCbVNrVzNNU2FfTmpWa3dpUkFoVUw1bTRfOFQ0SnpFcF9VRXdiN2ZPQ3NWWGo3VDlOaXFNcWN3eVJfZklNWnlmN1NaeFdXNmxHYWY2SFJ1S05yZlViWnVyUWFoUmRVMUdjMTBjVjQ5anEzNmw0bGU4WGxiZlNZT3c?oc=5",
@@ -309,7 +297,7 @@
    "d": "2026-12-12T13:40:18+00:00",
    "lang": "fr",
    "t": "La note de GTA 6 sur Metacritic tombe à 98 après un test noté 7/10",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9yM1EtdWY4Ymduc2ZjOXVkQmVqQ2RCcThWbWZnX3BUd2lNYngyX2NRemlyX3lDb0JYM1hLSkxodXY2TE9TV3kyaG1jZzA0RXc?oc=5",
@@ -329,7 +317,7 @@
    "d": "2026-12-12T12:40:10+00:00",
    "lang": "fr",
    "t": "Mocassin d'eau GTA 6 : Où trouver cet animal à chasser pour Bret ?",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNT0ZKcG1MMVBHam9FSVVSRHZtaDFGNGtCMXZMaUJQVWJQb0RfVEszYUhweVM3TUY2bk9jb2o1SzBKbi1EQlk2eXZZX2FFUEFtb2VfSzgyTVJYVVExbk5iMEhmdko0dkRCbFBXTWo0bXVUU0FIbXBRcllfNjVFbmhURGR2QVBlY05FU1c2YlhXa3RlQ2g5QTMxalduMnluRWNMSFdKWXlHVDNnd2hkQU1CLUxocWM2ZDYwdWRGQkIxRXFyVXJyaEpkeHViT002VEFTeUlEMGNjaGRuYTNMZTc3N3J3MHc?oc=5",
@@ -375,7 +363,7 @@
    "d": "2026-12-11T21:25:57+00:00",
    "lang": "en",
    "t": "CYBERLEEK-USD Interactive Stock Chart | CyberLeek USD Stock - Yahoo Finance",
-   "erreur": "HTTP Error 404: Not Found",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -423,7 +411,7 @@
    "d": "2026-12-10T13:59:22+00:00",
    "lang": "en",
    "t": "GTA VI Release Sparks a New Wave of Malware",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -510,11 +498,7 @@
    "d": "2026-12-08T16:57:16+00:00",
    "lang": "en",
    "t": "GTA 6 on PC Rumors: What to Expect and What's Just Hype",
-   "u": "https://uk.pcmag.com/pc-games/168452/gta-6-pc-rumors-what-to-expect-whats-just-hype",
-   "img": "https://sm.pcmag.com/t/pcmag_uk/news/g/gta-6-on-p/gta-6-on-pc-rumors-what-to-expect-and-whats-just-hype_uebv.1200.jpg",
-   "chapeau": "PC gamers won't be shut out of Vice City forever, but that's little consolation for those without an Xbox or PS5. Here's what we know so far about a PC launch for GTA 6.",
-   "txt": "",
-   "pub": "2026-12-08T16:57:16+00:00",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -523,7 +507,7 @@
    "d": "2026-12-07T08:34:37+00:00",
    "lang": "fr",
    "t": "Des fans recréent la carte de GTA 6, y compris les zones supprimées, d'après la fuite de 2022",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -584,7 +568,7 @@
    "d": "2026-12-05T13:48:19+00:00",
    "lang": "en",
    "t": "These ‘GTA 6 Online’ Leaks Can’t Be Trusted But Do Raise A Key Question",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -593,7 +577,16 @@
    "d": "2026-12-05T10:04:51+00:00",
    "lang": "en",
    "t": "Licensable picture: GTA IV, Cyberleek And Netflix Photo Illustrations",
-   "erreur": "HTTP Error 401: Unauthorized",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOFdSVy1RcUM5SFFkTzlFMVExb213TkduTlVoelgwUU9yeTZsRzN5Q1lSNUlVTWpUZHBrQnZVcXhWTE9fNkJYMjVNWEh1WDd2TXItWlRBUEcyOWM0Y3lteTRoSkRHTzh2R1hUSGE1eVFWQWhnSUhRa1ZaWDBFVTFHb19Pdm0?oc=5",
+   "s": "Insider Gaming",
+   "d": "2026-12-04T11:02:22+00:00",
+   "lang": "en",
+   "t": "Where To Find Lucia’s Original ‘Leak’ Outfit in GTA 6",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -602,11 +595,7 @@
    "d": "2026-12-04T06:52:00+00:00",
    "lang": "fr",
    "t": "Cours du CyberLeek aujourd’hui | Cours du CYBERLEEK en direct, graphique et données de marché",
-   "u": "https://www.binance.com/fr/price/cyberleek",
-   "img": "",
-   "chapeau": "",
-   "txt": "",
-   "pub": "",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -619,19 +608,6 @@
    "img": "https://www.notebookcheck.biz/fileadmin/Notebooks/News/_nc5/GTA6LuciaJasonCouples.jpg",
    "chapeau": "Jamais deux sans trois ? Rockstar a en tout cas envisagé un autre personnage jouable en plus de Jason et Lucia. L’un des codirecteurs du studio a expliqué comment l’équipe en est venue à centrer l’intrigue de GTA 6 sur un couple. De son côté, un dataminer a découvert des ressources du jeu qui auraient pu appartenir à un troisième personnage non identifié.",
    "txt": "Si la relation entre Jason et Lucia domine l’ intrigue de GTA 6 , le jeu a bien failli avoir un troisième protagoniste. Rob Nelson, coresponsable du développement chez Rockstar North , a récemment confirmé que le studio avait envisagé un autre scénario. Un joueur vient de repérer, dans des fichiers du jeu ayant fuité, des éléments qui pourraient correspondre à ce personnage.\nDans une nouvelle interview accordée à Slant Magazine , Rob North a révélé que le scénario avait bien failli reprendre la formule de GTA 5 . L’une des idées était de proposer à nouveau trois personnages entre lesquels les joueurs auraient pu alterner . Chacun aurait « mené une vie distincte, mais liée à celle des autres ». Le studio a ensuite envisagé de se concentrer sur un seul héros avant d’explorer la dynamique de couple entre Jason et Lucia.\nCes déclarations sont intervenues peu après une découverte allant dans le même sens, faite par un membre de GTAForums . En fouillant dans la version de GTA 6 datée du jour de sa sortie , HeySlickThatsMe a repéré des fichiers nommés « (player_three) ». Parmi ces éléments figuraient deux textures de visage représentant le protagoniste potentiel à deux âges différents.\nL’auteur de la publication est aussi tombé sur des vêtements , dont une chemise hawaïenne bleue inspirée du mappage UV de Michael dans GTA 5 . Le personnage disposait aussi d’une autre tenue composée d’un débardeur, d’un pantalon bleu marine et d’une chemise blanche. Certains de ces vêtements avaient déjà été révélés lors de la tristement célèbre fuite de GTA 6 en 2022 .\nUne capture d’écran du PDF Americas Camera, un document des développeurs, semblait montrer un homme portant un haut bleu similaire. On distinguait aussi un pantalon bleu marine, des chaussures marron, des lunettes et une montre. Bien que sa tête soit absente, une texture de masque facial ornée d’une cicatrice pourrait provenir d’ Arthur Morgan dans Red Dead Redemption 2 .\nRockstar pourrait introduire plus tard ce protagoniste mis de côté. Jason Schreier, journaliste bien informé de Bloomberg, pense que le studio prévoit de lancer du contenu solo dans le cadre d’une « extension parallèle ». Cela dit, les nouvelles missions pourraient plutôt s’appuyer sur l’intrigue principale de GTA 6 , centrée sur Jason et Lucia. Les scénaristes ne sont pas tenus par la fin de la campagne s’ils situent l’action à une autre époque.\nIl est peut-être plus probable que le personnage player_three révélé par la fuite fasse son apparition dans un mode multijoueur . Rockstar n’a pas fixé de date de sortie pour une suite à GTA Online , mais selon les rumeurs, elle pourrait arriver dès le premier trimestre 2027.\nCompte X de Videotech , Slant Magazine , HeySlickThatsMe@GTAForums",
-   "pub": "",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTEpiRUU1TWtpY283aEVGazNoM1FkR210Q25pMFNUS0R6b0d2b2NwZGctSzZnaVJCSi15bnlYYU1JMVg2MGlwd3V5SGFCRkpQek1SNENQUzBvYzV3cWxLWUMyNTdBdnVKbU5XRmJad0tWa01UQ3h3TXc1aVA1N3c4cVNiQjdOV1l3aktkMXlPd1pHZzFTazhESWlwc0FOXzBCblJQQWtrRElUM1NPUXVMRjlza1M0T29mUzhXdVJiREh3dw?oc=5",
-   "s": "Notebookcheck",
-   "d": "2026-12-03T08:00:00+00:00",
-   "lang": "en",
-   "t": "GTA 6 leak reveals assets for 3rd protagonist who nearly joined Lucia and Jason",
-   "u": "https://www.notebookcheck.net/GTA-6-leak-reveals-assets-for-3rd-protagonist-who-nearly-joined-Lucia-and-Jason.1467031.0.html",
-   "img": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/GTA6LuciaJasonCouples.jpg",
-   "chapeau": "Three may be a crowd, but Rockstar workshopped another playable option besides Jason and Lucia. The studio’s co-lead described how the studio arrived at the couples-oriented GTA 6 story. Meanwhile, a dataminer found assets that could have belonged to an unidentified third character.",
-   "txt": "While Jason and Lucia 's relationship dominates the GTA 6 story , the game almost had a third protagonist. Rockstar North co-development head Rob Nelson recently confirmed the studio considered a different narrative. Now, a gamer has discovered possible assets for the character in a datamine leak.\nIn a new Slant Magazine interview , Rob North revealed how the story nearly followed the GTA 5 formula. One idea was three characters players could switch between again. Each personality would have “lived connected but separate lives.” The company then contemplated focusing on a single hero, before eventually exploring a couple’s dynamic with Jason and Lucia.\nThose comments came shortly after a GTAForums poster made a related finding. In the GTA 6 release date build , dataminer HeySlickThatsMe located files labeled “(player_three).” Among the assets were two face textures, depicting the potential protagonist at a younger and older age.\nThe poster also stumbled upon clothing , including a blue Hawaiian shirt inspired by Michael 's UV mapping in GTA 5 . Alternatively, the character possessed a tank top, navy pants, and a white shirt. Some of these items were actually exposed in the infamous 2022 GTA 6 leak .\nFrom the Americas Camera PDF developers’ document, one screenshot appeared to show a man with a similar blue top. Navy pants, brown shoes, glasses, and a watch were also visible. Although his head was missing, a face mask texture with a scar may have been derived from Arthur Morgan in Red Dead Redemption 2 .\nRockstar could introduce this shelved protagonist in the future. Bloomberg Insider Jason Schreier believes the studio plans to launch single-player content as part of a “ sideways expansion .” Still, new missions may instead build on the core GTA 6 story of Jason and Lucia. Writers aren’t restricted by how the campaign ended if they shift time periods.\nPerhaps more likely is that the leaked player_three surfaces in a multiplayer mode . Rockstar hasn’t pinpointed a release date for a GTA Online sequel , but it’s rumored to arrive as early as Q1 2027.\nVideotech X account , Slant Magazine , HeySlickThatsMe@GTAForums",
    "pub": "",
    "cyberleek": true
   },
@@ -823,11 +799,7 @@
    "d": "2026-11-24T08:52:08+00:00",
    "lang": "en",
    "t": "GTA 6 on PC: What Is Behind the Cyberleek Leak",
-   "u": "https://space4games.com/en/games-en/gta-6-pc-version-cyberleek-exe-leak/",
-   "img": "https://space4games.com/wp-content/uploads/gta-6-pc-cyberleek-header.jpg",
-   "chapeau": "GTA 6 PC: Cyberleek released the missing EXE for the leaked Xbox build. What is known, why it does not run and what we warn you about.",
-   "txt": "",
-   "pub": "2026-11-24T08:31:00+00:00",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   }
  ]
