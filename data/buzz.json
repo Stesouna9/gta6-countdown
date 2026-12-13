@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-13T14:12:50+01:00",
+  "updated_at": "2026-12-13T16:12:36+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -10133,6 +10133,11 @@
       "at": "2026-12-13T14:12:50+01:00",
       "label": "Veille permanente · passage complet (étapes 1 à 7)",
       "summary": "0 sujet ajouté. X : data/x_alertes.json figé au 5 décembre 2026 à 16:02 UTC, posts vides : aucune matière X utilisable. Presse : data/presse.json (maj 13/12 12:56 UTC, 70 articles) ne contient aucune publication sociale identifiable à reprendre ; un article de presse seul ne suffit pas. Aucun doublon, aucune publication ajoutée."
+    },
+    {
+      "at": "2026-12-13T16:12:36+01:00",
+      "label": "Veille permanente · passage complet (étapes 1 à 7)",
+      "summary": "0 sujet ajouté. X : data/x_alertes.json toujours vide (posts : [], maj 5 décembre 2026 16:02 UTC) : aucune matière X utilisable. Presse : data/presse.json (70 articles) sans publication sociale ni post officiel non listé ; un article de presse seul ne suffit pas. Rien ajouté."
     }
   ],
   "coverage": {
