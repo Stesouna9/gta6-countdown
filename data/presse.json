@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-13T05:07:13+00:00",
+ "maj": "2026-12-13T05:27:28+00:00",
  "articles": [
   {
    "gn": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNZGJnNGpBY3lpMTBuS3pOa2NrMVhlYTlqWThBQ2ltTWpsUl9ibV85bWtoV213NHJiSHFtM0tUSUJKbW9GQTVYWGFZek56ZTY1OHlMQVZvOHBLallhQlhYUkpzQlJMcFVzTEpuT19RMTFzWmVjTk1OMTl5OTB3ekREM2lRT3FyLTNuR1Izb2ZxV3BLR0IwX1FZcUJHd0V2eDQ1R2dpd05MWUlNbm1oUzY5amV4cWxULUhTOUk1TVlXU1Blb1U1WkQ3czRmX2xsX1B2aHBHRUZma2UtRlJrYTlENnhpVW1qSEZldW54MjZaemV4VmQtZlBPX1Z1dHNRN3JMUjVzNjlYTUo0UHVsaGl3WTF0SEFVcF9WOWJGMHVJM3g1NDEteHQ0R3c1akEwdndxYkUyUU5feHJkSmRfM1E?oc=5",
@@ -7,7 +7,7 @@
    "d": "2026-12-13T04:33:02+00:00",
    "lang": "fr",
    "t": "Ce dimanche 13 décembre 2026, Electro Dépôt épuise les stocks de ces 3 accessoires PS5 à moins de 30 € pour les joueurs GTA 6",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "HTTP Error 429: Too Many Requests"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1S2FtaGUxeF91cE1GdFhBem9SdDAxZlNHLXpKU0JJM052aHp3eWs2UVd4YzBBOGh0M1ZBaFhqdHVJR0RIUG9qVTNwYUs5OXVHd1pkRGVsNlBQTGM0bExZ?oc=5",
@@ -99,7 +99,7 @@
    "d": "2026-12-12T23:03:02+00:00",
    "lang": "en",
    "t": "Final Fantasy 7 Revelation needs 250GB of SSD space, surpassing GTA 6's massive 212GB install size",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtRU1aVGFiVGlrOVktSTZiZFpVZ0w2S2FCYm00Q0xnRVRwU1RfMUhicmtnN2lBcjBaMVREOXljMFZ1ZkRPNWJDdE5yMjJ2aXhaNUNPMWhGRGZhQmVGcDlLSkNJUm0?oc=5",
@@ -119,7 +119,7 @@
    "d": "2026-12-12T22:02:03+00:00",
    "lang": "en",
    "t": "GTA 6 Is Just A Cozy Life Sim With Guns",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5CV0dOdnNFNVRDUE9RTThPZE1sUFhzX3BVLVZPY1NCRXBwSDgtZnAxdkpKR3J2TS1zdmMxYnRoVjhYOXZmZS0tZmg1WmJhMl9tVFFMbg?oc=5",
@@ -248,7 +248,7 @@
    "d": "2026-12-12T19:39:28+00:00",
    "lang": "en",
    "t": "How is a Metacritic score calculated? Why one 7/10 dropped GTA 6 from 99 to 98",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFByeXFRTDVPZy1NYksyMlVLZmw4U01FX2Fta2ZQUnhhVW5uTXk2ams5aHBVWEJBNjRTZFI4ZGNYOWtoVllaR1JWZ09IOW5sQTk3RGE5TS1PNVI2dUNIbzk0UA?oc=5",
@@ -280,7 +280,7 @@
    "d": "2026-12-12T16:15:09+00:00",
    "lang": "fr",
    "t": "Quel est cet étrange journal découvert par les joueurs dans GTA 6 ? Le mystère s'épaissit",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mV0JyZFMyVFhqTXpydk5MVVFlWkE1aFlnNVZFb29Db3F0NkYxemJQbG9jWWl3VW1fTFp2cTI4MjMwVW1JNUo2Q1lOT2Z1aDRVX3dWU2FfdW90amtreXZZakJkZE1jZkVWQnc?oc=5",
@@ -332,24 +332,20 @@
    "pub": "2026-12-12T16:10:00+01:00"
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZHRkTnVyOGFtcEFobW9mMDFyX3NsZExqUjJnM21acGpvVjVGTy0xY2pkUS02emhXMURNSjFOUFY0b3dXdzZXck5XekREb1hjbDZneGs5M0Z6azA1LVJEdVFXRVgzOXhvTWxaMEpGajMxMktuTVNEM0REN1VFZEFkeXIyRXc?oc=5",
-   "s": "Begeek",
-   "d": "2026-12-12T15:00:46+00:00",
-   "lang": "fr",
-   "t": "GTA 6 transforme Jason et Lucia en Mario et Luigi",
-   "u": "https://www.begeek.fr/gta-6-transforme-jason-et-lucia-en-mario-et-luigi-444062",
-   "img": "https://www.begeek.fr/wp-content/uploads/2026/12/gta-6-mario-luigi.webp",
-   "chapeau": "Un easter egg bien planqué de GTA 6 permet de récupérer deux casquettes inspirées de Mario et Luigi. L’astuce est simple, encore faut-il aller au bon endroit.",
-   "txt": "Un easter egg bien planqué de GTA 6 permet de récupérer deux casquettes inspirées de Mario et Luigi. L’astuce est simple, encore faut-il aller au bon endroit.\nDans GTA 6 , vous pouvez récupérer deux casquettes secrètes qui sentent très fort l’hommage à Mario et Luigi . Et pour une fois, la manip n’a rien d’un casse-tête de speedrunner.\nLa récompense, ce sont deux accessoires inspirés de l’univers Nintendo , mais revus façon Rockstar Games . Au lieu d’un M et d’un L, le jeu propose une casquette violette avec un J pour Jason , et une autre, turquoise, avec un L pour Lucia . Les deux personnages peuvent porter les deux, mais l’idée saute aux yeux.\nLe parallèle n’est pas subtil, et c’est justement ce qui le rend sympa. D’un côté, Mario et Luigi , duo historique du jeu vidéo. De l’autre, Jason et Lucia , les deux héros de GTA 6 . Un easter egg tout bête, mais bien vu.\nIl faut filer dans Lummox County , plus précisément à Moreau , dans la partie nord de la carte de Leonida . La zone à viser se trouve dans la portion basse de Moreau , près d’un bâtiment en briques détruit.\nCe coin fait partie d’un ensemble de ruines au bord de la rivière, identifié comme Lawton Co. Paper Mill . Une fois l’endroit repéré sur la carte, vous gagnez du temps. Parce que oui, il y a un peu de marche dans les bois, mais rien de méchant.\nÀ l’intérieur, les ruines sont abandonnées, avec de quoi comprendre que des locaux viennent y fumer. Il faut récupérer de la weed sur place, ou en avoir déjà sur soi, puis utiliser un bong mystérieux posé près d’une boîte d’argent. Là, une cinématique démarre et un bloc flottant apparaît au-dessus des murs en ruine.\nEnsuite, il faut grimper sur les hauteurs en mode petit passage de plateforme, se placer sous le bloc, puis faire un saut vertical pour le percuter avec la tête, comme dans Super Mario Bros. . Le bloc disparaît dans la fumée, une fanfare familière se lance, puis les deux casquettes tombent aux pieds du personnage. Clairement, le gag est complet.\nPetit détail utile, certains joueurs disent que le bloc ne se montre pas en pleine journée. Le meilleur créneau semble être le coucher du soleil, avec assez de lumière pour grimper sans galérer. Et si vous tombez, les dégâts restent faibles. Risque minimal.\nLes récompenses s’arrêtent là. Pas de succès, pas de trophée, pas d’objectif de complétion caché. Vous débloquez simplement les casquettes, que vous pouvez porter tout de suite ou garder dans votre garde-robe.\nBon, ça peut sembler léger. Mais c’est aussi ce qui marche. Cet easter egg existe juste pour le plaisir de la référence, sans carotte artificielle derrière . Et dans un jeu qui adore les clins d’œil, celui-là a un vrai charme de vieux bonus qu’on raconte aux potes après l’avoir trouvé.\nRédacteur sur Begeek.fr depuis 2014, passionné par les jeux vidéo, les séries TV et le cinéma.\nUne erreur dans cet article ? Nous apportons le plus grand soin à chaque article et nous appuyons sur des sources fiables. Personne n'est à l'abri d'une erreur : si vous en repérez une, signalez-la , nous la corrigerons au plus vite.",
-   "pub": "2026-12-12T16:00:46+01:00"
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbVZ4WFVTOERnMmoxaGJ0eEcydHJfeUxRNE1JcU4wV3AzSEQwTXRmaGJBODRkNExjTlprbURxN1Z2czhWdldCOTRWTWg4UmZfTF8wbVN5LTFDTE1QbzJqN0xGS0dscmQyWmJBX1NaaDNWU28xbjcyek1Ec1VxU1J6NVViUzNBYkhBY2xBSmViOFlnbXd2aXQzeHJsbFg2b3QyY2N1UTlwNUVnakdqY1RLWkF6QVpuZFo4dWE5dHloR1ExSkxFOEgtTWp2eV9kWnUxMG12YUh1Z2dsdjg?oc=5",
    "s": "JeuxVideo.com",
    "d": "2026-12-12T15:00:07+00:00",
    "lang": "fr",
    "t": "Ils me rendent fou ! Les PNJ de GTA 6 ne se laissent plus faire, et ça change complètement l'expérience",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZE13R01uV3JWMlhPZUxfcDRQaW85SzQ5eWFoWjFsZTFuMHlUcGNHYW53V2tReTlHRGkwTkxfeGxRUXJIallFZG55T1poZlNqYzM5cEFnVjNpX2MwRWZ2ZFVvX0hFZFBPSmUzQkNaLTBsY0VmWUUtcEVDOGtHNDhBczRCZWdiQ0x4VVhLYnZoZnV4ZFBJemozQnVlbVlkNUlGMnB2YnlnOGtpa3JiQnRERzBwQ0pvTFBEcXU5SjFkRQ?oc=5",
+   "s": "KarloBag.eu",
+   "d": "2026-12-12T14:15:25+00:00",
+   "lang": "fr",
+   "t": "GTA 6 Online : le multijoueur pourrait attendre 2027",
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZXlXcG5UNDdTcVVGd1NpSGNYTm51ajg4b2J6U1otUXV5dHhZYVZ5bGVMM1l2YzRlelNGODU1RGQ5UkF6WEp3U2RPV0pQdHZxODBJSmpjVEh1VzFqNEpEXzY1SzcxVkxzNW5NNGY4d2l3NndpTlB2THNma096cjFHQ3VWVzVOek5wZ2haVU8tZnk2Zw?oc=5",
@@ -396,20 +392,7 @@
    "d": "2026-12-11T21:25:57+00:00",
    "lang": "en",
    "t": "CYBERLEEK-USD Interactive Stock Chart | CyberLeek USD Stock - Yahoo Finance",
-   "erreur": "HTTP Error 404: Not Found",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUDN1ZE9EaDltWlQ0ME1vMDZyNlh2WThpMUJ6d2o5LTlpUDZOUFpxdERtWXNxLWxzQmRqd0Q3MS1NZDhaQnJyZGZ1U1Y5RUVWUTgtWkFNNjRKVXM2SHlwQ0JuMnNBT3ZIN1h2eFlXdWU5c3lNUU1YNjQ3T2U2cEZDZFYxbzFOUmIyU3pkbW9LcllHQlltRzNKLVltdEhOeG8?oc=5",
-   "s": "shattered.io",
-   "d": "2026-12-11T16:50:44+00:00",
-   "lang": "en",
-   "t": "David Jones Data Leak: 6 Data Types Exposed, Count Unknown",
-   "u": "https://shattered.io/david-jones-cyber-leak-customer-data-six-data-types-count-unconfirmed-dec-11/",
-   "img": "https://shattered.io/wp-content/uploads/2026/12/david-jones-cyber-leak-customer-data-six-data-types-count-unconfirmed-dec-11-img13.webp",
-   "chapeau": "David Jones data leak exposed names, emails, birth dates and purchase history. Card data was not stored. Customer count unconfirmed. What to do now.",
-   "txt": "Photo: DaHuzyBru, CC BY-SA 4.0, via Wikimedia Commons Australian retailer David Jones disclosed on December 11, 2026 that someone gained unauthorised access to its customer information system. Reuters reported that the exposed data includes names, email addresses, postal addresses, phone numbers, dates of birth and historical purchase details. The company has not said how many customers are affected, and it has not named who is behind the intrusion.\nThat makes the David Jones data leak a classic mid-sized retail breach: no card numbers, but a profile-rich dataset that fraudsters can use for weeks. David Jones said credit-card details were not stored in the affected system. It also suspended in-store redemption of rewards vouchers that customers received by email, and it forced a password reset on customer accounts.\nThe disclosure lands in a rough week for Australian consumer brands. Our earlier coverage tracked how Woolworths halted online orders four days after a 14 million record breach , and the David Jones notice adds another household retail name to the list. Nothing in the reports ties the two incidents together, so treat them as separate events until someone shows otherwise.\nGoogle · Preferred Sources Don't miss new tech stories on Google\nAdd Shattered once in the Google app and our stories show up in your news suggestions.\nThe confirmed facts are short. David Jones reported unauthorised access to a customer information system. The company said it spotted the problem after detecting unauthorised activity, and it described its response in three moves: suspend certain voucher redemptions, require password resets, and contact affected customers directly.\nIn a statement relayed in the coverage, the company said: “The incident was identified following the detection of unauthorised activity in the system.” That sentence matters for one reason. It tells readers the company’s own monitoring, rather than an outside tip or a ransom note, surfaced the problem. The statement does not say when the activity began, so the gap between first access and detection stays unknown.\nA spokesperson added that investigations are ongoing “to understand the nature and extent of the incident and any other information that has been accessed.” That wording is deliberate. It leaves room for the list of exposed data to grow, and customers should read the six categories below as a floor, not a ceiling.\nEach category looks modest alone. Together they form a ready-made identity kit for social engineering. A name plus an email address plus a phone number lets a scammer send a convincing message by email or text. Add a postal address and the message can reference a real location. Add a date of birth and the scammer holds one of the most common knowledge-based verification answers used by banks and telcos.\nPurchase history is the sleeper in this list. It tells an attacker what the customer buys, roughly when, and from which categories. A fraudster who knows a customer bought a particular fragrance or homewares set can write a fake order-problem email that reads as legitimate. Security teams call this pretexting, and it works because the details feel too specific to be fake.\nThe company has not said whether the purchase records include item-level detail, order values or store locations. That gap decides how sharp the resulting phishing can get. Until David Jones clarifies, assume the detail is granular enough to be useful to a scammer.\nDavid Jones said credit-card details were not stored in the affected system. That line is the best news in the notice. Payment card theft produces direct, fast financial loss, and the absence of card numbers removes the most immediate route to fraud for most customers.\nThe rewards angle is less tidy. Details of David Jones Rewards vouchers sat inside the system, and the company responded by pausing in-store redemption of vouchers that customers received by email. A voucher code works like a bearer instrument. Whoever presents it at a till can usually spend it, which is why a loyalty database is attractive to criminals even without a single card number inside.\nThe pause suggests the company wants to stop anyone redeeming stolen codes while it works out which vouchers were exposed. It also means legitimate shoppers lose a convenience during a busy trading period. The company has not published a date for restoring redemption, so customers holding emailed vouchers should check the store notice before planning a purchase ",
-   "pub": "2026-12-11T15:15:50+00:00",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -444,7 +427,7 @@
    "d": "2026-12-10T13:59:22+00:00",
    "lang": "en",
    "t": "GTA VI Release Sparks a New Wave of Malware",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -518,11 +501,7 @@
    "d": "2026-12-08T16:57:16+00:00",
    "lang": "en",
    "t": "GTA 6 on PC Rumors: What to Expect and What's Just Hype",
-   "u": "https://uk.pcmag.com/pc-games/168452/gta-6-pc-rumors-what-to-expect-whats-just-hype",
-   "img": "https://sm.pcmag.com/t/pcmag_uk/news/g/gta-6-on-p/gta-6-on-pc-rumors-what-to-expect-and-whats-just-hype_uebv.1200.jpg",
-   "chapeau": "PC gamers won't be shut out of Vice City forever, but that's little consolation for those without an Xbox or PS5. Here's what we know so far about a PC launch for GTA 6.",
-   "txt": "",
-   "pub": "2026-12-08T16:57:16+00:00",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -531,7 +510,7 @@
    "d": "2026-12-07T08:34:37+00:00",
    "lang": "fr",
    "t": "Des fans recréent la carte de GTA 6, y compris les zones supprimées, d'après la fuite de 2022",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -579,7 +558,7 @@
    "d": "2026-12-05T13:48:19+00:00",
    "lang": "en",
    "t": "These ‘GTA 6 Online’ Leaks Can’t Be Trusted But Do Raise A Key Question",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -588,7 +567,7 @@
    "d": "2026-12-05T10:04:51+00:00",
    "lang": "en",
    "t": "Licensable picture: GTA IV, Cyberleek And Netflix Photo Illustrations",
-   "erreur": "HTTP Error 401: Unauthorized",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -597,11 +576,7 @@
    "d": "2026-12-04T06:52:00+00:00",
    "lang": "fr",
    "t": "Cours du CyberLeek aujourd’hui | Cours du CYBERLEEK en direct, graphique et données de marché",
-   "u": "https://www.binance.com/fr/price/cyberleek",
-   "img": "",
-   "chapeau": "",
-   "txt": "",
-   "pub": "",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -615,6 +590,15 @@
    "chapeau": "Jamais deux sans trois ? Rockstar a en tout cas envisagé un autre personnage jouable en plus de Jason et Lucia. L’un des codirecteurs du studio a expliqué comment l’équipe en est venue à centrer l’intrigue de GTA 6 sur un couple. De son côté, un dataminer a découvert des ressources du jeu qui auraient pu appartenir à un troisième personnage non identifié.",
    "txt": "Si la relation entre Jason et Lucia domine l’ intrigue de GTA 6 , le jeu a bien failli avoir un troisième protagoniste. Rob Nelson, coresponsable du développement chez Rockstar North , a récemment confirmé que le studio avait envisagé un autre scénario. Un joueur vient de repérer, dans des fichiers du jeu ayant fuité, des éléments qui pourraient correspondre à ce personnage.\nDans une nouvelle interview accordée à Slant Magazine , Rob North a révélé que le scénario avait bien failli reprendre la formule de GTA 5 . L’une des idées était de proposer à nouveau trois personnages entre lesquels les joueurs auraient pu alterner . Chacun aurait « mené une vie distincte, mais liée à celle des autres ». Le studio a ensuite envisagé de se concentrer sur un seul héros avant d’explorer la dynamique de couple entre Jason et Lucia.\nCes déclarations sont intervenues peu après une découverte allant dans le même sens, faite par un membre de GTAForums . En fouillant dans la version de GTA 6 datée du jour de sa sortie , HeySlickThatsMe a repéré des fichiers nommés « (player_three) ». Parmi ces éléments figuraient deux textures de visage représentant le protagoniste potentiel à deux âges différents.\nL’auteur de la publication est aussi tombé sur des vêtements , dont une chemise hawaïenne bleue inspirée du mappage UV de Michael dans GTA 5 . Le personnage disposait aussi d’une autre tenue composée d’un débardeur, d’un pantalon bleu marine et d’une chemise blanche. Certains de ces vêtements avaient déjà été révélés lors de la tristement célèbre fuite de GTA 6 en 2022 .\nUne capture d’écran du PDF Americas Camera, un document des développeurs, semblait montrer un homme portant un haut bleu similaire. On distinguait aussi un pantalon bleu marine, des chaussures marron, des lunettes et une montre. Bien que sa tête soit absente, une texture de masque facial ornée d’une cicatrice pourrait provenir d’ Arthur Morgan dans Red Dead Redemption 2 .\nRockstar pourrait introduire plus tard ce protagoniste mis de côté. Jason Schreier, journaliste bien informé de Bloomberg, pense que le studio prévoit de lancer du contenu solo dans le cadre d’une « extension parallèle ». Cela dit, les nouvelles missions pourraient plutôt s’appuyer sur l’intrigue principale de GTA 6 , centrée sur Jason et Lucia. Les scénaristes ne sont pas tenus par la fin de la campagne s’ils situent l’action à une autre époque.\nIl est peut-être plus probable que le personnage player_three révélé par la fuite fasse son apparition dans un mode multijoueur . Rockstar n’a pas fixé de date de sortie pour une suite à GTA Online , mais selon les rumeurs, elle pourrait arriver dès le premier trimestre 2027.\nCompte X de Videotech , Slant Magazine , HeySlickThatsMe@GTAForums",
    "pub": "",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTEpiRUU1TWtpY283aEVGazNoM1FkR210Q25pMFNUS0R6b0d2b2NwZGctSzZnaVJCSi15bnlYYU1JMVg2MGlwd3V5SGFCRkpQek1SNENQUzBvYzV3cWxLWUMyNTdBdnVKbU5XRmJad0tWa01UQ3h3TXc1aVA1N3c4cVNiQjdOV1l3aktkMXlPd1pHZzFTazhESWlwc0FOXzBCblJQQWtrRElUM1NPUXVMRjlza1M0T29mUzhXdVJiREh3dw?oc=5",
+   "s": "Notebookcheck",
+   "d": "2026-12-03T08:00:00+00:00",
+   "lang": "en",
+   "t": "GTA 6 leak reveals assets for 3rd protagonist who nearly joined Lucia and Jason",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -818,11 +802,7 @@
    "d": "2026-11-25T08:00:00+00:00",
    "lang": "fr",
    "t": "Il tente de voler GTA VI dans un magasin à La Charité-sur-Loire puis sort un couteau pour prendre la fuite",
-   "u": "https://www.lejdc.fr/charite-sur-loire-58400/faits-divers/il-tente-de-voler-gta-vi-dans-un-magasin-a-la-charite-sur-loire-puis-sort-un-couteau-pour-prendre-la-fuite_15091747/",
-   "img": "https://img.centrefrance.com/sAueBf3A5qgwcoBne16Fz8v6Pnf5C9jVoJN2WY1iCGo/rs:fill:1200:800:1:0/g:sm/bG9jYWw6Ly8vMDAvMDAvMDcvODcvMDAvMjAwMDAwNzg3MDAxNw.jpg",
-   "chapeau": "Un homme a tenté de dérober un exemplaire du jeu GTA VI dans un magasin de La Charité-sur-Loire, mardi 24 novembre. Pris en chasse par l’agent de sécurité, il a brandi un couteau avant de prendre la fuite.",
-   "txt": "",
-   "pub": "2026-11-25T14:41:22Z",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
