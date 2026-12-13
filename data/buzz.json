@@ -1,8 +1,25 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-13T10:12:28+01:00",
+  "updated_at": "2026-12-13T10:16:00+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
+    {
+      "id": "rockstar-justice-original-score-out-now-2026-12-11",
+      "title": "GTA 6 : le score original de Justice est disponible",
+      "summary": "Rockstar annonce la sortie de Grand Theft Auto VI: Original Score, composé par Justice. L’album compte 51 pistes et est disponible en streaming, téléchargement et éditions physiques.",
+      "url": "https://www.rockstargames.com/newswire/article/178oa87k22o9k5/grand-theft-auto-vi-original-score-by-justice-out-now",
+      "platform": "Rockstar",
+      "author": "Rockstar Games",
+      "status": "Officiel",
+      "published_at": "2026-12-11",
+      "checked_at": "2026-12-13T10:16:00+01:00",
+      "evidence": "Newswire officiel Rockstar, daté du 11 décembre 2026 : annonce « Out Now », 51 pistes au total et disponibilité sur les services de streaming et en formats physiques. La page source et son visuel officiel ont été ouverts le 13 décembre 2026 ; image JPEG d’origine servie par le domaine média Rockstar (HTTP 200, 418 016 octets). Aucun chiffre de popularité utilisé.",
+      "visual": "JUSTICE SCORE",
+      "image": "https://media-rockstargames-com.akamaized.net/tina-uploads/posts/178oa87k22o9k5/1a2e7a3766844c14ad5619d33e3bb74963f55b9c.jpg",
+      "image_alt": "Visuel officiel Rockstar de l’album Grand Theft Auto VI: Original Score par Justice",
+      "image_credit": "Rockstar Games",
+      "cta": "Lire le Newswire Rockstar"
+    },
     {
       "id": "youtube-game-awards-gta6-goty-2026-12-11",
       "title": "GTA 6 remporte le jeu de l’année aux Game Awards 2026",
@@ -10096,6 +10113,11 @@
       "at": "2026-12-13T10:12:28+01:00",
       "label": "Veille permanente · passage complet (étapes 1 à 7), Haiku",
       "summary": "0 sujet ajouté. X : data/x_alertes.json inchangé depuis le 2026-12-05 (posts : [], maj 2026-12-05T16:02 UTC), aucune matière X nouvelle. Presse : data/presse.json (70 articles) ne contient aucune URL X, Instagram, TikTok, Rockstar ou YouTube absente de items ; rien retenu."
+    },
+    {
+      "at": "2026-12-13T10:16:00+01:00",
+      "label": "Veille permanente · passage complet (étapes 1 à 7)",
+      "summary": "1 sujet ajouté : sortie officielle de Grand Theft Auto VI: Original Score par Justice, annoncée par Rockstar le 11 décembre (51 pistes) ; Newswire et visuel original vérifiés, image JPEG d’origine HTTP 200. X : data/x_alertes.json vide et figé depuis le 5 décembre (16:02 UTC), aucun signal récent dans le relevé ; recherches publiques X et Instagram sans publication GTA VI nouvelle vérifiable, résultats non exhaustifs. TikTok : accès direct toujours limité par robots.txt, résultats de recherche publics consultés sans source originale admissible. YouTube Rockstar : aucune nouvelle publication GTA VI repérée après la vidéo de lancement déjà couverte. Newswire Rockstar consulté : seule nouveauté GTA VI depuis le 3 décembre, déjà publiée le 11 décembre et ajoutée ici. Aucun autre sujet avec source originale et visuel pertinent retenu."
     }
   ],
   "coverage": {
