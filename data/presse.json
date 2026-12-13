@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-13T02:24:01+00:00",
+ "maj": "2026-12-13T02:44:16+00:00",
  "articles": [
   {
    "gn": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1IaklnTGJxMTBELTdrT3o5YkJNSUZXcGhrNm9pY01mU3BjN3NmT1dXUm9JTzhRMXFNMU9Lalg2Z2R6MEgyai05X1lTZm1QUS02dVA3V2U2Qk9RM1YtdFdwVGRnVUhMdw?oc=5",
@@ -67,7 +67,7 @@
    "d": "2026-12-12T23:03:02+00:00",
    "lang": "en",
    "t": "Final Fantasy 7 Revelation needs 250GB of SSD space, surpassing GTA 6's massive 212GB install size",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtRU1aVGFiVGlrOVktSTZiZFpVZ0w2S2FCYm00Q0xnRVRwU1RfMUhicmtnN2lBcjBaMVREOXljMFZ1ZkRPNWJDdE5yMjJ2aXhaNUNPMWhGRGZhQmVGcDlLSkNJUm0?oc=5",
@@ -87,7 +87,7 @@
    "d": "2026-12-12T22:02:03+00:00",
    "lang": "en",
    "t": "GTA 6 Is Just A Cozy Life Sim With Guns",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5CV0dOdnNFNVRDUE9RTThPZE1sUFhzX3BVLVZPY1NCRXBwSDgtZnAxdkpKR3J2TS1zdmMxYnRoVjhYOXZmZS0tZmg1WmJhMl9tVFFMbg?oc=5",
@@ -216,7 +216,7 @@
    "d": "2026-12-12T19:39:28+00:00",
    "lang": "en",
    "t": "How is a Metacritic score calculated? Why one 7/10 dropped GTA 6 from 99 to 98",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdXlUcXdJWXNGQlNScXdJRG8wVjVfQWlVd3dQa0h0VHpmQXgwQ0w3WDdZSl9aS01aYmdWUEpmMl9ZZjU0TExhb3JyVlZDUFdwR2o0TFJDaWRDTWdIRHMwa25qazhjWFF0Z1FtZGpMSG9KOTN1bkhMZjhBXzFVNDZsdnE0RQ?oc=5",
@@ -284,7 +284,7 @@
    "d": "2026-12-12T16:15:09+00:00",
    "lang": "fr",
    "t": "Quel est cet étrange journal découvert par les joueurs dans GTA 6 ? Le mystère s'épaissit",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "HTTP Error 429: Too Many Requests"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mV0JyZFMyVFhqTXpydk5MVVFlWkE1aFlnNVZFb29Db3F0NkYxemJQbG9jWWl3VW1fTFp2cTI4MjMwVW1JNUo2Q1lOT2Z1aDRVX3dWU2FfdW90amtreXZZakJkZE1jZkVWQnc?oc=5",
@@ -341,7 +341,7 @@
    "d": "2026-12-12T15:00:07+00:00",
    "lang": "fr",
    "t": "Ils me rendent fou ! Les PNJ de GTA 6 ne se laissent plus faire, et ça change complètement l'expérience",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZE13R01uV3JWMlhPZUxfcDRQaW85SzQ5eWFoWjFsZTFuMHlUcGNHYW53V2tReTlHRGkwTkxfeGxRUXJIallFZG55T1poZlNqYzM5cEFnVjNpX2MwRWZ2ZFVvX0hFZFBPSmUzQkNaLTBsY0VmWUUtcEVDOGtHNDhBczRCZWdiQ0x4VVhLYnZoZnV4ZFBJemozQnVlbVlkNUlGMnB2YnlnOGtpa3JiQnRERzBwQ0pvTFBEcXU5SjFkRQ?oc=5",
@@ -349,11 +349,7 @@
    "d": "2026-12-12T14:15:25+00:00",
    "lang": "fr",
    "t": "GTA 6 Online : le multijoueur pourrait attendre 2027",
-   "u": "https://karlobag.eu/fr/technologie/gta-6-online-pourrait-arriver-a-l-ete-2027-ou-plus-tard-rockstar-poursuit-le-dev-d06an/",
-   "img": "https://karlobag.eu/images/upload/5d0ma.jpg",
-   "chapeau": "Selon des sources citées par Kotaku, GTA 6 Online est toujours en développement et pourrait arriver à l'été 2027 ou plus tard. Rockstar n'a rien confirmé.",
-   "txt": "",
-   "pub": ""
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZXlXcG5UNDdTcVVGd1NpSGNYTm51ajg4b2J6U1otUXV5dHhZYVZ5bGVMM1l2YzRlelNGODU1RGQ5UkF6WEp3U2RPV0pQdHZxODBJSmpjVEh1VzFqNEpEXzY1SzcxVkxzNW5NNGY4d2l3NndpTlB2THNma096cjFHQ3VWVzVOek5wZ2haVU8tZnk2Zw?oc=5",
@@ -387,7 +383,7 @@
    "d": "2026-12-11T21:25:57+00:00",
    "lang": "en",
    "t": "CYBERLEEK-USD Interactive Stock Chart | CyberLeek USD Stock - Yahoo Finance",
-   "erreur": "HTTP Error 404: Not Found",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -435,7 +431,7 @@
    "d": "2026-12-10T13:59:22+00:00",
    "lang": "en",
    "t": "GTA VI Release Sparks a New Wave of Malware",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -504,29 +500,12 @@
    "cyberleek": true
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTDRnLXB4b3lGWU5FQmdvRHZlc0lCZEhJVXc5ZC1YZ0NSQXdpN3FNTWtiOG1pejNKRkI1OUlwSHdiTjNwR3h3Ry16SUtwd09XWDkxV2RSUlFLX1BONnlLNjhpTHhsRVdQS3FNWW5FNWNqNWZTZDhlVEFPakd6b1hRN1FoSU5qT0MtR1A0eVU0aVhrLVNxdmRJOTkySE95aVRKSGpNbU9RNDZ3bDJtdkhONVBZYUVXVUZlZ3kxUQ?oc=5",
-   "s": "Notebookcheck",
-   "d": "2026-12-09T01:33:00+00:00",
-   "lang": "en",
-   "t": "Persona 6 Steam leak points to The Game Awards release date news or trailer",
-   "u": "https://www.notebookcheck.net/Persona-6-Steam-leak-points-to-The-Game-Awards-release-date-news-or-trailer.1472122.0.html",
-   "img": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Persona6SegaLogo.jpg",
-   "chapeau": "The famous Atlus JRPG series could have a major presence at The Game Awards 2026. Steam backend revisions have supplied a fresh Persona 6 leak, possibly including a logo and other artwork. Reports suggest a late 2027 release date after Persona 4 Revival ships in February.",
-   "txt": "After a series of Persona 6 leaks, hopes are high for an appearance at The Game Awards 2026 . The latest hint comes from Steam backend activity that references new assets. At the December 10th event, fans are watching for release date news or a trailer.\nFollowers already knew the broadcast would celebrate the 30th anniversary of the Persona franchise. Host Geoff Keighley teased an orchestral tribute to Atlus's popular JRPG series . However, gamers are anxious to hear more about the sixth entry, announced at the June 2026 Xbox Games Showcase .\nRedditors ronakwya and MrBeyonde believe the studio and publisher Sega are preparing a significant update. They explain that Persona 6 Steam placeholder assets from June have been replaced with new files. One theory is that a revised logo and other critical artwork are ready. It’s the first time Valve’s backend has changed since the Xbox event.\nOn November 8th, players may have seen initial signs of an impending announcement. The Japanese website underwent a major domain update , matching what happened around a month before the Persona 4 Revival trailer debuted.\nThe asset refresh also isn’t the only time Valve’s marketplace divulged information about the Atlus game (spoilers below). A historic API snafu in September gave fans vital clues. Based on a list of Steam achievements , the Persona 6 leaks indicate the story centers on an organization called Hex. The cast will pursue suspects in a Japanese setting, with Yokohama named.\nOther discoveries include the relationship system potentially expanding to 80 connections. Viewers may need to wait until The Game Awards for clarification or a Persona 6 release date. Rumors suggest a late 2027 launch, giving Persona 4 Revival remake time to shine after it arrives in February 2027 .\nThe Game Awards 2026 streams on December 10th at 8 PM EST/2 AM CET, with a pre-show starting 30 minutes earlier.",
-   "pub": "",
-   "cyberleek": true
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQN1BzaFh5VDFnOTc2MWVKVnlBenVPRzB0TzJxc296VTVXOTJKeE9jTGl4NjA2T0ZZQ1MzbXZKejlEMVZ4X0RiOHo1OUdjZUp6SlNZS0NYbnVuNG8xTGMwRDk2YkxYdVM2NzVYZURQMGQwdkJSZklLdzlTc0xRYkJITmNRNmlNdGpRdVJB?oc=5",
    "s": "PCMag UK",
    "d": "2026-12-08T16:57:16+00:00",
    "lang": "en",
    "t": "GTA 6 on PC Rumors: What to Expect and What's Just Hype",
-   "u": "https://uk.pcmag.com/pc-games/168452/gta-6-pc-rumors-what-to-expect-whats-just-hype",
-   "img": "https://sm.pcmag.com/t/pcmag_uk/news/g/gta-6-on-p/gta-6-on-pc-rumors-what-to-expect-and-whats-just-hype_uebv.1200.jpg",
-   "chapeau": "PC gamers won't be shut out of Vice City forever, but that's little consolation for those without an Xbox or PS5. Here's what we know so far about a PC launch for GTA 6.",
-   "txt": "",
-   "pub": "2026-12-08T16:57:16+00:00",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -535,7 +514,7 @@
    "d": "2026-12-07T08:34:37+00:00",
    "lang": "fr",
    "t": "Des fans recréent la carte de GTA 6, y compris les zones supprimées, d'après la fuite de 2022",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -583,7 +562,7 @@
    "d": "2026-12-05T13:48:19+00:00",
    "lang": "en",
    "t": "These ‘GTA 6 Online’ Leaks Can’t Be Trusted But Do Raise A Key Question",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -592,7 +571,7 @@
    "d": "2026-12-05T10:04:51+00:00",
    "lang": "en",
    "t": "Licensable picture: GTA IV, Cyberleek And Netflix Photo Illustrations",
-   "erreur": "HTTP Error 401: Unauthorized",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -601,11 +580,7 @@
    "d": "2026-12-04T06:52:00+00:00",
    "lang": "fr",
    "t": "Cours du CyberLeek aujourd’hui | Cours du CYBERLEEK en direct, graphique et données de marché",
-   "u": "https://www.binance.com/fr/price/cyberleek",
-   "img": "",
-   "chapeau": "",
-   "txt": "",
-   "pub": "",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -658,6 +633,15 @@
    "chapeau": "Rockstar a passé des années à développer des mécaniques de jeu qui donnent aux joueurs de GTA 6 plus de liberté pour expérimenter. Une vidéo de gameplay devenue virale, inspirée d’un thriller policier avec Ryan Gosling, montre ce que cette liberté donne en pratique.",
    "txt": "Moins de deux semaines après la sortie de Grand Theft Auto VI, les joueurs trouvent déjà des façons peu conventionnelles de combiner les mécaniques de jeu qui interagissent entre elles. Dans une vidéo partagée sur Reddit par u/AuthenticWeeb , un joueur recrée une scène de fuite tirée du drame policier de 2012 The Place Beyond the Pines . La vidéo a depuis cumulé plus de sept millions de vues sur X .\nLa vidéo de deux minutes montre Lucia quitter à vélo les lieux d’un braquage chez un prêteur sur gages, puis entrer, toujours en selle, dans le compartiment de chargement d’un camion en stationnement. Le joueur prend ensuite le contrôle de Jason, qui referme les portes arrière du camion et démarre alors que Lucia et son vélo sont toujours à l’intérieur.\nSi GTA 5 a introduit la possibilité de changer de personnage , les ambitions de Rockstar pour le volet suivant ne se limitaient pas à permettre aux joueurs de vivre l’histoire de plusieurs points de vue. Dans un entretien accordé à IGN en octobre , Rob Nelson, codirecteur de Rockstar North, a expliqué que le studio voulait que les systèmes qui régissent les braquages et les poursuites policières fonctionnent de la même manière dans les missions de l’histoire et dans le monde ouvert.\nOffrir aux joueurs un tel degré de liberté posait des défis techniques. Interrogé par GamesRadar+ plus tôt ce mois-ci, David Hynd, vice-président chargé de la technologie chez Rockstar, a expliqué qu’il était nettement plus difficile de concevoir des missions qui laissent place à l’expérimentation , mais que la liberté supplémentaire offerte aux joueurs justifiait cet effort.\nLa ressemblance entre l’extrait viral de GTA 6 et The Place Beyond the Pines est particulièrement révélatrice dans ce contexte. Alors que la scène du film a été soigneusement chorégraphiée, le joueur obtient un résultat similaire en coordonnant les actions des deux protagonistes de GTA 6 et en interagissant avec des véhicules. La comparaison des deux séquences montre comment les systèmes de jeu de Rockstar permettent aux joueurs de mettre en scène des situations qu’ils ont eux-mêmes imaginées.\nu/AuthenticWeeb ( Reddit ), GTA 6 Countdown ( X ), IGN , GamesRadar+ , Zataxx ( YouTube )",
    "pub": "",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0ya01NdTg0T1l6MTJDT0F5Nl9Kak1GQmc2bDlVYUNLX3NTUHZpOVJ0a185NTRab0d0MDRRT0pyTTJ5MWlYdE1DQmFOOWZhSkNQaFhYTzdIOWdJdzJyYmpFRFB2cWZjN1hlRUZMaVJjTEhNUTZnQXlPSVlKRVo2dw?oc=5",
+   "s": "Yahoo Tech",
+   "d": "2026-11-30T08:00:00+00:00",
+   "lang": "en",
+   "t": "GTA 6 Leak Puts PS5 and Xbox Series X on Equal Footing",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -835,11 +819,7 @@
    "d": "2026-11-24T08:52:08+00:00",
    "lang": "en",
    "t": "GTA 6 on PC: What Is Behind the Cyberleek Leak",
-   "u": "https://space4games.com/en/games-en/gta-6-pc-version-cyberleek-exe-leak/",
-   "img": "https://space4games.com/wp-content/uploads/gta-6-pc-cyberleek-header.jpg",
-   "chapeau": "GTA 6 PC: Cyberleek released the missing EXE for the leaked Xbox build. What is known, why it does not run and what we warn you about.",
-   "txt": "",
-   "pub": "2026-11-24T08:31:00+00:00",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   }
  ]
