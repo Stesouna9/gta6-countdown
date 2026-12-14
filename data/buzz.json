@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-14T10:14:03+01:00",
+  "updated_at": "2026-12-14T12:12:32+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -10183,6 +10183,11 @@
       "at": "2026-12-14T10:14:03+01:00",
       "label": "Veille permanente · passage complet (étapes 1 à 7)",
       "summary": "0 sujet ajouté. X : data/x_alertes.json toujours vide (posts : [], dernière mise à jour le 5 décembre 2026 à 16:02 UTC), aucune matière X récente utilisable. Recherche publique : Newswire Rockstar et comptes Rockstar sur X, Instagram, TikTok et YouTube consultés ; rien de nouveau avec publication originale vérifiable et vraie image. La publication YouTube récente sur le score de Justice reprend un sujet déjà couvert le 11 décembre ; Players’ Voice est déjà couvert. Presse récente sans publication sociale originale nouvelle à corroborer. Résultats X/Instagram non exhaustifs ; TikTok direct bloqué par robots.txt. Aucun doublon, aucune publication ajoutée."
+    },
+    {
+      "at": "2026-12-14T12:12:32+01:00",
+      "label": "Veille permanente · passage complet (étapes 1 à 7), Haiku, clé API",
+      "summary": "0 sujet ajouté. X : data/x_alertes.json toujours vide (posts : [], maj 5 décembre 2026 16:02 UTC), aucune matière X utilisable. Presse : data/presse.json (maj 14 décembre 2026 11:04 UTC, 70 articles) : aucun lien vers une publication X, Instagram, TikTok ou YouTube ; seul lien twitter.com = redirection Google News (pas une publication). Article ScreenRant sur les cartes Panini seul, sans source primaire : non retenu. Aucun doublon, aucune publication ajoutée."
     }
   ],
   "coverage": {
