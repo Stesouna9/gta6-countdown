@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-14T14:13:37+01:00",
+  "updated_at": "2026-12-14T16:12:33+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -10203,6 +10203,11 @@
       "at": "2026-12-14T14:13:37+01:00",
       "label": "Veille permanente · passage complet (étapes 1 à 7)",
       "summary": "0 sujet ajouté. X : data/x_alertes.json contient posts: [] (dernière mise à jour le 5 décembre 2026 à 16:02 UTC), relevé périmé. Presse : data/presse.json consultée, sans lien vers une nouvelle publication sociale originale. Rockstar Newswire consulté : aucune annonce GTA VI postérieure au 11 décembre. Recherche web X/Instagram/TikTok/YouTube non exhaustive ; aucun nouveau post original avec image vérifiable repéré. Éléments remontés déjà couverts ou articles seuls écartés. Aucun doublon, aucune publication ajoutée."
+    },
+    {
+      "at": "2026-12-14T16:12:33+01:00",
+      "label": "Veille permanente · passage complet (étapes 1 à 7), Haiku, clé API",
+      "summary": "0 sujet ajouté. X : data/x_alertes.json posts: [] (maj 5 décembre 2026 16:02 UTC), relevé périmé, aucune matière X. Presse : data/presse.json (maj 14 décembre 2026 15:10 UTC, 70 articles) : aucun lien vers une publication X, Instagram, TikTok ou YouTube ; les articles Xbox (suspensions, déclaration sur les mods IA) ne citent pas de publication sociale, non retenus. Rockstar non consulté dans ce passage (pas de navigateur)."
     }
   ],
   "coverage": {
