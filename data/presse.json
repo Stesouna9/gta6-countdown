@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-14T05:37:36+00:00",
+ "maj": "2026-12-14T05:57:50+00:00",
  "articles": [
   {
    "gn": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE11a3pyck5UR3lFZlhWZW4waDl4VkhlNVRpSVk0V2paVWdfa3ZXanUzeEJ2OTVUc0tuZHhCWlNndm1BaGdHUDdILWRIN1dGck9FY3p1VFZnRngyQUhEWmgzRGJoSzdnZndG?oc=5",
@@ -43,7 +43,7 @@
    "d": "2026-12-14T04:29:55+00:00",
    "lang": "en",
    "t": "GTA 6 Jewellery Heist Using a Manure Trailer Explained",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcHl5emk1YmJCakthTTAzYkpPa3VBMW1mY29MdUhTeEkxaE1VRzQ3SUprRDJrc0VKdVNESHpVZDA4bHhOTDh0Q2NMNGExLUpJTk1wc1ZpNW9EZ3JtLUVSQzRNNW1hQzJYV0JFWGFaMWdKY0ZBMm1kTU1FcnAxbHF1QXNGZGhpLUhhRFo5amJ5cHBrMk8zS1JqODg1cU5aWlp0MV9DMVAtVkthX0JNcGlQb28xVQ?oc=5",
@@ -123,7 +123,7 @@
    "d": "2026-12-14T03:15:58+00:00",
    "lang": "fr",
    "t": "Parmi les projets phares de Rockstar Games pour 2027 figurent GTA 6 Online et deux remakes de Max Payne.",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "HTTP Error 429: Too Many Requests"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMickFVX3lxTE1seS1fSE15cGwyNUhZczFfYkkxS1BnRzVMSUw4czV2R1p3SzF5dURhaTlWZmZqd3FNX1h4U0hrRzlucWlTOEpaQjVIN0wxQWZXVlg2SktheERoYlhaOFMwdl8wTlVLWDNTdVV3WHBWWEthZw?oc=5",
@@ -167,11 +167,7 @@
    "d": "2026-12-14T02:15:06+00:00",
    "lang": "fr",
    "t": "GTA 6 sur PC : un portage Xbox non officiel sous Windows",
-   "u": "https://karlobag.eu/fr/technologie/gta-6-sur-windows-un-joueur-affirme-avoir-termine-la-campagne-grace-a-un-portage-hcp7t/",
-   "img": "https://karlobag.eu/images/upload/bxa7k.jpg",
-   "chapeau": "Un joueur dit avoir terminé GTA 6 sous Windows avec un portage Xbox non officiel, mais les performances restent variables. Aucune date PC n'est connue.",
-   "txt": "",
-   "pub": ""
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZ1Y0UlNKOGVzUmlKTWExY3FiNTdsUE5hTjJTSTRBdVhyODZUQnNzcWNlVVdHSjI5Z2NoU1FBQVJyV3dxdkZITUZvZmxQZVRQQ3dtektVUlNuM0wzaWpnQlZiSWdpVDB0MHJZYi1FU2JNeVEteDdDNVVTNENMWHRnN2JTUmFxT256OWlXVWN5NG41OFpfSjF0cmpkNG9BbFcza3RTbGU1MHBqemlUcFNzZktYbFF6RXN2Z08wZlZB?oc=5",
@@ -179,23 +175,7 @@
    "d": "2026-12-14T02:15:06+00:00",
    "lang": "en",
    "t": "GTA 6 on PC: unofficial Xbox port now runs on Windows",
-   "u": "https://karlobag.eu/en/technology/gta-6-on-windows-pc-campaign-completed-with-an-unofficial-xbox-port-on-a-mid-ran-hcp7t/",
-   "img": "https://karlobag.eu/images/upload/bxa7k.jpg",
-   "chapeau": "A player says they finished GTA 6 on Windows with an unofficial Xbox port, but performance varies and Rockstar has not announced a PC version.",
-   "txt": "",
-   "pub": ""
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOODVFMFZwX25yYnV6WXVnWC1Xd0JPNXNGd3ZpSkltaHpWVDh2NlZGVEhzRy1QWTRUTWlBNk9WMlNLaW43cm1udWlCdmY0aGNTTFM5aEFwVWx5QzFHbjJ4eC1rOUgwX2NBWGI4LXhQVVZvV2hFTjRnYTJFZkNkeF9jQ1VZaGN3ZWF6SXZud0JLcnp6RHQ4a3Q3UVV5VG1sUHVwR3c?oc=5",
-   "s": "Yahoo",
-   "d": "2026-12-14T02:07:00+00:00",
-   "lang": "en",
-   "t": "Did Daft Punk Turn Down an “Essentially Unlimited Budget” to Soundtrack GTA 6?",
-   "u": "https://www.yahoo.com/entertainment/music/new-albums/articles/did-daft-punk-turn-down-020702433.html",
-   "img": "https://s.yimg.com/lo/mysterio/api/065239463264e8795e46b0783de2396e5ff00530c27c32e1a136910946729e78/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmen_s_journal_718%2F9632e3e7ab0d448ca1d800951a07f5ae.jpg",
-   "chapeau": "Rumors appeared in October, linking Daft Punk to the video game.",
-   "txt": "Did Daft Punk Turn Down an “Essentially Unlimited Budget” to Soundtrack GTA 6? Upon its release last month, Grand Theft Auto VI became a pop culture phenomenon.\nThe GTA 6 soundtrack made chart history by becoming the first video game soundtrack ever to hit No. 1 on the Billboard 200. The album sold 165,000 equivalent album units in the U.S. and held the top spot for two weeks.\nIn October, Polygon reported that a rumor surfaced that French music duo Daft Punk had turned down an \"essentially unlimited budget\" to compose the soundtrack for the game. Instead, the project went to electronic duo Justice. The rumor is completely unverified, despite being reported by the likes of NME .\n\"Daft Punk's management (yes, still exist) were pitched 'a final comeback' of the duo for the GTA 6 soundtrack with what was 'essentially an unlimited budget',\" wrote prominent leaker Has It Leaked on X on October 19. \"Justice were Rockstar's second choice.\"\nDaft Punk split up in 2021 after 28 years together. The duo returned earlier this year with a new video for their 2005 single \"Human After All.\" Thomas Bangalter shut down any reunion as there were still \"other things to explore\" away from Daft Punk.\nHe said, \"The history of music is made of fruitful partnerships and they usually last way shorter than the 28-year run that we had. It was great, but staying in character and not spoiling it became very difficult.\"\nJustice created the original score for GTA6 and contributed to the album , which features 34 brand-new tracks from the likes of Lana Del Rey, Cardi B, Dua Lipa, and DJO. \"We made more music for this game than in 25 years of [our] career,\" Gaspard Augé of Justice told the BBC .\nFormed in 1993, Daft Punk are considered one of the most influential names in EDM, with Rolling Stone ranking them the 12th-greatest musical duo of all time in 2015. Their hits include \"Harder, Better, Faster, Stronger,\" \"Digital Love,\" and\nThis story was originally published by Men's Journal on Dec 14, 2026, where it first appeared in the Entertainment section. Add Men's Journal as a Favorite on Google by clicking here.",
-   "pub": ""
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONGV1SHYxdjBneDRxenh5bm9PN0NjZDJfa19OcGMxQWYySXdIRlIzaEpyM2dNMDhJTVM5VTV3LTZaZnEzMFh3VUQ0OUEwbkd5VUoxQTliTFl2N0VXeEY5azRXcWxtRDFtTnVqa0drUF9FMy1OdVk1eEFRQ3l4WUU2M3JTNnB0Z0c4Wm41VEtWNGRPUUFKcDBFUjA2SWZLUmRXUzBLRE1DSlU4aVdhcmVTbmpSRDJ0VDNl?oc=5",
@@ -203,7 +183,7 @@
    "d": "2026-12-14T02:07:00+00:00",
    "lang": "en",
    "t": "Did Daft Punk Turn Down an “Essentially Unlimited Budget” to Soundtrack GTA 6?",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcm5VSzlON3ZBazhmWkcyeVl4TnRjcnpSTFlYMWpOSnQtMnpSaVlxU2N2TU9BZVN6a3pkMmEySEdyRzduT1VfYUVVMm9JTlJHaEdraWpWaVI4X3VYamZWSlVCdHNGTlJuTUtvczh6SnFybjF4QkhmUmZWUEN1ZEpHVXFvMDlQYkR3TEZhWkItMmU5bktzdEhzdlF3eFY5OVgzcjFVNFE0SmpFZDRsNDctWER6SGUyMUNtbktGczRn?oc=5",
@@ -247,7 +227,7 @@
    "d": "2026-12-14T00:44:11+00:00",
    "lang": "en",
    "t": "What to Do After Beating GTA 6 in Vice City",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObmRvcTFXdEZRSWsyUnAyTVJNajMwQWQ2OHNoay11eFFhSDZPZkhIbWNaTGx6akxaZXl3LUdIZnR1ZTAwc0lNZ1FjckNVdjBSTkZmaV9oNHBuVG15V3NZS3BseUJRd1pWN2JpS0JCUzVLV0FzdVNEcE5wS3ZmOWZwZlAzd2N2X09ONmVaN0FRaXotcTBoMUxyRGh1UXhmeWk5UnRCX2dIb3Y0WVEtZkpzQzU1aDk0MjJfXzRkTWNYWUstRTZQZEkxTU9Ybw?oc=5",
@@ -255,7 +235,7 @@
    "d": "2026-12-13T23:58:57+00:00",
    "lang": "fr",
    "t": "Le pirate de GTA 6 condamné à sept ans de prison après avoir attaqué Rockstar Games, Uber et Revolut",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNkNoRnBkdmZtVjBfRnJxUlJ4ZWxhVWZDVU16Vy0wbjZFYUpmYmtRdzRjX0NPaU43UnBCMDQwMGxFcWFXNXVMSUlBcUVjaUxaaVhydTkzZkJhT3VYTGdJaTF5a1VLQkhralAwWjRLV2lYVy03RGtPY0dwOTBDWXhKNGNBQkVVVFNrN0xOVFlNb3hRbm9UWXhQMl83WTl2SXg3eTJlaEZJQUJNcG9BUndGSTVLUE5LbDg4N1ZDRGJJSQ?oc=5",
@@ -288,23 +268,7 @@
    "d": "2026-12-13T21:21:00+00:00",
    "lang": "fr",
    "t": "\"C’était peut-être le pire morceau qu’on pouvait proposer\" : à contre-courant, Justice signe pourtant un tube planétaire avec GTA VI",
-   "u": "https://www.purepeople.com/article/cetait-peut-etre-le-pire-morceau-quon-pouvait-proposer-a-contre-courant-justice-signe-pourtant-un-tube-planetaire-avec-gta-vi_a556858/1",
-   "img": "https://static1.purepeople.com/uploads/25/11/bb/44/dfe1d38d996f4748-1200x630-3.jpg",
-   "chapeau": "Le duo électro français Justice a signé la bande originale du phénomène GTA VI. Et dans les colonnes du Parisien, Xavier de Rosnay et Gaspard Augé accueillent ce succès planétaire avec lucidité, tout en savourant d&#039;avoir su conquérir le public.",
-   "txt": "",
-   "pub": "2026-12-13T22:21:00+01:00"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQX3VBaEdVcGNZMDJWWDBOemFWNy1sQlZBU1NRMGt0T0poQ05nczBxTWUyZ0lPUElWMVdzTjl6VGt6LXZnQzRGZkNnNC1FMzBETzNDT0VXRnlTR1ZrOUZ0cjdDMk43RGlnZnJkSmhoRTdXNWRQbTdSUU00bkU1UUpNcE1US053dzZFeUtUeTVWeUtyNy13TFE?oc=5",
-   "s": "Fredzone",
-   "d": "2026-12-13T21:16:37+00:00",
-   "lang": "fr",
-   "t": "GTA 6 : cet Easter egg relance les rumeurs d’un retour à Liberty City !",
-   "u": "https://www.fredzone.org/gta-6-un-easter-egg-relance-les-rumeurs-dun-retour-a-liberty-city/",
-   "img": "https://www.fredzone.org/wp-content/uploads/2026/12/p9sa4g94-1795247324705-77z9r2.jpg",
-   "chapeau": "Les chasseurs de secrets de GTA 6 ne chôment pas. Un navire familier vient d’être repéré dans le port de Leonida : le Platypus, célèbre pour avoir transporté Niko Bellic vers Liberty City dans GTA 4. Pour de nombreux joueurs, ce clin d’œil ne relève pas du simple hommage. Il alimente au contraire les spéculations",
-   "txt": "Les chasseurs de secrets de GTA 6 ne chôment pas. Un navire familier vient d’être repéré dans le port de Leonida : le Platypus, célèbre pour avoir transporté Niko Bellic vers Liberty City dans GTA 4. Pour de nombreux joueurs, ce clin d’œil ne relève pas du simple hommage.\nIl alimente au contraire les spéculations sur un futur contenu téléchargeable ou un remake. D’autant que d’autres indices, dissimulés dans la carte ou un mini-jeu, pointent dans la même direction. Rockstar a visiblement semé des pistes… Reste à savoir lesquelles mèneront quelque part !\nL’utilisateur Reddit Mindtravelller a partagé une capture d’écran du Platypus, amarré dans la zone de Milport. Ce vaisseau occupe une place particulière dans la mythologie de la franchise. Dans GTA 4 , il conduit Niko Bellic à Liberty City. On découvre plus tard qu’il transporte des diamants et de la drogue, éléments moteurs de l’intrigue principale.\nDans sa version GTA 6 , le bateau arbore même le nom de Liberty City sur sa coque. De quoi nourrir les théories les plus diverses. Cependant , les sceptiques rappellent un détail : le Platypus coule lors de la mission multijoueur « Bomb Da Base II ». Il est donc peu probable que le navire visible dans GTA 6 soit exactement le même. Rockstar a peut-être simplement voulu rendre hommage à l’un de ses épisodes les plus marquants.\nA LIRE AUSSI : PlayStation : l’IA comme remède à la crise budgétaire des jeux AAA ?\nUn autre élément a mis le feu aux poudres. Des joueurs ont découvert que le mini-jeu Street Trash 3, intégré à GTA 6, contient une carte partielle de Liberty City. Le plus troublant : cette carte n’est accessible que par le biais d’un piratage. Sa présence dans les fichiers du jeu, sans être normalement disponible, suggère qu’elle pourrait servir de base à un futur DLC.\nL’hypothèse la plus répandue imagine Lucia, l’héroïne de GTA 6, retournant dans sa ville natale. Ce qui donnerait une cohérence narrative à l’ensemble. Toutefois , Rockstar n’a pour l’instant confirmé aucune intention de ce type. La prudence reste donc de mise.\nUne troisième piste concerne un éventuel remaster de GTA 4. Sur la coque du Platypus , les joueurs ont repéré la séquence « 290428 ». Une lecture possible renvoie à la date de sortie originale du jeu : le 29 avril 2008. Sauf que le numéro indique « 28 » et non « 08 ». Pour certains fans , il s’agirait d’un indice pointant vers une version remasterisée en 2028, à l’occasion du vingtième anniversaire.\nL’idée a de quoi séduire. Néanmoins, elle se heurte à un obstacle de taille : le naufrage canonique du Platypus dans GTA 4. Cette contradiction fragilise l’hypothèse, sans pour autant l’annuler complètement. Rockstar sait jouer avec les dates et les clins d’œil.\nA LIRE AUSSI : PlayStation Plus : Astro Bot (jeu de l’année 2024) débarque gratuitement en décembre 2026 !\nEnfin, un dernier indice pour le moins discret a été exhumé du chapitre 2 de GTA 6. Dans le motel Starlet , une carte postale de Liberty City repose dans la boîte aux lettres de la chambre 107. Pour certains observateurs , elle annoncerait ni plus ni moins un retour à Liberty City dans GTA 7. La déduction peut sembler prématurée, alors que GTA 6 vient à peine de débarquer.\nPourtant, la logique géographique de la franchise plaide en sa faveur. Les deux derniers opus nous ont emmenés à Los Santos puis à Vice City. Liberty City n’a plus accueilli d’épisode principal depuis GTA 4, en 2008. La licence aurait donc de quoi renouer avec ses racines new-yorkaises. Il reste à voir si Rockstar transformera ces clins d’œil en véritable annonce.",
-   "pub": "2026-12-13T21:16:37+00:00"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSTlqUDFqZG1qcnhkQXlQaXBxdnZXVC1TeU5YeTNrVjhhWmx2V1hKeS1aSzB6UFpJMW9pV05DUFE2Ul9rTEZuVGJMelR0S2J2bHBZc0JDSkxtbGhRNDdPVEhxdVJINjZiTUEyYlk5SEUtUVhFb2RreUE0Qk1XV3RIWWZuamNnbkFjeGdfTkJhcVBYV1M3XzQ2VHdzdzY1R1U?oc=5",
@@ -324,7 +288,7 @@
    "d": "2026-12-13T17:29:09+00:00",
    "lang": "fr",
    "t": "GTA 6 : frustré même après 100 heures de jeu, le co-directeur de Rockstar North s’explique",
-   "erreur": "HTTP Error 503: Service Unavailable"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HZlljR3BpdFFmX1Q2dkZOTkZBdWxudXljeVVOeVJBWWo0YmI0ajI2bXBLSlRGM3liM0UzZjNQcVF3T3NpMm5CaDNVY09IT2tJOEFoWFRwZzJqdi0tZ0FDZFV0SGI3YVZNX05iY1d0OA?oc=5",
@@ -349,6 +313,14 @@
    "chapeau": "Depuis la sortie de Grand Theft Auto VI, un décor inattendu obsède les joueurs sur les réseaux sociaux. Bien avant les braquages spectaculaires, une simple maison sur pilotis pousse la communauté à la reproduire dans d'autres jeux célèbres. Certaines copies trompent même l'œil au premier r...",
    "txt": "Depuis la sortie de Grand Theft Auto VI, un décor inattendu obsède les joueurs sur les réseaux sociaux. Bien avant les braquages spectaculaires, une simple maison sur pilotis pousse la communauté à la reproduire dans d'autres jeux célèbres. Certaines copies trompent même l'œil au premier regard, au point de faire réagir un studio concurrent.\nÀ peine Grand Theft Auto VI lancé, des milliers de joueurs ont déjà recréé la maison sur pilotis de Jason dans d'autres jeux vidéo, avec un réalisme parfois saisissant. Sur Reddit et YouTube, ces reproductions fidèles vont des éditeurs d'action modernes aux simulateurs de vie rétro. Voici une petite liste des recréations les plus impresionnantes !\nDans plusieurs éditeurs de cartes modernes, la planque côtière de Jason semble tout droit sortie du titre original. Sur PS5 , le joueur u/Fresh-War5908 a utilisé le mode créatif de Far Cry 5 pour reproduire la demeure jusque dans ses moindres recoins. Façade en bois délavé, canapé du salon, bouteilles de bière et terrarium du serpent : ces comparaisons trompent facilement l'œil au premier regard. L'auteur ne s'est pas arrêté à la cabane. Dans une seconde publication sur Reddit , il montre le résultat d'environ 200 heures de travail consacrées à l'ensemble du voisinage côtier, sur une carte jouable sur PS5.\nD'autres bâtisseurs ont relevé le défi dans d’autres jeux de simulation et sur des logiciels 3D. Sur Reddit, des joueurs ont partagé leur reproduction réalisée dans Fortnite via l'UEFN (l'éditeur officiel de Fortnite). Les créateurs avaient même ouvert leur carte aux joueurs grâce au code de l'île 6954-3373-7481 . Dans le simulateur de vie réaliste inZOI , un utilisateur a reconstruit la façade sur pilotis et la moto garée devant. Il a fabriqué les poutres et le bardage sur mesure à l'aide de l'imprimante 3D intégrée au jeu de Krafton. Enfin, un autre a entièrement modélisé le décor dans le logiciel gratuit Blender, avec le pick-up garé sous l'auvent.\nC'est dans la saga Les Sims que la maison de Jason compte le plus de versions différentes. Pour retrouver le soleil de Key Lento, les joueurs construisent presque toujours leur maison sur l'archipel tropical de Sulani dans Les Sims 4 . Sur le site de mods The Sims Resource ,une personne s'est appuyée sur plus de 30 captures d'écran prises par son frère pour obtenir une version sans contenu personnalisé (les objets créés par la communauté, souvent appelés CC). On y retrouve même l'échelle posée contre le toit, la parabole et le panier de basket. Avant la sortie officielle, des créateurs comme Evan Sims proposaient déjà leur propre version, reconstruite uniquement d'après les bandes-annonces.\nLes joueurs et les créateurs de contenu de jeux plus cosy ont rapidement suivi la tendance. Publié dès le 20 novembre, au lendemain du lancement, le speed build de Jessicapie sur YouTube dépasse les 126 000 vues, avec un terrain de 30 x 20 (téléchargeable sur la galerie EA pour environ 61 480 Simflouz). Côté francophone, la créatrice PIXIA a aussi mis en ligne sa propre réplique le 1ᵉʳ décembre. Ailleurs, le choc visuel amuse beaucoup les joueurs. Dans ParaLives , la maison est reproduite à Melino, dans un style peint à la main très chaleureux. Pour la touche rétro, la maison de plage a même été reconstituée dans le tout premier Les Sims , sorti en 2000.\nSi cette maison en particulier revient partout, c'est parce qu'elle incarne le début très calme de GTA 6. Au chapitre 1, avant la sortie de prison de Lucia, Jason passe son temps à retaper sa maison des Keys. Il pose du placo, peint les murs, remplace des marches pourries et répare le toit. En parallèle, le joueur gère ses repas, son café du matin, sa musculation, son serpent domestique et sa vie de couple avec Lucia, de quoi ravir ceux qui passent plus de temps à aménager leur base qu'à enchaîner les missions.\nCe quotidien détaillé a rapidement donné naissance au mème surnommant, le jeu « le vrai Sims 5 ». Sur Reddit et dans les réactions compilées par Sims Community , beaucoup de joueurs comparent ce début de partie à un simulateur de vie, tandis que d'autres rappellent que GTA 6 reste une aventure scénarisée sans mode de construction libre. L'équipe officielle des Sims a même répondu avec humour dès le 17 novembre 2026, deux jours avant le lancement du jeu de Rockstar. Elle a diffusé la vidéo parodique « grand everything but the auto » sur YouTube, un clin d'œil assumé à l'absence de voitures pilotables dans Les Sims 4, suivie le 20 novembre d'un f",
    "pub": "2026-12-13T17:15:09+01:00"
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTkFqVGFmeE1UZXFveHQ0TFBYdGg5RTZrNk5uMlZaWVRuWXpCc2tzU0dmSUc0N2RHejJwUnM3NTNXZTRWVEVRYXRVZ0RQZ0IydXU1Wk9vMjlQWGpUUHpHdWppdGQzR29GbXJPZzRHZ1MteHFFUl9laTVDd2MzSTVtU1RQSWhOd3ZUWGszTktXYmxFZVVqTlhCSURqaEwzUUtxQjhWbjdQOEV6VTUyX3FMb2J3R2w4X2hlNmlUX0ZySEZ6R2JTNDUtSmxJeGxIQW1D?oc=5",
+   "s": "JeuxVideo.com",
+   "d": "2026-12-13T15:00:08+00:00",
+   "lang": "fr",
+   "t": "En jouant à GTA 6, il découvre que sa femme a participé au jeu : elle lui a caché pendant 2 ans",
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYXJhY2ZvZ0g3YkUwMFpkYkxaaFBvZThrc1VOczJ5ZU00LWJqUmpiWmdpeXRyTlpkOEx4M213aFRVZENFT2RUUUx2azB5SlIyXzU0ekQ4aTM5a0trRkJuUEhuV1R4dHhJWlF2R3N4LVN2a0l4bU9nX2pzSDVsS21fY29YcE5kdDVuRFRZVkgtaWtKSFBMR1F5azlR?oc=5",
@@ -447,7 +419,7 @@
    "d": "2026-12-11T21:25:57+00:00",
    "lang": "en",
    "t": "CYBERLEEK-USD Interactive Stock Chart | CyberLeek USD Stock - Yahoo Finance",
-   "erreur": "HTTP Error 404: Not Found",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -468,12 +440,8 @@
    "s": "CoinGlass",
    "d": "2026-12-11T17:04:00+00:00",
    "lang": "en",
-   "t": "CyberLeek Futures Price | CYBERLEEK Perpetual Price, OI & Funding | CoinGlass",
-   "u": "https://www.coinglass.com/currencies/CYBERLEEK",
-   "img": "https://cdn.coinglasscdn.com/static/og/coin.png?v=1",
-   "chapeau": "CyberLeek is $0.0007150 today, −8.33% in 24h, market cap $522.44K, ATH $0.03143. Plus a live CYBERLEEK chart, candlesticks and a currency converter.",
-   "txt": "",
-   "pub": "",
+   "t": "CyberLeek Futures Price",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -500,15 +468,6 @@
    "chapeau": "Bitsight analyzes the GTA 6 leak across 11 days of BitTorrent activity, revealing nearly 150,000 IP addresses and insights into organizational exposure.",
    "txt": "Share: Facebook Twitter LinkedIn Written by João Godinho Principal Research Scientist On November 19, 2026, an anonymous persona calling itself Cyberleek announced that a complete Xbox build of Grand Theft Auto VI was being distributed over BitTorrent, without its main executable. This persona first appeared in August 2026 on a batch of gameplay clips, alongside a manifesto with demands for game publishers and a Solana memecoin that was already trading several days before the clips went viral. Take-Two, Rockstar's parent company, answered with federal subpoenas against Microsoft and Discord, and in October the persona threatened to release a full build if its coin reached a given market cap. Who is behind the name, and how the material was obtained, remains unknown.\nOne of the datasets we collect comes from BitTorrent trackers and Distributed Hash Table (DHT) nodes. This release showed up in that data on November 19, 2026, seven hours before it was publicly announced. That gave us a view that news coverage of a leak doesn't usually have: the swarm itself and the announces from the first peer to the tens of thousands that followed.\nThis post is about that data. We are not going to discuss the leak's origin or the build's authenticity; instead, we'll use one very visible release to show what can be learned about a swarm from the outside, and where that view stops. We'll look at what happened before and after the public announcement, how the swarm formed in its first five hours, how it grew over eleven days, who downloaded the release and how, and who was watching. Our tracker and DHT data covers November 19 to November 29, 2026 (our cutoff date for this research), and all times are in UTC. Fig. 1 below shows the main events of the first day.",
    "pub": "",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBkM09GSWkyenF6TDlHdWpkcXg1UnJkSnB2VWNNVlNUYVJ1X3NfSXRFSWtUdGFLdXRmS3VyWFZNOFBOV3FSMFRLdVR6cE51Z1lER2l6YjhJTQ?oc=5",
-   "s": "Huntress",
-   "d": "2026-12-10T13:59:22+00:00",
-   "lang": "en",
-   "t": "GTA VI Release Sparks a New Wave of Malware",
-   "erreur": "HTTP Error 403: Forbidden",
    "cyberleek": true
   },
   {
@@ -556,7 +515,16 @@
    "d": "2026-12-10T08:00:00+00:00",
    "lang": "en",
    "t": "GTA 6 Leaks Reveal Gameplay and Map as Take-Two Hunts the Source",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbS1oVS04RHhjU3dtV01ORHNpYmEtVjdRZDQ4dVFtcHUzcTJvd3RjQ2JJNTFsa18zWmFqOEl4dzhpQ2kyeTJkU3kydFVSZnZ5OG9RSkFyU2doU2tGSG5LSjk5cFhOVGYwUnBER05vQk9tQmd0ek5JMlhXXy1uMHhPSWU3QkRkQWZRaXc?oc=5",
+   "s": "varindia",
+   "d": "2026-12-10T06:59:54+00:00",
+   "lang": "en",
+   "t": "GTA 6 Leak: Is PlayStation’s Future at Risk?",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -578,7 +546,7 @@
    "d": "2026-12-07T08:34:37+00:00",
    "lang": "fr",
    "t": "Des fans recréent la carte de GTA 6, y compris les zones supprimées, d'après la fuite de 2022",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -600,7 +568,7 @@
    "d": "2026-12-05T10:04:51+00:00",
    "lang": "en",
    "t": "Licensable picture: GTA IV, Cyberleek And Netflix Photo Illustrations",
-   "erreur": "HTTP Error 401: Unauthorized",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -786,6 +754,15 @@
    "cyberleek": true
   },
   {
+   "gn": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM0hoSGcyUFZId0dTWlM3M1NmUkoyRWtFY2d1QzJ0ejBoM2tNalBUWjJuSGlTd281Q2xaSklBdTF1WVpTbU5URzZPdkVzOUtPMkVOSDNNcmU5cThnU0RKcFdmRWhaQVQwMjlaVlFlcFN6eWtmenNzZWxkRC1odjY4STN5TUdxNXphTk9VSjhmcWY?oc=5",
+   "s": "CoinDCX",
+   "d": "2026-11-25T08:00:00+00:00",
+   "lang": "en",
+   "t": "CyberLeek Coin Down 96% From Peak: GTA 6 Leak Token Risk",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
    "gn": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPTnVHd2RFcVJKbWdhVTAxV2ljbWMzb1lENlZHcWwzb1BDM09KUE1sTkpGOUg0cWdqQXVJMmo2ZTVNVEJRdW84QlNGaFlpai1DekpieW93RElCNENCa2lEaEJjQVkxY0lvRkNvcXBRT3AzTG5ic3JoODBxYTRHVEZrSXg2MlJTYnhKeEtiTXRxdnVUT1dXWEQ4NjVBYS1rNkhVUHpKMnpsTU5kX29HUnlXUUdselhoeTFvWDJpRTVtQUtiZzBaNTlsSmMxbGF4WXIyUUhjWVY0S3lvNm9WUDl3ZWdKbW83WUxuNW5HX3NpajlYczBMa0NvX2tBLTFocEl2MElNcjQtNUVodnFsRWUzZU01NkozRmNxVEN3?oc=5",
    "s": "Franceinfo",
    "d": "2026-11-25T08:00:00+00:00",
@@ -817,11 +794,7 @@
    "d": "2026-11-24T08:52:08+00:00",
    "lang": "en",
    "t": "GTA 6 on PC: What Is Behind the Cyberleek Leak",
-   "u": "https://space4games.com/en/games-en/gta-6-pc-version-cyberleek-exe-leak/",
-   "img": "https://space4games.com/wp-content/uploads/gta-6-pc-cyberleek-header.jpg",
-   "chapeau": "GTA 6 PC: Cyberleek released the missing EXE for the leaked Xbox build. What is known, why it does not run and what we warn you about.",
-   "txt": "",
-   "pub": "2026-11-24T08:31:00+00:00",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
