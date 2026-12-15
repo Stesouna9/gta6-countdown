@@ -1,6 +1,14 @@
 {
- "maj": "2026-12-15T06:10:10+00:00",
+ "maj": "2026-12-15T06:30:27+00:00",
  "articles": [
+  {
+   "gn": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPa1d5cWk2X3ktZnY3dG5YM3p5UWwxZUdmcUZEUGZYVTFPOGdCMTZYTUMtTTgyM0lkcnBLLU56NFNERFBSR255cTB1aGtVUS1VR0U5MDEwSElNeEZfY01tY0JYM3NKX1JqQm5oa0JQRkc1WUF2bzBsdXFmS2pQOFFhR1U1UFlYSzYyOUgtam9ucnlPcVFzU0tJZ2R3aVJoTlE?oc=5",
+   "s": "GameGPU",
+   "d": "2026-12-15T06:07:53+00:00",
+   "lang": "fr",
+   "t": "GTA 6 a été lancé sur une carte vidéo AMD Radeon RX Vega avec 24 FPS en 1080p",
+   "erreur": "HTTP Error 429: Too Many Requests"
+  },
   {
    "gn": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZk8zaXZnekpQYld1MGpJMk9LajBtRC1NLWRrRjZWTzVQMXR4TnNObm9HZURGRzBHdmg0eUN5WHVQd2kxNVhPVFM3NEEtYXZpOGdmMmNtZE1aMWlrRFF6Tnl4Q2lWM2VUdlM3djBSajJTVEVEZ2ZodGQ3MTc1TmxrZkNhS05jeXdJQjV5YndWLTZWU2FwYzBKaHRoOXo?oc=5",
    "s": "Tom’s Hardware",
@@ -38,18 +46,6 @@
    "pub": "2026-12-15T05:22:12Z"
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYTdIRmVTWU9rRE9qdzhiWEQ4N001Z3YwUDZtT3p4TWlhVnhGM3F3UXJUUTk5U2Ixd294QVF6d3NYXzBvTG9qc0xJRGtyMk9oOEo4ZnVLeVZmOWVyZ1pEX0EycnZoa0szLWhfbU5JLTEtVVp2OVdPMHlDN1NRdFFpZUtUeTJsWGFVLVU5MWNSQVpMT1drVEtNWmRVSjFNMGtUNFl2Z19tMVZNZnJRbE53aQ?oc=5",
-   "s": "Bitcoin News",
-   "d": "2026-12-15T04:46:25+00:00",
-   "lang": "fr",
-   "t": "Des versions piratées de GTA 6 sur PC pourraient voler vos cryptomonnaies – Bitcoin News",
-   "u": "https://news.bitcoin.com/fr/security/des-versions-piratees-de-gta-6-sur-pc-pourraient-voler-vos-cryptomonnaies/",
-   "img": "https://static.news.bitcoin.com/wp-content/uploads/2026/11/gta6-1280x720.jpg",
-   "chapeau": "Des versions piratées de GTA 6 sur PC pourraient voler vos cryptomonnaies",
-   "txt": "Les cybercriminels profitent de l'absence de sortie officielle de GTA 6 sur PC pour diffuser des logiciels malveillants capables de compromettre des portefeuilles de cryptomonnaies et de voler des données personnelles sensibles.\nPoints clés Huntress a identifié trois campagnes de logiciels malveillants diffusant de fausses versions de GTA 6 pour PC via GitHub, YouTube et des sites de piratage. Une campagne utilise le logiciel malveillant Revstealer, capable de voler les données de portefeuilles de cryptomonnaies, des mots de passe et d'autres informations sensibles. Les chercheurs soupçonnent les cybercriminels d'utiliser l'IA générative pour étendre leurs activités, alors que les escroqueries liées aux cryptomonnaies et à GTA 6 ne cessent de se multiplier. Selon un nouveau rapport de la société de cybersécurité Huntress, les cybercriminels exploitent la demande pour une version PC de Grand Theft Auto 6 (GTA 6) en diffusant des logiciels malveillants déguisés en versions non officielles de ce jeu vidéo à succès.\nRockstar Games a sorti GTA 6 sur PlayStation 5 et Xbox Series le 19 novembre, mais n'a pas encore annoncé de date de sortie pour la version PC. Quelques jours après le lancement, des dépôts GitHub frauduleux ont commencé à apparaître, prétendant proposer des versions jouables du jeu sous Windows ou des émulateurs de console compatibles.\nDans un rapport publié le 10 décembre , Huntress a décrit trois campagnes de logiciels malveillants apparemment sans lien entre elles, qui exploitaient la demande pour ce jeu. Les chercheurs ont découvert des téléchargements malveillants circulant sur GitHub, des sites de piratage, dans les résultats de recherche Google et sur YouTube.\nUne campagne a diffusé « Revstealer », un logiciel malveillant destiné à voler des informations, capable de cibler les portefeuilles de cryptomonnaies ainsi que les identifiants de navigateur, les gestionnaires de mots de passe, les documents privés et les comptes de messagerie. Ce logiciel malveillant peut également installer d'autres logiciels malveillants sur les ordinateurs infectés.\nLes chercheurs n'ont trouvé aucun élément permettant d'établir un lien entre ces trois campagnes, ce qui laisse penser que plusieurs groupes de cybercriminels ont, indépendamment les uns des autres, saisi l'opportunité offerte par la sortie de GTA 6.\nHuntress soupçonne également que les pirates utilisent une intelligence artificielle générative pour accélérer la production et la diffusion d'annonces frauduleuses. Les cybercriminels ont enjolivé leurs dépôts GitHub en y ajoutant des indicateurs de popularité artificiellement gonflés et une documentation convaincante afin de donner une apparence de légitimité à ces projets.\nLes quatre dépôts examinés par Huntress ont depuis été supprimés par GitHub, même si d'autres continuent d'apparaître pour les remplacer.\nCes conclusions interviennent alors que des moddeurs déploient des efforts légitimes pour porter GTA 6 sur Windows à l'aide d'une version Xbox qui a fuité, ce qui renforce la crédibilité des liens de téléchargement frauduleux.\nL'une de ces initiatives, le « Project Leonida », aurait attiré près de 180 000 membres de la communauté Discord avant que Take-Two Interactive, l'éditeur de GTA 6, n'engage une procédure de défense des droits d'auteur qui a entraîné la suppression de milliers de dépôts GitHub associés.\nComme l’avait précédemment rapporté Bitcoin.com News , la société de cybersécurité Cynet avait averti en novembre que des pirates informatiques diffusaient un autre logiciel malveillant, Warden Stealer, via de prétendus téléchargements de GTA 6 avant le lancement du jeu sur console. Ce logiciel malveillant peut compromettre les extensions de portefeuilles de cryptomonnaies, manipuler le contenu du presse-papiers et extraire des informations sensibles à partir d’assistants IA.\nL'engouement suscité par GTA 6 a également alimenté les opérations spéculatives sur les cryptomonnaies. Un divulgateur anonyme connu sous le nom de Cyberleek a lancé plus tôt cette année une « meme coin » basée sur Solana , en associant la publication de fichiers du jeu qui avaient fuité à des objectifs de capitalisation boursière. Cette campagne a donné lieu à des accusations de « rug pull » et a donné naissance à de nombreux tokens copiés.\nHuntress a mis en garde les joueurs contre le téléchargement de prétendues versions PC de GTA 6, en particulier celles qui demandent aux utilisateurs de désactiver leur antivirus ou d'exécuter d",
-   "pub": "2026-12-14T23:46:25+00:00"
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa3plT3J4dHRLUzA3TUVfV00yQ1NPRHAzZlhQRFNzNzllVVN3Ulk2anROWVFKaWZ5VWJHTjdwbXBuYmhnSTBIRTdWRGtFREtSRVp3RjJCOVFoczZNQ2FQVUNEOVZ6R1FTVVZSNHNKTHNpTXBrWDhSaVo4STdJQlhfZWZUbHAtak95VWdvWkdsQnNRM2xqSDVqNmJuTTMtVDBfdGxhUnY0bWd5bmdUS2c?oc=5",
    "s": "Bitcoin News",
    "d": "2026-12-15T04:30:00+00:00",
@@ -60,6 +56,14 @@
    "chapeau": "Cybercriminals are exploiting the absence of an official GTA 6 PC release to distribute malware capable of compromising cryptocurrency wallets and stealing sensitive personal data.",
    "txt": "Cybercriminals are exploiting the absence of an official GTA 6 PC release to distribute malware capable of compromising cryptocurrency wallets and stealing sensitive personal data.\nKey Takeaways Huntress identified three malware campaigns distributing fake GTA 6 PC ports through GitHub, YouTube, and piracy websites. One campaign deploys Revstealer malware capable of stealing cryptocurrency wallet data, passwords, and other sensitive information. Researchers suspect cybercriminals are leveraging generative AI to scale their operations as GTA 6-related crypto scams continue to proliferate. Cybercriminals are exploiting demand for a PC version of Grand Theft Auto 6 (GTA 6), distributing malware disguised as unofficial ports of the blockbuster video game, according to a new report from cybersecurity firm Huntress.\nRockstar Games released GTA 6 for Playstation 5 and Xbox Series consoles on Nov. 19, but has yet to announce a release date for a PC version. Within days of the launch, fraudulent Github repositories began appearing, purporting to offer playable Windows versions of the game or compatible console emulators.\nIn a Dec. 10 report , Huntress detailed three apparently unrelated malware campaigns capitalizing on demand for the game. Researchers found malicious downloads circulating through Github, piracy websites, Google search results, and Youtube.\nOne campaign distributed Revstealer, a piece of information-stealing malware capable of targeting cryptocurrency wallets alongside browser credentials, password managers, private documents, and messaging accounts. The malware can also install additional malicious software on compromised computers.\nThe researchers discovered no evidence connecting the three campaigns, suggesting multiple cybercriminal operations independently recognized the opportunity presented by GTA 6’s release.\nHuntress also suspects that attackers are using generative artificial intelligence to accelerate the production and distribution of fraudulent listings. Cybercriminals have embellished their Github repositories with artificially inflated popularity metrics and convincing documentation to make the projects appear legitimate.\nAll four repositories examined by Huntress have since been removed by Github, although replacements continue to emerge.\nThe findings come amid legitimate efforts by modders to bring GTA 6 to Windows using a leaked Xbox build, lending credibility to fraudulent download listings.\nOne such initiative, Project Leonida, reportedly attracted nearly 180,000 Discord community members before GTA 6 publisher Take-Two Interactive pursued copyright enforcement that resulted in thousands of associated Github repositories being removed.\nAs Bitcoin.com News previously reported , cybersecurity firm Cynet warned in November that hackers were distributing another piece of malware, Warden Stealer, through purported GTA 6 downloads ahead of the game’s console launch. That malware can compromise cryptocurrency wallet extensions, manipulate clipboard contents, and extract sensitive information from AI assistants.\nThe anticipation surrounding GTA 6 has also fueled speculative cryptocurrency trading. An anonymous leaker known as Cyberleek launched a Solana-based meme coin earlier this year, tying the release of leaked game files to market capitalization targets. The campaign attracted allegations of rug pulls and spawned numerous copycat tokens.\nHuntress warned gamers against downloading purported PC versions of GTA 6, particularly those that instruct users to disable antivirus protections or execute unfamiliar commands.\nThe security firm did not disclose how many people had been compromised by the latest campaigns or whether any cryptocurrency had been stolen. However, researchers expect the proliferation of fraudulent GTA 6 downloads to continue as attackers leverage AI to scale their operations.\nWhile prediction markets anticipate that Rockstar Games will launch the PC port of GTA 6 in 2027, hackers and modders…\nWhile prediction markets anticipate that Rockstar Games will launch the PC port of GTA 6 in 2027, hackers and modders…\nWhile prediction markets anticipate that Rockstar Games will launch the PC port of GTA 6 in 2027, hackers and modders…",
    "pub": "2026-12-14T23:30:00+00:00"
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00Z2Y5amdhVF9IVXZMc3hkYlFIekQ0WGJRYkh5Rk83Qy0xc0dKQ3l0Tkk5Zmo4NzN1RlFRRUlKWFdhajRKV1Y2aEVuY2VnLWFfMWJQdjZNaWR5Zw?oc=5",
+   "s": "Cryptonews.net",
+   "d": "2026-12-15T03:48:46+00:00",
+   "lang": "en",
+   "t": "Fake GTA 6 PC Ports Could Jack Your Crypto Stash, Security Researchers Warn",
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZnphemN6R2VhalQyX1ZxYWswNTZKTW4wZGd1dVZFWF9ZeEZ5MV9KTG4wUXgtWVhkd05vNVBIQ3lnRHZUbDAxVENSUFpESXlxVnlweXpOQ3RWb3hxNmlzMUpnOW5rRHF6RmtnZDFB?oc=5",
@@ -338,18 +342,6 @@
    "pub": ""
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa0lReklsUS1ET2ZwcEhfeVZHQmZHd1FBTVRkVUpLbmRDY1BoR0NWUU52NkRudDV1cUdrTFJaVUkzcnR4UXJMRXFEbTZ5eGpSNWhxeld4OWhJdjZSZldBTFNNMF9pY2lZQUFHYzdvQTJSYzRUVkJPSGllZVNWOVZpTjhn?oc=5",
-   "s": "Insider Gaming",
-   "d": "2026-12-15T00:19:57+00:00",
-   "lang": "en",
-   "t": "How to Find the Snapmatic Buck in GTA 6—Location",
-   "u": "https://insider-gaming.com/how-to-find-the-snapmatic-buck-in-gta-6-location/",
-   "img": "https://insider-gaming.com/wp-content/uploads/2026/12/GTA-6-Snapmatic-Buck-scaled.jpg",
-   "chapeau": "This detailed guide will help you find the Snapmatic Buck in GTA 6 and get it to Bret in pristine condition.",
-   "txt": "Here’s a guide explaining how you can find and hunt the Snapmatic Buck in GTA 6.\nGTA 6 has a whole other game hidden inside if you manage to make the trip to the north side of the map and meet Jason’s friend Bret. He tasks you with hunting some of the most unique animals that can be found in Leonida and pays you a pretty penny for getting them in pristine condition, and here’s how you can do so too.\nGTA 6’s Snapmatic Buck can be found in the northeast region of the Grayson district in Southwest Lummox County.\nYou already have a solid idea of where to find the Snapmatic Buck in GTA 6, thanks to Bret’s initial message. The legendary animal is located on the northeast coast of the Grayson District in Southwest Lummox County. This is a large area, and finding the buck can feel like searching for a needle in a haystack. To improve your chances, head to the top of the rocks in the area for a better view of your surroundings.\nHere’s a screenshot with the exact location of Snapmatic Buck in GTA 6 :\nFollow the steps below to find and hunt GTA 6’s Snapmatic Buck in Pristine condition.\nReaching the location is only half the job; the hunting part is still left, and it takes some effort on your end. Most importantly, don’t forget to carry any variant of the SM-69 rifle , or else the carcass will be ruined. Also, buff your focus with coffee beforehand to highlight the weak spots you need to target.\nMoreover, if it’s raining at the location, come back another time , as all the animals flee when it rains, so it’s best to hunt when it’s dry. It doesn’t matter whether it is night or day when hunting this animal in GTA 6. Hunting the Snapmatic Buck will provide you with $11,250 .\nHere are the steps you need to follow to hunt GTA 6’s Snapmatic Buck.\nCheck out the video walkthrough of hunting the Snapmatic Buck in GTA 6:\nHave you hunted the Snapmatic Buck in GTA 6? Leave your thoughts down in the comments, and join the official Insider Gaming Discord server .\nFor more from Insider Gaming, read about how to get the fastest car in GTA 6 . Don’t forget to sign up for our weekly newsletter .\nNOTE: Insider Gaming may earn affiliate commission if you purchase items through links on Insider Gaming. Read more about affiliate commission here .",
-   "pub": "2026-12-15T00:19:57+00:00"
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYzFfSnJzS3p2VEx6SmJZejBVbmh3R3Y4UHhMVW9RYjVSY2tsOXBjZk1ES2k1X1BVZEQta1RYOGFSOEZWenNZbUFCUzloaEdqX1NQd2dUSTBJcnJWeF9ZNFM1UjlpTjU2OEpIdmNsOHo4V0hiaTZyXzZaMUM5SkFZQTE0V0Z6Ylc0bXl0ZFQ4RXQ3TDFMdXdreDFVWWR2LXpHa3gzVUhzZVEwWWFTaTFWTzJudHdDU3ZuOXp3enVuRFJGXzR1R3Q4OHhLM3Qzbjda?oc=5",
    "s": "Sortir à Paris",
    "d": "2026-12-15T00:14:30+00:00",
@@ -432,7 +424,7 @@
    "d": "2026-12-13T08:00:00+00:00",
    "lang": "fr",
    "t": "Le pirate de GTA 6 condamné à sept ans de prison après avoir attaqué Rockstar Games, Uber et Revolut",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -506,7 +498,7 @@
    "d": "2026-12-11T21:25:57+00:00",
    "lang": "en",
    "t": "CYBERLEEK-USD Interactive Stock Chart | CyberLeek USD Stock - Yahoo Finance",
-   "erreur": "HTTP Error 404: Not Found",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -527,12 +519,8 @@
    "s": "CoinGlass",
    "d": "2026-12-11T17:04:00+00:00",
    "lang": "en",
-   "t": "CyberLeek Futures Price | CYBERLEEK Perpetual Price, OI & Funding | CoinGlass",
-   "u": "https://www.coinglass.com/currencies/CYBERLEEK",
-   "img": "https://cdn.coinglasscdn.com/static/og/coin.png?v=1",
-   "chapeau": "CyberLeek is $0.0006660 today, −7.24% in 24h, market cap $484.67K, ATH $0.03143. Plus a live CYBERLEEK chart, candlesticks and a currency converter.",
-   "txt": "",
-   "pub": "",
+   "t": "CyberLeek Futures Price",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -606,7 +594,7 @@
    "d": "2026-12-10T08:00:00+00:00",
    "lang": "en",
    "t": "GTA 6 Leaks Reveal Gameplay and Map as Take-Two Hunts the Source",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -641,7 +629,7 @@
    "d": "2026-12-05T10:04:51+00:00",
    "lang": "en",
    "t": "Licensable picture: GTA IV, Cyberleek And Netflix Photo Illustrations",
-   "erreur": "HTTP Error 401: Unauthorized",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -741,7 +729,7 @@
    "d": "2026-11-27T08:00:00+00:00",
    "lang": "fr",
    "t": "GTA 6 : Rob Nelson « priait » pour éviter une fuite",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -841,7 +829,7 @@
    "d": "2026-11-25T08:00:00+00:00",
    "lang": "en",
    "t": "CyberLeek Coin Down 96% From Peak: GTA 6 Leak Token Risk",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
