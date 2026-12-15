@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-15T22:13:53+01:00",
+  "updated_at": "2026-12-16T00:12:44+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -10283,6 +10283,11 @@
       "at": "2026-12-15T22:13:53+01:00",
       "label": "Veille permanente · passage complet (étapes 1 à 7)",
       "summary": "0 sujet ajouté. x_alertes.json vide et figé au 5 décembre 2026 16:02 UTC. Rockstar Newswire consulté : aucune annonce GTA VI après le score de Justice du 11/12. YouTube Rockstar consulté : aucun upload GTA VI récent distinct des sujets déjà publiés. Recherche publique X/Instagram/TikTok sans source originale vérifiable ; comptes X/Instagram inaccessibles via l’outil et TikTok bloqué par robots.txt. La presse récente ne fournit pas de lien social original GTA VI répondant aux critères ; un commentaire YouTube relevé via un agrégateur est isolé, sans métrique ni reprise, donc écarté. Aucun doublon, aucune publication ajoutée."
+    },
+    {
+      "at": "2026-12-16T00:12:44+01:00",
+      "label": "Veille permanente · passage complet (étapes 1 à 7)",
+      "summary": "0 sujet ajouté. x_alertes.json toujours vide (maj 5 décembre 2026 16:02 UTC, aucun post). Presse (data/presse.json, maj 15/12 22:52) : aucun lien vers une publication sociale originale vérifiable ; les deux articles PS2 dans Vice City (Frandroid, PhonAndroid, 15/12) ne citent pas de post X/Instagram/TikTok/YouTube avec URL, donc non retenus. Aucun doublon, aucune publication ajoutée."
     }
   ],
   "coverage": {
