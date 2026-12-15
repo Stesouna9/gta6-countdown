@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-15T22:12:42+01:00",
+  "updated_at": "2026-12-15T22:13:53+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -10278,6 +10278,11 @@
       "at": "2026-12-15T22:12:42+01:00",
       "label": "Veille permanente · passage complet (étapes 1 à 7), Haiku, clé API",
       "summary": "0 sujet ajouté. x_alertes.json toujours vide (posts: [], maj 5 décembre 2026 16:02 UTC). presse.json : une seule URL sociale (YouTube IIwEufabpYw, « GTA 6, Paid Shills and Haters », chaîne YoungRippa59, relevée via Howl.Link), commentaire d'un particulier sans métrique ni reprise : non retenue. Navigateur non utilisé. Aucun doublon, aucune publication ajoutée."
+    },
+    {
+      "at": "2026-12-15T22:13:53+01:00",
+      "label": "Veille permanente · passage complet (étapes 1 à 7)",
+      "summary": "0 sujet ajouté. x_alertes.json vide et figé au 5 décembre 2026 16:02 UTC. Rockstar Newswire consulté : aucune annonce GTA VI après le score de Justice du 11/12. YouTube Rockstar consulté : aucun upload GTA VI récent distinct des sujets déjà publiés. Recherche publique X/Instagram/TikTok sans source originale vérifiable ; comptes X/Instagram inaccessibles via l’outil et TikTok bloqué par robots.txt. La presse récente ne fournit pas de lien social original GTA VI répondant aux critères ; un commentaire YouTube relevé via un agrégateur est isolé, sans métrique ni reprise, donc écarté. Aucun doublon, aucune publication ajoutée."
     }
   ],
   "coverage": {
