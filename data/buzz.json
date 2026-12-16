@@ -1,8 +1,27 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-16T22:12:26+01:00",
+  "updated_at": "2026-12-16T22:19:37+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
+    {
+      "id": "x-sixstarshq-avion-en-vol-2026-12-16",
+      "title": "GTA 6 : un joueur filme l’intérieur d’un avion en plein vol",
+      "summary": "Dans une vidéo publiée sur X, @SixStarsHQ montre une séquence où son personnage se trouve à bord d’un avion en vol et souligne le niveau de détail de l’intérieur. Le joueur dit avoir été surpris par cette possibilité, sans détailler la méthode : c’est une découverte partagée par un joueur, pas une annonce de fonctionnalité officielle.",
+      "url": "https://x.com/SixStarsHQ/status/2132986814516367669",
+      "platform": "X",
+      "author": "@SixStarsHQ sur X",
+      "status": "Création de fan",
+      "published_at": "2026-12-15T23:51:00Z",
+      "checked_at": "2026-12-16T22:19:37+01:00",
+      "evidence": "Post original vérifié le 16 décembre via l’oEmbed officiel X : compte, texte, date du 15 décembre et lien vers la vidéo concordent. La miniature vidéo hébergée par X répond HTTP 200 (JPEG 1200 × 675) et montre le personnage au-dessus de Vice City sur l’avion. Le fil public de GTA VI FAQ classait le post dans ses tendances et affichait 593 809 vues au 16 décembre 17:23 UTC ; compteur tiers, non présenté comme une mesure native X. La publication et son média sont visibles via le lecteur X.",
+      "visual": "Vue cabine",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2132956800924467200/img/xy-npNVHa9MN-pFl.jpg",
+      "image_alt": "Personnage de GTA VI sur un avion en vol au-dessus de Vice City, miniature de la vidéo de @SixStarsHQ",
+      "image_credit": "@SixStarsHQ sur X · miniature de sa vidéo",
+      "embed_type": "x",
+      "post_text": "I went inside a plane while it was flying in the air. Wasn’t expecting that to be possible, but the interior looks detailed, even though this isn’t normally possible in GTA 6.",
+      "cta": "Voir le post original sur X ↗"
+    },
     {
       "id": "x-themalickwrld-ridgway-registration-glitch-2026-12-16",
       "title": "GTA 6 : un joueur fait immatriculer un blindé avec un glitch",
@@ -10363,6 +10382,11 @@
       "at": "2026-12-16T22:12:26+01:00",
       "label": "Veille toutes les 2 h · passage complet (étapes 1 à 7), Haiku",
       "summary": "0 sujet ajouté. x_alertes.json toujours vide (maj 5 décembre 2026 16:02 UTC, posts []) : aucune publication X nouvelle à retenir. Presse (data/presse.json, maj 16/12 21:02 UTC, 63 articles) : articles seulement, aucun lien vers une publication sociale nouvelle, donc rien à corroborer. Pas de navigateur utilisé."
+    },
+    {
+      "at": "2026-12-16T22:19:37+01:00",
+      "label": "Veille toutes les 2 h · passage complet (étapes 1 à 7)",
+      "summary": "1 sujet ajouté : le post original de @SixStarsHQ montre le joueur à bord d’un avion en vol ; texte, auteur, date et média vérifiés via l’oEmbed X, miniature pbs.twimg.com pertinente contrôlée HTTP 200 et visuellement. GTA VI FAQ affichait 593 809 vues à 17:23 UTC le 16/12 (compteur tiers, indiqué comme tel). x_alertes.json reste vide et figé au 05/12 16:02 UTC. Newswire Rockstar : aucune nouvelle annonce GTA VI après le 11/12 ; YouTube officiel sans publication GTA VI nouvelle, contenus trouvés déjà couverts. Les résultats X/Instagram/TikTok publics sont non exhaustifs ; Instagram direct inaccessible à l’outil et TikTok bloque l’accès automatisé. Recherche de presse utilisée comme piste seulement, aucun article seul converti en publication sociale."
     }
   ],
   "coverage": {
