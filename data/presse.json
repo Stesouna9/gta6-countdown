@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-17T08:37:16+00:00",
+ "maj": "2026-12-17T08:57:32+00:00",
  "articles": [
   {
    "gn": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01ZVRYdUNQVW9ld1hBOHVKbWpNd2Iyd2RyY0xsaExxZV9TWEFkcVJhcHBCWnFSRklXcUFPQ0Q5cGtZdjY2TThKRzgtZm53RFQtR2ZmeWtJWXlBQQ?oc=5",
@@ -115,7 +115,7 @@
    "d": "2026-12-17T06:48:53+00:00",
    "lang": "fr",
    "t": "GeForce RTX 3050 Laptop 6 Go permettent d'obtenir 20 FPS dans GTA 6 sans mise à l'échelle ni génération d'images.",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "HTTP Error 429: Too Many Requests"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZE9KcERyYkpDNVhOT1ljTnhnMzBxY0tBNnVid3l5Ulp4bFZMZkNNd2J1Z2ZoSnpGNE5GQ3h3amNRUkYyVUpPRVAtUjZHRUE1bVNkVWs2eERTQ0d0bV9tU1g5REZEc3dWZTd0RHA1VEsydVBJVGNsc3lfcE1reGgxUDAyeFJ4dGZ1UzRuSDl5YnZqS1pva3JJZFNKUDRIeXV4dTlPY1Rzd2NqclFJUnBIY1VPdFI?oc=5",
@@ -123,7 +123,7 @@
    "d": "2026-12-17T06:36:09+00:00",
    "lang": "fr",
    "t": "GTA 6 sur PC comparé aux portages de VODKA 0.7.5 et LarpCity v1.4 GeForce RTX 3060 Ti",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNlRtZDJSTjd6R0lGLXJ1QU1mRW1SMHd5Q1ZhT2FUbjhyX041VmRoM1FDWTFhMDdybXlSeEJMVzd2UUZCT1NkSDZhdjY4bk0xTldZWUI5OGROWXRXMzA1Q0ZTdHFKVk02NFpVSnZRTjZYSHNrU1o3WElWZkpjMVlfbzQzZktoNDh4T1ZQQnVyVHlfT2s1MVBmYnZiRHFsS3N4Qi1nYjB2czNwUEpqaGZMd1VpYTNiOExSanRkaVpraWh2Skhodl96RXFVUHV2WU5ocmUwTWsyY3BIY0VtR05XU0dadzZiQlVOY09sWTI3OGRYY3dPb1lMS19Taw?oc=5",
@@ -174,16 +174,12 @@
    "pub": "2026-12-17T05:01:43+00:00"
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS3RGZGEtLTdTd2J3SWRQbmdtSVFlVWI3eHRXNVJ4VW04WkFvRGw4SUk4UHlHd0VQZmJVbVVFNVVoUnMyMVRhVzZQVm9vbFVZanYwQk5EdFQxcm92OVlxRkgxeld6LUZ0RlBoVnVGazNXRDhGTk0xc3Y4eGp1Sko5NkVCWHpqeWZTNHVpd041eHVRLWpHZno2X0txUWw0elRqNTdhTHF5c3Zodw?oc=5",
+   "gn": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWFljVG55Wjd6UU5ueFVvdzBOU2l0QTNPZFJLWVdPTEtrLTh0QU1fMjVZb0hmb0kxcGFoZk1tVjZuT0xQVHcxZVJKNUlMNWo0RnRTTDJSU19LZ3BPZGUwZ2paVjlJTXdpRm1kbjhWYnlUUk0yVXlMUkJ1Nl80QmFhSEwwdVNERjdUQjFQSUx0MThuaElXeVI3eERURXNiZ2VURzZsQmtTWDVxekk?oc=5",
    "s": "PCMag Middle East",
    "d": "2026-12-17T05:05:19+00:00",
    "lang": "en",
    "t": "Unofficial GTA 6 PC Ports Won't Die, Despite Take-Two's Widening Crackdown",
-   "u": "https://me.pcmag.com/en/games/38853/unofficial-gta-6-pc-ports-wont-die-despite-take-twos-widening-crackdown",
-   "img": "https://sm.pcmag.com/t/pcmag_me/news/u/unofficial/unofficial-gta-6-pc-ports-wont-die-despite-take-twos-widenin_5qts.1200.jpg",
-   "chapeau": "Take-Two is busy trying to delist GTA 6 PC ports from Google search. But the unauthorized versions continue to circulate.",
-   "txt": "",
-   "pub": "2026-12-17T05:05:19+00:00"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOa3Vtd3g1OV9TUlE1V2VtNXpCZ1BVNHhaX0JabXJyT2tIbElfQzE4TWhzNWJoMEw4cFRQdTlJRU9wUTkxQW1nQm1sMHBaMVM3NmluSVd2WkQtSkVhbFBxM29ra3JxVHZRRXZfUXA0a01xQmpDRUhFZnU0YnhGYmRNMGwtMGhFNXo4LXMyTTNuYUNFY0RhOE8yeGNZOEN2Sm1neDRR?oc=5",
@@ -191,7 +187,7 @@
    "d": "2026-12-17T05:05:08+00:00",
    "lang": "fr",
    "t": "GTA 6 : la radio metal est ringarde et j'ai trouvé la raison",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNSXdTTTd1cTB4NzVWSjItWTdJUjRwblI0ZkFlSEZEZlZ2YmhpZVpLb0hMOFA3bGI0YlJNWFNrTEswOUI0WHVySUJuN29aU0VaUE1QcWxoZnk5NTgyaXFMa1VETURscFhLbVp5WXBRT1hyVDlqNmlSTlZZRlA1S2JqSnExc3Z0U0hLdDhRZ1J0ZXNHN1NjM2NPZVpvbnZnemNITWhSQllveTRPb1VJdWlZd3Q2MC1mY1owY0NQb0xHUWRnWlZiTHpudWNPNUxoRXoxQzZwMlNhZzhLdWZMR19EWWtXN2NtbEpObk05OUlKclhPS0E?oc=5",
@@ -205,18 +201,6 @@
    "txt": "Traqué à 5 étoiles sur GTA 6, un joueur sur PS5 choisit l’océan plutôt que la fuite en ville. Son astuce sous-marine fascine la communauté et interroge Rockstar.\nDans Grand Theft Auto VI , beaucoup de joueurs considèrent encore le niveau de recherche 5 étoiles comme une quasi condamnation. Avec le retour du système de niveau de recherche à six étoiles , les interventions spéciales transforment vite une simple cavale en exécution en règle.\nDepuis la mi décembre 2026, une séquence partagée par le créateur de contenu @Themalickwrld sur X a relancé le débat. Dans cette vidéo, repérée par PlayStation LifeStyle, un joueur sur PlayStation 5 parvient à effacer un niveau 5 étoiles dans GTA 6 grâce à une fuite… intégralement sous l’eau. Et la méthode est bien plus reproductible qu’un simple coup de chance.\nLa scène se déroule en mode exploration libre, loin de toute mission scriptée. Le joueur est déjà à 5 étoiles , avec unités spéciales et hélicoptères aux trousses. Plutôt que de tourner en rond dans les rues de Vice City , il prend une décision radicale : filer droit vers un plan d’eau le plus proche.\nIl fonce en voiture jusqu’à la côte, garde son élan et se jette dans la mer. Une fois le véhicule englouti, le personnage quitte l’habitacle et commence à nager sous la surface , en gérant sa jauge d’air et en ne remontant que brièvement pour respirer. Sous l’eau, la police perd la ligne de vue, la zone de recherche rouge commence à se réduire, puis les étoiles se mettent à clignoter.\nQuand il ressort finalement sur une autre berge, en dehors de la zone, le joueur se met immédiatement à l’abri pour se changer. Nouvelle tenue, ajout de lunettes pour modifier l’apparence, et un message apparaît à l’écran : « Escape Successful ». Malgré 5 étoiles, la cavale est terminée. Les différents guides rappellent toutefois que l’astuce ne fonctionne pas à 6 étoiles , où la police et l’armée traquent quasiment sans relâche.\nPour reproduire cette fuite sur PS5 ou Xbox Series X|S , il faut préparer un minimum le terrain. Sur la carte de Leonida, repère la côte de Vice City , les plages des Leonida Keys , marinas et canaux où l’eau devient profonde à quelques mètres du rivage. Garde aussi dans un coffre ou un appartement une tenue de rechange avec lunettes ou chapeau.\nUne fois à 5 étoiles, casse d’abord la ligne de vue en te mettant derrière des bâtiments, puis fonce vers l’eau. Lance ta voiture dans la mer ou un canal, sors aussitôt du véhicule et nage en profondeur . Reste sous l’eau le plus longtemps possible tout en surveillant ta capacité pulmonaire et les requins éventuels. Quand les étoiles commencent à clignoter, continue à t’éloigner jusqu’à sortir de la zone rouge.\nNe remonte à la surface que loin des hélicoptères ou bateaux. Une fois sur la terre ferme, change immédiatement de vêtements et d’accessoires pour effacer plusieurs icônes Heat à la fois (tenue, visage, parfois véhicule abandonné). Sans ce changement d’apparence, la police peut relancer la traque dès qu’un témoin ou une caméra te reconnaît.\nLa raison pour laquelle cette astuce fonctionne tient au système de police de GTA 6 : tant que la police n’a plus de ligne de vue et que tu sors de la zone de recherche, le jeu finit par considérer que tu as disparu. L’eau sert ici de barrière naturelle, les forces de l’ordre se montrant bien moins agressives sous la surface qu’en ville.\nPassé 6 étoiles , les retours de joueurs et de sites spécialisés convergent : aucune méthode fiable d’évasion n’a été documentée, l’issue finissant presque toujours par l’arrestation ou la mort. Des alternatives existent pour 5 étoiles comme les parkings souterrains de Port Gellhorn ou un passage par un atelier type Pay n Spray , mais elles demandent souvent plus de préparation que cette fuite sous-marine.\nCertains guides classent d’ailleurs la technique « Under Investigation », estimant que Rockstar Games surveille de près ce genre de stratégie. En attendant une éventuelle réaction officielle, l’océan autour de Vice City reste l’un des meilleurs alliés des fugitifs à 4 ou 5 étoiles.",
    "pub": "2026-12-17T05:00:32+00:00",
    "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMkcxNHpNdGhqZkx5a1czRkJ1RGdfRE81dkRqV3pOTUwtdE1iWmU3UWpxX0FDVTRiaXVkTGRESDZ3ZzN5bi1qTGpSUVN6d1I0VEpDcjdVWHJIc0FjQjRzY2tfeVFWeF9KSUVvMllDdkNaa2hBUVhXTlVsWXgzV2Z2bGlnaFFma05vTGxXMVd1NnBCdm1vYU56QWNn?oc=5",
-   "s": "IGN Southeast Asia",
-   "d": "2026-12-17T02:02:57+00:00",
-   "lang": "en",
-   "t": "What to Expect from GTA 6 in 2027",
-   "u": "https://sea.ign.com/grand-theft-auto-vi-rumored-title/253476/what-to-expect-from-gta-6-in-2027",
-   "img": "https://sm.ign.com/t/ign_ap/feature/w/what-to-ex/what-to-expect-from-gta-6-in-2027_d7f4.1200.jpg",
-   "chapeau": "Story DLC? PC Release? Online?",
-   "txt": "I’m not sure if you noticed, but Grand Theft Auto 6 recently launched. A record-setting hit from both a critical and commercial standpoint, many of us are still working our way through its vast, dense open world and Jason and Lucia’s story that blazes across it. But, despite still being in the midst of enjoying it, that’s not going to stop us from being a little greedy. Plenty of unknowns remain about the future of GTA 6, whether that's story DLC, a PC release, or the presumed addition of an online multiplayer component. So, let’s have a little fun speculating a little about what we can maybe expect to see from Rockstar in 2027. PC Release The most obvious next step in GTA 6’s lifespan would appear to be a PC release. Historically, Rockstar has tended to wait between 12 and 18 months after the initial console release before launching its games on PC — GTA 5 originally arrived on PS3 and Xbox 360 on September 13, 2013, before coming to Windows on April 14, 2015. Red Dead Redemption 2 made the same move on November 5, 2019, following its October 26, 2018, PS4 and Xbox One launch. But could the wait be much shorter for PC players this time around? Reportedly, it might be as early as the first quarter of 2027 , as four separate sources told GamesBeat back in October. That may sound surprisingly soon, but GTA 6 has launched into a different video games industry and technological world as a whole. The race to illegally port or “vibecode” an AI-generated PC version of GTA 6 has been on since its November 19 release, with Rockstar quick to shut down any attempts. The developer will surely be eager to get its version out before imitations become even more prevalent. Could that much-desired 60fps option also be unlocked on Windows? Many also subscribe to the theory that whatever GTA 6’s version of GTA Online looks like will arrive alongside, or at least shortly after, that PC release.",
-   "pub": "2026-12-16T18:00:00+00:00"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPakxKVUIxVGxNQkdGeUJpek1yM0tFMzltR0tzb1loUjRxZ0dhdmxxX3FnRVVCTGd1RUFiX3lCMjdyTkwzWVJ3WW5pSXRYWDBpTWxSTTVleUhIVU1BZElmeVV5ZUNBYWZZYm1OaWpQSXJ2bXEwYUl0X3VrZEU2ZnQ5eENKenQ2bk9FNl84UU5oTHIwY2JKR09aVVg1QjFPZU0?oc=5",
@@ -248,7 +232,7 @@
    "d": "2026-12-17T01:00:00+00:00",
    "lang": "en",
    "t": "How do you stop 'GTA psychosis'? What helps after long GTA 6 sessions, and when to worry",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMHpKb09nVWN0Q2NCLVMxOFBXSUJEbk41WjRBYjNvUklWWE4tbm1wSjJqdkFjRGJvZ3ZwcjBoM1EzV2s4ZUp4LVBBM1lZR1dVMC1uclR2cG1YYjkzbjYwTTQyb2hCNzRnWGg3b010Mk5HcVZnS1BFSWhyRWs0Ykx0WXFHWFprcnFqZWNFRWpuM3JUNXZCb0pvbkdEbDctRXdsUDRhY3lCd18?oc=5",
@@ -256,7 +240,15 @@
    "d": "2026-12-17T00:40:55+00:00",
    "lang": "en",
    "t": "The Real Reason Out-Of-Touch Corporate Leaders Think AI Can Make GTA 6",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONFBzMG9rNnhSd2g5cjNfTmdUMWE3Njh1MnJSVUpQRUVDOUs3UXEyVWhkUjBFVTU3YXlmbGJyR1RwRUtfaGw4ejhtZFhuakUtd1FlMHRRN1J2U3NUQ0o3WkloTmRURjFSRE13cnY5QVRxM3ZEbXhkZ0l3RXpKSm0yTkVQaG1yR1A1Wnc2Ty1oejRpbmZWOWtz?oc=5",
+   "s": "Mashable",
+   "d": "2026-12-17T00:18:31+00:00",
+   "lang": "en",
+   "t": "'GTA 6' has a deeply disturbing chapter 2 mission hidden in plain sight",
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tVGFRbmpGem0yNVZ0bkswY0pCREVubG4xUDVyOEg2MHl1TGlBQnFvdEoxSl8zQ2xac2lIWUxLX0tHVzJXRFNVTXRaNUhfcEw1Rlg2MVNRUTFBdlUzYmhjN3NQaHhmVy1wM0dhcm9mc1l3QQ?oc=5",
@@ -319,19 +311,6 @@
    "chapeau": "GTA 6's WAiNK app is now a real-life web game. Scan cars, grow your garage, and climb the leaderboard to win GTA 6.",
    "txt": "Every product is carefully selected by our editors and experts. If you buy from a link, we may earn a commission. Learn more. For more information on how we test products, click here .\nGrand Theft Auto VI’s in-game car-scanning app has crossed over into the real world. Launched by an X.com user ( @tropoFarmer ) on December 15, 2026, WAiNK IN PUBLIC is an independent, fan-made third-party website with no affiliation to Rockstar Games. It turns the fictional WAiNK app from GTA 6 into a Pokémon Go-style browser game, letting players scan real cars on the street, collect them in a virtual garage, and compete on a global leaderboard.\nIt’s similar to how players use the WAiNK app in GTA 6 to scan parked vehicles for intel, like whether a car needs a Key Cloner or carries an Advanced Tracker, alongside scanning unique locations across Leonida for achievements. Hosted at wainkinpublic.com , the real-life web version brings that same scanning loop to your phone’s camera, displaying “WAiNKing it” as it identifies a vehicle’s make, model, estimated value, and whether it appears in the game.\nEvery car you scan adds to your virtual garage value, with extra rewards for rare finds, world-first scans, and referring friends to join the hunt. There’s a real prize on the line too, with whoever holds the number one spot on the leaderboard after a week walking away with a free copy of GTA VI.\nWAiNK + Pokemon Go = WAiNK IN PUBLIC https://t.co/Pdvt7LmTwI scan cars, grow your garage, climb the leaderboard #1 on the board after a week gets a free copy of GTA VI. refer your pals for bonus points. pic.twitter.com/njCLXv3f59\nThe game runs entirely in your mobile browser with no app download required. You can test it out in full anonymous mode without creating an account, though signing in with X, Google, or Discord is needed to save your garage across devices and appear on the public leaderboard.\nOnce you point your phone’s camera at a car on wainkinpublic.com , the site identifies the vehicle and slots it into one of six rarity tiers based on its value, ranging from Common (+$250) all the way up to Mythic (+$50K).\nIf you’re the first player in the world to scan a specific make and model, you score a World First bonus worth an extra 50%, alongside exclusive garage lighting, a trophy badge, and discovery credit.\nYou can also stack your total garage value through Daily Bounties, with three targets resetting at midnight UTC worth up to $95K in total (Easy +$5K, Medium +$15K, Hard +$50K, plus a $25K bonus for clearing all three), and Daily Streaks that boost your entire garage by up to 15% after 30 days (with one free miss allowed every seven days).\nWAiNK IN PUBLIC breaks down a Porsche 911 scan with World First, GTA VI, Epic Rarity, and 7-day streak bonuses alongside the Daily Bounties menu | Image: @tropoFarmer Your collected vehicles live in a virtual garage complete with itemised scan results, rarity-specific colours and animations, and swipeable filters for rarity and GTA 6 appearances. It’s a fun way to spot real-life GTA 6 cars out in the wild. On the public leaderboard, you can tap any row to inspect another driver’s garage, check streak indicators, and compete using a custom username.\nTo keep things fair and private, the site checks multiple frames per scan to filter out screens, photos, and toy cars (limiting entries to land vehicles only), while your phone automatically blurs detected faces and number plates before upload, encrypts your garage photos, and ensures other players only ever see stock images.\nEven if you’re just in it for the car spotting, WAiNK IN PUBLIC is a fun, free way to bring a bit of Leonida onto your next walk. As with Pokémon GO, all it takes is a mobile browser to start scanning, and you can jump straight in at wainkinpublic.com linked below.",
    "pub": "2026-12-16T23:15:00+00:00"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1EdnlPdjFWY1IzUko2anpqMHV3V1ZZQnZMLVM1WlNteWxSVThrd3BPWm0xdnZld1NtemRHS2hUZ21iTHNkY25YTFNibllBVTcwQkJGQ29HZDA2M08tWVlHTktUUjZnWXBPUi12eGdRMGN0cVZhU0JSVloyZw?oc=5",
-   "s": "Mashable",
-   "d": "2026-12-16T22:42:49+00:00",
-   "lang": "en",
-   "t": "The anonymous hacker Cyberleek releases an Xbox build of 'GTA VI'",
-   "u": "https://mashable.com/tech/hacker-cyberleek-releases-an-xbox-build-gta-6",
-   "img": "https://helios-i.mashable.com/imagery/articles/04qTzUvo91qF9PVuNwONY9P/hero-image.fill.size_1200x675.v1795287884.png",
-   "chapeau": "The leaked build could be used to create a PC port far in advance of Rockstar's own schedule.",
-   "txt": "We've been covering the hacker or hackers known as Cyberleek for months now, as they've attempted to profit from releasing footage of Grand Theft Auto VI well in advance of the official launch date. In that time, Cyberleek dropped a manifesto (the \" CYBERLEEK Edict \") championing consumer rights while simultaneously launching and cashing out on a meme coin (named $CYBERLEEK, of course) before disappearing into the void.\nMany people assumed that once the game was fully released, we would see the last of Cyberleek, who was thought to possess only an early build of the game. But the pesky leaker, having already avoided all of Take-Two Interactive's attempts to unmask him , is back with an even larger threat. On the Cyberleek website (which we won't link to for legal reasons), Cyberleek claims to have posted a 209 GB Xbox build of GTA VI : \"It is done. CL holds the full November 2026 build of Grand Theft Auto VI , and it is going out by torrent.\"\nBut, as always with Cyberleek, there is a catch. The download does not include the executable, so the game isn't playable from those files, though. Reddit users have posted what they say are assets from the leak . Cyberleek is threatening to release the executable on Nov. 23. \"The countdown is the timer for the final file. Zero, and the executable drops, no conditions. Unless the CYBERLEEK token reaches 15 million market cap first — then it drops immediately.\"\nBecause the game is already available for download on Xbox, you might be wondering why Rockstar Games should feel threatened. Cyberleek claims PC modders could use the leaked build to run the game through emulation. Cyberleek, again: \"This community will have it emulated inside a week, running far past 30fps. CL told you not to preorder for a reason. This is one of the reasons.\"\nIn other words,Cyberleek is now claiming fans could get GTA VI running on PC before Rockstar releases an official port.",
-   "pub": "2026-11-21T19:17:49+00:00",
-   "cyberleek": true
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5yUDdEaU5MQkt3SEs1Y0pNT0d3RzlzQjFyenVXamxjaVVLX0RKZlZpX1E3cWRVNmxqcGR1dGVHMWJfMWtHVTA5VWlJR2x6enhKZGtwTzRsSWx1QTk4TS14MmhjelhIVzlabjNaLVlBQQ?oc=5",
@@ -439,7 +418,7 @@
    "d": "2026-12-15T23:25:11+00:00",
    "lang": "en",
    "t": "CZ：未来所有硬件钱包都必须采用透明外壳",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -461,7 +440,7 @@
    "d": "2026-12-15T14:23:43+00:00",
    "lang": "en",
    "t": "CYBERLEEK-USD Interactive Stock Chart | CyberLeek USD Stock",
-   "erreur": "HTTP Error 404: Not Found",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -496,11 +475,7 @@
    "d": "2026-12-15T05:36:05+00:00",
    "lang": "en",
    "t": "GTA 6 Leak #12 Shows Off Even More Strip Club Gameplay",
-   "u": "https://www.imdb.com/news/ni65991689/",
-   "img": "",
-   "chapeau": "",
-   "txt": "",
-   "pub": "",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -535,7 +510,7 @@
    "d": "2026-12-14T08:00:00+00:00",
    "lang": "en",
    "t": "GTA 6 Leaks Reveal Gameplay and Map as Take-Two Hunts the Source",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -557,7 +532,7 @@
    "d": "2026-12-13T08:00:00+00:00",
    "lang": "fr",
    "t": "Le pirate de GTA 6 condamné à sept ans de prison après avoir attaqué Rockstar Games, Uber et Revolut",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -618,7 +593,7 @@
    "d": "2026-12-10T13:59:22+00:00",
    "lang": "en",
    "t": "GTA VI Release Sparks a New Wave of Malware",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -635,16 +610,12 @@
    "cyberleek": true
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9SUW8taDlzYVl0dVJmMGhqdzdjakg1UTdmTF9SalRsaXc1ZVl1US0wSEtoak1WT0ZjZXZ1cDAyaGhBRUpmN2xEbkhhQzNaVDNUUnE1T2JsTkhHNmU4MXdsY0xfUVlSTS01bXZMS2N1Y2haVlNK?oc=5",
-   "s": "NoobFeed",
-   "d": "2026-12-10T08:00:00+00:00",
+   "gn": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOU1lUcENhLTgyd0FMVXFPVzBQVDhEbFBFdGx5Z0cwT0kxQ3FQeTZVOGtDVG14MlRZdHRnOGxIdTNGV2dQVEJjMGRRVHhab1VGUV81Y2V4cFZHUkpDMmhuLV9QWHoxdUNwMzZMNUlSUjBMcGdGU0pyekVzRjgySmNtaGFFQQ?oc=5",
+   "s": "Hypebeast",
+   "d": "2026-12-07T08:00:00+00:00",
    "lang": "en",
-   "t": "GTA 6 Leaks Suggest Liberty City Expansion, Massive Online Mode, and a Possible 2027 Release | NoobFeed",
-   "u": "https://www.noobfeed.com/news/gta-6-leak-liberty-city-2027-release",
-   "img": "https://nfapi.noobfeed.com/storage/media/76409/gta-6-online-2.webp",
-   "chapeau": "GTA6 leaks have really picked up over the past week, with several discoveries that may point to Rockstar's post-launch plans. In addition to reports of a…",
-   "txt": "GTA 6 leaks have really picked up over the past week, with several discoveries that may point to Rockstar's post-launch plans. In addition to reports of a potential GTA6 Online release window, the leaked PC build has now been run enough to play it together.\nSeveral interesting things have also been discovered in the files that could point to future content and even new locations. Some of this is obviously unconfirmed, but there's clearly growing speculation that Rockstar may be preparing a lot more than they originally thought.\nThere are already several references to Liberty City in GTA 6 , including a character from the original game who shows up later in the story. Street Trash 3 is another one set in a city called Freedom City. Modder Specializer even loaded the Street Trash 3 map directly, and the environment that appears is a convincing recreation of New York City in the GTA 6 engine.\nObviously, this has prompted the question of why Rockstar would go to all the trouble of creating such a detailed recreation of New York if they had no intention of using it anywhere else. The most likely explanation is that it's an early version of a map for a much larger Liberty City expansion.\nLucia has links to that location, so her story could return there. There's also another small reference: the Platypus 4 (the boat Niko Bellic takes at the start of GTA 4). In every playthrough of GTA 6, the boat has the numbers 290428 on it. That date is particularly pertinent given Rockstar's recent comments about expanding GTA 6 post-launch . In an interview with Jason Schreier of Bloomberg, Rockstar's leadership made it clear that the game would be the base for future content.\nCertain areas were deliberately left blank so they could be used for future gameplay and narrative. That's why you can have areas that look pretty much empty at launch, which could end up being absolutely vital later on. This is, of course, in the context of Rockstar originally envisioning something a lot bigger for GTA 6.\nAs Schreier reported back in 2022, the project (internally known as Project Americas) was initially intended to span a whole bunch of territories across North and South America. That has since been pared right back to a fictional Miami and the surrounding area. Rockstar is reportedly going to add more cities and missions over time.\nGiven Rockstar's previous plans for a Liberty City expansion for GTA 5, the idea isn't out of the question. Leaked map sketches and WIP art from the previous developers show they actually looked at the idea of an expansion. GTA 5, of course, never got the planned single-player DLC, largely because GTA Online became far more successful than Rockstar originally expected. The studio ultimately just decided to put all their eggs in the GTA Online basket.\nAnother interesting find is. As per the leaker, it's been enabled via the mod menu and could presumably be used in GTA Online. Given the game is essentially set in Miami, you wouldn't expect snow to be a permanent feature. Still, it could indicate that Liberty City or another colder locale is being considered.\nIt could also be Rockstar preparing a limited-time holiday event (the Thanksgiving ads have already been found in the game). A snow event for Christmas or New Year's would be an easy way to introduce a seasonal change without going to the bother of creating a new location.\nRockstar has recently added a number of test apps to its Steam account, leading to speculation that an official PC announcement could be imminent. That's, of course, in line with an earlier GamesBeat report that cited four sources within Rockstar who were familiar with plans for the PC version of the game.\nThe initial files were missing the executable required to run the game, but that eventually came to light, and modders have since managed to get a working version running on PC. Performance was absolutely atrocious at first, but the recent updates have been very significant.\nThere's now a fair amount of footage out there of the game running at 4K and above 30fps. Modders have also been playing around with character swaps, AI-generated dialogue and even multiplayer. Several clips show people playing GTA 6 together.\nA Kotaku report from recent days says the multiplayer mode isn't ready to go at all and that the rumor of a launch as early as the end of December is completely false. Rockstar appears to be aiming to launch the mode about six months after GTA 6's launch, possibly with a beta in the sa",
-   "pub": "2026-12-09T18:00:00.000Z",
+   "t": "Take-Two's GitHub Takedown of Leaked 'GTA VI' PC Ports Confirms a PC Version Is Coming",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -765,19 +736,6 @@
    "cyberleek": true
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTlFpaUdVb3FONVRhb3RPUVpxZU5wWXd0ZXYzbUF2Z0NDcjg1U1UzYmJ2LUd4LXBwVVplaEVUWER6ajZ2ek55WEZpbVkzRGxlOEZ3Z2stZG9ZS01DX2p2VmlHdGlfXzhtTjBmM2I4VjdoWkFxNHdWSi11cWNkeEhPTGpKbTBOMDA?oc=5",
-   "s": "Polygon.com",
-   "d": "2026-11-27T08:00:00+00:00",
-   "lang": "en",
-   "t": "GTA 6 PC Port Takes a Massive Leap Forward in Just Days",
-   "u": "https://www.polygon.com/gta-6-pc-port-update-progress-unofficial-cyberleek-leak/",
-   "img": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-and-lucia-walking.jpg?w=1600&h=900&fit=crop",
-   "chapeau": "We got GTA 6 multiplayer on PC before we got GTA 6's official release on PC",
-   "txt": "Rockstar Games finally released Grand Theft Auto 6 this month after fans had waited 13 years . Unfortunately, PC players are still waiting as no PC port has been officially announced . But following the catastrophic leak of an apparent build of the game onto the internet, PC players have begun a race to create an unofficial version of GTA 6 . That race started slowly, but progress has been exponential in only a few days.\nIf you followed the news in the lead-up to GTA 6 's release, then you are probably familiar with the name Cyberleek . The prolific hacker raised millions of dollars in cryptocurrency by sharing unauthorized clips of Rockstar's big release ahead of launch. With the game now available​​​​​​​ to the public, it seemed like Cyberleek's time in the spotlight might be over. That proved to be untrue on Nov. 23, when Cyberleek released an apparent Xbox executable file that serves as a goldmine for programmers, hackers, and emulation enthusiasts, allowing them to start the hard work of making an unofficial PC port of GTA 6 a reality​​​​​​​.\nIn the first hours after the build went public, multiple projects posted early builds that could get the game running​​​​​​​ . It was not in a playable state, however, with incomplete shaders and models and extremely low frame rates​​​​​​​ . Now, only a handful of days later, new updates are showing the game in a much better state. Progress on the various builds is constantly documented on sites like Reddit and PortWatch VI ​​​​​​​ . The latest footage shows that GTA 6 is now actually playable on PC, though not completely. Videos of the game's opening missions are common now, with models fully rendered. One Reddit user showed​​​​​​​ that they had gotten the XCL port (one of the more prominent forks) running at over 30 fps, a pretty respectable, stable frame rate​​​​​​​ . The leading build on PortWatch VI, from Belobug, is currently said to be over 90% playable.\nThis speedy progress is largely the result of generative AI's newfound impact on the hacking scene . The process of decompiling and building a port of a game previously took months and even years to complete, but that can now be done in hours with the right tools. This is often called vibe-coding, which has produced mixed results in similar projects.​​​​​​​ Even Xbox is getting in on the technology, announcing the Xbox Labs division , which CEO Asha Sharma described as \"a small group of game makers​​​​​​​ , engineers and scientists whose job is to turn emerging ideas into things our players and developers can experience.\"\nWith swift progress on an unofficial GTA 6 PC port, teams are starting to go beyond replicating the console experience. X user TeK posted a video showing​​​​​​​ multiplayer running on a fork of the CGBJ build. The footage shows multiple players​​​​​​​ and vehicles navigating in the game world​​​​​​​ with proximity voice chat. The build runs at a stable 25 to 30 fps. This marks the first time a PC build of the game has shown multiplayer gameplay​​​​​​​ .\nNot even Rockstar has spoken about GTA 6 's multiplayer functionality , whose inclusion feels like a foregone conclusion given​​​​​​​ the popularity of GTA Online . While Rockstar and Take Two have taken down at least one leading Discord server in the PC port race, the use of AI tools has created something of a hydra, in which more heads always pop up after one is cut off. GTA 6 is already impressive on consoles​​​​​​​ , but a PC release is even more anticipated as leaks reveal it is likely to have greater graphical fidelity and performance.",
-   "pub": "2026-11-27T17:44:33Z",
-   "cyberleek": true
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZeGdsS3p5MzEzSVJVSWVuUlQ4SkZ2cW5nZ2VwSWNVaWpJWHA1VFhQWngxa2JtU3RNM20xNFowekNITlZ4M3hpRnBDenlZcnlQMDJaQjFhLVpVWm9SYzNYSS1uUUE0OUdnZHlLeGR4THFWMWQ4OFZDY0dhc3I1T0E?oc=5",
    "s": "Blog-Moteur",
    "d": "2026-11-27T08:00:00+00:00",
@@ -840,6 +798,24 @@
    "chapeau": "Quelques heures après la dernière fuite de Cyberleek, des moddeurs font déjà booter GTA 6 sur PC, écran titre et menus à l’appui. Mais derrière ces exploits spectaculaires, que vaut vraiment ce fameux « GTA 6 jouable sur PC » qui affole les réseaux ?",
    "txt": "Quelques heures après la dernière fuite de Cyberleek, des moddeurs font déjà booter GTA 6 sur PC, écran titre et menus à l’appui. Mais derrière ces exploits spectaculaires, que vaut vraiment ce fameux « GTA 6 jouable sur PC » qui affole les réseaux ?\nQuelques heures après la mise en ligne du fichier exécutable Xbox de GTA 6 par le hacker Cyberleek , des moddeurs sont déjà parvenus à lancer le jeu sur PC. Sur certaines configurations, le logo de Rockstar Games apparaît, l’écran titre se charge, puis la séquence de configuration initiale défile comme sur console avant de planter. Pour un titre officiellement limité à la PS5 et à la Xbox Series, la vitesse des progrès surprend même les habitués de la scène modding.\nTout est parti de la fuite d’une build Xbox Series d’environ 209 Go, publiée le 19 novembre, mais inutilisable sur PC sans son exécutable. D’après Notebookcheck, ce dernier a été ajouté quelques jours plus tard, déclenchant une véritable course contre la montre pour faire booter GTA 6 nativement sous Windows. Où en est vraiment ce portage non officiel, et faut-il déjà croire aux vidéos de « GTA 6 jouable sur PC » qui envahissent les réseaux ?\nLa clé, c’est que la version Xbox Series de GTA 6 repose sur une architecture processeur x86-64, la même famille que la majorité des PC de jeu. Les kits de développement Xbox utilisent des API proches de DirectX 12, ce qui réduit la distance technique à parcourir pour Windows. Plutôt que d’émuler entièrement la console, les moddeurs peuvent réécrire une partie des appels système et traduire les shaders pour qu’ils soient acceptés par un GPU PC.\nRésultat : alors qu’au départ le jeu se contentait de lancer l’exécutable avant de crasher immédiatement, Notebookcheck rapporte qu’il passe désormais l’écran de boot et tout l’outil de configuration initiale. Certaines équipes affirment même atteindre la cinématique d’intro autour de 30 à 40 images par seconde, mais aucun monde ouvert jouable et stable n’a été montré de façon crédible.\nUn moddeur mentionne déjà environ 770 Go occupés sur SSD après décompression du dump Xbox et recompilation de plus de 26 000 shaders, ce qui donne une idée du chantier. À ce stade, l’expérience se limite à faire démarrer l’exécutable Xbox, afficher les menus et observer où le jeu plante pour corriger les appels manquants. Aucun installateur simple ni lanceur Windows « prêt à cliquer » n’existe pour le grand public.\nParallèlement, d’autres bidouilles ont consisté à faire tourner GTA 6 via une PS5 en streaming local sur PC, puis à injecter le DLSS 5 de Nvidia . Le DLSS est une technique qui rend le jeu dans une résolution plus basse puis reconstruit une image plus nette, ce qui permet de débloquer le frame rate au‑delà de 30 fps et d’améliorer la fluidité. Mais là encore, on reste dans le domaine de la démonstration technique, pas d’un port PC natif et distribué.\nNotebookcheck estime qu’au rythme actuel, une build PC non officielle pourrait apparaître sur des sites de piratage dans les jours à venir. Cela ne signifie pas pour autant une version stable : la plupart de ces « GTA 6 PC full version » ont toutes les chances d’être des malwares déguisés , capables de voler mots de passe, comptes de jeu ou cryptomonnaies. Juridiquement, télécharger et exécuter ces fichiers reste de toute façon illégal.\nOfficiellement, Rockstar Games et Take-Two Interactive n’ont annoncé aucun port PC de GTA 6 . La seule façon légale d’y jouer sur ordinateur reste le Remote Play ou le cloud depuis sa propre console. Dans le même temps, l’auteur de la fuite se justifie : selon Notebookcheck, Cyberleek affirme « se battre contre les fonctionnalités verrouillées derrière des paywalls et les 20 dollars facturés en plus pour l’Ultimate Edition », tout en utilisant un memecoin $CYBERLEEK pour financer son projet, sans le rendre obligatoire pour accéder aux fichiers. Rockstar chercherait activement à l’identifier par des moyens juridiques, pour l’instant sans succès.\nAu final, oui, GTA 6 boote déjà sur certains PC de moddeurs, ce qui est un signal fort sur la proximité technique entre Xbox Series et Windows. Mais non, il n’existe toujours pas de « GTA 6 jouable sur PC » accessible, fiable et sûr pour le joueur lambda. Pour l’instant, le feuilleton profite surtout aux passionnés de reverse engineering et aux cybercriminels à l’affût des plus impatients.",
    "pub": "2026-11-25T06:30:00+00:00",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbFRlX2lWbnlGcDhqcGRnSTB4Zmd1US1WOWYtbTBpTERKWl83SHRPalQ0OWQtOURCb1gwZFNRWXZVSDNUclpRSGNfM3VQM3dGMW84SjM4VXZsdUZKYVFwbW9JR204WDI1d3JJSGJfWkM3Tm5vLU8zUWM2aUpWR1dtWlRlMW9LclpoVW5scmxjanp6OGhIQ09JN1pRUWtNNEoxZUl3OThBMXJvQkdmb0pDREVmbW1wNlhW?oc=5",
+   "s": "PC Guide",
+   "d": "2026-11-25T08:00:00+00:00",
+   "lang": "en",
+   "t": "Unofficial GTA 6 PC port and over 3,000 repositories taken down as Take-Two takes action",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM0hoSGcyUFZId0dTWlM3M1NmUkoyRWtFY2d1QzJ0ejBoM2tNalBUWjJuSGlTd281Q2xaSklBdTF1WVpTbU5URzZPdkVzOUtPMkVOSDNNcmU5cThnU0RKcFdmRWhaQVQwMjlaVlFlcFN6eWtmenNzZWxkRC1odjY4STN5TUdxNXphTk9VSjhmcWY?oc=5",
+   "s": "CoinDCX",
+   "d": "2026-11-25T08:00:00+00:00",
+   "lang": "en",
+   "t": "CyberLeek Coin Down 96% From Peak: GTA 6 Leak Token Risk",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   }
  ]
