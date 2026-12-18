@@ -1,8 +1,27 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-18T20:12:29+01:00",
+  "updated_at": "2026-12-18T20:15:50+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
+    {
+      "id": "x-jaikrishna-halteres-sortie-salle-2026-12-17",
+      "title": "GTA 6 : un joueur sort d’une salle de sport avec des haltères",
+      "summary": "Dans un clip publié sur X, @jaikrishna_m_ montre un personnage qui emporte des haltères hors d’une salle de sport. La légende souligne que les joueurs allaient essayer ce genre d’action ; la séquence illustre une interaction de gameplay, sans constituer une annonce de Rockstar.",
+      "url": "https://x.com/jaikrishna_m_/status/2133592548866453929",
+      "platform": "X",
+      "author": "@jaikrishna_m_ sur X",
+      "status": "Création de fan",
+      "published_at": "2026-12-17T15:57:58Z",
+      "checked_at": "2026-12-18T20:15:50+01:00",
+      "evidence": "Post original vérifié via l’oEmbed officiel X : compte, texte et date du 17 décembre 2026 concordent. Le post renvoie à une vidéo hébergée par X ; une image de la miniature (HTTP 200, JPEG) et plusieurs images du clip ont été contrôlées visuellement le 18 décembre. La vidéo montre le personnage quittant la salle avec des haltères. Aucun chiffre de portée n’est repris.",
+      "visual": "Haltères en ville",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2133592497242980352/img/MsHjcTTAbpUDgqWf.jpg",
+      "image_alt": "Miniature du clip X de @jaikrishna_m_ montrant une scène de GTA 6 devant une salle de sport",
+      "image_credit": "@jaikrishna_m_ sur X · miniature de sa vidéo",
+      "embed_type": "x",
+      "post_text": "Yes... Rockstar knew we’d try this",
+      "cta": "Voir le post original sur X ↗"
+    },
     {
       "id": "rockstar-sideshow-collectibles-partnership-2026-12-17",
       "title": "GTA 6 : Sideshow prépare des collectibles officiels avec Rockstar",
@@ -10510,6 +10529,11 @@
       "at": "2026-12-18T20:12:29+01:00",
       "label": "Passage manuel (étapes 1 à 7), Claude Haiku",
       "summary": "0 sujet ajouté. data/x_alertes.json toujours vide (maj 5 déc. 2026 16:02 UTC, posts []) : aucune publication X à retenir. data/presse.json (70 articles) : aucune publication sociale identifiée à corroborer (seul lien « réseau » détecté = visuel og:image d'un article NeoTeo, pas une publication). Aucune statistique de portée ajoutée."
+    },
+    {
+      "at": "2026-12-18T20:15:50+01:00",
+      "label": "Passage complet (étapes 1 à 7), Codex",
+      "summary": "1 sujet ajouté : vidéo X originale de @jaikrishna_m_ montrant un personnage sortir d’une salle avec des haltères ; post, date, vidéo et miniature vérifiés, sans métrique de portée. data/x_alertes.json est vide et périmé (dernière maj le 5 décembre). Newswire Rockstar et chaîne YouTube officielle consultés : aucune nouvelle annonce GTA VI. Recherche X, Instagram, TikTok et résultats d’actualité effectuée ; TikTok bloque l’accès automatisé, aucun autre post Instagram ou social admissible n’a été vérifié. Le poste retenu est une création de joueur, pas une annonce officielle."
     }
   ],
   "coverage": {
