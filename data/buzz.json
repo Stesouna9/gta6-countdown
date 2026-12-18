@@ -1,8 +1,26 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-18T08:12:00+01:00",
+  "updated_at": "2026-12-18T08:15:00+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
+    {
+      "id": "rockstar-sideshow-collectibles-partnership-2026-12-17",
+      "title": "GTA 6 : Sideshow prépare des collectibles officiels avec Rockstar",
+      "summary": "Sideshow annonce une collaboration avec Rockstar Games pour de futurs objets de collection officiels inspirés de Grand Theft Auto VI. Une page RSVP est ouverte pour recevoir les prochaines annonces. Aucun personnage, prix ni date de sortie n’a encore été révélé.",
+      "url": "https://www.sideshow.com/blog/rockstar-product-partnership-gta-vi",
+      "platform": "Rockstar",
+      "author": "Sideshow et Rockstar Games",
+      "status": "Officiel",
+      "published_at": "2026-12-17",
+      "checked_at": "2026-12-18T08:15:00+01:00",
+      "evidence": "Annonce officielle publiée par Sideshow le 17 décembre 2026 ; la page indique une collaboration avec Rockstar Games et une future gamme de collectibles GTA VI, sans nommer de personnage ni fournir de prix ou de date. Vérification croisée avec la page de RSVP de Sideshow, qui précise « official sixth scale GTA VI collectibles ». Le post X d’origine a été trouvé mais son URL x.com n’a pas pu être ouverte via l’outil de consultation ; aucune métrique de portée n’est reprise. Image d’annonce Sideshow × GTA VI (JPEG 1200 × 675), téléchargée depuis l’hébergement de Sideshow et contrôlée visuellement, HTTP 200.",
+      "visual": "COLLECTIBLES",
+      "image": "https://sideshow-prod-media.s3.amazonaws.com/admin-media/previews/8f43ada6-4126-4d7e-b938-ecb0b6a36243_GTAVI_SideshowAnnouncement_16x9_Deliv.jpg",
+      "image_alt": "Visuel officiel Sideshow × Grand Theft Auto VI annonçant les collectibles à venir",
+      "image_credit": "Sideshow · visuel officiel de l’annonce",
+      "cta": "Lire l’annonce Sideshow ↗",
+      "corroboration": "https://www.sideshow.com/whats-new/grand-theft-auto-vi"
+    },
     {
       "id": "x-sixstarshq-avion-en-vol-2026-12-16",
       "title": "GTA 6 : un joueur filme l’intérieur d’un avion en plein vol",
@@ -10457,6 +10475,11 @@
       "at": "2026-12-18T08:12:00+01:00",
       "label": "Passage manuel (étapes 1 à 7), Claude Haiku",
       "summary": "0 sujet ajouté. data/x_alertes.json toujours vide (maj 5 décembre 2026 16:02 UTC, posts []) : aucune publication X à retenir. data/presse.json (maj 18 déc. 07:11 UTC) ne contient que des articles de presse sans url ni publication sociale à corroborer ; le Rockstar newswire n'a pas pu être lu ici. Aucune statistique de portée ajoutée."
+    },
+    {
+      "at": "2026-12-18T08:15:00+01:00",
+      "label": "Passage manuel (étapes 1 à 7), Codex Soso",
+      "summary": "1 sujet ajouté : annonce officielle Sideshow × Rockstar pour de futurs collectibles GTA VI, confirmée sur le site Sideshow et sa page RSVP. Le post X original est inaccessible via l’outil ; pas de portée reprise. Image officielle Sideshow contrôlée (JPEG, HTTP 200). x_alertes.json n’est pas présent dans le checkout ; les recherches publiques X/Instagram/TikTok et les pages officielles consultables ont été utilisées, avec limites d’accès consignées."
     }
   ],
   "coverage": {
