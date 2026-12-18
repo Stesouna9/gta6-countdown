@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18T22:32:34+00:00",
+ "maj": "2026-12-18T22:53:24+00:00",
  "articles": [
   {
    "gn": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLVZCcVBQbFFkVzViQVgxX29fcmZGUjUwZDIyODl3eXUyb0hNMUZnUUNCME9McmJUd2pIM1V3SU1obWRvME96LWVRVkRFeFRnc1VaaEJPUHRzeVhwYXJMcVg4Q1BfZU9zc3lGd2IwM3UxczVFTGt3Mko2Q3Y3OWdTanA1Ty1EZDEtdkpTYkczMGxSbDNX?oc=5",
@@ -7,7 +7,11 @@
    "d": "2026-12-18T21:30:16+00:00",
    "lang": "en",
    "t": "I tried running GTA 6 on a PC without a dedicated graphics card",
-   "erreur": "429 : passage suivant"
+   "u": "https://www.makeuseof.com/i-tried-running-gta-6-on-a-pc-without-a-dedicated-graphics-card/",
+   "img": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/ps5-controller-with-gta-6-in-the-background.jpeg?w=1600&h=900&fit=crop",
+   "chapeau": "It's actually playable.",
+   "txt": "By Dipan Saha Published Dec 18, 2026, 4:30 PM EST Dipan Saha is a Zoology postgraduate from Vidyasagar College. His true calling came with his first stint at video games journalism, which led him to inevitably rediscover his passion, computers and gaming. He loves tinkering with weird, quirky and often obscure pieces of tech, specializing in hardware analysis. He has previously worked across Sportskeeda and FandomWire where he reported on the latest in tech and gaming. Dipan is currently at MakeUseOf as a writer, specializing in hardware and Linux. When he’s not writing, he’s probably listening to way too much Radiohead or inevitably soft-bricking his devices. Sign in to your MakeUseOf account For some inexplicable reason, Rockstar chose to delay the PC release of Grand Theft Auto 6. Unfortunately for them, a fully playable build of the console version surfaced online, and people already have GTA 6 up and running on PC , with pretty respectable frame rates, too.\nIf you’re impatient (and also curious) like I was, you might have already tried the build, only to realize it needs a pretty beefy system to render playable frame rates. That's why I opted to try it out on two iGPUs — and the results weren’t all that terrible.\nClose There has been a lot of progress in getting GTA 6 to run on PCs. Almost all of the PC workarounds use the leaked Xbox GTA 6 build, using some form of recompilation and decompilation to get the game running “natively”.\nMake no mistake, though: this isn't an easy game to run, and you’ll need powerful hardware to get an acceptable frame rate. You could always turn on frame generation, but I’m not a fan, and I feel like it doesn't reflect actual performance.\nMy AMD Radeon RX 9070 mostly hit a 30 FPS frame rate target at an ultrawide resolution of 3440x1440. I set FSR to Balanced and kept the graphical settings as-is, giving you an idea of what to expect from weaker hardware. It isn’t a good sign of things to come.\nTo get the game running, I used a fork of Larp-AMD , which is tuned for AMD RX 6000 and newer GPUs. Unfortunately, the repository I used has been nuked since, and I can't find an alternative.\nLarp-AMD has also been served a DMCA notice and is no longer available.\nEither way, setting the game up is trivial. One thing to note is the shader compilation process, which takes a LONG time. On a 12-core, 24-thread mobile CPU (AI Max 390), this took well over 30 minutes.\nWith the game ready, it was time to test it on two very different generations of iGPUs.\nThe first machine I chose to test was a ROG Flow Z13 with the AI Max 390 chipset. This 12-core, 24-thread monster of a mobile CPU also packs the Radeon 8050S iGPU, which is comparable to a mobile RTX 4060 in raw performance.\nThat said, it’s still an iGPU and is leagues behind a proper, dedicated card.\nThis is painfully apparent when you try and run the GTA 6 unofficial PC port on it. I used a CachyOS system to test the same, at its max TDP, with the usual settings, and at 1080p.\nEven with FSR set to balanced, I barely made it to the 30 FPS cap, and there were far too many dips to keep track of. On the whole, though, the game ran somewhat okay at 1080p, mostly sticking to its 30 FPS target.\nHowever, any shader compilation would cause massive stutters, and this was enough to dip gameplay into the mid-20 FPS range. Barring that, it was surprisingly playable, with the cutscenes managing to go well beyond 40 FPS. Not bad at all.\nWith that tested, it was time to try GTA 6 on some real, constrained hardware.\nThe next machine to test this on was the Lenovo Legion Go. This is the first-generation variant, with 16GB DDR5 RAM and an 8-core, 16-thread Ryzen Z1 Extreme CPU based on the older Zen 4 architecture.\nIt also comes equipped with integrated Radeon graphics, which, while capable, is nowhere near the same level as the Radeon 8050S. And it's immediately obvious when you launch the game for the first time.\nWith a target resolution of 720p and some heavy FSR performance upscaling in effect, the game barely managed to break beyond 20 FPS, and the stutters were a lot worse. I reckon it has to do with the limited 16 GB RAM pool, which the iGPU craves a sizable chunk out of.\nThat said, it still managed to run, and that’s promising enough for me.\nWhile this is technically not an official PC port, it’s the next best thing there is. I don’t expect Rockstar to pull off a miracle when it comes to the official PC port of GTA 6 — it’s clearly a very demanding game, a",
+   "pub": "2026-12-18T21:30:16Z"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUWFkTEltZE4xVGM0bUpWZU1XQUFsVmwzUTU0TDdFYkRoRzE5b0xJRkxXNlNlejlTZzdlb25tNWNlWXRMNlpWcXRXV1JIQjJGZkNmblYyd0tIVV9naklveWdLcDRka0RWTXdfenJpZHluWHZOVk0wQnlJalhZcU5YQTdNcllaNzlHanhEWjdfN2RtaTVrTFN1WjZXZWpHd0RoOGc?oc=5",
@@ -51,7 +55,7 @@
    "d": "2026-12-18T20:38:54+00:00",
    "lang": "en",
    "t": "Fastest Ways to Make Money in Chapter 5 Explained - GTA 6",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9HZlJDZ2s5RlhyZzk3cHp3dExDLTdPdGpWWkFuNTNtSmdRMmhBOXhrTEE4SkVFai05ejVITzU0bFY0S2V1elFPVlRTNUoySERyZjl3dE1HZE1vVzFuS0NFZ2dQZW1GdWl0Vm1VVmJYY09kTXNKQkE?oc=5",
@@ -59,7 +63,7 @@
    "d": "2026-12-18T20:27:29+00:00",
    "lang": "en",
    "t": "GTA 6: How to Catch Eastern Spotted Skunk (Spawn Locations Explained)",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSkhTcmVtR0ljY3ZvaFJPM0N4MFpxanJRZmlMVk1pWF9feUJfT2pDNjg2MzA3b3p4SkJqQkF3RWNCb1lWeUxkeUdOSmg5U1NGNEFLazdMVGZNNVlBOWh0WkdWdnJmQkxaekhSV0ZTZFJfWlVoOXNWM2NCRXR0bzZpRHlrSXVrTjRIQVNmRW8ySmtHYnBLRVd3TXV5Mm5sUkRuZl9NUDlpdnRHSi13SlhSMGc4NmF6Nldib3hEbEdYQ2k?oc=5",
@@ -67,7 +71,7 @@
    "d": "2026-12-18T20:15:45+00:00",
    "lang": "fr",
    "t": "\"S'évader\" : en Iran, GTA VI offre un répit face à la guerre",
-   "erreur": "HTTP Error 429: Too Many Requests"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdGZfV0c2UExpbk56Z3VRd3RRaDdsYzhOcTF2b1QtNFBGOGVSTlFWV1JvNWhmOEd0cEVsbjNxaUhaX1o4TmxkcmpTYXU0VFdxWVpfY0tHNGZyd21ZNFVIbnQtamQyTldSZWRNMThzSnNIZjZHWEtKUF9NSHd4YVVoYlk5dVlLcHpUa1E?oc=5",
@@ -135,7 +139,19 @@
    "d": "2026-12-18T18:51:44+00:00",
    "lang": "en",
    "t": "Who Voices Dre'Quan Priest in GTA 6? Naiqui Macabroad",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5leDhoVlFHeVBrSXlBd0ZjUDRwajZValRFV1dyY2EtOTlFVVdsbEliWVVjNW05RG8tTVRrTWt1bEpxc3c5aDJTZ2g5SFlwUzEtQ2VmV1I4ZlVEMjk3UkVBalVnbkY0RmQzQmp3alJCRWtyZjlmTTN3?oc=5",
+   "s": "Dexerto.fr",
+   "d": "2026-12-18T18:30:22+00:00",
+   "lang": "fr",
+   "t": "Les meilleurs conteneurs SCOOP dans GTA 6 et où les trouver - Dexerto",
+   "u": "https://www.dexerto.fr/gta/meilleurs-conteneurs-scoop-gta-6-1667438/",
+   "img": "https://www.dexerto.fr/cdn-image/wp-content/uploads/sites/2/2026/12/18/GTA-6-meilleurs-conteneurs-scoop.jpg",
+   "chapeau": "Retrouvez les meilleurs conteneurs SCOOP à ouvrir dans GTA 6, leurs emplacements et comment récupérer des voitures rares et des armes uniques.",
+   "txt": "GTA Les meilleurs conteneurs SCOOP dans GTA 6 et où les trouver par Ludovic Quinson Publié : 18 déc. 2026, 10:30 Sauvegarder pour plus tard Sauvegarder pour plus tard Rockstar Games Ajouter comme source préférée sur Google Suivre sur Google News Sommaire Les conteneurs SCOOP de GTA 6 renferment toutes sortes de récompenses. Si la plupart contiennent des munitions ou de la drogue, certains cachent des voitures rares, des armes uniques et même une montre de luxe.\nAvec pas moins de 186 conteneurs SCOOP répertoriés à travers Leonida , tous ne méritent pas forcément le détour. Pour vous faire gagner du temps, nous avons sélectionné les dix meilleurs conteneurs SCOOP de GTA 6, leurs emplacements et les récompenses que vous pouvez y récupérer.\nCette version de course de l’Emerus est la récompense la plus précieuse que vous pouvez trouver dans un conteneur SCOOP. Elle figure également parmi les voitures les plus rapides du jeu.\nLe conteneur se trouve au niveau du sol, près des cargos amarrés dans la partie est de Port Vice City. Des agents de sécurité patrouillent dans la zone, alors ouvrez rapidement le cadenas et quittez les lieux au volant de votre nouvelle voiture.\nCe conteneur renferme une arme unique, la Mitrailleuse LMG 6 Mercenary, ainsi qu’un gilet pare-balles et des explosifs.\nUtilisez la nacelle élévatrice pour atteindre le sommet de la pile de conteneurs. Celui que vous recherchez se trouve de l’autre côté de celle-ci. Faites toutefois attention aux agents de sécurité du port.\nVous trouverez dans ce conteneur un revolver unique, le Cargo H&L .38, accompagné de trois pains de cocaïne.\nLe conteneur étant situé en hauteur, vous devrez utiliser une nacelle élévatrice ou escalader les conteneurs adjacents pour l’atteindre.\nTous les codes des coffres, garages et ordinateurs dans GTA 6\nComment ouvrir le coffre-fort de Brooks Boatworks dans GTA 6 et toutes les récompenses\nLes véhicules avec la plus grande capacité de stockage dans GTA 6\nSi vous êtes amateur de montres de luxe, ce conteneur abrite la Novak Laurent Haute Grandeur dans sa finition platine et bleu laqué.\nIl se trouve au sommet d’une pile de trois autres conteneurs dans le port de Millport. Vous aurez besoin d’un hélicoptère pour y accéder.\nCette muscle car classique se cache dans un conteneur situé sur les quais de Millport. Des marchandises bloquent cependant les portes. Utilisez le chariot télescopique à proximité pour dégager l’accès, tout en restant vigilant face aux agents de sécurité.\nLa Monster Futo est une version surélevée de la Futo, équipée de pneus tout-terrain. Son conteneur se trouve dans un terrain clôturé et envahi par la végétation, à proximité de chez Moses, à Port Gellhorn.\nCette version de la Cypher préparée pour la course dispose de sa propre livrée. Pour la récupérer, rendez-vous sur le terrain envahi par la végétation à l’extrémité sud de Port Gellhorn. Enjambez la clôture pour accéder au conteneur.\nCette Elegy unique se trouve dans un conteneur situé au fond du chantier de construction en bord de plage à Capri.\nVous devrez utiliser un véhicule pour déplacer les toilettes mobiles et la palette de ciment qui bloquent l’ouverture des portes.\nLa Lagoon Schafter est probablement la voiture la plus facile à récupérer de cette sélection. Son conteneur se trouve parmi les conteneurs bleus à proximité du terrain de baseball de Vice Beach. Aucun obstacle ne bloque ses portes.\nCette version rouillée et modifiée de la Coquette se cache sur le terrain situé derrière Ricardo’s Auto & Tires, dans le quartier de La Perle.\nLà encore, aucun obstacle ne vous empêche d’ouvrir le conteneur et de repartir avec le véhicule.\nPour ouvrir les conteneurs SCOOP, vous devez disposer de l’outil découpant, que vous débloquez durant la mission “Rencontre avec les Heder” du chapitre 3. Approchez-vous ensuite du cadenas d’un conteneur jaune SCOOP et utilisez votre outil pour le découper. Vous pourrez alors ouvrir les portes et récupérer son contenu.\nCertains conteneurs sont toutefois plus difficiles d’accès que d’autres :\nEnfin, si vous récupérez un véhicule dans un conteneur SCOOP, vous devrez payer son immatriculation pour en devenir officiellement propriétaire et le conserver.\nAu total, 19 conteneurs SCOOP renferment des véhicules, allant des supercars aux quads en passant par les motos tout-terrain. Un vingtième conteneur, situé à Wild Hog Point, abrite la Reynolds Kit Car. Ce véhicule est toutefois exclusivement réservé aux possesseurs de l’édition Ultimate de GT",
+   "pub": "2026-12-18T10:30:22.000Z"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBva0FJZUlBVml1QzRHTnRWRkNuZXFyMjNkclViYTFoX2pNTmhtS2FpTS1mT3BLR0Rzb1VVUnV6bXNhLTZLOFBaLWJtX0ZYaXY5VUlXZzBWQUhrLXRyQXhMcGMxMDNKVFU?oc=5",
@@ -143,7 +159,7 @@
    "d": "2026-12-18T18:30:00+00:00",
    "lang": "en",
    "t": "GTA 6 Could Hit PC By March If Sony's DualSense Leak Proves True",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMWVNVU5uLXJnV19IYXNCdXB5WWVWaGpYem1rSWtiMW1oSWRrNG5LMkRaLUxHS2xpRHRxTkF5X1RydUVpVlA2WE5iZjFLY09xZ1l0SnZlWktNZGVUb3p2UWVsUU5jRERCaEtWT0lTMTg2eFJuR1hoTDJ0SWRVZ2dyM1pOa2I0ZE9zS09wTDdjdW81bkhRa0x2T1lOZ2VaNGVYY25SZXVLbW4tVlcxcldtcXZYLUpmSEEyWldDYl94VG5rVTQ?oc=5",
@@ -151,7 +167,7 @@
    "d": "2026-12-18T18:27:03+00:00",
    "lang": "en",
    "t": "Charlotte shooting suspect who allegedly ran naked yelling about ‘GTA 6’ indicted on murder charges",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBmNWZHdThYRnk0bHNqdDAwR0tHY3pfUTdLcmZvZWk3YTI1NU5kM1Q1WXpRZ210U3BIX1NTdG9DSHhxUmFDMFM4MzFGai1rclBGaWw1TFdoWjZwbUVtNm5UeGNiTVdlTElvRUhIOV9UZmtZN3R6Y2FRNEo5Y0o?oc=5",
@@ -230,8 +246,12 @@
    "s": "IGN",
    "d": "2026-12-18T17:30:08+00:00",
    "lang": "en",
-   "t": "Illegal Operations - GTA 6 Guide",
-   "erreur": "429 : passage suivant"
+   "t": "Illegal Operations - GTA 6 Guide - IGN",
+   "u": "https://www.ign.com/wikis/gta-6/Illegal_Operations",
+   "img": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/4/41/IllegalOpCover.jpg",
+   "chapeau": "Illegal Operations are optional but lucrative activities in Grand Theft Auto VI, offering rewards like cash, standout vehicles, drugs you can sell to a fence,",
+   "txt": "Illegal Operations are optional but lucrative activities in Grand Theft Auto VI , offering rewards like cash, standout vehicles , drugs you can sell to a fence , and more. This official IGN GTA 6 guide lists all 40 Illegal Operations, their locations, and all Key Valuables so you know exactly where to go and what each one contains.\nIllegal Operations are home to Key Valuables, like safes, luxury watches, and standout vehicles, and once you collect them all in a location, it will be marked as complete and it will be down for a while until the criminals regroup. Each one also has optional pickups for extra profit, such as drugs you can sell to a fence and cash laying around. If you're spotted or citizens nearby hear gunfire, the cops will likely be alerted. If this happens, you do have some time to loot before you need to run, in most cases.\nWhen an Illegal Operation is back up and running again, you can return and grab non-Key Valuables like drugs as these respawn, making them a good way to make money throughout Grand Theft Auto VI's various chapters.\nBefore going to an Illegal Operation, you can hover over its icon on the map to show its take value. Take values vary depending on where you're at progress-wise, so these fluctuate and aren't set in stone.\nIllegal Operations can be completed at any time after the Gone Fishing main mission in Chapter 1 , so they’re not linked to a specific chapter or story progression percentage.\nThere are two kinds: ones run by gangs and ones run by criminals that aren't tied to a specific gang, indicated by the different map icons listed below:\nClick on any of the 40 Illegal Operations below to go to a dedicated walkthrough, guiding you to each Key Valuable location.",
+   "pub": "2026-11-19T08:10:22Z"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1jeUN3MUxtcWZwNDdfZVB5NHg4UENldGVqLS01bFEwUFBNaktEZHhUNndScjJiYnl4c2x3bkJBMThVbF9mQlcwNUQtWWVHdFc5Y0RvWHFoR1czcllSbXNFU1lSRmZnUlZ3OWdHd21lUF84UEk?oc=5",
@@ -239,7 +259,7 @@
    "d": "2026-12-18T17:27:00+00:00",
    "lang": "en",
    "t": "GTA 6 And Ocarina Of Time Ignite $7.14B US Gaming Boom As Xbox Soars 207%",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMWVUU1VlaVpnSzlTT1BBUHVIcll0U1BVOHFaSkZoYnRvaEVOVjZCc3NKOGFOSjYtbEtaQlBKN3NSbjBIeWJLVmhNejEzVVdxZ3B3LUxiQUlyOHpZUV9MZ1FKRXpMLV9nbEwtbml2d2FqTXgxM3J3cFNQVWVldzVlbHhmaFh5R0dfT2Uwcm50ZmR1ampTcjBPVldER2Zab2FsM1B1NTdSRFlmYUI5TXF0YmVvNWdEZw?oc=5",
@@ -247,7 +267,7 @@
    "d": "2026-12-18T17:20:00+00:00",
    "lang": "fr",
    "t": "Jeu-concours L'Équipe : GTA VI à gagner ce vendredi 18 décembre",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNWEVHbGtVN3RIOVh3RURYMzY5ZU53NEFETExMTmhUVFVPU1FLMjcxVTBtVkNmQTFEQy1rZVpJTjVIUnhULW1rWlltdDlBbVY0MDFoVkJJWHdIVTR0clVBNlAxV2JzQ2hrSHV5VnhDWm00SjNhRlFZR09INDUxMzYyZFNXdV9pcG54aE1NSWZhZVQwdmZZdGVnNlAzVk1kSDcxek1Tb1I0X09kdDVrY2ZMTG5JZFFOU08zVWVFS0ktTW9fcE9jdzR5V0k3SllSXzk1WkN0TnZsWkowNkx3dzlKVG9PM1k3aHlTc1Y3dWtydlhZMU1xbG9yUzlTUHdRUjZUWGRRWU1CeGktUQ?oc=5",
@@ -310,14 +330,6 @@
    "pub": ""
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5leDhoVlFHeVBrSXlBd0ZjUDRwajZValRFV1dyY2EtOTlFVVdsbEliWVVjNW05RG8tTVRrTWt1bEpxc3c5aDJTZ2g5SFlwUzEtQ2VmV1I4ZlVEMjk3UkVBalVnbkY0RmQzQmp3alJCRWtyZjlmTTN3?oc=5",
-   "s": "Dexerto.fr",
-   "d": "2026-12-18T16:33:14+00:00",
-   "lang": "fr",
-   "t": "Les meilleurs conteneurs SCOOP dans GTA 6 et où les trouver",
-   "erreur": "429 : passage suivant"
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUDFEaUVWaHVXZGNUaWVidE5RZWtPX3kyVExSSnJQbklGREdHT0lmUzZDbnR5QVBwUHFUY2h0SzhYenpjXy04U0FobFB6UEV6cUNvX3JMY3RfWHFheVdsYW1wbVQ1R3FXMXJ2czVJaGk5bFBWSVhubDh4d251SWZOUFpiRkJ1RXdfbGxj?oc=5",
    "s": "NeoTeo",
    "d": "2026-12-18T09:03:25+00:00",
@@ -361,8 +373,12 @@
    "s": "CoinGlass",
    "d": "2026-12-17T16:24:29+00:00",
    "lang": "fr",
-   "t": "Saisonnalité CyberLeek | CYBERLEEK : rendements mensuels et performances annuelles",
-   "erreur": "429 : passage suivant",
+   "t": "Saisonnalité CyberLeek | CYBERLEEK : rendements mensuels et performances annuelles | CoinGlass",
+   "u": "https://www.coinglass.com/fr/currencies/CYBERLEEK/seasonality",
+   "img": "https://cdn.coinglasscdn.com/static/og/coin.png?v=1",
+   "chapeau": "Performance CYBERLEEK sur la même période chaque année, rendements mensuels, moyenne et nombre d'années de hausse pour chaque mois.",
+   "txt": "",
+   "pub": "",
    "cyberleek": true
   },
   {
@@ -396,8 +412,12 @@
    "s": "CoinMarketCap",
    "d": "2026-12-17T08:00:00+00:00",
    "lang": "fr",
-   "t": "Cours du CyberLeek, Graphiques, Capitalisation",
-   "erreur": "429 : passage suivant",
+   "t": "Cours du CyberLeek, Graphiques, Capitalisation | CoinMarketCap",
+   "u": "https://coinmarketcap.com/fr/currencies/cyberleek/",
+   "img": "https://s2.coinmarketcap.com/static/img/coins/200x200/41910.png",
+   "chapeau": "Le prix du CyberLeek aujourd'hui est de €0.0006492 EUR avec un volume d'échange sur 24 heures de €1,101,171.47 EUR. Nous actualisons le taux du CYBERLEEK / EUR en temps réel.",
+   "txt": "Marchés Crypto-monnaies Classement Catégories Déverrouillages de tokens Actifs Monde Réel Au-delà des jetons Marché de prédiction NFT Produits dérivés Vue d'ensemble Liquidations Carte de Liquidation Carte thermique des liquidations Taux de financement Tableaux de classement Tendances Plus performants et moins performants Récemment ajoutés Les plus consultés Tableaux de bord Marchés Vue globale du marché Classement de la blockchain Trésoreries crypto Flux entrants/sortants des exchanges Flux des ETF ETF sur les cryptos ETF Bitcoin ETF Ethereum Indicateurs Indicateurs Techniques Indice Fear & Greed. Indice de la saison des Altcoins Indicateurs du cycle de marché Dominance Bitcoin Indice CoinMarketCap 20 DexScan Signaux Tendances Nouveau Gagnants Explorateur de mèmes Meilleurs traders Échanges Plateformes d'échange Au comptant Produits dérivés Plateformes d'échange décentralisées Au comptant Produits dérivés Pouls Communauté Fils d'actualité Sujets Lives Articles Actualités Actualités À la une Bulletin d'information Apprendre Académie Recherche Glossaire Apprenez & Gagnez API API API Crypto Tarifs Entreprise Ressources Documentation Intégrations IA Hub des Agents CMC Place de marché des compétences CMC MCP x402 CyberLeek prix #2132 1K 0,0006491 € 10.05% ( 24h )\n100 % Offre Totale 729,98M CYBERLEEK Offre max. 729.98M CYBERLEEK Site Internet Website Social Contrats ApZuxd...iipbKg Explorateurs solscan.io Portefeuilles UCID 41910 Convertisseur CYBERLEEK / EUR CYBERLEEK EUR Performance de prix 24h Bas €0.0005717 Haut €0.0006631 Haut historique Aug 23, 2026 ( 4m ago ) €0.02945 -97.79 % Bas historique Aug 15, 2026 ( 4m ago ) €0.00003204 + 1927.44 % Consultez les données historiques Tags Memes Solana Ecosystem Plus d'infos Vous êtes à l'origine de ce projet ? Mettre à jour les infos du jeton Soumettre les déverrouillages de jetons Réclamer le badge de la communauté Chargement des données\nAvertissement : cette page peut contenir des liens d'affiliation. CoinMarketCap peut être rémunéré si vous visitez l'un des liens d'affiliation et que vous effectuez des transactions ou des actions telles que la création d'un compte sur ces plateformes. Veuillez consulter la Divulgation des Affiliés .\nLes mêmes données qui alimentent cette page (prix, capitalisation boursière, données historiques, paires de marché) servies au format JSON depuis la source de données crypto la plus référencée au monde. Vous ne voulez pas de clé API ? Ajoutez /public-api/ au chemin pour un accès sans clé : https://pro-api.coinmarketcap.com/public-api\nPrix spot actuel en USD pour CyberLeek. Optimisé pour une faible latence et une charge utile minimale - le moyen le plus rapide d'obtenir un prix dans votre application.\ncurl --request GET \\ --url 'https://pro-api.coinmarketcap.com/v2/simple/price?id=41910' \\ --header 'X-CMC_PRO_API_KEY: YOUR_API_KEY' Get /v3/cryptocurrency/quotes/latest Avec clé Avec clé Sans clé Sans clé Tester Renvoie la dernière cotation du marché pour CyberLeek. Utilisez l'option « convert » pour renvoyer les valeurs du marché dans plusieurs conversions de devises fiat et de cryptomonnaies dans le même appel.\ncurl --request GET \\ --url 'https://pro-api.coinmarketcap.com/v3/cryptocurrency/quotes/latest?id=41910' \\ --header 'X-CMC_PRO_API_KEY: YOUR_API_KEY' Get /v2/cryptocurrency/info Avec clé Avec clé Sans clé Sans clé Tester Renvoie toutes les métadonnées statiques disponibles pour CyberLeek. Ces informations comprennent des détails tels que le logo, la description, l'URL du site web officiel, les liens vers les réseaux sociaux et les liens vers la documentation technique d'une cryptomonnaie.\ncurl --request GET \\ --url 'https://pro-api.coinmarketcap.com/v2/cryptocurrency/info?id=41910' \\ --header 'X-CMC_PRO_API_KEY: YOUR_API_KEY' Actifs du Monde Réel Populaires Gold GOLD 3 417,28 € 0.82% Apple Inc. AAPL 316,55 € 0.02% Alphabet Inc Class A GOOGL 265,23 € 0.21% Nvidia Corp NVDA 132,25 € 0.04% Microsoft Corp MSFT 423,88 € 0.06% Amazon.com Inc AMZN 248,33 € 0.26% Silver SILVER 39,97 € 1.68% SpaceX SPCX 144,56 € 0.19% Anthropic ANT 145,64 € 0.25% Broadcom Inc AVGO 365,31 € 0.29% Taiwan Semiconductor Manufacturing Co Ltd TSM 333,11 € 0.14% Meta Platforms, Inc. META 668,1 € 0.09% Tesla, Inc. TSLA 368,25 € 0.09% Berkshire Hathaway Inc Class B BRK.B 539,23 € 0.11% Eli Lilly And Co LLY 1 234,12 € 0.17% Walmart Inc WMT 114,13 € 0.03% SK Hynix SKHY 123,36 € 0.45% Micron Technology Inc MU 752,45 € 0.40% Jetons populaires sur la chaîne Solana Solana SOL €51.",
+   "pub": "",
    "cyberleek": true
   },
   {
@@ -405,8 +425,12 @@
    "s": "CoinGlass",
    "d": "2026-12-17T06:53:48+00:00",
    "lang": "fr",
-   "t": "Indicateurs CyberLeek",
-   "erreur": "429 : passage suivant",
+   "t": "Indicateurs CyberLeek | RSI, moyennes mobiles et force vs BTC | CoinGlass",
+   "u": "https://www.coinglass.com/fr/currencies/CYBERLEEK/indicators",
+   "img": "https://cdn.coinglasscdn.com/static/og/coin.png?v=1",
+   "chapeau": "RSI multi-intervalles, position vs moyennes mobiles, force relative et corrélation vs BTC pour CYBERLEEK.",
+   "txt": "",
+   "pub": "",
    "cyberleek": true
   },
   {
@@ -427,8 +451,12 @@
    "s": "CoinGlass",
    "d": "2026-12-17T01:33:48+00:00",
    "lang": "fr",
-   "t": "Données futures CYBERLEEK : open interest, taux de financement, ratio long/short et liquidations",
-   "erreur": "429 : passage suivant",
+   "t": "Données futures CyberLeek | CYBERLEEK : open interest, taux de financement et liquidations | CoinGlass",
+   "u": "https://www.coinglass.com/fr/currencies/CYBERLEEK/futures",
+   "img": "https://cdn.coinglasscdn.com/static/og/coin.png?v=1",
+   "chapeau": "Open interest futures CYBERLEEK : $666.13 k (0.00% sur 24 h), taux de financement 0.0100%, liquidations 24 h $0.00. Avec ratios long/short et open interest par exchange.",
+   "txt": "",
+   "pub": "",
    "cyberleek": true
   },
   {
@@ -463,7 +491,7 @@
    "d": "2026-12-15T23:25:11+00:00",
    "lang": "en",
    "t": "CZ：未来所有硬件钱包都必须采用透明外壳",
-   "erreur": "429 : passage suivant",
+   "erreur": "HTTP Error 403: Forbidden",
    "cyberleek": true
   },
   {
@@ -485,7 +513,7 @@
    "d": "2026-12-15T14:23:43+00:00",
    "lang": "en",
    "t": "CYBERLEEK-USD Interactive Stock Chart | CyberLeek USD Stock",
-   "erreur": "429 : passage suivant",
+   "erreur": "HTTP Error 404: Not Found",
    "cyberleek": true
   },
   {
@@ -507,7 +535,11 @@
    "d": "2026-12-15T05:36:05+00:00",
    "lang": "en",
    "t": "GTA 6 Leak #12 Shows Off Even More Strip Club Gameplay",
-   "erreur": "429 : passage suivant",
+   "u": "https://www.imdb.com/news/ni65991689/",
+   "img": "",
+   "chapeau": "",
+   "txt": "",
+   "pub": "",
    "cyberleek": true
   },
   {
@@ -542,7 +574,11 @@
    "d": "2026-12-14T05:51:26+00:00",
    "lang": "en",
    "t": "VALORANT Project T: 1 Extraction Shooter Leak, 0 Proof",
-   "erreur": "429 : passage suivant",
+   "u": "https://shattered.io/valorant-extraction-shooter-leak-project-t-zero-confirmed-details-dec-14/",
+   "img": "https://shattered.io/wp-content/uploads/2026/12/valorant-extraction-shooter-leak-project-t-zero-confirmed-details-dec-14-img13.webp",
+   "chapeau": "VALORANT extraction shooter Project T has leaked, but Riot has not confirmed it. See what the leak claims and what is still unverified.",
+   "txt": "Photo: khezez | / Pexels Riot Games has not announced a VALORANT extraction shooter, and it has not confirmed that one exists. Even so, reports published today describe an unannounced project of exactly that kind, and the story leads Gaming News #128 on Buttondown and coverage at Happy Gamer. Every detail below is a reported claim, not a fact about a finished or even approved game.\nThe reported internal codename is Project T. The reports describe an extraction shooter set in the VALORANT universe, with hideouts, a hunger system, factions, one large map and hundreds of items. Riot has offered no official quotation. No release date, price, platform list or technical specification appears in the available sources, and the project’s current status (active, slowed or cancelled) is unknown.\nThat gap between volume and verification is the real story. Gaming audiences have spent the past week sorting rumor from record, from the GTA 6 leak recap with 90 videos and one Rockstar statement to a resurfaced development-hell rumor with five claims and zero confirmations . The Project T reports fit the same pattern, and this analysis treats them that way.\nGoogle · Preferred Sources Don't miss new tech stories on Google\nAdd Shattered once in the Google app and our stories show up in your news suggestions.\nStrip away the headlines and the reporting boils down to a short list. A game exists in some form at Riot. It sits in the VALORANT universe. It follows extraction shooter rules, where players enter a dangerous map, collect loot, and try to leave alive with what they found. The reported feature set adds survival pressure (a hunger system), persistent bases (hideouts), group identity (factions), and scale (one large map and hundreds of items).\nThe reports also say a playtest took place in February. They do not settle the year, and the playtest claim remains unconfirmed like everything else. Separately, the reports say leaked materials drew DMCA takedown notices from Riot Games. That last item is the closest thing to a hard signal in the package, and even it comes with a caveat covered later in this piece.\nButtondown’s Gaming News #128 and Happy Gamer are the two named outlets carrying the story. The available sources include no official statement from Riot. That means no executive, developer or spokesperson has gone on record about Project T. When a story rests on leaked materials and anonymous circulation, the correct reading is simple: interesting, plausible, unproven.\nFor readers who landed here searching for a VALORANT extraction shooter release date, the honest answer is that none exists in any source available today. The same goes for price and platforms. Anyone quoting a launch window is guessing.\nInternal codenames leak constantly, and they tell outsiders little. Studios pick them to avoid revealing genre, franchise or even team. A single letter like T could stand for almost anything, and the reports do not explain it. Nothing in the fact set links the name to a trademark filing, a job listing or a public Riot statement.\nThe codename still serves a purpose. It gives the community a handle to track, and it lets outlets distinguish this reported project from other VALORANT spin-offs or modes. Expect Project T to appear in search results and social posts for as long as the story lives, whether or not the final product ever ships under a different name.\nOne caution applies to codename-driven coverage. Once a name sticks, readers start treating it as proof. Repeating Project T in a hundred headlines does not add a hundred confirmations. It adds one rumor, echoed.\nThe table below sorts each reported element by what the sources actually establish. Every row reads the same way in the status column, and that uniformity is the point. The reports supply descriptions. They do not supply proof.\nRead as design, the list hangs together. Hideouts give players a home base between raids. A hunger system forces a steady stream of resource decisions. Factions supply a reason to fight or cooperate. One large map keeps the world coherent and lets players learn it deeply. Hundreds of items feed the loot economy that every extraction shooter depends on. Coherence is not confirmation, though. A well-made rumor and a real design document can look identical from the outside.\nThe reports say a playtest allegedly took place in February. They leave the year unresolved, and the claim sits in the same unconfirmed bucket as the feature list. If a playtest did",
+   "pub": "2026-12-14T05:49:35+00:00",
    "cyberleek": true
   },
   {
@@ -603,7 +639,7 @@
    "d": "2026-12-10T08:00:00+00:00",
    "lang": "en",
    "t": "Grand Theft Torrent: First Days of the GTA 6 Leak",
-   "erreur": "429 : passage suivant",
+   "erreur": "HTTP Error 403: Forbidden",
    "cyberleek": true
   },
   {
@@ -612,7 +648,7 @@
    "d": "2026-12-10T08:00:00+00:00",
    "lang": "en",
    "t": "GTA VI Release Sparks a New Wave of Malware",
-   "erreur": "429 : passage suivant",
+   "erreur": "HTTP Error 403: Forbidden",
    "cyberleek": true
   },
   {
@@ -633,8 +669,12 @@
    "s": "Frandroid",
    "d": "2026-12-10T08:00:00+00:00",
    "lang": "fr",
-   "t": "GTA 6 piraté : pour la première fois, le jeu tourne vraiment sur un PC grand public",
-   "erreur": "429 : passage suivant",
+   "t": "GTA 6 piraté : pour la première fois, le jeu tourne vraiment sur un PC grand public — Frandroid",
+   "u": "https://www.frandroid.com/produits-android/console/3359419_gta-6-pirate-pour-la-premiere-fois-le-jeu-tourne-vraiment-sur-un-pc-grand-public",
+   "img": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/frandroid-logo-gta-vi-sur-e-crans-gaming-frandroid.png?resize=1600,900&key=11916319",
+   "chapeau": "LARP (CNF Build), une couche de compatibilité qui adapte le code Xbox à Windows, est passée en version stable 1.3.0 le 7 décembre. Elle fait tourner la version Xbox piratée de GTA 6 sur PC avec moins de 9 Go de RAM, contre environ 23 Go pour Darner.",
+   "txt": "Depuis la fuite de l’exécutable Xbox de GTA 6, fin novembre, les portages pirates butaient tous sur la mémoire . Sur la console, le processeur et la puce graphique partagent une seule réserve, alors qu’un PC en a deux, comme nous l’expliquions dans notre récit des dix premiers jours .\nLARP, aussi appelé CNF Build, contourne cet obstacle. Sa version stable 1.3.0 est sortie ce mercredi 9 décembre. Pour la première fois depuis la fuite, GTA 6 devient réellement jouable sur un PC de joueur classique , alors que les portages précédents réclamaient une machine hors norme pour une fluidité à peine acceptable. Avec la version 1.3, le jeu est même jouable sur Linux (via Proton).\nLe code du projet est publié sur GitHub sous licence libre GPL. Il ne contient aucun fichier du jeu, que chacun doit fournir lui-même. Cependant cela ne devrait pas empêcher Take Two de faire supprimer le dépôt assez rapidement .\n100 € remboursés grâce à votre ancien PC portable Votre vieux PC vaut enfin quelque chose ! TECNO vous rembourse 100 € à l’achat d’un ordinateur portable éligible chez Auchan, après reprise de votre ancien modèle. Étiquette DHL prépayée et virement sous 25 jours calendaires : c’est super facile.\nCôté mémoire, les relevés de la communauté donnent entre 8,6 et 8,9 Go de mémoire vive consommée, contre environ 23 Go à la même période pour Darner, une autre couche de compatibilité concurrente. D’autres ont mesurés jusqu’à 12 Go de VRAM utilisée, sur des scènes plus gourmandes du jeu.\nPour autant, toutes les sources vont dans le même sens : un PC avec 16 Go de RAM peut tenter sa chance, sous Windows comme sous Linux.\nToutes les cartes graphiques ne sont pas compatibles. Il faut une GeForce RTX 20 ou plus récente, ou une Radeon RX 6000 ou plus récente : les GeForce GTX 10 et 16 ne gèrent pas le Shader Model 6.6 qu’exige la couche de compatibilité.\nDans les relevés publiés par des joueurs, une RTX 5070 affiche 40 à 55 images par seconde en 1440p , avec le DLSS en mode Qualité. Une RTX 5090 tient entre 41 et 50 images par seconde en 4K avec le ray tracing, avant génération d’images.\nSur Reddit , un joueur équipé d’une RTX 5090 et d’un Ryzen 7 9800X3D a verrouillé la version 1.2 à 30 images par seconde dans le centre de Vice City, avec environ 12 Go de mémoire vidéo. Même les 0,1 % d’images les plus lentes restent à ce niveau. Il double ensuite la cadence avec la génération d’images, qui ajoute des images artificielles entre les vraies. Sans verrouillage, il obtient 45 à 50 images par seconde.\nCette nouvelle version a beau être la meilleure à ce jour, elle n’est pas parfaite. Certains joueurs relèvent encore des saccades régulières et des retours fréquents au bureau.\nSurtout, le procédé reste illégal, puisqu’il repose sur des fichiers console extraits sans autorisation. Take-Two a déjà fait retirer près de 14 000 dépôts GitHub depuis le 24 novembre par des demandes de retrait pour atteinte au droit d’auteur, sans arrêter la course .\nAttention, l’exécutable proposé n’est pas signé. De nombreux faux sites de téléchargement proposent des versions vérolées du projet Rockstar n’a toujours pas annoncé de date pour la version PC officielle.\nVotre café et votre dose de tech vous attendent sur WhatsApp chaque matin avec Frandroid .\nPour nous soutenir gratuitement, dites simplement à Google d’ ajouter Frandroid à vos sources préférées en cliquant ici .\nNvidia GeForce RTX 5070 Fiche technique 7/10 Lire le test Infomax 649 € 649,00 € 649 € 649,00 € Meilleur prix Voir l'offre Voir Cdiscount 1 018 , 49 € 1 018,49 € 1 018 , 49 € 1 018,49 € Voir l'offre Voir Fnac 1 019 , 99 € 1 019,99 € 1 019 , 99 € 1 019,99 € Voir l'offre Voir Voir plus d’offres à partir de 649 € 649,00 € Les meilleurs GPU Toutes les cartes graphiques Nvidia Signaler une erreur dans le texte Sources : Larpcnf , GitHub , Reddit Partager\nChef de rubrique actualités. Passionné de hardware PC et de jeux vidéo depuis l'enfance, j'ai aussi testé tous les systèmes de smartphone (Windows Phone était le meilleur).\nCe contenu est bloqué car vous n'avez pas accepté les cookies et autres traceurs. Ce contenu est fourni par Disqus. Pour pouvoir le visualiser, vous devez accepter l'usage étant opéré par Disqus avec vos données qui pourront être utilisées pour les finalités suivantes : vous permettre de visualiser et de partager des contenus avec des médias sociaux, favoriser le développement et l'amélioration des produits d'Humanoid et de ses partenaires, vous afficher des publicités personnalisée",
+   "pub": "2026-12-10T07:46:16+00:00",
    "cyberleek": true
   },
   {
