@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-18T08:15:00+01:00",
+  "updated_at": "2026-12-18T10:12:32+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -10480,6 +10480,11 @@
       "at": "2026-12-18T08:15:00+01:00",
       "label": "Passage manuel (étapes 1 à 7), Codex Soso",
       "summary": "1 sujet ajouté : annonce officielle Sideshow × Rockstar pour de futurs collectibles GTA VI, confirmée sur le site Sideshow et sa page RSVP. Le post X original est inaccessible via l’outil ; pas de portée reprise. Image officielle Sideshow contrôlée (JPEG, HTTP 200). x_alertes.json n’est pas présent dans le checkout ; les recherches publiques X/Instagram/TikTok et les pages officielles consultables ont été utilisées, avec limites d’accès consignées."
+    },
+    {
+      "at": "2026-12-18T10:12:32+01:00",
+      "label": "Passage manuel (étapes 1 à 7), Claude Haiku",
+      "summary": "0 sujet ajouté. data/x_alertes.json vide (maj 5 déc. 2026 16:02 UTC, posts []) : aucune publication X à retenir ; le relevé n’est plus lancé (job com.x_alertes absent de launchctl). data/presse.json ne contient aucune publication sociale avec url à corroborer. Aucune statistique de portée ajoutée."
     }
   ],
   "coverage": {
