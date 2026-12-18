@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18T19:41:11+00:00",
+ "maj": "2026-12-18T19:49:31+00:00",
  "articles": [
   {
    "gn": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNM0NRMmZPckJ3WDl4c0ppSlRyWG5idGd4LWF6SFhJcEZkTGVuMnFsb0xiMURNN0ZLbTFabHVzVmdaSUwyWHFINE9zeXpoOGxyd0pfODBNcy1GMkt2NkVjU2FlR2NqbGR0ZjJpOHVrZzhlMzFfVElrRzIwMTdtY1dUV2FOcVNCR21tbXU5WXZwWVNrb0d5TjRQUHdJOXdaV293R1N2ZTByQXQ5LWJjQkJ5OU9Xa1N2WVhETVVkQk42RXpONjQwLXlOSHBUMi1kbnlBbzZ5RXVQVzROMXdRVmZlVzE3YTBldXlWQlE?oc=5",
@@ -43,7 +43,7 @@
    "d": "2026-12-18T18:51:44+00:00",
    "lang": "en",
    "t": "Who Voices Dre'Quan Priest in GTA 6? Naiqui Macabroad",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBva0FJZUlBVml1QzRHTnRWRkNuZXFyMjNkclViYTFoX2pNTmhtS2FpTS1mT3BLR0Rzb1VVUnV6bXNhLTZLOFBaLWJtX0ZYaXY5VUlXZzBWQUhrLXRyQXhMcGMxMDNKVFU?oc=5",
@@ -51,7 +51,7 @@
    "d": "2026-12-18T18:30:00+00:00",
    "lang": "en",
    "t": "GTA 6 Could Hit PC By March If Sony's DualSense Leak Proves True",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -60,7 +60,7 @@
    "d": "2026-12-18T18:27:03+00:00",
    "lang": "en",
    "t": "Naked man yelled about ‘GTA 6’ after Charlotte shooting that left 2 dead; suspect now indicted",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcmxXZGZ6YzFNMmxnSUJkZHBQckQwNTFNNXNvbjNBamZFZXd6YmpHLVU1enpLSFY2SXdOb1ZPSFlQXzhjTy1vSEhHN3l0eWNTMDNhSU8tRm8wVTFLZko0V2hHYlBXWmVZcVNaZWlnbU1UTHJDbFdxNFNGcmNUYVcyVEZoY0Fsd1VpbjgxN0E0cjE1NFJEZEg2SmthOXZOV0dTQlhveWdLcmpOeVZXQnFNQTZFTWlRTC1tTU8wRXhNd0ZkdHB5ZGVSUGlKRVVtNHgyWjRXUktQekpaT1dL?oc=5",
@@ -140,7 +140,15 @@
    "d": "2026-12-18T17:27:00+00:00",
    "lang": "en",
    "t": "GTA 6 And Ocarina Of Time Ignite $7.14B US Gaming Boom As Xbox Soars 207%",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43TGltWGduQ1FPMkhCR0w2T1NLaklNZDloMldGdXlBMV9EbXVNbWRVYXhfNGxfQzVVSjhYMGJYY3F4TC1pXzdzMVRVYjU5VWoxOUZLZEN2SzJBeU1fUXA4?oc=5",
+   "s": "IGN",
+   "d": "2026-12-18T17:23:59+00:00",
+   "lang": "en",
+   "t": "Illegal Operations - GTA 6 Guide",
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMWVUU1VlaVpnSzlTT1BBUHVIcll0U1BVOHFaSkZoYnRvaEVOVjZCc3NKOGFOSjYtbEtaQlBKN3NSbjBIeWJLVmhNejEzVVdxZ3B3LUxiQUlyOHpZUV9MZ1FKRXpMLV9nbEwtbml2d2FqTXgxM3J3cFNQVWVldzVlbHhmaFh5R0dfT2Uwcm50ZmR1ampTcjBPVldER2Zab2FsM1B1NTdSRFlmYUI5TXF0YmVvNWdEZw?oc=5",
@@ -148,7 +156,7 @@
    "d": "2026-12-18T17:20:00+00:00",
    "lang": "fr",
    "t": "Jeu-concours L'Équipe : GTA VI à gagner ce vendredi 18 décembre",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "HTTP Error 429: Too Many Requests"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiiANBVV95cUxNY1Fsc2UzaW9vOXVsMjZkY1duVVpkeTVOUEc3OVJWbjV5dTRoaW9sZzZOd3FwaERWYnJNdGxqNDNmNGIwZEFwdExUNWUyb2I3dUlOc2lFM0lsWm13QVp3ellqTTcxb1BEVXc4NDd1cUxPMXFZNDF3dWpKVHdsbDd0ZzUxM2k4TVZMRjJza2lHaEZEUjlYTEJzS0JXblhQenlaWEQtZHRxOHlfZU1GNmpieWdLQW1idDRaZ3JUTDc3THZlMXRuRGRHMnRWWEY0YzFzRFFBQVZfQV9mMWtXcXFjT25qbXFLMW9YZjdMRTkxX1ViRlFPQ2FHRWptLXE0OEpuRU1jX09ibF9BVHUtcWFURGxDa2ZQRnhyOGFhT3NsSlhsNWlZbGZrMVdWcmZ1N2ZLUlBybVcyeHZ1UEZ5MVctd1Y1WFR1N1hrU2x4bG95NjlybXpGeFpyNUdBNFhjd2dseWxhQm5iTWdCc3hjYTR4TFpxOGdZaUNlcW53VzQzM0lsX2xHV3lidA?oc=5",
@@ -180,7 +188,7 @@
    "d": "2026-12-18T17:12:40+00:00",
    "lang": "en",
    "t": "GTA 6 Players Are Getting Very Serious About Their Mafia Role-Playing",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNWEVHbGtVN3RIOVh3RURYMzY5ZU53NEFETExMTmhUVFVPU1FLMjcxVTBtVkNmQTFEQy1rZVpJTjVIUnhULW1rWlltdDlBbVY0MDFoVkJJWHdIVTR0clVBNlAxV2JzQ2hrSHV5VnhDWm00SjNhRlFZR09INDUxMzYyZFNXdV9pcG54aE1NSWZhZVQwdmZZdGVnNlAzVk1kSDcxek1Tb1I0X09kdDVrY2ZMTG5JZFFOU08zVWVFS0ktTW9fcE9jdzR5V0k3SllSXzk1WkN0TnZsWkowNkx3dzlKVG9PM1k3aHlTc1Y3dWtydlhZMU1xbG9yUzlTUHdRUjZUWGRRWU1CeGktUQ?oc=5",
@@ -193,18 +201,6 @@
    "chapeau": "[VIDÉO] Grand Theft Auto VI, sorti le 19 novembre, est un jeu d’action-aventure à monde ouvert. Si l’histoire mêle conduite de voiture et braquages, la mode semble s’y être fait une place particulière. Des joueurs ont même créé GTA Fits, un site coopératif qui permet de partager les tenues créées pour Jason et Lucia et leurs références. - Vous cherchez de nouvelles tenues pour Jason et Lucia dans GTA VI ? Ce site communautaire partage les looks et les boutiques à connaître (Sujets de société).",
    "txt": "Le shopping virtuel devient-il l’une des activités incontournables de GTA VI ? Dans le jeu imaginé par le studio Rockstar Games , il n’y a pas que les braquages et les courses-poursuites qui occupent les joueurs. En plus d’activités plus sereines comme la méditation ou l’observation de la faune sauvage , certains joueurs consacrent également beaucoup de temps aux looks de Jason et Lucia, les deux protagonistes. Sur les réseaux sociaux, le couple virtuel se retrouve régulièrement mis en scène comme des mannequins, dans des tenues assorties.\nPour aller plus loin, des fans ont créé GTA Fits (nouvelle fenêtre) , une plateforme communautaire sur laquelle les joueurs peuvent publier leurs créations vestimentaires et découvrir celles des autres. Chaque tenue est détaillée pièce par pièce, avec les références des vêtements et accessoires utilisés, mais aussi le nom de la boutique où les trouver dans le jeu.\nLe site permet notamment de filtrer les créations selon plusieurs critères, comme le style de look ou les couleurs, afin de trouver plus facilement l’inspiration. Certaines propositions mettent même Jason et Lucia en scène ensemble, avec des tenues pensées comme un véritable look de couple.\nLa plateforme propose aussi des défis thématiques. Les créateurs sont invités à imaginer une tenue correspondant à un thème donné, dans un temps limité. Les autres membres de la communauté peuvent alors voter pour leur tenue favorite. Une façon de stimuler l’imagination des joueurs et de faire émerger de nouvelles idées de looks.\n\"Voici la raison pour laquelle je n’avance pas dans l’histoire…\" : dans GTA VI, ces joueurs préfèrent sortir leur appareil photo plutôt que de braquer des banques\nSi ce site permet autant de trouver de l’inspiration que de mettre la main sur une pièce recherchée, c’est avant tout parce que les possibilités sont nombreuses dans le jeu. La carte de Leonida, la région fictive inspirée de la Floride, possède une superficie terrestre estimée entre 80 et 90 km² et compte 67 magasins de vêtements. Ils sont répartis en cinq catégories : 17 boutiques de vêtements décontractés et streetwear, onze magasins de sportswear, dix enseignes habillées, 24 points de vente de souvenirs et de maillots de bain, ainsi que cinq friperies.\nCertaines enseignes proposent par ailleurs des articles inspirés de vraies marques, comme la boutique de luxe Fernando Tucci, dont les t-shirts à strass rappellent Philipp Plein, ou encore la marque de sport Eris, qui fait penser à Nike. De quoi varier les styles et multiplier les combinaisons pour les deux personnages.",
    "pub": "2026-12-18T18:00:00.000+01:00"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiNklsVFFZcTFOcXRxZ3I5MEV2OURXR0hZRFdVRC1SUFNfZDhoR25FcVFvQldoN3lfUzBERFhlNTU4ZUwxLTFLc0VwUjg4STkzNHdjaHVn?oc=5",
-   "s": "Eurogamer.net",
-   "d": "2026-12-18T16:59:50+00:00",
-   "lang": "en",
-   "t": "GTA 6 walkthrough",
-   "u": "https://www.eurogamer.net/gta-6-walkthrough",
-   "img": "https://assetsio.gnwcdn.com/GTA-6-Walkthrough-Header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-   "chapeau": "Eurogamer's GTA 6 walkthrough will help you with everything you need to know about Jason and Lucia's journey in Leonida.",
-   "txt": "GTA 6 is the game that everyone has been waiting for, with the last mainline entry in the Grand Theft Auto series being 13 years ago now... This time around, you've two partners in crime, Jason and Lucia, at the forefront of the story, but you'll be meeting many interesting faces and experiencing plenty of wild events along the way. Down below, you'll find my GTA 6 walkthrough and guides list to help you with everything that the huge city of Leonida has waiting for you.\nDown below, you'll find the GTA 6 walkthrough overview, which features a general order in which you can complete the game's objectives. This takes you through every main mission / objective, what character you'll be able to play each mission as, when all points of no return are (including exactly when you should make manual save files), and at which points you need to save or transfer money to your various accounts. (Yup, saving money is important!)\nI also recommend branching out from the main objectives from time to time to complete side activities and side missions so you can experience everything that Leonida has to offer (which is more than you could possibly imagine). Whenever you've got the opportunity to free-roam, it's worth taking a look at side missions assigned to you, taking part in side activities (such as fishing, hunting, off-road racing etc.), searching for collectibles (such as books and cards), and so much more.\nThis below walkthrough overview does not feature all side missions or side activities (because there's so many!) bar a few recommendations I've made based on my playthrough, but if you want to learn more, then look further down the page where you'll find all of my GTA 6 guides listed.\nDown below you'll find all of the GTA 6 guides we've written so far! Since the list is rather long to say the least, here's a quick select menu to help you find what you need:\nMoney | Criminal Activity | Wanted Level and Heat | Illegal Operations | Moses Car Thefts | Randy's Wishlist | Cars and Vehicles | Weapons | Choices | Endings | Side Missions | Main Mission Additions | Activities | Jason / Lucia Mechanics | Relationship | Collections | Random Events | Hunting | Notable Locations and Map | System | Ultimate Edition | Weather | Easter Eggs | Miscellaneous\nBest of luck with Lucia and Jason's journey in GTA 6, and most importantly, have fun!",
-   "pub": "2026-11-19T00:01:00+00:00"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92MzVVRVF1aDNObjJ4eG8wcUk5V2dYSUh5RzU0ZWIzYmVuVngtR3Q3NWtYdG0yRG9oX2p4VHFMZnZza3N5Z2MzdnFEOG9zelNkcXBGcEhWRHZaSnBjM1Atd2NWSzVjTDBKYm03MHAwWnBpRkZX?oc=5",
@@ -332,7 +328,7 @@
    "d": "2026-12-18T15:58:29+00:00",
    "lang": "fr",
    "t": "Chronique Edito : GTA 6 fait de vous une meilleure personne",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRDNseER2Wk5TSHgtYzJ5UDRIQnFCVjl2b3MxRUo5ZDNrcVdSQ3V0d253SmJUSjVQZW5mdF9pc2NTQmpnYXBKUERGN3ZlNjV0bEdDV0g1MXZBdlNrRGFDa3UxdXA2cERhY01sLUFQd0V4b2JEblZqMEhha1pVUk1mdTNSVEtuT2x2TjdDUHBLN05GTFJzc0FHckxCRXZCWkRHRnhEbzVVLU1idWc?oc=5",
@@ -340,7 +336,7 @@
    "d": "2026-12-18T15:57:07+00:00",
    "lang": "fr",
    "t": "Chronique Sors si... : Le jeu est plus dangereux pour la société que GTA 6",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5XelduZS1IWUM0UEFHNlI3VGpnLVpwY1JlSHdiLXV1N0l2OHZKUHQ1S3gwZkVaTzdDa2Fya0dZWUNadjRqekVVeTRQS2xKTjEybUxvNkUyR1R4Ml9PUVpF?oc=5",
@@ -399,12 +395,8 @@
    "s": "CoinGlass",
    "d": "2026-12-17T16:24:29+00:00",
    "lang": "fr",
-   "t": "Saisonnalité CyberLeek | CYBERLEEK : rendements mensuels et performances annuelles | CoinGlass",
-   "u": "https://www.coinglass.com/fr/currencies/CYBERLEEK/seasonality",
-   "img": "https://cdn.coinglasscdn.com/static/og/coin.png?v=1",
-   "chapeau": "Performance CYBERLEEK sur la même période chaque année, rendements mensuels, moyenne et nombre d'années de hausse pour chaque mois.",
-   "txt": "",
-   "pub": "",
+   "t": "Saisonnalité CyberLeek | CYBERLEEK : rendements mensuels et performances annuelles",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -438,12 +430,8 @@
    "s": "CoinGlass",
    "d": "2026-12-17T06:53:48+00:00",
    "lang": "fr",
-   "t": "Indicateurs CyberLeek | RSI, moyennes mobiles et force vs BTC | CoinGlass",
-   "u": "https://www.coinglass.com/fr/currencies/CYBERLEEK/indicators",
-   "img": "https://cdn.coinglasscdn.com/static/og/coin.png?v=1",
-   "chapeau": "RSI multi-intervalles, position vs moyennes mobiles, force relative et corrélation vs BTC pour CYBERLEEK.",
-   "txt": "",
-   "pub": "",
+   "t": "Indicateurs CyberLeek",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -464,12 +452,8 @@
    "s": "CoinGlass",
    "d": "2026-12-17T01:33:48+00:00",
    "lang": "fr",
-   "t": "Données futures CyberLeek | CYBERLEEK : open interest, taux de financement et liquidations | CoinGlass",
-   "u": "https://www.coinglass.com/fr/currencies/CYBERLEEK/futures",
-   "img": "https://cdn.coinglasscdn.com/static/og/coin.png?v=1",
-   "chapeau": "Open interest futures CYBERLEEK : $666.13 k (0.00% sur 24 h), taux de financement 0.0100%, liquidations 24 h $0.00. Avec ratios long/short et open interest par exchange.",
-   "txt": "",
-   "pub": "",
+   "t": "Données futures CYBERLEEK : open interest, taux de financement, ratio long/short et liquidations",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -504,7 +488,7 @@
    "d": "2026-12-15T23:25:11+00:00",
    "lang": "en",
    "t": "CZ：未来所有硬件钱包都必须采用透明外壳",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -526,7 +510,7 @@
    "d": "2026-12-15T14:23:43+00:00",
    "lang": "en",
    "t": "CYBERLEEK-USD Interactive Stock Chart | CyberLeek USD Stock",
-   "erreur": "HTTP Error 404: Not Found",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -548,11 +532,7 @@
    "d": "2026-12-15T05:36:05+00:00",
    "lang": "en",
    "t": "GTA 6 Leak #12 Shows Off Even More Strip Club Gameplay",
-   "u": "https://www.imdb.com/news/ni65991689/",
-   "img": "",
-   "chapeau": "",
-   "txt": "",
-   "pub": "",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -639,7 +619,7 @@
    "d": "2026-12-10T08:00:00+00:00",
    "lang": "en",
    "t": "Grand Theft Torrent: First Days of the GTA 6 Leak",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -648,7 +628,7 @@
    "d": "2026-12-10T08:00:00+00:00",
    "lang": "en",
    "t": "GTA VI Release Sparks a New Wave of Malware",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -678,15 +658,6 @@
    "cyberleek": true
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUcXY1LVZvQzkyRDlobGhUR0hlaGVDYjZ3S0g3SFBzMV9VanhxWjl6WHBzc3RydEk3YVdoUTJjcFlSSVVZcFF0c1Q5SkN2aDNrZFBZZ0JDVGFhMUVGRUtkVXlVVmo?oc=5",
-   "s": "Bleap",
-   "d": "2026-12-06T20:01:00+00:00",
-   "lang": "en",
-   "t": "CyberLeek Price Today, Historical Data & Market Cap",
-   "erreur": "HTTP Error 500: Internal Server Error",
-   "cyberleek": true
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRVNBeWNVUEREaTNQenpncTMtbmd0YVZLR2FpZDk3czRRNHY5cVlpZU9aaWJYRFZGSHl3OUNnakRSWmh3VmlqV2ExcDFrWkpBMlp0YzBtbVVIeFVBOWJyR2FHVWFlRmVTQjU4cEpkc2UzOFE4U0VzOEI1WkROMnRJdXFCUEM4NlZtSkh3U2ZobkpIM0dlRVFqaUFxUkwxeHUwT3h1YVJySUEzOWo0UGdBUlBLS3dNNE05TlpjMU5GVmJWRFg5dVhjcThnVQ?oc=5",
    "s": "La Crème Du Gaming",
    "d": "2026-12-06T08:00:00+00:00",
@@ -697,19 +668,6 @@
    "chapeau": "Une fuite GTA 6 Online révèle un dispatch de police capable de cibler les avatars jusque dans les moindres détails physiques. Entre build PC non officielle et rêves de poursuites plus immersives, que prépare vraiment Rockstar Games ?",
    "txt": "Une fuite GTA 6 Online révèle un dispatch de police capable de cibler les avatars jusque dans les moindres détails physiques. Entre build PC non officielle et rêves de poursuites plus immersives, que prépare vraiment Rockstar Games ?\nDepuis la sortie de GTA 6 le 19 novembre 2026 sur PS5 et Xbox Series , les joueurs explorent Leonida en solo en attendant patiemment GTA 6 Online . Une nouvelle fuite venue d’une build PC non officielle fait déjà parler : la police y décrit à la radio l’apparence précise du joueur, comme si le dispatch avait été pensé pour des avatars entièrement personnalisables.\nPartagée le 3 décembre 2026 sur X par l’utilisateur ivygaminggta6 , cette séquence issue du projet Darner fork a immédiatement été interprétée comme une fonctionnalité cachée de GTA 6 Online . Rockstar Games n’a toujours pas annoncé son multijoueur ni la version PC, ce qui rend chaque fuite GTA 6 Online encore plus scrutée. Voici ce que montre réellement la vidéo et ce que cela pourrait changer pour les poursuites dans Vice City.\nPoussée par la communauté, la build modifiée fait tourner la version console de Grand Theft Auto VI sur PC et permet de remplacer Jason ou Lucia par d’autres modèles. Dans la séquence virale, le joueur choisit une femme au teint foncé, commet un crime à Leonida, puis déclenche une alerte. À la radio, le dispatcher décrit une « black female » aux « long black hair », soit une « femme noire aux longs cheveux noirs », parfaitement conforme au personnage affiché à l’écran.\nCe type de description n’apparaît jamais dans la campagne classique, où le casting jouable est limité à Jason et Lucia. La communauté en déduit que ces lignes audio ont été pensées pour le futur GTA 6 Online , dans lequel chaque avatar pourra combiner visage, couleur de peau, coiffure et tenue. Le simple fait que ces callouts soient déjà intégrés au code du jeu renforce l’idée d’une fonctionnalité prête à l’emploi, simplement désactivée dans le solo.\nSur GTA Online , la radio de la police se contente le plus souvent de répéter quelques lignes génériques, quel que soit votre skin. Dans GTA 6 , Rockstar Games a déjà installé un nouveau système de « Heat » , qui ne se base plus seulement sur les étoiles de recherche, mais aussi sur votre apparence, votre véhicule et la présence éventuelle de votre partenaire. Concrètement, le jeu « retient » à quoi vous ressemblez et ajuste la traque en conséquence.\nLa fuite GTA 6 Online suggère que le dispatch audio est directement branché sur ces données, capable de résumer en temps réel votre profil pour toutes les unités de Leonida. Pour les joueurs, cela promet des poursuites plus lisibles et plus intenses, où l’on sent réellement la police identifier un suspect précis plutôt qu’un simple point sur la mini-carte.\nPour l’instant, seul constat : ces lignes de dispatch sont bien présentes dans la version finale de GTA 6 éditée par Take-Two Interactive . Rien ne garantit toutefois qu’elles seront utilisées telles quelles dans GTA 6 Online , ni même au lancement du mode.",
    "pub": "2026-12-06T14:30:43+00:00",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMiREFVX3lxTE05MXdLTzktWWRldm40S0t1Q3FWQ0tDU1Z5bUltY2R3THFmTmhFUmZETkJSZ0RTdlVHTjFiN2VlR0FtUmJj?oc=5",
-   "s": "Digg",
-   "d": "2026-12-04T08:00:00+00:00",
-   "lang": "en",
-   "t": "PCMag: CyberLeek releases files for alleged GTA 6 Xbox build · Digg",
-   "u": "https://digg.com/tech/vnc4l3l1",
-   "img": "https://digg.com/tech/vnc4l3l1/opengraph-image?d05e320490a96d63",
-   "chapeau": "PCMag says the purported GTA 6 executable could help modders build a PC port-if it's real.",
-   "txt": "Technology Latest: XDA: 1,200 Xbox compatibility-layer projects pulled in GTA 6 PC port fight 11 days later → TLDR CyberLeek has released all files for an alleged GTA 6 Xbox build, PCMag reports. The outlet says the dumped executable could help modders create a PC port if genuine. The catch is right there in PCMag’s wording: “If real.”",
-   "pub": "2026-11-23T18:09:33.817065+00:00",
    "cyberleek": true
   },
   {
@@ -827,6 +785,24 @@
    "chapeau": "Des fichiers issus de GTA 6 révèlent les réglages graphiques de la PS5 et des Xbox. En croisant la fuite avec les analyses de Digital Foundry, elle donne",
    "txt": "D’après le dataminer Tex2, qui a fouillé les fichiers du jeu, et le site MP1st qui a relayé sa liste ce mercredi 25 novembre, la PS5 et la Xbox Series X utiliseraient les mêmes réglages, surtout en « moyen » et « élevé ». La PS5 Pro ajoute des ombres calculées en ray tracing, ce que Rockstar a confirmé, tandis que la Xbox Series S baisserait la qualité des textures et réduirait même la foule dans les rues. Nous avons détaillé cette fuite ici . Rockstar n’a pas commenté le reste de la liste.\nPour un PC, la conséquence est simple : les cartes graphiques de notre guide de configuration visent ces réglages de console. Pour jouer avec une image plus belle que sur PS5, il faudra davantage de puissance.\nPour l’instant, GTA 6 n’existe que sur PS5 et Xbox Series, où il est sorti le 19 novembre. Rockstar n’a annoncé aucune version PC, mais GamesBeat affirme, sur la foi de quatre sources anonymes, qu’elle est prévue pour le premier trimestre 2027 ; le studio n’a pas commenté. Ce serait bien plus rapide que pour GTA 5 , arrivé sur PC en avril 2015, soit environ un an et sept mois après sa sortie sur PS3 et Xbox 360.\nL’information la plus solide vient de Digital Foundry , qui a comparé le jeu sur les quatre consoles. Toutes utilisent le ray tracing, une technique qui simule le trajet de la lumière, pour l’éclairage et les reflets. Même la Xbox Series S, la moins puissante , le conserve, quitte à calculer son image en 720p et à passer souvent sous les 30 images par seconde.\nAucune console ne permet de couper le ray tracing. Cela ne dit pas encore ce que proposera la version PC.\nC’est un problème pour les PC équipés d’une carte sans circuits dédiés au ray tracing : GeForce GTX (séries 900, 10 et 16), Radeon RX 500 et RX 5000. Elles représentent encore plus de 13 % des PC du sondage Steam d’octobre 2026 . Certaines GTX savent faire du ray tracing grâce à leur pilote, sans circuits dédiés, mais rien ne garantit qu’elles seraient acceptées par GTA 6, ni assez rapides.\nJeux, manettes, accessoires : les meilleurs cadeaux PlayStation® Voler avec Astro Bot, se balancer dans les rues de New York avec Spider-Man, enfiler les griffes de Wolverine… Les jeux PlayStation Studios sont des cadeaux qui se vivent longtemps. Ajoutez une manette DualSense pour sentir chaque action au bout des doigts : il y en a pour tous les joueurs !\nTrois scénarios sont possibles, sans qu’on sache lequel Rockstar choisira.\nDes circuits de ray tracing obligatoires. Ces cartes seraient alors exclues. C’est le choix d’ Indiana Jones et le Cercle ancien et de Doom: The Dark Ages , qui exigent une carte équipée pour le ray tracing.\nUn ray tracing logiciel. Comme dans Star Wars Outlaws ou Avatar: Frontiers of Pandora , le jeu calcule alors le ray tracing sans circuits dédiés, et se lance donc sur ces cartes. Dans les tests de TechPowerUp en 1080p, une Radeon RX 5700 XT y fait jeu égal avec une RX 6600, équipée pour le ray tracing, alors qu’elle la devance d’environ 10 % dans les jeux sans ray tracing.\nUn mode PC sans ray tracing. Rockstar l’a fait pour GTA 5 Enhanced, la version modernisée de GTA 5 sur PC : le ray tracing y est facultatif, et une GeForce GTX 1630 suffit au minimum.\nSi un tel mode existait, le gain pourrait être important. Dans un test de GTA 5 Enhanced réalisé par le site polonais PurePC , activer le ray tracing fait perdre de 41 à 57 % des images par seconde en 1080p sur ces cartes courantes :\nSur 36 jeux testés en 4K, TechSpot mesure une perte moyenne plus modérée : de 22 à 32 % sur une GeForce RTX 4090, de 29 à 42 % sur une Radeon RX 7900 XTX, selon le niveau de ray tracing.\nCes mesures restent à prendre avec précaution, car GTA 5 est un jeu de 2013 auquel le ray tracing a été ajouté après coup, et PurePC ne l’a testé que sur une seule scène. Elles ne disent pas ce que gagnerait GTA 6 .\nDigital Foundry juge d’ailleurs l’éclairage en ray tracing de GTA 5 Enhanced relativement léger pour la carte graphique, mais lourd pour le processeur. Enfin, notre guide suppose le ray tracing activé, comme sur console : ces gains ne s’appliquent pas à ses recommandations.\nAvec les calculs de notre dossier , voici ce que donneraient des réglages au plus bas sur trois cartes graphiques très répandues. Ces projections reposent sur des gains mesurés dans d’autres jeux, souvent sur des cartes haut de gamme : ce ne sont que des ordres de grandeur.\nEn « bas », avec le ray tracing. Dans Red Dead Redemption 2 , du même moteur, ces réglages rapportent environ 13 à 26 % d’image",
    "pub": "2026-11-26T15:53:49+00:00",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYWNkbjYwOGotcEtkOHBMZnl4WXludEdQUTdmeHNjNUNqZnZIbkgzNjh4UGNGczZuTjMxRTliVndaNkZXbnhDRFZiRXg0V29BbGx2TG5IbTlDRUhKZFNQVERGU2ZpTURGRDVLaENLZlFjbmpoT0U3dFFHaW1oY1FUZHM0QUlaaElwMUViMkF2a3BkRjVJYTM3dzJQTzg1dWphYXRfaS00TFdzOENadEwwZTFObU80WDE1?oc=5",
+   "s": "Clubic.com",
+   "d": "2026-11-26T08:00:00+00:00",
+   "lang": "fr",
+   "t": "GTA 6 : une fuite détaille les écarts graphiques entre PS5, PS5 Pro et Xbox",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVVd6NTdsaVhlUnpqaWRXRjR0TEV6MjlXTXRicGFsZzlkaTNOTlU5Z3c5dVg5bGlEV1htLUhfTzNHdF81azRCMUdmc0N0aWtIZy1iUVNNOEpuWlR6dE9VcWY4Q3lIYXA5ZU5SblFwel9DNWQ4d1lYNjBMLUpGdjRSY1dqOGNFdFFMMFBGNEhNLU1yZ2UwR2tqQ3hWbVVzQkc5cHpYam5XakJ3NTBUR3poVmNLOXppUWxXUWNLZjh5M2JZZUVJbzJOcg?oc=5",
+   "s": "Frandroid",
+   "d": "2026-11-26T08:00:00+00:00",
+   "lang": "fr",
+   "t": "GTA 6 : les réglages graphiques cachés sur PS5, PS5 Pro et Xbox ont fuité",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   }
  ]
