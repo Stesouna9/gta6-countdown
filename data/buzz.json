@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-19T08:12:35+01:00",
+  "updated_at": "2026-12-19T08:14:20+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -8175,6 +8175,11 @@
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-19T08:14:20+01:00",
+      "label": "Veille permanente · recherche et vérification",
+      "summary": "Newswire Rockstar contrôlé : les dernières entrées GTA VI visibles sont déjà couvertes, dont la sortie du score de Justice (11 décembre) ; la page officielle YouTube ne fait apparaître aucune publication GTA VI nouvelle dans les résultats consultés. Recherches publiques X, Instagram, TikTok et YouTube : résultats récents repérés, notamment cosplay de Lucia et clips de jeu, mais les pistes accessibles renvoient à des articles ou agrégateurs sans publication originale et média vérifiables ; aucun sujet ajouté. data/x_alertes.json contient une liste vide, dernière mise à jour le 5 décembre à 16:02 UTC, donc aucun relevé X récent exploitable. Limites : X et Instagram via index public, recherches non exhaustives ; accès direct aux posts sociaux limité, TikTok partiellement inaccessible. Aucun chiffre de portée repris. Les 431 sujets et leurs visuels/crédits sont conservés."
+    },
     {
       "at": "2026-12-18T22:14:06+01:00",
       "label": "Veille permanente · recherche et vérification",
