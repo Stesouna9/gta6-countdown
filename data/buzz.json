@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-19T20:13:03+01:00",
+  "updated_at": "2026-12-19T22:12:58+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -10619,6 +10619,11 @@
       "at": "2026-12-19T20:13:03+01:00",
       "label": "Veille du 19/12/2026 20 h",
       "summary": "Aucun sujet ajouté : data/x_alertes.json est vide (dernier relevé non vide le 5 décembre). data/presse.json ne contient aucune publication sociale liée ; la presse seule ne suffit pas pour un sujet Buzz."
+    },
+    {
+      "at": "2026-12-19T22:12:58+01:00",
+      "label": "Passage complet (étapes 1 à 7), Claude Haiku (clé API)",
+      "summary": "0 sujet ajouté. data/x_alertes.json reste à posts [] (maj 5 décembre 2026) : aucune matière X fraîche à ajouter. data/presse.json examiné : une seule mention de publication sociale (article NeoTeo du 18/12 sur les fuites), qui n’est pas une publication vérifiée : aucun sujet retenu. Pas de navigateur dans ce passage."
     }
   ],
   "coverage": {
