@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-19T18:14:32+01:00",
+  "updated_at": "2026-12-19T20:13:03+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -10614,6 +10614,11 @@
       "at": "2026-12-19T18:14:32+01:00",
       "label": "Passage complet (étapes 1 à 7), Codex",
       "summary": "0 sujet ajouté. data/x_alertes.json contient posts [] (maj du 5 décembre 2026), donc aucune matière X récente vérifiable. Newswire Rockstar et les résultats publics récents X/Instagram/YouTube examinés : aucun nouveau post GTA VI admissible avec source originale et image vérifiables ; les publications Rockstar de décembre repérées portent sur GTA Online/GTA+ et ne constituent pas une nouvelle annonce GTA VI. Les pages X et Instagram n’ont pas pu être ouvertes directement par l’outil de recherche ; TikTok bloque l’accès automatisé. Aucun sujet ajouté sans post original vérifiable."
+    },
+    {
+      "at": "2026-12-19T20:13:03+01:00",
+      "label": "Veille du 19/12/2026 20 h",
+      "summary": "Aucun sujet ajouté : data/x_alertes.json est vide (dernier relevé non vide le 5 décembre). data/presse.json ne contient aucune publication sociale liée ; la presse seule ne suffit pas pour un sujet Buzz."
     }
   ],
   "coverage": {
