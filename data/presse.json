@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-19T02:58:08+00:00",
+ "maj": "2026-12-19T03:18:22+00:00",
  "articles": [
   {
    "gn": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSnlybHNVVG1SSkU5WmgwbmFNWkVzQkE1Z2FjNHRxSHlBOU1Hd0JjaDJSQ1ZxUFRJbG9KUHBtX1VTSDdIQXFZS2hBdUdoaks4elhTVXBhamd2bmwzcWdpUGFqeEQtRXBSbUFMYkFNUXhpem9SV1EwS0JRaFBzSnUzUWtXS0g1dzIxdDlmcHcwS0JPLThyYWc?oc=5",
@@ -115,7 +115,7 @@
    "d": "2026-12-18T23:00:46+00:00",
    "lang": "en",
    "t": "GTA 6′ s Rubber-Banding Problem Has Ruined Racing For Me",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQzNMSzNDZzlBZ2F5cEhfR2xkU2xUTzNFeVc5aU9Ub29ZVjdnVHUyTC1hYldSX3dSNG5OUENLQlRNNkFOV0Q5dXNIZHh2WGRaMllpaDhwLU44a2M2dENGV05iVV8wTHZTM3ZVRDNTeDZqNzdxTmtBOXFDU3VrbEJ2REk0ZUh3bkgzc2NqOUhsUVNmRVgzUjN2a2d4RE82bGJMbGNBSXhiTHJOX1YtVkpYYmNoU0l2R3V5S05HRkJPUFFwSnF0?oc=5",
@@ -123,7 +123,7 @@
    "d": "2026-12-18T23:00:00+00:00",
    "lang": "fr",
    "t": "Double Hit NRJ : Gagnez votre PS5 SLIM et le jeu GTA VI avec RnBoi & Jamie Miller ! ✨",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "HTTP Error 429: Too Many Requests"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAyallaa09GUXZVay1LNlB2TlRubll3QzJxdldIbmFCQ0J4THc3MTZMelF6WXNlTVBxQ19UbFdicnR5UVBFQnJpa19QZzJINVRVcnNmWkVuRnNqSE13NFRjNUtpel9QWG00emFuVHpvTmo5ZG83WEJZ?oc=5",
@@ -174,6 +174,14 @@
    "pub": "2026-12-18T21:15:00+00:00"
   },
   {
+   "gn": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1DMEI3akE2ZUJ2dmI3aTNrTmRmREhyelhqSTcyajBwZTlqa1FHNHFkdkhPdFhlYWRVVmJQYVNxMHNtOTg1Zm93QldJTE5jblk2S3JmampfdVRzVjZv?oc=5",
+   "s": "IGN",
+   "d": "2026-12-18T21:12:44+00:00",
+   "lang": "en",
+   "t": "Brooks Boatworks Walkthrough - GTA 6 Guide",
+   "erreur": "429 : passage suivant"
+  },
+  {
    "gn": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tZXhlNnIyYjdUbm1KbWRfajUxNEhXcXFHcnFIbU5OdG4xZThacjBTdXMzdl9ET1VsdEpRbGZQRXl3VkVZQjJ5YUNoTVl0UGIzNi16TFRTX3pycllNMk10SlRMTmoycG45TFloUzZwX09pNVlhQVJF?oc=5",
    "s": "Dexerto.fr",
    "d": "2026-12-18T20:58:27+00:00",
@@ -191,19 +199,7 @@
    "d": "2026-12-18T20:38:54+00:00",
    "lang": "en",
    "t": "Fastest Ways to Make Money in Chapter 5 Explained - GTA 6",
-   "erreur": "HTTP Error 403: Forbidden"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNclJMR0NfRXJ1VkQwWVdOeXBiTUhIX0NQMjlSMU43YnZIUGx2dlQyNTNSdGFCc09hbHlpYnRMZHdfdkI5ZTBtYWQxMFBkdndORkJGb1VxQXNNa1pVcWtUdmFMTE9ISUZsU0d6dk9tc3p4UUJhWjhZTXdnUGItWk5YVGtnN0RTNTJZa2dEM3M2aER2ejdBX2M0c2pkOVk5RUJYUmNkaVJDTQ?oc=5",
-   "s": "GTA BOOM",
-   "d": "2026-12-18T20:31:00+00:00",
-   "lang": "en",
-   "t": "How to Farm Respawning Cocaine From the Swamp Car Near Cottonmouth in GTA 6 | GTA BOOM",
-   "u": "https://www.gtaboom.com/how-to-farm-respawning-cocaine-from-the-swamp-car-near-cottonmouth-in-gta-6-4c22",
-   "img": "https://media.gtaboom.com/variants/1920/media/images/e0/14/swamp-glitch-5-ganado-bed.jpg",
-   "chapeau": "Grab three bags of cocaine from a rusty swamp car near Cottonmouth, run east into the trees and back. The bags respawn for $1,200 a run.",
-   "txt": "Rockstar Games shut down the stash bag money glitch with update 1.003.001 on December 8 , but as it turns out, Vice City had another waiting. A wrecked car near Cottonmouth Lake in Grand Theft Auto VI holds three bags of cocaine and all the bags come back after running east into the trees far enough and returning to the same spot.\nWe farmed it on the current patch. Each bag added $400 to our loot total, so one full trunk is worth $1,200. You can start it in Chapter 1 once free roam opens up.\nZoom image: GTA 6 map showing the swamp car location north-east of Cottonmouth, between a small settlement and the highway south-west of an airstrip. The swamp car sits north-east of Cottonmouth, between the settlement and the highway. Where to Find the Swamp Car With the Cocaine The car sits in the swamp just north-east of Cottonmouth in the Grassrivers, south of Hamlet . On the map, look for the patch of marsh between the small settlement to the west and the highway to the east, south-west of the airstrip. Set a marker there and follow it in.\nKeep an eye out for a rusted, half-sunk wreck wrapped in mangroves with an open lid and a shotgun inside. If you're not careful, it's easy to drive past it. The first time you loot it, you also get the shotgun and its ammo.\nFree roam in Chapter 1 or later. The glitch works as soon as you can roam Leonida on your own.\nA vehicle with storage. Bring a registered vehicle with plenty of trunk or bed space so you can dump loot between runs. We used Jason Duval 's '70 Ganado and loaded its bed. You can drive it into the shallow swamp right up to the wreck.\nA separate manual save. Make one before you start in case the respawn stops working or something goes wrong. Saving in GTA 6 works differently from older games, so don't rely on autosaves alone.\nZoom image: Jason takes cocaine from the swamp car's trunk in GTA 6 as a $400 pop-up appears, one of three bags that respawn. Press Triangle / Y at the Cocaine prompt to take each bag. How to Do the Swamp Car Cocaine Glitch Park your vehicle next to the wreck. Ours sat a few steps away in the water.\nWalk to the open wreck and press Triangle / Y at the Cocaine prompt three times to take all three bags. Each one shows a +$400 pop-up.\nHead east, away from the car, into the tree line. Use your map or minimap to keep heading east.\nOnce you're well into the trees, turn around and run back to the wreck.\nCheck the car again. All three bags of cocaine should have respawned.\nEvery couple of runs, empty your bag into your vehicle's storage so you can keep looting without stopping.\nYou don't need to drive back and forth. A full run (grab, run east into the trees, run back, grab again) takes about 30 seconds once you know the route.\nThe loot counter in our run went up $400 per bag and $1,200 per trunk, every time. At about 30 seconds a run, that projects to roughly $144,000 in loot value per hour.\nLoot values from our run at $400 per bag. Times assume a 30-second loop. The cash you take home depends on the fence.\nLoot isn't cash yet. Like every bag in GTA 6 , the cocaine has to go through a fence before it reaches your account. What you get depends on who's buying. If you're farming for the best ending , that cash still has to make it into your Family Savings through BuckMe .\nZoom image: Jason runs east through a GTA 6 swamp toward the tree line, which makes the cocaine in the nearby wreck respawn. Run east into the tree line to reset the wreck. Where to Sell the Cocaine Take the haul to a fence once your vehicle is full. In Chapter 1, the Key Lento fences are your only options and they pay the least. If you can hold onto the cocaine until Chapter 3, Tyrone in Vice City is the fence most players use for narcotics. Carrying a full load across Leonida is a risk, though, so weigh a lower price now against losing everything to a bad chase.\nRobberies and loot work the same way across the game. Bags you're carrying are at risk until they're sold, so sell in batches rather than driving around with one huge load.\nZoom image: Jason's '70 Ganado parked in a GTA 6 swamp with loot in its bed, used to store cocaine between respawn runs. Unload into a vehicle with storage between runs. Tips and Common Mistakes Watch for alligators. This is gator country. Getting grabbed while you're carrying bags can cost you the loot along with your health, so keep an eye on the water.\nGo far enough east. If the bags aren't back, try running deeper into the trees before turning around.\nResults c",
-   "pub": "2026-12-18T20:13:06.342+00:00"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSkhTcmVtR0ljY3ZvaFJPM0N4MFpxanJRZmlMVk1pWF9feUJfT2pDNjg2MzA3b3p4SkJqQkF3RWNCb1lWeUxkeUdOSmg5U1NGNEFLazdMVGZNNVlBOWh0WkdWdnJmQkxaekhSV0ZTZFJfWlVoOXNWM2NCRXR0bzZpRHlrSXVrTjRIQVNmRW8ySmtHYnBLRVd3TXV5Mm5sUkRuZl9NUDlpdnRHSi13SlhSMGc4NmF6Nldib3hEbEdYQ2k?oc=5",
@@ -211,7 +207,7 @@
    "d": "2026-12-18T20:15:45+00:00",
    "lang": "fr",
    "t": "\"S'évader\" : en Iran, GTA VI offre un répit face à la guerre",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdlNRNVZSZDNFeVRUUjdDVmd5c3dmZ05PQjVKVkFndWhXV0hWOUgzTkNtQ2hfLXBhTGVSNkRITDBpRUdlZXZpQ3BQbVlKMjk0bEpPWDFXQk4zOEtReDRsc213dThOMFpIXzRpSi1PYm1KajdHVHpjY0NUTkVJT0hwczNJVWZLSlR3U2ZIZjlaRVZORDhhMHc?oc=5",
@@ -267,7 +263,7 @@
    "d": "2026-12-18T18:30:00+00:00",
    "lang": "en",
    "t": "GTA 6 Could Hit PC By March If Sony's DualSense Leak Proves True",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -312,7 +308,7 @@
    "d": "2026-12-18T17:20:00+00:00",
    "lang": "fr",
    "t": "Jeu-concours L'Équipe : GTA VI à gagner ce vendredi 18 décembre",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNa0RiUTluQnBZeUl6TTllcWhWLXB0bWVCSUJxeDFxS0VKNV9xS3ptZEN6MU05eko4b3ZhVTE5MXY1aUEtaFVLN0dxcDY5SmxQNFg4MUNZUjVrN3ZRSzRZTXk1aU9ldGsxUlBhdFpxS1R6Y2NtQmhLWmpDQXlkV3VVTnE1QzB1Wnc1dXlfWjJXeHJaMGRrLTVCbjhlbWo3NzE4dDI3T2hONVNJUmw2TkM0UmNNX0R3YXpFeGhkYVE4Ymk2dDdxVmxJT0ZlSEZLdVdtcGpOOFNUZ2xfREhq?oc=5",
@@ -394,12 +390,8 @@
    "s": "CoinGlass",
    "d": "2026-12-17T16:24:29+00:00",
    "lang": "fr",
-   "t": "Saisonnalité CyberLeek | CYBERLEEK : rendements mensuels et performances annuelles | CoinGlass",
-   "u": "https://www.coinglass.com/fr/currencies/CYBERLEEK/seasonality",
-   "img": "https://cdn.coinglasscdn.com/static/og/coin.png?v=1",
-   "chapeau": "Performance CYBERLEEK sur la même période chaque année, rendements mensuels, moyenne et nombre d'années de hausse pour chaque mois.",
-   "txt": "",
-   "pub": "",
+   "t": "Saisonnalité CyberLeek | CYBERLEEK : rendements mensuels et performances annuelles",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -446,12 +438,8 @@
    "s": "CoinGlass",
    "d": "2026-12-17T06:53:48+00:00",
    "lang": "fr",
-   "t": "Indicateurs CyberLeek | RSI, moyennes mobiles et force vs BTC | CoinGlass",
-   "u": "https://www.coinglass.com/fr/currencies/CYBERLEEK/indicators",
-   "img": "https://cdn.coinglasscdn.com/static/og/coin.png?v=1",
-   "chapeau": "RSI multi-intervalles, position vs moyennes mobiles, force relative et corrélation vs BTC pour CYBERLEEK.",
-   "txt": "",
-   "pub": "",
+   "t": "Indicateurs CyberLeek",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -472,12 +460,8 @@
    "s": "CoinGlass",
    "d": "2026-12-17T01:33:48+00:00",
    "lang": "fr",
-   "t": "Données futures CyberLeek | CYBERLEEK : open interest, taux de financement et liquidations | CoinGlass",
-   "u": "https://www.coinglass.com/fr/currencies/CYBERLEEK/futures",
-   "img": "https://cdn.coinglasscdn.com/static/og/coin.png?v=1",
-   "chapeau": "Open interest futures CYBERLEEK : $666.13 k (0.00% sur 24 h), taux de financement 0.0100%, liquidations 24 h $0.00. Avec ratios long/short et open interest par exchange.",
-   "txt": "",
-   "pub": "",
+   "t": "Données futures CYBERLEEK : open interest, taux de financement, ratio long/short et liquidations",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -512,7 +496,7 @@
    "d": "2026-12-15T23:25:11+00:00",
    "lang": "en",
    "t": "CZ：未来所有硬件钱包都必须采用透明外壳",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -534,7 +518,7 @@
    "d": "2026-12-15T14:23:43+00:00",
    "lang": "en",
    "t": "CYBERLEEK-USD Interactive Stock Chart | CyberLeek USD Stock",
-   "erreur": "HTTP Error 404: Not Found",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -556,11 +540,7 @@
    "d": "2026-12-15T05:36:05+00:00",
    "lang": "en",
    "t": "GTA 6 Leak #12 Shows Off Even More Strip Club Gameplay",
-   "u": "https://www.imdb.com/news/ni65991689/",
-   "img": "",
-   "chapeau": "",
-   "txt": "",
-   "pub": "",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -604,11 +584,11 @@
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObmRvcTFXdEZRSWsyUnAyTVJNajMwQWQ2OHNoay11eFFhSDZPZkhIbWNaTGx6akxaZXl3LUdIZnR1ZTAwc0lNZ1FjckNVdjBSTkZmaV9oNHBuVG15V3NZS3BseUJRd1pWN2JpS0JCUzVLV0FzdVNEcE5wS3ZmOWZwZlAzd2N2X09ONmVaN0FRaXotcTBoMUxyRGh1UXhmeWk5UnRCX2dIb3Y0WVEtZkpzQzU1aDk0MjJfXzRkTWNYWUstRTZQZEkxTU9Ybw?oc=5",
-   "s": "FrenchBreaches",
+   "s": "French Breaches",
    "d": "2026-12-13T08:00:00+00:00",
    "lang": "fr",
    "t": "Le pirate de GTA 6 condamné à sept ans de prison après avoir attaqué Rockstar Games, Uber et Revolut",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -643,7 +623,7 @@
    "d": "2026-12-10T08:00:00+00:00",
    "lang": "en",
    "t": "Grand Theft Torrent: First Days of the GTA 6 Leak",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -652,7 +632,7 @@
    "d": "2026-12-10T08:00:00+00:00",
    "lang": "en",
    "t": "GTA VI Release Sparks a New Wave of Malware",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -679,6 +659,15 @@
    "chapeau": "LARP (CNF Build), une couche de compatibilité qui adapte le code Xbox à Windows, est passée en version stable 1.3.0 le 7 décembre. Elle fait tourner la version Xbox piratée de GTA 6 sur PC avec moins de 9 Go de RAM, contre environ 23 Go pour Darner.",
    "txt": "Depuis la fuite de l’exécutable Xbox de GTA 6, fin novembre, les portages pirates butaient tous sur la mémoire . Sur la console, le processeur et la puce graphique partagent une seule réserve, alors qu’un PC en a deux, comme nous l’expliquions dans notre récit des dix premiers jours .\nLARP, aussi appelé CNF Build, contourne cet obstacle. Sa version stable 1.3.0 est sortie ce mercredi 9 décembre. Pour la première fois depuis la fuite, GTA 6 devient réellement jouable sur un PC de joueur classique , alors que les portages précédents réclamaient une machine hors norme pour une fluidité à peine acceptable. Avec la version 1.3, le jeu est même jouable sur Linux (via Proton).\nLe code du projet est publié sur GitHub sous licence libre GPL. Il ne contient aucun fichier du jeu, que chacun doit fournir lui-même. Cependant cela ne devrait pas empêcher Take Two de faire supprimer le dépôt assez rapidement .\nJeux, manettes, accessoires : les meilleurs cadeaux PlayStation® Voler avec Astro Bot, se balancer dans les rues de New York avec Spider-Man, enfiler les griffes de Wolverine… Les jeux PlayStation Studios sont des cadeaux qui se vivent longtemps. Ajoutez une manette DualSense pour sentir chaque action au bout des doigts : il y en a pour tous les joueurs !\nCôté mémoire, les relevés de la communauté donnent entre 8,6 et 8,9 Go de mémoire vive consommée, contre environ 23 Go à la même période pour Darner, une autre couche de compatibilité concurrente. D’autres ont mesurés jusqu’à 12 Go de VRAM utilisée, sur des scènes plus gourmandes du jeu.\nPour autant, toutes les sources vont dans le même sens : un PC avec 16 Go de RAM peut tenter sa chance, sous Windows comme sous Linux.\nToutes les cartes graphiques ne sont pas compatibles. Il faut une GeForce RTX 20 ou plus récente, ou une Radeon RX 6000 ou plus récente : les GeForce GTX 10 et 16 ne gèrent pas le Shader Model 6.6 qu’exige la couche de compatibilité.\nDans les relevés publiés par des joueurs, une RTX 5070 affiche 40 à 55 images par seconde en 1440p , avec le DLSS en mode Qualité. Une RTX 5090 tient entre 41 et 50 images par seconde en 4K avec le ray tracing, avant génération d’images.\nSur Reddit , un joueur équipé d’une RTX 5090 et d’un Ryzen 7 9800X3D a verrouillé la version 1.2 à 30 images par seconde dans le centre de Vice City, avec environ 12 Go de mémoire vidéo. Même les 0,1 % d’images les plus lentes restent à ce niveau. Il double ensuite la cadence avec la génération d’images, qui ajoute des images artificielles entre les vraies. Sans verrouillage, il obtient 45 à 50 images par seconde.\nCette nouvelle version a beau être la meilleure à ce jour, elle n’est pas parfaite. Certains joueurs relèvent encore des saccades régulières et des retours fréquents au bureau.\nSurtout, le procédé reste illégal, puisqu’il repose sur des fichiers console extraits sans autorisation. Take-Two a déjà fait retirer près de 14 000 dépôts GitHub depuis le 24 novembre par des demandes de retrait pour atteinte au droit d’auteur, sans arrêter la course .\nAttention, l’exécutable proposé n’est pas signé. De nombreux faux sites de téléchargement proposent des versions vérolées du projet Rockstar n’a toujours pas annoncé de date pour la version PC officielle.\nSi vous voulez recevoir les meilleures actus Frandroid sur WhatsApp , rejoignez cette discussion .\nPour nous soutenir gratuitement, dites simplement à Google d’ ajouter Frandroid à vos sources préférées en cliquant ici .\nNvidia GeForce RTX 5070 Fiche technique 7/10 Lire le test Infomax 649 € 649,00 € 649 € 649,00 € Meilleur prix Voir l'offre Voir Cdiscount 1 018 , 49 € 1 018,49 € 1 018 , 49 € 1 018,49 € Voir l'offre Voir Fnac 1 019 , 99 € 1 019,99 € 1 019 , 99 € 1 019,99 € Voir l'offre Voir Voir plus d’offres à partir de 649 € 649,00 € Les meilleurs GPU Toutes les cartes graphiques Nvidia Signaler une erreur dans le texte Sources : Larpcnf , GitHub , Reddit Partager\nChef de rubrique actualités. Passionné de hardware PC et de jeux vidéo depuis l'enfance, j'ai aussi testé tous les systèmes de smartphone (Windows Phone était le meilleur).\nCe contenu est bloqué car vous n'avez pas accepté les cookies et autres traceurs. Ce contenu est fourni par Disqus. Pour pouvoir le visualiser, vous devez accepter l'usage étant opéré par Disqus avec vos données qui pourront être utilisées pour les finalités suivantes : vous permettre de visualiser et de partager des contenus avec des médias sociaux, favoriser le développement et l'amélioration des produits d'Human",
    "pub": "2026-12-10T07:46:16+00:00",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUcXY1LVZvQzkyRDlobGhUR0hlaGVDYjZ3S0g3SFBzMV9VanhxWjl6WHBzc3RydEk3YVdoUTJjcFlSSVVZcFF0c1Q5SkN2aDNrZFBZZ0JDVGFhMUVGRUtkVXlVVmo?oc=5",
+   "s": "Bleap",
+   "d": "2026-12-06T20:01:00+00:00",
+   "lang": "en",
+   "t": "CyberLeek Price Today, Historical Data & Market Cap",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -783,19 +772,6 @@
    "chapeau": "Les joueurs qui portent sur PC une version Xbox de GTA 6 ayant fuité disposent désormais d’une ressource supplémentaire. Le Xbox GDK récemment découvert contient des instructions pour développer des jeux sur les consoles de Microsoft. Cette découverte pourrait accélérer la compilation des shaders, mais la gestion de la mémoire reste un obstacle.",
    "txt": "Depuis que Cyberleek a publié une version Xbox complète de GTA 6 , les travaux sur un portage PC continuent de progresser rapidement. Une autre fuite récente pourrait toutefois accélérer la mise au point d’une solution satisfaisante pour Windows. Le GDK Xbox de Microsoft révèle des informations confidentielles sur le développement pour les consoles Series X et Series S .\nLa partie du GDK qui concerne les versions Windows des jeux est publique. En revanche, Microsoft ne fournit la documentation et les outils propres aux consoles Xbox qu’aux développeurs qui acceptent de signer un accord de confidentialité. Grâce à ces fichiers divulgués, les équipes qui travaillent sur des portages PC de GTA 6 pourraient résoudre des problèmes de compatibilité et de performances .\nL’un des avantages potentiels concerne la compilation des shaders . Les jeux sur Series X et S s’appuient sur des programmes conçus pour le matériel RDNA 2 afin d’afficher correctement les graphismes. Les ordinateurs de bureau et les portables utilisent une gamme bien plus étendue de GPU Nvidia, AMD et Intel . Jusqu’à présent, les personnes chargées d’adapter ces versions devaient déterminer par tâtonnements comment générer ces shaders. L’objectif est d’automatiser bien davantage ce processus.\nGTA 6 met en valeur le ray tracing , même sur la Series S, pourtant moins puissante. Comme pour les shaders, chaque carte graphique gère ces effets d’éclairage avancés à sa manière. Le Xbox GDK pourrait faciliter le portage de la version de Cyberleek sur Windows sans que le ray tracing ne plombe les performances ni la fréquence d’images.\nMalheureusement, les développeurs devront toujours composer avec des différences fondamentales dans le fonctionnement des consoles Xbox et des PC . La gestion de la mémoire reste l’un des problèmes. Les consoles de Microsoft reposent sur une architecture à mémoire unifiée , tandis que sur PC, le processeur et le GPU disposent de mémoires distinctes. Les projets de portage doivent reproduire la manière dont les Series X et S allouent ces ressources.\nTake-Two cherche à freiner les efforts visant à obtenir un portage satisfaisant de GTA 6 sur PC. Pourtant, même si GitHub a donné suite aux demandes de retrait au titre du DMCA , des projets similaires au prometteur Leonida ont survécu. Que la fuite du GDK leur donne ou non un coup de pouce, les joueurs pourraient bientôt voir apparaître des versions qui tournent de façon fluide.",
    "pub": "",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTlFpaUdVb3FONVRhb3RPUVpxZU5wWXd0ZXYzbUF2Z0NDcjg1U1UzYmJ2LUd4LXBwVVplaEVUWER6ajZ2ek55WEZpbVkzRGxlOEZ3Z2stZG9ZS01DX2p2VmlHdGlfXzhtTjBmM2I4VjdoWkFxNHdWSi11cWNkeEhPTGpKbTBOMDA?oc=5",
-   "s": "Polygon.com",
-   "d": "2026-11-27T08:00:00+00:00",
-   "lang": "en",
-   "t": "GTA 6 PC Port Takes a Massive Leap Forward in Just Days",
-   "u": "https://www.polygon.com/gta-6-pc-port-update-progress-unofficial-cyberleek-leak/",
-   "img": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-and-lucia-walking.jpg?w=1600&h=900&fit=crop",
-   "chapeau": "We got GTA 6 multiplayer on PC before we got GTA 6's official release on PC",
-   "txt": "Rockstar Games finally released Grand Theft Auto 6 this month after fans had waited 13 years . Unfortunately, PC players are still waiting as no PC port has been officially announced . But following the catastrophic leak of an apparent build of the game onto the internet, PC players have begun a race to create an unofficial version of GTA 6 . That race started slowly, but progress has been exponential in only a few days.\nIf you followed the news in the lead-up to GTA 6 's release, then you are probably familiar with the name Cyberleek . The prolific hacker raised millions of dollars in cryptocurrency by sharing unauthorized clips of Rockstar's big release ahead of launch. With the game now available​​​​​​​ to the public, it seemed like Cyberleek's time in the spotlight might be over. That proved to be untrue on Nov. 23, when Cyberleek released an apparent Xbox executable file that serves as a goldmine for programmers, hackers, and emulation enthusiasts, allowing them to start the hard work of making an unofficial PC port of GTA 6 a reality​​​​​​​.\nIn the first hours after the build went public, multiple projects posted early builds that could get the game running​​​​​​​ . It was not in a playable state, however, with incomplete shaders and models and extremely low frame rates​​​​​​​ . Now, only a handful of days later, new updates are showing the game in a much better state. Progress on the various builds is constantly documented on sites like Reddit and PortWatch VI ​​​​​​​ . The latest footage shows that GTA 6 is now actually playable on PC, though not completely. Videos of the game's opening missions are common now, with models fully rendered. One Reddit user showed​​​​​​​ that they had gotten the XCL port (one of the more prominent forks) running at over 30 fps, a pretty respectable, stable frame rate​​​​​​​ . The leading build on PortWatch VI, from Belobug, is currently said to be over 90% playable.\nThis speedy progress is largely the result of generative AI's newfound impact on the hacking scene . The process of decompiling and building a port of a game previously took months and even years to complete, but that can now be done in hours with the right tools. This is often called vibe-coding, which has produced mixed results in similar projects.​​​​​​​ Even Xbox is getting in on the technology, announcing the Xbox Labs division , which CEO Asha Sharma described as \"a small group of game makers​​​​​​​ , engineers and scientists whose job is to turn emerging ideas into things our players and developers can experience.\"\nWith swift progress on an unofficial GTA 6 PC port, teams are starting to go beyond replicating the console experience. X user TeK posted a video showing​​​​​​​ multiplayer running on a fork of the CGBJ build. The footage shows multiple players​​​​​​​ and vehicles navigating in the game world​​​​​​​ with proximity voice chat. The build runs at a stable 25 to 30 fps. This marks the first time a PC build of the game has shown multiplayer gameplay​​​​​​​ .\nNot even Rockstar has spoken about GTA 6 's multiplayer functionality , whose inclusion feels like a foregone conclusion given​​​​​​​ the popularity of GTA Online . While Rockstar and Take Two have taken down at least one leading Discord server in the PC port race, the use of AI tools has created something of a hydra, in which more heads always pop up after one is cut off. GTA 6 is already impressive on consoles​​​​​​​ , but a PC release is even more anticipated as leaks reveal it is likely to have greater graphical fidelity and performance.",
-   "pub": "2026-11-27T17:44:33Z",
    "cyberleek": true
   },
   {
