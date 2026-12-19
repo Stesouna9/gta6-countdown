@@ -1,6 +1,14 @@
 {
- "maj": "2026-12-19T08:25:12+00:00",
+ "maj": "2026-12-19T08:45:28+00:00",
  "articles": [
+  {
+   "gn": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPR0xqb00yRHJFakdJVU9KcnRHaTA5SkljeXNGNXJRR2psY1UwY1ZTT3g0YVA4SUJBZ05WYnVNU0dxVGg5THNFWXI4MjRoQjhuRmZvdVVybTNOWjB1NkNlLW5pRHZWVGNsMmtVOF9tSkQ1WkR1SVc5M0w4NnhxeW1SdFZNQ2g0WGFfMUVXQk1EMnY3ZngyMWtPejJ5cFdwUlBpMzJIZTNQUEtYcTRxRGxhUWZFYmdOTHFMOC1VVDdRdF9DZ0FYMG5nbG1NaWVIUUpJQ1NkWFlidllYejY2ZS1YalhhMG5JeXVNRk5ST3dGQjc3Q3pZcDRTbUM0UDFtTGs0RENuVEMyWWxfZlVveFlsSFpoOEJ4Njh1VEhReDc1UnhOWmQtRm02eEdYaw?oc=5",
+   "s": "BFM",
+   "d": "2026-12-19T08:19:40+00:00",
+   "lang": "fr",
+   "t": "Console portable, manette, clavier, souris, PC… Notre sélection de cadeaux gaming pour tous les types de joueurs et tous les budgets, même les plus petits",
+   "erreur": "HTTP Error 429: Too Many Requests"
+  },
   {
    "gn": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9OQzdNQ0hNMXhodkhsTmJHQ0FYLXhWdVFKdjBBZHBBYjN6Rkw0VWNrNHQtMk1UaTdQeE5Da1JOWjFWY2R0U2ZkTkJiNzhZbzR5R282dnJZTDZidjk5YmJhMk82TQ?oc=5",
    "s": "pro-gamer.fr",
@@ -55,7 +63,7 @@
    "d": "2026-12-19T07:07:51+00:00",
    "lang": "fr",
    "t": "Les lieux possibles des futurs DLC de GTA 6 dévoilés",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcEdZcVk3QnRFRS12UnZkWDRubGxRSjZKMWEwVFVfVktNTGxHY1JyVUxUM0lHMGU2MUM3NkJEU01QRXpyZktydFN1ajBKc3lIUXNOcWlYdHFyRmZhOHhkN3d1T2wzbHhrVDVjd01UVlB1blhpNmFTQzg1c3IxamdDME4yeXBOV0ppdnhtUA?oc=5",
@@ -87,7 +95,7 @@
    "d": "2026-12-19T06:12:19+00:00",
    "lang": "en",
    "t": "GTA 6: How to Finish the Sahara Deliveries",
-   "erreur": "<urlopen error [SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1129)>"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcjNZMFFLRVJmTjN3NmhkMlNzNEpuSmViRHRZbG11RnY3NGJGbVJ1LWlpS2Z6YmhyRHc4RFZWdEc3MmVTMmZhSFBzWHBITWp4YzdIWDFFTFV5NEVoUFVBTHRQcDlJZmNlVnAxY2RNVWdaZUhkOENud1RyUnV1VEhEaGQ5MVVraHhUc3dfVExhYjdvZ0VHSEE2WjFfSEZuMmZ4UVJfbzFJTjI2T19SZk1TSGRSX01ORE5rN25OaVN0SnFMQQ?oc=5",
@@ -114,16 +122,13 @@
    "pub": "2026-12-19T06:00:48+00:00"
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAyM0tZMlVpVHhHZUQ3VVlmZTJ0ZU1BNEN3dXc3aDU5OXhCaDN5a0l2NTFzTnpYdnFXR3dpenZ0STVwZFoxWl9aSGJLbDhZeEVIeFFiUkh3cXVVblVQ?oc=5",
-   "s": "IGN",
-   "d": "2026-12-19T05:32:00+00:00",
+   "gn": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fT3paSk1adWtnWGRKb0pVM291R2dSU0RNbDE5ckZ6Zi1PT3R0MEUtYTctakdsNFVpMVBCQmppak13WUVCVlpZdTVQalNESVRLU0xaWFFtekwxZEE?oc=5",
+   "s": "CoinMarketCap",
+   "d": "2026-12-19T05:16:20+00:00",
    "lang": "en",
-   "t": "La Cascara Motel Walkthrough - GTA 6 Guide - IGN",
-   "u": "https://www.ign.com/wikis/gta-6/La_Cascara_Motel",
-   "img": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/8/83/Gta_6_las_cascara_motel_map_location.jpg",
-   "chapeau": "La Cascara Motel is an Illegal Operation led by the Kolt &amp; Associates gang in Grand Theft Auto VI. It has three Key Valuables to find, including a standout",
-   "txt": "La Cascara Motel is an Illegal Operation led by the Kolt & Associates gang in Grand Theft Auto VI . It has three Key Valuables to find, including a standout vehicle and a unique weapon variant . This official IGN GTA 6 guide teaches you how to find every Key Valuable location and highlights additional, optional items you can grab while you’re there.\nThe Kolt & Associates La Cascara Motel Illegal Opportunity is located on the west side of Port Gellhorn in Kelly County, just northeast of Wild Hog Point . It appears on your map after you find the safe code during the Brooks Boatworks Illegal Operation or after reading a notepad in the June Warehouse Illegal Operation .\nThere’s no specific entrance to the motel, so feel free to approach from any side you like. There is heavy gang activity outside the front, so if you’re coming from that side, make sure you have healing items and a good weapon on you. A shotgun or assault rifle works well here.\nThe La Cascara Motel Illegal Opportunity has three Key Valuables to hunt down. Click on a link below for detailed instructions on finding each one:\nThe first Key Valuable is the Vapid Firebug Dominator standout vehicle, which is located in front of the motel, parked on the east side .\nThe car is bright red and very hard to miss, so you shouldn’t have trouble finding it. Just be careful as you approach as if you haven’t taken out the thugs outside the motel yet, they’ll turn hostile and attack.\nWhen you go to get in the car, you’ll notice it’s locked and you need to either break the window or use a Slim Jim to be able to hotwire and drive it.\nThe Vapid Firebug Dominator has a sell value of roughly $7,205 (the value varies based on the body condition of the vehicle), and it costs $2,950 to register.\nThe second Key Valuable is a safe, located in a room on the top floor of the motel.\nThere are multiple routes you can take up there, but I’ll detail mine below if you need some help finding it.\nNote that I’ll be skipping optional pickups and explaining them later instead, but feel free to grab whatever you’d like as you pass it.\nGo all the way to the right side of the motel and you’ll see an opening in the wooden paneling, to the left of an old, stained mattress. Go through and immediately go up the stairs to the right.\nYou’ll eventually reach a floor with green mesh coverings as walls. Go into the second door on the right.\nTurn left and follow the path through the rooms until you see some graffiti that reads something like “SATIN RODIZ.” Go left here and through the door.\nContinue on ahead, keeping tightly along the right wall to cross the gap, then go up the ramp ahead of you.\nContinue through to the back of the room, where you’ll reach a stone ramp you can climb up. Do so.\nFollow the path all the way left and into a gated section of building.\nGo through various rooms until you eventually reach a gated room; you can see a huge safe in there. That’s the Key Valuable.\nYou can either use Sticky Bombs to explode the safe door open or enter a safe code to get inside.\nThe code to the La Cascara Motel safe is not found inside the motel. Instead, it’s at Brooks Boatworks to the northeast, which is another Illegal Operation led by the Kolt & Associates gang. The safe code is located in the building to the right of the Brooks Boatworks main warehouse, on the east side of the compound.\nHead inside and look on the wall above the weapon case and you’ll spot a map you can inspect. Do so with L2 / LT and you’ll see three codes, including the one for the Brook Boatworks and Kingpin Bowling safes, too. The game will automatically add Tap to Reveal to your notes, which is the Las Cascara Motel safe code.\nOpen the safe however you see fit and you’ll find cash on the top shelf and on the middle shelf.\nLook to the left of the safe to spot eight bags of pills you can grab.\nThe third and final Key Valuable is located on the top floor of the motel, just past the Key Valuable safe . Head right past the safe room and you’ll find the Scrapper VF5C SMG unique weapon variant in a weapon case in the back left.\nYou’ve found all three Key Valuables in the La Cascara Motel and can leave if you’d like, but there are some optional items to grab that can increase your payout.\nLook on the wall to the left of the weapon case containing the Scrapper VF5C SMG to find some Body Armor you can wear for more protection. There’s also an explosives crate containing Sticky Bombs and Frag Grenades just to the right of it.\nThere’s a t",
-   "pub": "2026-11-19T07:10:14Z"
+   "t": "CyberLeek price today, CYBERLEEK to USD live price, marketcap and chart",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSnlybHNVVG1SSkU5WmgwbmFNWkVzQkE1Z2FjNHRxSHlBOU1Hd0JjaDJSQ1ZxUFRJbG9KUHBtX1VTSDdIQXFZS2hBdUdoaks4elhTVXBhamd2bmwzcWdpUGFqeEQtRXBSbUFMYkFNUXhpem9SV1EwS0JRaFBzSnUzUWtXS0g1dzIxdDlmcHcwS0JPLThyYWc?oc=5",
@@ -252,7 +257,7 @@
    "d": "2026-12-18T23:00:46+00:00",
    "lang": "en",
    "t": "GTA 6′ s Rubber-Banding Problem Has Ruined Racing For Me",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQzNMSzNDZzlBZ2F5cEhfR2xkU2xUTzNFeVc5aU9Ub29ZVjdnVHUyTC1hYldSX3dSNG5OUENLQlRNNkFOV0Q5dXNIZHh2WGRaMllpaDhwLU44a2M2dENGV05iVV8wTHZTM3ZVRDNTeDZqNzdxTmtBOXFDU3VrbEJ2REk0ZUh3bkgzc2NqOUhsUVNmRVgzUjN2a2d4RE82bGJMbGNBSXhiTHJOX1YtVkpYYmNoU0l2R3V5S05HRkJPUFFwSnF0?oc=5",
@@ -260,7 +265,7 @@
    "d": "2026-12-18T23:00:00+00:00",
    "lang": "fr",
    "t": "Double Hit NRJ : Gagnez votre PS5 SLIM et le jeu GTA VI avec RnBoi & Jamie Miller ! ✨",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tZXhlNnIyYjdUbm1KbWRfajUxNEhXcXFHcnFIbU5OdG4xZThacjBTdXMzdl9ET1VsdEpRbGZQRXl3VkVZQjJ5YUNoTVl0UGIzNi16TFRTX3pycllNMk10SlRMTmoycG45TFloUzZwX09pNVlhQVJF?oc=5",
@@ -287,16 +292,20 @@
    "pub": ""
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1DMEI3akE2ZUJ2dmI3aTNrTmRmREhyelhqSTcyajBwZTlqa1FHNHFkdkhPdFhlYWRVVmJQYVNxMHNtOTg1Zm93QldJTE5jblk2S3JmampfdVRzVjZv?oc=5",
-   "s": "IGN",
-   "d": "2026-12-18T21:12:44+00:00",
+   "gn": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLVZCcVBQbFFkVzViQVgxX29fcmZGUjUwZDIyODl3eXUyb0hNMUZnUUNCME9McmJUd2pIM1V3SU1obWRvME96LWVRVkRFeFRnc1VaaEJPUHRzeVhwYXJMcVg4Q1BfZU9zc3lGd2IwM3UxczVFTGt3Mko2Q3Y3OWdTanA1Ty1EZDEtdkpTYkczMGxSbDNX?oc=5",
+   "s": "MakeUseOf",
+   "d": "2026-12-18T21:30:16+00:00",
    "lang": "en",
-   "t": "Brooks Boatworks Walkthrough - GTA 6 Guide - IGN",
-   "u": "https://www.ign.com/wikis/gta-6/Brooks_Boatworks",
-   "img": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/c/cc/Gta_6_brooks_boatworks_map_location.jpg",
-   "chapeau": "Brooks Boatworks is an Illegal Operation run by the Kolt &amp; Associates gang in Grand Theft Auto VI. It&#x2019;s home to four Key Valuables, including a",
-   "txt": "Brooks Boatworks is an Illegal Operation run by the Kolt & Associates gang in Grand Theft Auto VI . It’s home to four Key Valuables, including a unique weapon variant and a standout vehicle . This official IGN GTA 6 guide teaches you how to find all Key Valuable locations – including the safe code – and points out additional, optional items to help you make more money .\nThe Kolt & Associates Brooks Boatworks Illegal Operation is located north of the Pay ‘n’ Spray in Port Gellhorn, Kelly County .\nYou can enter however you’d like, though note that the two main entrances to the left and right of the compound are locked initially and you can’t climb over.\nI accessed the boatworks by going through a gap in the fence in the middle of the two entrances. Look for some upturned boats and you’ll see the break in the fence ahead of you. Go through and you’ll also find a KZ-59 Assault Rifle that can be very useful when dealing with the enemies inside.\nThe docks are heavily guarded by Kolt & Associates gang members. You can take the stealthy approach, of course, but you’ll need to be extra careful to avoid being spotted due to how many there are.\nBrooks Boatworks has four Key Valuables to find. Click on one below to learn more information:\nThe first Key Valuable is a safe, and it’s located inside the main warehouse building in the top of the area.\nAs you enter the warehouse, you’ll hear some thugs shouting about getting the boat out of there. If you can stop them from driving the boat away (it’s directly in front of you as you enter), you’ll find a black trunk on its deck that you can open with Triangle / Y . Inside, there’s three bags of pills you can sell at a fence , an SMG if you need a better weapon, and cash .\nGo up the stairs inside the warehouse and enter the long room. The safe is in here, though if you don’t have Sticky Bombs unlocked, you’ll need to find the safe code to open it.\nThe safe code is located in the building to the right of the main warehouse , on the east side of the compound.\nHead inside and look on the wall above the weapon case (this is the second Key Valuable; grab it now if you want) and you’ll spot a map you can inspect. Do so with L2 / LT and you’ll see three codes – the game will automatically add Tap to Reveal to your notes, which is the safe code.\nLooking at the map will also reveal two more safe codes: one for another nearby Illegal Operation at the La Cascara Motel to the southwest and another for a safe at the Kingpin Bowling alley . The code to the Brooks Boatworks safe can also be found inside a notebook in the Stash House safe, which is another Illegal Operation run by Kolt & Associates .\nOpen the safe, either by force or with the safe code, and you’ll find cash on the top shelf and cash on the middle shelf.\nBefore you move on, there are some optional items to pick up in this room. Turn around from the safe and pick up the cash from the money counting machine on the table.\nLook on the pool table in front of the money counting machine; there’s two bags of pills here that you can sell to a fence and a pack of cigarettes .\nIf you need healing, there’s a Zombix on the table behind the pool table and a first aid cabinet on the wall in the back, which contains a second Zombix and an Adrenaline .\nThe second Key Valuable is another safe, and it’s located inside the wooden green building to the left of the main warehouse .\nGo up the stairs on the outside and look for a white door next to a locked box on the wall, as shown in our screenshot below.\nHead inside and walk all the way to the back, picking off any enemies that may be in here. The safe is inside a small office room, on top of a filing cabinet.\nUnlike the other safe, you don’t need a code to open it. Instead, press Triangle / Y and then use Right Stick to jimmy it open using a screwdriver. There’s cash inside.\nBefore leaving the building, there are some additional valuables here to grab. Look right of the safe to find more cash.\nHead into the kitchen on the same floor and check the table for some cash . There’s also a first aid box on the wall if you need heals. It contains an Adrenaline .\nThe third Key Valuable is the Vapid Smuggler Caracara standout vehicle , located outside the wooden green building where Key Valuable 2 is. It’s parked right out front and is bright orange so it’s impossible to miss.\nThe truck is unlocked and has no security alarms, so it’s yours for the taking, hassle free! It has a sell value of $6,325 (in top condition)",
-   "pub": "2026-11-19T07:06:31Z"
+   "t": "I tried running GTA 6 on a PC without a dedicated graphics card",
+   "erreur": "429 : passage suivant"
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUWFkTEltZE4xVGM0bUpWZU1XQUFsVmwzUTU0TDdFYkRoRzE5b0xJRkxXNlNlejlTZzdlb25tNWNlWXRMNlpWcXRXV1JIQjJGZkNmblYyd0tIVV9naklveWdLcDRka0RWTXdfenJpZHluWHZOVk0wQnlJalhZcU5YQTdNcllaNzlHanhEWjdfN2RtaTVrTFN1WjZXZWpHd0RoOGc?oc=5",
+   "s": "Variety",
+   "d": "2026-12-18T21:15:00+00:00",
+   "lang": "en",
+   "t": "New BAFTA Game Awards Chair on ‘GTA 6’ Launch’s ‘Hugely Pivotal’ Impact on British Gaming Industry, Plans for Anniversary Show",
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZTgtb3A4V1dIUWJfYWJDRmdrSUkzS1d4R0JFNWFqQkliS3dRQnZ3WUI5Y0pxeVBDNXQ1UWh5eFBUaDZtdFJvSnAyNm15YXRVa3l3SkhKNkY1OWlnU2RiSW5nVTJCYnhJUnN0ZUZqT09jNU1BbjR1bkpjY29GaGg1SHBEdTJPTjBFR1R2WXQyTmJ3LS04bS05MWZBdVRRVkc2T1RLOUQtRVBDdV9tWFVXQV9FVXUxdXhCY2lldg?oc=5",
@@ -347,24 +356,12 @@
    "pub": "2026-12-18T20:02:00+01:00"
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5leDhoVlFHeVBrSXlBd0ZjUDRwajZValRFV1dyY2EtOTlFVVdsbEliWVVjNW05RG8tTVRrTWt1bEpxc3c5aDJTZ2g5SFlwUzEtQ2VmV1I4ZlVEMjk3UkVBalVnbkY0RmQzQmp3alJCRWtyZjlmTTN3?oc=5",
-   "s": "Dexerto.fr",
-   "d": "2026-12-18T18:30:22+00:00",
-   "lang": "fr",
-   "t": "Les meilleurs conteneurs SCOOP dans GTA 6 et où les trouver - Dexerto",
-   "u": "https://www.dexerto.fr/gta/meilleurs-conteneurs-scoop-gta-6-1667438/",
-   "img": "https://www.dexerto.fr/cdn-image/wp-content/uploads/sites/2/2026/12/18/GTA-6-meilleurs-conteneurs-scoop.jpg",
-   "chapeau": "Retrouvez les meilleurs conteneurs SCOOP à ouvrir dans GTA 6, leurs emplacements et comment récupérer des voitures rares et des armes uniques.",
-   "txt": "GTA Les meilleurs conteneurs SCOOP dans GTA 6 et où les trouver par Ludovic Quinson Publié : 18 déc. 2026, 10:30 Sauvegarder pour plus tard Sauvegarder pour plus tard Rockstar Games Ajouter comme source préférée sur Google Suivre sur Google News Sommaire Les conteneurs SCOOP de GTA 6 renferment toutes sortes de récompenses. Si la plupart contiennent des munitions ou de la drogue, certains cachent des voitures rares, des armes uniques et même une montre de luxe.\nAvec pas moins de 186 conteneurs SCOOP répertoriés à travers Leonida , tous ne méritent pas forcément le détour. Pour vous faire gagner du temps, nous avons sélectionné les dix meilleurs conteneurs SCOOP de GTA 6, leurs emplacements et les récompenses que vous pouvez y récupérer.\nCette version de course de l’Emerus est la récompense la plus précieuse que vous pouvez trouver dans un conteneur SCOOP. Elle figure également parmi les voitures les plus rapides du jeu.\nLe conteneur se trouve au niveau du sol, près des cargos amarrés dans la partie est de Port Vice City. Des agents de sécurité patrouillent dans la zone, alors ouvrez rapidement le cadenas et quittez les lieux au volant de votre nouvelle voiture.\nCe conteneur renferme une arme unique, la Mitrailleuse LMG 6 Mercenary, ainsi qu’un gilet pare-balles et des explosifs.\nUtilisez la nacelle élévatrice pour atteindre le sommet de la pile de conteneurs. Celui que vous recherchez se trouve de l’autre côté de celle-ci. Faites toutefois attention aux agents de sécurité du port.\nVous trouverez dans ce conteneur un revolver unique, le Cargo H&L .38, accompagné de trois pains de cocaïne.\nLe conteneur étant situé en hauteur, vous devrez utiliser une nacelle élévatrice ou escalader les conteneurs adjacents pour l’atteindre.\nTous les codes des coffres, garages et ordinateurs dans GTA 6\nComment ouvrir le coffre-fort de Brooks Boatworks dans GTA 6 et toutes les récompenses\nLes véhicules avec la plus grande capacité de stockage dans GTA 6\nSi vous êtes amateur de montres de luxe, ce conteneur abrite la Novak Laurent Haute Grandeur dans sa finition platine et bleu laqué.\nIl se trouve au sommet d’une pile de trois autres conteneurs dans le port de Millport. Vous aurez besoin d’un hélicoptère pour y accéder.\nCette muscle car classique se cache dans un conteneur situé sur les quais de Millport. Des marchandises bloquent cependant les portes. Utilisez le chariot télescopique à proximité pour dégager l’accès, tout en restant vigilant face aux agents de sécurité.\nLa Monster Futo est une version surélevée de la Futo, équipée de pneus tout-terrain. Son conteneur se trouve dans un terrain clôturé et envahi par la végétation, à proximité de chez Moses, à Port Gellhorn.\nCette version de la Cypher préparée pour la course dispose de sa propre livrée. Pour la récupérer, rendez-vous sur le terrain envahi par la végétation à l’extrémité sud de Port Gellhorn. Enjambez la clôture pour accéder au conteneur.\nCette Elegy unique se trouve dans un conteneur situé au fond du chantier de construction en bord de plage à Capri.\nVous devrez utiliser un véhicule pour déplacer les toilettes mobiles et la palette de ciment qui bloquent l’ouverture des portes.\nLa Lagoon Schafter est probablement la voiture la plus facile à récupérer de cette sélection. Son conteneur se trouve parmi les conteneurs bleus à proximité du terrain de baseball de Vice Beach. Aucun obstacle ne bloque ses portes.\nCette version rouillée et modifiée de la Coquette se cache sur le terrain situé derrière Ricardo’s Auto & Tires, dans le quartier de La Perle.\nLà encore, aucun obstacle ne vous empêche d’ouvrir le conteneur et de repartir avec le véhicule.\nPour ouvrir les conteneurs SCOOP, vous devez disposer de l’outil découpant, que vous débloquez durant la mission “Rencontre avec les Heder” du chapitre 3. Approchez-vous ensuite du cadenas d’un conteneur jaune SCOOP et utilisez votre outil pour le découper. Vous pourrez alors ouvrir les portes et récupérer son contenu.\nCertains conteneurs sont toutefois plus difficiles d’accès que d’autres :\nEnfin, si vous récupérez un véhicule dans un conteneur SCOOP, vous devrez payer son immatriculation pour en devenir officiellement propriétaire et le conserver.\nAu total, 19 conteneurs SCOOP renferment des véhicules, allant des supercars aux quads en passant par les motos tout-terrain. Un vingtième conteneur, situé à Wild Hog Point, abrite la Reynolds Kit Car. Ce véhicule est toutefois exclusivement réservé aux possesseurs de l’édition Ultimate de GT",
-   "pub": "2026-12-18T10:30:22.000Z"
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBva0FJZUlBVml1QzRHTnRWRkNuZXFyMjNkclViYTFoX2pNTmhtS2FpTS1mT3BLR0Rzb1VVUnV6bXNhLTZLOFBaLWJtX0ZYaXY5VUlXZzBWQUhrLXRyQXhMcGMxMDNKVFU?oc=5",
    "s": "HotHardware",
    "d": "2026-12-18T18:30:00+00:00",
    "lang": "en",
    "t": "GTA 6 Could Hit PC By March If Sony's DualSense Leak Proves True",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -411,12 +408,8 @@
    "s": "CoinGlass",
    "d": "2026-12-17T16:24:29+00:00",
    "lang": "fr",
-   "t": "Saisonnalité CyberLeek | CYBERLEEK : rendements mensuels et performances annuelles | CoinGlass",
-   "u": "https://www.coinglass.com/fr/currencies/CYBERLEEK/seasonality",
-   "img": "https://cdn.coinglasscdn.com/static/og/coin.png?v=1",
-   "chapeau": "Performance CYBERLEEK sur la même période chaque année, rendements mensuels, moyenne et nombre d'années de hausse pour chaque mois.",
-   "txt": "",
-   "pub": "",
+   "t": "Saisonnalité CyberLeek | CYBERLEEK : rendements mensuels et performances annuelles",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -450,12 +443,8 @@
    "s": "CoinGlass",
    "d": "2026-12-17T06:53:48+00:00",
    "lang": "fr",
-   "t": "Indicateurs CyberLeek | RSI, moyennes mobiles et force vs BTC | CoinGlass",
-   "u": "https://www.coinglass.com/fr/currencies/CYBERLEEK/indicators",
-   "img": "https://cdn.coinglasscdn.com/static/og/coin.png?v=1",
-   "chapeau": "RSI multi-intervalles, position vs moyennes mobiles, force relative et corrélation vs BTC pour CYBERLEEK.",
-   "txt": "",
-   "pub": "",
+   "t": "Indicateurs CyberLeek",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -476,12 +465,8 @@
    "s": "CoinGlass",
    "d": "2026-12-17T01:33:48+00:00",
    "lang": "fr",
-   "t": "Données futures CyberLeek | CYBERLEEK : open interest, taux de financement et liquidations | CoinGlass",
-   "u": "https://www.coinglass.com/fr/currencies/CYBERLEEK/futures",
-   "img": "https://cdn.coinglasscdn.com/static/og/coin.png?v=1",
-   "chapeau": "Open interest futures CYBERLEEK : $666.13 k (0.00% sur 24 h), taux de financement 0.0100%, liquidations 24 h $0.00. Avec ratios long/short et open interest par exchange.",
-   "txt": "",
-   "pub": "",
+   "t": "Données futures CYBERLEEK : open interest, taux de financement, ratio long/short et liquidations",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -516,7 +501,7 @@
    "d": "2026-12-15T23:25:11+00:00",
    "lang": "en",
    "t": "CZ：未来所有硬件钱包都必须采用透明外壳",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -538,7 +523,7 @@
    "d": "2026-12-15T14:23:43+00:00",
    "lang": "en",
    "t": "CYBERLEEK-USD Interactive Stock Chart | CyberLeek USD Stock",
-   "erreur": "HTTP Error 404: Not Found",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -547,7 +532,7 @@
    "d": "2026-12-15T12:53:42+00:00",
    "lang": "en",
    "t": "GTA 6: How to Get Lucia and Jason’s 2022 Leak Outfits",
-   "erreur": "<urlopen error [SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1129)>",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -595,7 +580,7 @@
    "d": "2026-12-13T08:00:00+00:00",
    "lang": "fr",
    "t": "Le pirate de GTA 6 condamné à sept ans de prison après avoir attaqué Rockstar Games, Uber et Revolut",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -617,7 +602,7 @@
    "d": "2026-12-10T08:00:00+00:00",
    "lang": "en",
    "t": "Grand Theft Torrent: First Days of the GTA 6 Leak",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -626,7 +611,7 @@
    "d": "2026-12-10T08:00:00+00:00",
    "lang": "en",
    "t": "GTA VI Release Sparks a New Wave of Malware",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -822,19 +807,6 @@
    "chapeau": "Une fuite des réglages graphiques de GTA 6 détaille plein de petits détails techniques sur les versions du jeu comme les ombres en ray tracing de la PS5 Pro. Sur Xbox Series S, les compromis iraient même jusqu’à réduire le trafic et le nombre de piétons dans Vice City.",
    "txt": "Une fuite des réglages graphiques de GTA 6 détaille plein de petits détails techniques sur les versions du jeu comme les ombres en ray tracing de la PS5 Pro. Sur Xbox Series S, les compromis iraient même jusqu’à réduire le trafic et le nombre de piétons dans Vice City.\nSi toutes les versions de GTA 6 tournent à 30 images par seconde, la qualité des graphismes varie d'une console à l'autre. ©RichieSanders x Shutterstock Les différences entre les versions console de GTA 6 se verraient jusque dans les embouteillages de Vice City. Rockstar vise 30 images par seconde sur les quatre machines, et un relevé de réglages que le dataminer Tex2 dit avoir tiré des fichiers du jeu donne un aperçu des compromis faits pour tenir cette cadence.\nPartagé le 25 novembre sur X par Tex2, le document a depuis disparu du réseau social. Heureusement, certains sites comme MP1st, ont pu reproduire les tableaux des réglages graphiques de GTA 6 , console par console.\nLes meilleurs produits tech de 2026 par la rédaction Clubic Après une année de tests, la rédaction a tranché. Retrouvez les lauréats et les raisons de nos choix, catégorie par catégorie.\nDans ces tableaux, la PS5 standard et la Xbox Series X partagent les mêmes réglages graphiques. Les textures et la tessellation, qui subdivise les surfaces pour affiner leur géométrie, y sont réglées sur « élevé ». L’illumination globale, le calcul des rebonds de la lumière entre les surfaces, reste sur « moyen ». Rockstar avait déjà précisé que les deux consoles calculent leur image en 1440p avant de la reconstruire en 4K avec le même algorithme maison d’anticrénelage temporel, ou TAA.\nLa PS5 Pro conserve les textures en qualité élevée et part elle aussi du 1440p. Elle s’appuie sur le PSSR 2 de Sony pour reconstruire l’image en 4K. Rockstar avait déjà confirmé qu’elle serait la seule à calculer des ombres en ray tracing .\nD’après le relevé, l’illumination globale passerait sur « élevé ». Le lancer de rayons servirait à calculer l’ombre d’un arbre au soleil aussi bien que celle d’un passant sous un lampadaire. Les réglages correspondants, pour les ombres directionnelles et les ombres liées aux sources de lumière locales, seraient tous deux sur « élevé ». Leurs équivalents calculés par rastérisation passeraient sur « faible ».\nSur Series S, Rockstar part d’une image en 720p que le FSR 4 d’AMD reconstruit en 1080p. Les développeurs disent avoir tenu à conserver l’illumination globale en ray tracing malgré la mémoire plus limitée de la console. D’après les tableaux, la qualité des textures et celle de la simulation de l’eau et des vagues reculeraient à « moyen ». La tessellation, elle, tomberait sur « faible ».\nL’écart se verrait aussi dans la rue. Sur Series S, la densité des piétons et celle du trafic seraient toutes deux réglées sur « moyen », contre « élevé » sur les trois autres consoles. Le même écart apparaît dans les réglages de la physique et dans plusieurs paramètres de l’IA. Comme quoi, même à Vice City, le diable se cache dans les détails.\nGTA VI 69,90 € Foire aux questions Contenu généré par l’IA Quelle est la différence entre la rastérisation et le ray tracing pour calculer les ombres dans un jeu ? La rastérisation calcule l’image en projetant des triangles sur l’écran, puis en appliquant des astuces (shadow maps, filtrage, biais) pour simuler les ombres à moindre coût. Le ray tracing, lui, lance des rayons dans la scène pour déterminer si un point est éclairé ou occulté, ce qui produit des ombres généralement plus cohérentes (contacts plus crédibles, pénombres mieux gérées). En pratique, le ray tracing est nettement plus gourmand en calcul et en bande passante mémoire, d’où des choix ciblés (activer certaines ombres RT et baisser d’autres réglages). Beaucoup de jeux combinent les deux : RT pour quelques effets « premium », rastérisation pour le reste afin de tenir une cadence stable.\nL’upscaling reconstruit une image de sortie (1080p/4K) à partir d’un rendu interne plus bas (720p/1440p) pour réduire la charge GPU tout en gardant une image détaillée. Le TAA (Temporal Anti-Aliasing) exploite plusieurs images successives et les vecteurs de mouvement pour lisser les bords et stabiliser le rendu, mais il peut introduire du flou ou des artefacts sur les fins détails. PSSR 2 (Sony) et FSR 4 (AMD) sont des techniques de reconstruction qui utilisent elles aussi des informations temporelles et spatiales, avec des approches et une qualité variables selon le contenu affiché. Le principe reste le mêm",
    "pub": "2026-11-26T12:21:00+01:00",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVVd6NTdsaVhlUnpqaWRXRjR0TEV6MjlXTXRicGFsZzlkaTNOTlU5Z3c5dVg5bGlEV1htLUhfTzNHdF81azRCMUdmc0N0aWtIZy1iUVNNOEpuWlR6dE9VcWY4Q3lIYXA5ZU5SblFwel9DNWQ4d1lYNjBMLUpGdjRSY1dqOGNFdFFMMFBGNEhNLU1yZ2UwR2tqQ3hWbVVzQkc5cHpYam5XakJ3NTBUR3poVmNLOXppUWxXUWNLZjh5M2JZZUVJbzJOcg?oc=5",
-   "s": "Frandroid",
-   "d": "2026-11-26T08:00:00+00:00",
-   "lang": "fr",
-   "t": "GTA 6 : les réglages graphiques cachés sur PS5, PS5 Pro et Xbox ont fuité — Frandroid",
-   "u": "https://www.frandroid.com/produits-android/console/3339763_gta-6-les-reglages-graphiques-caches-sur-ps5-ps5-pro-et-xbox-ont-fuite",
-   "img": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/11/4k-hdr-grand-theft-auto-6-analyse-technique-par-digital-foundry-le-jeu-de-la-generation-4-55-screenshot.png?resize=1600,900&key=430b9654",
-   "chapeau": "Les réglages graphiques de GTA 6 sur PS5, PS5 Pro et Xbox Series ont fuité ce mercredi 25 novembre, extraits des fichiers du jeu par un dataminer. Seule la",
-   "txt": "Sur console, GTA 6 n’affiche aucun menu graphique : le jeu de Rockstar, sorti le 19 novembre sur PS5 et Xbox Series, tourne à 30 images par seconde partout, sans dire ce que chaque machine sacrifie.\nUn dataminer surnommé Tex2, qui fouille les fichiers du jeu, a trouvé la liste de ces réglages console par console. Son message sur le forum GTAForums a été supprimé depuis, mais le site MP1st l’a recopié ce mercredi 25 novembre .\nJeux, manettes, accessoires : les meilleurs cadeaux PlayStation® Voler avec Astro Bot, se balancer dans les rues de New York avec Spider-Man, enfiler les griffes de Wolverine… Les jeux PlayStation Studios sont des cadeaux qui se vivent longtemps. Ajoutez une manette DualSense pour sentir chaque action au bout des doigts : il y en a pour tous les joueurs !\nPremier enseignement : la PS5 et la Xbox Series X utilisent exactement les mêmes réglages. Si la Xbox Series X tient mieux ses 30 images par seconde que la PS5 , la différence vient donc du matériel.\nLa PS5 Pro est la seule console à calculer les ombres en ray tracing, une technique qui simule le trajet de la lumière pour des ombres plus réalistes. Elle passe aussi l’éclairage global, c’est-à-dire la façon dont la lumière rebondit sur les surfaces, en « High » au lieu de « Medium ».\nPourtant, elle reste bloquée à 30 images par seconde, et aucun mode sans ray tracing ne permet d’échanger ces effets contre de la fluidité. Rockstar l’a justifié par le processeur de la PS5 Pro, trop juste pour faire tourner la simulation du jeu plus vite. Et comme la PS5 et la Series X mélangent déjà réglages moyens et élevés, un mode 60 images par seconde obligerait à les baisser encore , avec une image nettement moins belle.\nLa Xbox Series S, la moins puissante des quatre consoles, coupe plus large : textures, cheveux et eau perdent un cran. Surtout, la densité de piétons et de voitures passe de « High » à « Medium », comme la physique et le comportement des personnages.\nRockstar n’a toujours pas daté la version PC de GTA 6. En attendant, ces réglages donnent un repère pour estimer la configuration PC nécessaire pour faire tourner GTA 6 à 30 ou 60 images par seconde .\nTéléchargez notre application Android et iOS ! Vous pourrez y lire nos articles, dossiers, et regarder nos dernières vidéos YouTube.\nPour nous soutenir gratuitement, dites simplement à Google d’ ajouter Frandroid à vos sources préférées en cliquant ici .\nMicrosoft Xbox Series S Fiche technique 7/10 Lire le test Neuf 6 Reconditionné 1 Cdiscount 599 € 599,00 € 599 € 599,00 € Meilleur prix Voir l'offre Voir Materiel.net 599 , 95 € 599,95 € 599 , 95 € 599,95 € Voir l'offre Voir Amazon 731 , 01 € 731,01 € 731 , 01 € 731,01 € Voir l'offre Voir Voir plus d’offres à partir de 680 € 680,00 € Les meilleures consoles Toutes les consoles Microsoft Signaler une erreur dans le texte Sources : MP1st , Notebookcheck Partager\nHugo Clery Journaliste et Chef de rubrique PC, Hardware & Gaming\nPassionné de tech, d'optimisation Windows, de jeux narratifs indéprimant, ainsi que de fast FPS, j'ai rejoint Frandroid en 2023 pour communiquer mes passions à l'écrit dans les univers PC, hardware et gaming. Je parle aussi bien actualités GPU, CPU, PC portables que des frasques de Windows 11 ou du DLSS.\nCe contenu est bloqué car vous n'avez pas accepté les cookies et autres traceurs. Ce contenu est fourni par Disqus. Pour pouvoir le visualiser, vous devez accepter l'usage étant opéré par Disqus avec vos données qui pourront être utilisées pour les finalités suivantes : vous permettre de visualiser et de partager des contenus avec des médias sociaux, favoriser le développement et l'amélioration des produits d'Humanoid et de ses partenaires, vous afficher des publicités personnalisées par rapport à votre profil et activité, vous définir un profil publicitaire personnalisé, mesurer la performance des publicités et du contenu de ce site et mesurer l'audience de ce site (en savoir plus)\nEn cliquant sur « J’accepte tout », vous consentez aux finalités susmentionnées pour l’ensemble des cookies et autres traceurs déposés par Humanoid et ses partenaires .\nVous gardez la possibilité de retirer votre consentement à tout moment. Pour plus d’informations, nous vous invitons à prendre connaissance de notre Politique cookies .",
-   "pub": "2026-11-26T08:57:36+00:00",
    "cyberleek": true
   }
  ]
