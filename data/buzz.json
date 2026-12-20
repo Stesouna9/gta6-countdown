@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-20T08:13:42+01:00",
+  "updated_at": "2026-12-20T10:12:43+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -10639,6 +10639,11 @@
       "at": "2026-12-20T08:13:42+01:00",
       "label": "Passage complet (étapes 1 à 7), Codex Soso",
       "summary": "0 sujet ajouté. data/x_alertes.json contient posts [] (dernière maj le 5 décembre 2026 à 16:02 UTC), donc aucune matière X récente. Recherche publique X, Instagram, TikTok, YouTube et Newswire Rockstar : aucune nouvelle publication GTA VI admissible avec source originale consultable et vraie image vérifiable. Les résultats récents sont des articles ou reprises ; les pistes ScreenRant sur un DLC spéculatif et le tatoueur bruxellois ne permettent pas d’établir un post social original. Les pages sociales ne sont pas exhaustives et TikTok limite l’accès automatisé. Aucune portée inventée."
+    },
+    {
+      "at": "2026-12-20T10:12:43+01:00",
+      "label": "Passage complet (étapes 1 à 7), Claude Haiku",
+      "summary": "0 sujet ajouté. data/x_alertes.json est vide (posts []) et sa dernière maj date du 5 décembre 2026 16:02 UTC : aucune matière X à vérifier, donc aucun sujet X admissible. data/presse.json (maj 20/12 09:05 UTC) : articles de presse sur des joueurs, mais pas de publication sociale identifiée avec url et portée, donc rien retenu. Alerte : la relève horaire de x_alertes.json ne tourne plus depuis le 5 décembre."
     }
   ],
   "coverage": {
