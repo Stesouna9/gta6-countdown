@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-20T20:40:07+00:00",
+ "maj": "2026-12-20T21:00:21+00:00",
  "articles": [
   {
    "gn": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONVY0aUZveGdpdk1oWVVBa0JzeWl0NnJqMjFHbFlITU0tTXdLcERiRVNNZlAwcFlyc2ZPZ3pDeGpVY3BCbUgxVHhCOVBFYmlxNGpvUEc5bHpveEJ1aGNacjZ4SmtqOEJqNG1vd1dTZjJRcXlnYjVOem00eHFWTXdJZVhKbW1JMUt3?oc=5",
@@ -11,7 +11,8 @@
    "img": "https://shattered.io/wp-content/uploads/2026/12/gta-6-online-crossplay-ps5-xbox-datamine-unconfirmed-dec-20-img13.webp",
    "chapeau": "GTA 6 Online crossplay between PS5 and Xbox is rumored in an unverified datamine. Rockstar has confirmed nothing. Here is what is known.",
    "txt": "Image: Rockstar Games A fresh rumor says GTA 6 Online crossplay between PS5 and Xbox may be in the works. VICE reported on an alleged datamine that supposedly points to PlayStation 5 and Xbox Series X|S players sharing the same online world. The report carries two hard caveats. Nobody has verified the datamine, and Rockstar Games has not confirmed any crossplay feature.\nGameRant has also covered the crossplay chatter, which is why the topic is climbing search charts today, December 20, 2026. Still, repetition across outlets does not turn a rumor into a feature. Players have spent weeks asking where GTA 6 Online stands, and our own tracking of a year-end prediction market on GTA 6 Online shows how little traders believed in a near-term launch. This analysis separates what the sources support from what fans want to hear.\nHere is the short version. Grand Theft Auto VI is an official Rockstar product. The rumored crossplay is unconfirmed. The datamine’s authenticity is unconfirmed. Everything else in this story is context, analysis, and a framework for judging the next leak when it lands.\nGoogle · Preferred Sources Don't miss new tech stories on Google\nAdd Shattered once in the Google app and our stories show up in your news suggestions.\nAccording to VICE, the alleged datamine suggests that GTA 6 Online could let PS5 and Xbox players group up and play together. The outlet frames the material as a rumor and says it has not verified where the data came from or whether it reflects shipping code. That framing matters. A datamine is a pull of strings, file names, or flags from a build or a patch, and reading intent into those fragments is guesswork.\nThe reported claim is narrow. It concerns crossplay between the two console families that Rockstar lists for the game. It does not, in the reporting available to us, explain how matchmaking would work, how accounts would link, or whether progress would carry across platforms. Fans filled those gaps with assumptions within hours, which is the usual pattern.\nSo what do we actually know? The game exists, it is out, and it runs on PS5 and Xbox Series X|S. The Take-Two investor relations site carries a release notice titled Rockstar Games Announces Grand Theft Auto VI Now Available , and Rockstar’s own support site maintains a page on GTA VI platforms, editions and versions . Neither source, as far as the verified material shows, promises crossplay.\nRumor stories blur the line between fact and speculation, so the table below keeps them apart. We limited the confirmed column to items that Rockstar, Take-Two, or the VICE report itself supports.\nTwo rows deserve emphasis. The first is that the datamine’s authenticity is itself an open question, so the rumor sits on top of another rumor. The second is that silence from Rockstar is not a denial. The studio rarely comments on leaks, and it has a long record of letting speculation run.\nAnyone who has followed game leaks knows the cycle. A string appears in a file, a community turns it into a headline, and weeks later the feature turns out to be a cut idea, a test flag, or a misread label. Crossplay is especially prone to this, because networking code often carries placeholders for platforms a team considered and then dropped.\nA real datamine can reveal asset names, menu text, config keys, and sometimes the shape of a network protocol. If a build includes a shared lobby identifier for two console families, that is a decent hint. It still falls short of proof, because developers often stage infrastructure long before they decide to ship a feature.\nA datamine cannot tell you whether a feature is enabled, whether platform holders approved it, or whether the studio will launch it. It also cannot confirm its own origin. If the source is a single account on social media, nobody outside that account can check the files. VICE flagged exactly this weakness by saying the authenticity has not been verified.\nNote that this is not a knock on the reporters. Covering a rumor responsibly means saying what you know and what you do not. VICE did that. Readers who skip the caveat and share the headline are the ones who turn a maybe into a certainty.\nRockstar has not officially confirmed the rumored online crossplay features, according to VICE. That fits the studio’s habits. It announces on its own schedule through its Newswire and trailers, and it rarely reacts to leaks, true or false. For a company that guards its release plans this tightly, a datamine rumor wi",
-   "pub": "2026-12-20T20:25:12+00:00"
+   "pub": "2026-12-20T20:25:12+00:00",
+   "cyberleek": true
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcHFERkVWbFM0cGo1SDhya2hfNktkMVRnQ3ZwSzh1eTVQMzQ2OHdSNmhyR25uRmEtQmxzQTIyV2FyeUdycVBoamFrSWxISW5BX01CdmFTMEVJV2FaUU1xay1Ma2xKblQwUkNtN2FRZTI5d2l4WDhIeDVMdnVIOUZtazU0Y2t3Z09pbS1XRWJwZHE?oc=5",
@@ -23,7 +24,8 @@
    "img": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/10/Grand-Theft-Auto-GTA-VI-6-gameplay-screenshot-drinks-Ambrosia.jpg?resize=1200%2C630&ssl=1",
    "chapeau": "A new GTA 6 Online leak suggests console crossplay, cooperative missions, casino gambling, premium currencies, and a GTA+ style subscription.",
    "txt": "Rockstar Games is still keeping its cards close to its chest regarding GTA 6 Online , but dataminers aren’t quite as patient. A fresh leak attributed to dataminer Roro, based on an examination of the game’s Xbox files, hints at several potential multiplayer features, including console crossplay, cooperative missions, casino gambling, and an expanded monetization system. Some of these additions sound genuinely exciting. Others might make wallets a little nervous.\nThe biggest revelation is the potential introduction of crossplay between PS5 and Xbox Series X|S players. The datamine reportedly uncovered references to cross-platform multiplayer sessions, including a possible option to restrict crossplay to friends. However, some of these references may simply be standard components of Microsoft’s game development tools rather than evidence of an implemented feature.\nRockstar Games The files also allegedly contain configurations for 12 cooperative missions, alongside references to competitive multiplayer, spectator functionality, exploit detection, and player moderation. There are indications of integration with Microsoft’s Xbox Gaming Services, although that doesn’t necessarily confirm a departure from GTA Online’s peer-to-peer networking architecture.\nThe leak suggests Shark Cards could return alongside another premium currency currently referenced as Gold Bars, similar to Red Dead Online. There are also references to slot machines, casino gambling, and wagers in competitive activities. However, some of these assets could be leftovers from Rockstar’s previous games.\nNew GTA 6 Online leak claims the Xbox Series game files contain: – Cross-play flags that may point to PlayStation 5 and Xbox support, with a possible friends-only option – Gold Bars, Shark Card references, subscription data and casino slot-machine configs – References to 25… pic.twitter.com/evZwQ52Nck\nPerhaps unsurprisingly, the files also reference subscription infrastructure, suggesting a GTA+ style membership could be available from the multiplayer mode’s launch rather than being introduced years later.\nRockstar has yet to officially detail GTA 6 Online, with recent reporting suggesting a release in summer 2027 or later. As with any datamine, references buried in game files don’t guarantee features will make it into the finished product. Still, the prospect of finally playing GTA Online with friends regardless of their console is exciting. The prospect of juggling multiple currencies and another subscription? Considerably less so.",
-   "pub": "2026-12-20T12:16:45-08:00"
+   "pub": "2026-12-20T12:16:45-08:00",
+   "cyberleek": true
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcHhVX285aHhFVTJhTFZPLUJwcnFPSUFmN3R1SldORW9Md0cyTm1CNGtrWGpTNkkwZnVZWk52SVdGZktQYUliTjdCNVZPcmt6OXlIOHpRSHVLVnh2V1ltbi0yclhkRi1sTFViTmt2S0xmVTE5Q0dPLXJVNl9Wd1BWNFIwVHFzT09CVHRSd2xPVUEzN3V0UVRjX2hxVTV4ajNqaUpaaGRTOA?oc=5",
@@ -31,7 +33,7 @@
    "d": "2026-12-20T20:15:25+00:00",
    "lang": "fr",
    "t": "Rockstar Games a placé des publicités mises à jour pour GTA 6 dans le métro de New York.",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "HTTP Error 429: Too Many Requests"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVFhXRmxYSXJsc19uR1dsNHcyNGFvbTh5T0ZqdVBtQzJRcS02VXg3ZnprTDZhYjcwdjMwc2tGTUdzZHg1TmhWOVRYbmJ6a1VhdVdpWTBZN1VpdENoaUN6S3JibFVCUWdnV3BJMFFVM19KaU9QLUI4UHVKZUo5MGltLVYwTGFhRXpPS19HWlFsYjNtclBheG5XemtJTThGUUhlZUhvYTRrMA?oc=5",
@@ -39,19 +41,15 @@
    "d": "2026-12-20T20:15:25+00:00",
    "lang": "en",
    "t": "Rockstar Games has placed updated GTA 6 ads in the New York City subway.",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMzF6bzJPbHlhMEFDRll6ckNqVHhBdlNObWlnV0M2VUZJLUlyR0JxLWJLZnhob1JiZHFrTjZ1bzNJOUxqcUNCU3FIV1M4QVNwZDU3bVFwVzAzTWVmdHl3ZC14Ny03ZDVsWGNjWlQ1WmhxWkdmQmFXU29FUkdkN0V4ZncydEJqWmxJX2lQOUR1U19maVY1Vmx2Ulh3Z2R3OVJ2RC1kRDFQbmNfUVlhelZIX0tYc0VoNUg4TUFKMG9XSEY?oc=5",
    "s": "The Hype Magazine",
    "d": "2026-12-20T20:14:27+00:00",
    "lang": "en",
-   "t": "gta-6-new-york-game-awards-nominations - The Hype Magazine",
-   "u": "https://www.thehypemagazine.com/2026/12/20/gta-6-new-york-game-awards-nominations/gta-6-new-york-game-awards-nominations-2/",
-   "img": "https://www.thehypemagazine.com/2026/12/20/gta-6-new-york-game-awards-nominations/gta-6-new-york-game-awards-nominations-2",
-   "chapeau": "An Xbox console and S controller, 2014 — illustrative hardware file photo, not GTA 6 artwork. Photo: Evan-Amos, public domain, via Wikimedia Commons",
-   "txt": "",
-   "pub": ""
+   "t": "gta-6-new-york-game-awards-nominations",
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTVRJanVPTjYzQUlmN3pGMy1sWUxoTlo2MjNfVGUyOVVpSWluQVE0NEhYYXZtejlZMGJIcUVfVVVHUk1nSzNjdE9jZmxoajN3U2l6VHdBSTBuNG9UcHc0TmdsZ1JITjEtNHA5cFFwSzdEOWE5RW10QTZ0VjM1bnJvZ2s0TmJRY25WbVI4?oc=5",
@@ -95,7 +93,7 @@
    "d": "2026-12-20T19:10:12+00:00",
    "lang": "fr",
    "t": "La dépendance à GTA 6 fait des ravages : le tournage de cette série retardé à cause de cet acteur de 49 ans accro au jeu",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTVRTUjNra2xSVUhLLVZlVFBqR3BzRkZ6Z3EtSUl2YmJjdy14Y3JMU21sRnEwSUNPdkM2T0tYdUp3LXc4b3pkeGpIelFJUnFzRGMwX05NS09wZm0zT1FmTnJYaU94UkFxSFdsdUlzSno1bFkzdHRmcUJ2YlFGWHNrRA?oc=5",
@@ -110,24 +108,20 @@
    "pub": "2026-12-20T19:00:18Z"
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOOW5LTTg3TUlHMDY4ZmJBMHY2bEJwS2J4RlE4QXdCSzdFcFFOU2REWHlHVUFJZkc4eThXbHVPOUtGMkFPeHRXc01pMEpacjR6dGR2dmlEOUpiN21JX2tObmRhcVhHRmU4MDRDNy14VVJnU1lYRHB2OXdGdGNkb1FhaVJiRWx6YjVXcEc1RG9ZVnJNTF8zZU43LVY5WG5reHNfRkdya3VCMlVVcHRSVWpzUHRZazNKUjFEZzNXSUdaZmROR2lnRWhhdENsaUl0dw?oc=5",
-   "s": "Orange Actualités",
-   "d": "2026-12-20T18:38:37+00:00",
-   "lang": "fr",
-   "t": "GTA 6 : l'Iran interdit le jeu en raison de ses scènes de violence et de nudité : Actualités - Orange",
-   "u": "https://actu.orange.fr/videos/monde/gta-6-l-iran-interdit-le-jeu-en-raison-de-ses-scenes-de-violence-et-de-nudite-CNT000002ui5Kb.html",
-   "img": "//proxymedia.woopic.com/api/v1/images/2279%2Fv%2Fhyu0o1hA23yEbwJSd%2Fx240?format=1200x630&facedetect=1&quality=85",
-   "chapeau": "Selon les autorités, GTA 6 a été interdit dans le pays à cause de ses scènes de \"nudité, de contenus à caractère sexuel, de relations non conventionnelles, de consommation de drogues et d'alcool, ainsi que d'activités criminelles\". GTA 5 avait déjà été interdit pour les mêmes raisons.",
-   "txt": "Selon les autorités, GTA 6 a été interdit dans le pays à cause de ses scènes de \"nudité, de contenus à caractère sexuel, de relations non conventionnelles, de consommation de drogues et d'alcool, ainsi que d'activités criminelles\". GTA 5 avait déjà été interdit pour les mêmes raisons.\nVous allez être redirigé vers la plateforme Dailymotion sur laquelle le contenu est hébergé afin de pouvoir le signaler\nL'Irak interdit GTA VI à cause de son contenu jugé \"dangereux\"\nScènes d'amour et de nudité sur un tournage : Anaïs Demoustier raconte\nGTA 6 : le jeu revend-il vraiment votre profil psychologique à des assureurs ?\nLa libération de quatre otages israéliens après 245 jours d'angoisse redonne de l'espoir aux familles\nPatrick Legras, membre de la Coordination rurale, interpellé lors de l'action des agriculteurs sur les Champs-Élysées\nCoupe du monde 2026 : les dernières nations qualifiées fêtent leurs victoires\nSortie de GTA 6 : trop tard pour acheter l’action de son éditeur en Bourse ?\nSénégal: Ousmane Sonko critique la gestion de l'APR et veut rassurer la population",
-   "pub": ""
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xS3JiMkpFMjZVaTZhcWNaaXZsQ0s0SGp3V0ZjNjduN2RQMzVyTlJRU1lNNlM5YlhhMWR2YkF1QzlVQnRYQUhNZWtDMmpHQkRCNGtoYnA5ZEJ2OW93c1YwV0VoUmV1MlFadkN2R3NDaHB1Vm9tX1haSC15ZVUzZw?oc=5",
    "s": "destroy all fanboys!",
    "d": "2026-12-20T18:36:28+00:00",
    "lang": "en",
    "t": "GTA 6 Still Holds 55% of Playtime, Open World Data Shows",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNN2dkSG96Z3JkVGYzSUxXdHNBUTZibTN1em91SFFRMVBzM0U1dWUtcmVRdUlDTDhZM21Ea1gtcW1rT2N0M1RJWGp3QTJRa2tNazA3V21DWXpJbG9DaGVpRVdpclJ6X3ZwZUs2dGZvX3h4d04wVjBQdFF6b21TZnZKZ193clMteG04eDVZcjE1V285ZjB3b19KOHhoUHFXcktPXzRkd3NSYWU0QjVUbG5NVHd6OEFJODdJYTRqM0l1al9tNDVKR0ZkaTZkeXpuUUsz?oc=5",
+   "s": "LevelUp",
+   "d": "2026-12-20T18:24:00+00:00",
+   "lang": "en",
+   "t": "‘Avengers: Doomsday’ Star Reveals He’s a Gamer and that He Played GTA 6 Months Early Thanks to PlayStation",
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNLWVMWnFoY3NXemxrX0p6OHVEQWpZZlZ0Q0I0VGZxM2Z2d3hwTkdlTk43a1Znbm5rR3ZMZERRN1ZFYnR4cFNFeVd2SG5UcUw3SUlJMVFGTVhMT1lEMTJkTVIyWVZEalMtRDhXYTlkUVRDWS04MG9DWHFzZkJJX1hwSU8wRnNmQW5SNFRxWVR2WlltZUVCbTZiaE9oV0lWeVBWVWc?oc=5",
@@ -135,7 +129,7 @@
    "d": "2026-12-20T18:18:10+00:00",
    "lang": "fr",
    "t": "12 missions en coopération pour le mode en ligne trouvées dans les fichiers de GTA 6",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hSjl1TU5Cc3htU1J1VWNMMEZ4LWZfald6NndmYjl0LWVxTzRNU1hnQUxPZ2VuQnFRU0tpY3l0RlRULUxON0I4c3R2QTF1OW5ZanJhdVBfYVF1VUxuYmhEZUN0OHlRcXd2ZEN2Wg?oc=5",
@@ -223,18 +217,6 @@
    "pub": "2026-12-20T17:20:04Z"
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOEpsYWZxZ01kUDlpdEJJY1FPTl81a2FyTG5IZUY0azhBS01tWnF1VXdOTnFwTXlyMlFNN3BhVV9qQklBRXBLR1VRQktqUnJTb3RWdTdjVWFJbmVjR0FPVm9tM1ZEcGVfc1JRQzhROWN3RDhmSW1kSURPWTU1cDB5WGdIVmpsbTUtT2VyX1Z4YTJhMWItNFNjU3hRRXhUejBWdUQ0YXlyM2pGYWc?oc=5",
-   "s": "Anadolu Ajansı",
-   "d": "2026-12-20T17:09:23+00:00",
-   "lang": "en",
-   "t": "Iran bans sale, distribution of GTA 6 over violent, sexual content",
-   "u": "https://m.aa.com.tr/en/middle-east/iran-bans-sale-distribution-of-gta-6-over-violent-sexual-content/4165309",
-   "img": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/20/thumbs_b_c_f7c59f52af6ef35f72e39a6ee46912aa.jpg",
-   "chapeau": "Authorities cite graphic violence, sexual content and depictions of criminal activity in popular video game | Anadolu",
-   "txt": "EDITION Middle East Iran bans sale, distribution of GTA 6 over violent, sexual content Authorities cite graphic violence, sexual content and depictions of criminal activity in popular video game Halis Sunnetci 20 December 2026 • Update : 20 December 2026 ISTANBUL Iran has banned the sale and distribution of Grand Theft Auto VI (GTA VI), citing concerns over its violent and sexual content, the Mehr News Agency reported Saturday.\nReza Ahmadi, deputy director of supervision at Iran's National Foundation for Computer Games, said the country's Committee for Determining Instances of Criminal Content had prohibited the distribution of the game through websites and retail stores following a review of its content.\nAhmadi said the game featured extreme and realistic violence, adult language, nudity, sexual content, drug and alcohol use, and depictions of criminal activities, making it unsuitable for children and adolescents.\nPointing to similar restrictions elsewhere, Ahmadi said Iraq banned the sale and distribution of GTA VI on Dec. 9, while Tajikistan had previously imposed restrictions on the franchise and Jordan was pursuing measures to limit access to the game.\nHe stressed that the Iranian foundation would cooperate with authorities and both online and physical retailers to enforce the ban while minimizing its economic impact on businesses.\nAhmadi said the foundation aimed to ensure compliance with national regulations and protect users, particularly children and adolescents, without unnecessarily disrupting the video game industry.\nDeveloped by Rockstar Games, Grand Theft Auto VI was released worldwide on Nov. 19, selling a record 32.5 million copies in preorders and generating an estimated $3.79 billion in first-day retail sales, according to the company.\nThe title also won eight honors, including Game of the Year, at The Game Awards in Los Angeles on Dec. 10.",
-   "pub": "2026-12-20T19:48:29.707"
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWV9rMTdZX0tpV25KQnkzMWxmZkQ2SllQUG8wdHZYYzRVMWVobk5rMVM0Qk1PQk1hcE56VmhHc3hTTzZQNFdzLWJTdnQ3eExxMk1Rd1dLYTVmN0VFQ0pNSzFKOGtiNFczdmsxam93NjJZbnpwM25YWWwyU3F3RUhLRV9XQ3h0VGxqQnBFeDlicEdtTVpjMjFKTDRuNA?oc=5",
    "s": "stephanelarue.com",
    "d": "2026-12-20T17:03:12+00:00",
@@ -302,11 +284,7 @@
    "d": "2026-12-20T15:38:01+00:00",
    "lang": "fr",
    "t": "GTA 6 a \"offert une étincelle à toute l'industrie\" selon le créateur de BioShock et Judas Ken Levine",
-   "u": "https://fr.ign.com/ghost-story-ken-levine-project/94983/gta-6-a-offert-une-etincelle-a-toute-lindustrie-selon-le-createur-de-bioshock-et-judas-ken-levine",
-   "img": "https://sm.ign.com/t/ign_fr/news/g/gta-6-has-/gta-6-has-given-a-spark-to-the-whole-industry-says-bioshock_e31m.1200.jpg",
-   "chapeau": "Voici une autre citation de Levine : « Si vous ne prenez pas de risques, le consommateur s’en moque. »",
-   "txt": "",
-   "pub": "2026-12-20T15:33:30+00:00"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc1Z0SXZCSjI5ZkszWVlQeDRwV1FMNE9LRWdlVkRzdHFvUW9IOENZYVVHUk1SeWxuQzdzQ3dmOWtHQm5zMEpYYkhrSDgtSUppTk5pSGtkM05tSG9qb1R3WThmMkstYm9nRmFQbV9qOE0tRVRvQlVFLXVFaVBORFN3NmdGbzZNanByckt4b0kxcEoweFF1RGxxSkZzYWdnMURhc3JFTnN4RGJJTUVZejRvWDZzbWs?oc=5",
@@ -382,6 +360,14 @@
    "cyberleek": true
   },
   {
+   "gn": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWDhyQjE2dkNQV255TXphbUt0aHp6eEdpbGJFQ1MzdGF6OXh6QnFoSVU1RUota0pISThOMThQaG1NTHU3Z01CUVlfUWZPQU1jcTJidUxzQjRLVnNsOWZfeHlkLUR1WjZXblFlYXpRY2s5RzdzdlR3bms5SU11ekp1OVVBdllpWFNzS1l2ZGQ0UVNGZjZDemk4dkRtOVc4RHFkSTYyN3hEcE8?oc=5",
+   "s": "Autonews",
+   "d": "2026-12-20T13:02:00+00:00",
+   "lang": "fr",
+   "t": "Après GTA V, l'Iran interdit aussi GTA VI pour son contenu jugé violent",
+   "erreur": "429 : passage suivant"
+  },
+  {
    "gn": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9GenJlZFprVWJtbFZwempwTHNiUWhtWm1TV1cxRWtxWXZ6ZnFGZHZGY1U4cWtFZ25MZnBUOGFLSEpLSEdvU19FZFl4dmJpZGVpQnJFOW9taU5UbEo2c0VFMmo1NA?oc=5",
    "s": "Bleap",
    "d": "2026-12-20T04:11:16+00:00",
@@ -426,11 +412,7 @@
    "d": "2026-12-19T04:45:49+00:00",
    "lang": "en",
    "t": "New GTA 6 Leak Shows Nudist Gathering",
-   "u": "https://www.imdb.com/news/ni65990303/",
-   "img": "",
-   "chapeau": "",
-   "txt": "",
-   "pub": "",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -439,7 +421,7 @@
    "d": "2026-12-18T18:30:00+00:00",
    "lang": "en",
    "t": "GTA 6 Could Hit PC By March If Sony's DualSense Leak Proves True",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -499,12 +481,8 @@
    "s": "CoinGlass",
    "d": "2026-12-17T16:24:29+00:00",
    "lang": "fr",
-   "t": "Saisonnalité CyberLeek | CYBERLEEK : rendements mensuels et performances annuelles | CoinGlass",
-   "u": "https://www.coinglass.com/fr/currencies/CYBERLEEK/seasonality",
-   "img": "https://cdn.coinglasscdn.com/static/og/coin.png?v=1",
-   "chapeau": "Performance CYBERLEEK sur la même période chaque année, rendements mensuels, moyenne et nombre d'années de hausse pour chaque mois.",
-   "txt": "",
-   "pub": "",
+   "t": "Saisonnalité CyberLeek | CYBERLEEK : rendements mensuels et performances annuelles",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -538,12 +516,8 @@
    "s": "CoinGlass",
    "d": "2026-12-17T06:53:48+00:00",
    "lang": "fr",
-   "t": "Indicateurs CyberLeek | RSI, moyennes mobiles et force vs BTC | CoinGlass",
-   "u": "https://www.coinglass.com/fr/currencies/CYBERLEEK/indicators",
-   "img": "https://cdn.coinglasscdn.com/static/og/coin.png?v=1",
-   "chapeau": "RSI multi-intervalles, position vs moyennes mobiles, force relative et corrélation vs BTC pour CYBERLEEK.",
-   "txt": "",
-   "pub": "",
+   "t": "Indicateurs CyberLeek",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -564,12 +538,8 @@
    "s": "CoinGlass",
    "d": "2026-12-17T01:33:48+00:00",
    "lang": "fr",
-   "t": "Données futures CyberLeek | CYBERLEEK : open interest, taux de financement et liquidations | CoinGlass",
-   "u": "https://www.coinglass.com/fr/currencies/CYBERLEEK/futures",
-   "img": "https://cdn.coinglasscdn.com/static/og/coin.png?v=1",
-   "chapeau": "Open interest futures CYBERLEEK : $666.13 k (0.00% sur 24 h), taux de financement 0.0100%, liquidations 24 h $0.00. Avec ratios long/short et open interest par exchange.",
-   "txt": "",
-   "pub": "",
+   "t": "Données futures CYBERLEEK : open interest, taux de financement, ratio long/short et liquidations",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -591,7 +561,7 @@
    "d": "2026-12-15T23:25:11+00:00",
    "lang": "en",
    "t": "CZ：未来所有硬件钱包都必须采用透明外壳",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -613,7 +583,7 @@
    "d": "2026-12-15T14:23:43+00:00",
    "lang": "en",
    "t": "CYBERLEEK-USD Interactive Stock Chart | CyberLeek USD Stock",
-   "erreur": "HTTP Error 404: Not Found",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -661,7 +631,7 @@
    "d": "2026-12-13T08:00:00+00:00",
    "lang": "fr",
    "t": "Le pirate de GTA 6 condamné à sept ans de prison après avoir attaqué Rockstar Games, Uber et Revolut",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -683,7 +653,7 @@
    "d": "2026-12-10T08:00:00+00:00",
    "lang": "en",
    "t": "Grand Theft Torrent: First Days of the GTA 6 Leak",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -692,7 +662,7 @@
    "d": "2026-12-10T08:00:00+00:00",
    "lang": "en",
    "t": "GTA VI Release Sparks a New Wave of Malware",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
