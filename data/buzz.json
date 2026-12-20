@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-20T10:12:43+01:00",
+  "updated_at": "2026-12-20T12:13:00+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -10644,6 +10644,11 @@
       "at": "2026-12-20T10:12:43+01:00",
       "label": "Passage complet (étapes 1 à 7), Claude Haiku",
       "summary": "0 sujet ajouté. data/x_alertes.json est vide (posts []) et sa dernière maj date du 5 décembre 2026 16:02 UTC : aucune matière X à vérifier, donc aucun sujet X admissible. data/presse.json (maj 20/12 09:05 UTC) : articles de presse sur des joueurs, mais pas de publication sociale identifiée avec url et portée, donc rien retenu. Alerte : la relève horaire de x_alertes.json ne tourne plus depuis le 5 décembre."
+    },
+    {
+      "at": "2026-12-20T12:13:00+01:00",
+      "label": "Passage complet (étapes 1 à 7), Claude Haiku",
+      "summary": "0 sujet ajouté. data/x_alertes.json toujours vide (posts [], dernière maj le 5 décembre 2026 16:02 UTC) : aucune matière X récente. data/presse.json (maj 20/12 11:08 UTC) : articles de presse sans lien vers une publication sociale, donc rien à corroborer. Blocage : la relève horaire de x_alertes.json est arrêtée depuis le 5 décembre."
     }
   ],
   "coverage": {
