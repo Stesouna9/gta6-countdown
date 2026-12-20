@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-20T14:22:25+00:00",
+ "maj": "2026-12-20T14:32:36+00:00",
  "articles": [
   {
    "gn": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN25Pc2ZnYnBIVU9jR3JkWk5MMTNmVlphZjFKQmNqdnBWM09TSnRjTjBnbEdSZE5aMU9QSXMzYl8yRWFoYVNjcmlHRjUxcl8wdkEtSTJST29Ta2lzOEdkczBpc3MwcTVwOTdwU3J3R3pBZGJIQms5MHlscDEtT0ZwUEJrMWdvVlFiNjF2Znc3ZmxYdjBZa25CMg?oc=5",
@@ -43,7 +43,7 @@
    "d": "2026-12-20T13:41:30+00:00",
    "lang": "en",
    "t": "Iran bans GTA 6 sale and distribution over violence, nudity",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc3BtTnYxOV9LZ05ZdTVRd3BoZ0h0LTlXODBpcnVMY2xlMUk5VzE3NWVXbDFwMWJhakhEZ2pLeUgta0FtWWJtOWlVeEpZeXBqc05Ta1FSNGMwSGlHLUZ1WHJ6RXhVdmdCRXh6Zkx1bm5aQjNFOVcyM0FzUTFTWk1WSQ?oc=5",
@@ -287,6 +287,14 @@
    "pub": "2026-12-20T12:00:31+01:00"
   },
   {
+   "gn": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNX2otUEdVcjNtUEN6Ym0zdXBUMmJtR3BIUlpaOEZ5Q3ZuckFKdi1xcnBpS0JobTdDZVRBc29oX0k3VzhkQ3NkVHVjVVpiSFVvT2t2X1dLbVV0VXJ0VGxSMzN4blR3WTQ1cnJRVXp4ZUZtYTMyS2ZmSWJxaHFOdk1XR2REbTYzdXlWNW5lRnFUVGdEdUh3aVN1MmgtbnBuRWc?oc=5",
+   "s": "JeuxVideo.com",
+   "d": "2026-12-20T10:35:52+00:00",
+   "lang": "fr",
+   "t": "SFB 1000 GTA 6 : Où trouver la meilleure moto du jeu ?",
+   "erreur": "HTTP Error 429: Too Many Requests"
+  },
+  {
    "gn": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSlBCM05jVmhOWXJZbk9GbGxkV1VVR04zNXlvMVlpOXhIUExTTVI1a3I0a1ZEODNOWlZ0am9lVEJEcVdMZ0pXVUg5OUlBeldTMTZJZ2h0eEFtanIxTEJnbjF2REpURWN3UDRzUDNTVDRyZDJVUnRxdEYtYlZoV1VsUGNpSWc?oc=5",
    "s": "Univers-Simu.com",
    "d": "2026-12-20T10:31:48+00:00",
@@ -304,7 +312,7 @@
    "d": "2026-12-20T10:06:12+00:00",
    "lang": "fr",
    "t": "\"Une très belle surprise\" : mais que vient faire cette petite commune bretonne dans le jeu GTA 6 ?",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNU2MtbFc2MUlFcTNZYy1uRDFWX1l3bG9ySVU5UVF1M3U1TUVnZ1cwdVk0Y0kydmVXZlQ2aFEyaXpPNG5iM2QySWs4Q3FZSFdza3I4OXROUmpEcUc3ZWtydGNiZURKY0ttbUQydlhJOFdBWHh1RWJ3VXRzdng5TjE1aTk1RnNFZnRvcmxISG1OWU41WlZIRVh2cTV6QzZfN2puX3pWUWhDalM0cVp1OVN6SmtaNHZHRVo3US1aYm1vMThyOV9vLWI4?oc=5",
@@ -324,7 +332,7 @@
    "d": "2026-12-20T09:30:12+00:00",
    "lang": "fr",
    "t": "GTA 6 : Où trouver le chapeau de Red Dead Redemption 2 ?",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiekFVX3lxTE44UUhyT3ZjV1YzMUg2T0U1T3QyMHZZWnZiN0ZFYjA3VUN2OUt6WFdjUC10MGRPYmFicTFpYkRPM192UERlLWx6RWZjUHd6QUJvMUZkQzdsWnlNUXFoYzR4Mng1QXNTQnZyRFBDZ3BSNFFzdmFDQ0NJMGZ3?oc=5",
@@ -339,16 +347,13 @@
    "pub": "2026-12-20T09:09:30+00:00"
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQ3dzbTlBRmZFM19FQ3BoMWdQeTljNndrb25PMElHc2dZcnRiM0h3eVVhX2RuaTVNNXBiSmZ0Y3pPekJUdWNpaEJ2Y016TWFtR0kzN21ncDNFbC1MX25GSzR5WUhBVzA5bWVDMDFBazBoSktXUUdoOENxSkRuejNBSFQzSXBkYXZIVThpRw?oc=5",
-   "s": "Begeek",
-   "d": "2026-12-20T09:00:39+00:00",
-   "lang": "fr",
-   "t": "GTA 6 ne laisse aucune chance à la concurrence musicale",
-   "u": "https://www.begeek.fr/gta-6-ne-laisse-aucune-chance-a-la-concurrence-musicale-444412",
-   "img": "https://www.begeek.fr/wp-content/uploads/2026/12/gta-6-the-album.webp",
-   "chapeau": "La bande-son de GTA 6 vient de décrocher la première place du Billboard 200. Un cap inédit pour un projet lié au jeu vidéo.",
-   "txt": "La bande-son de GTA 6 vient de décrocher la première place du Billboard 200. Un cap inédit pour un projet lié au jeu vidéo.\nIl y a les cartons habituels. Et puis il y a GTA 6 , qui transforme tout ce qu’il touche en événement. Cette fois, ce n’est même plus seulement le jeu qui explose, c’est sa bande-son. GTA 6: The Album s’est hissé à la première place du Billboard 200 , une première absolue pour un projet lié au jeu vidéo.\nLe cap est assez dingue quand on y pense. Aucune soundtrack de jeu vidéo n’avait encore atteint la tête du classement albums américain, et le genre n’avait même jamais réussi à entrer dans le Top 20 auparavant. Là, Billboard place directement GTA 6 : The Album au sommet. Pas un joli score pour la forme, un vrai record.\nBon, ce n’est pas vraiment sorti de nulle part. Le succès de GTA 6 dépasse déjà très largement l’écran.\nNoël approche, ces cadeaux tech numériques évitent le piège du retard GTA 6 : les joueurs ont enfin percé le mystère de l’écran assombri GTA 6 devient moins cher quelques semaines après son lancement Des ventes solides, mais surtout un raz-de-marée en streaming Sur sa première semaine aux États-Unis en novembre dernier, l’album a démarré avec 165.000 unités. Dans le lot, 85.000 viennent de ventes complètes de l’album. Le reste repose sur 80,71 millions d’écoutes à la demande, réparties entre Spotify , Apple Music , Tidal et les autres plateformes de streaming musical.\nRésultat, c’est aussi le projet jeu vidéo le mieux classé de l’histoire de Billboard . GTA 6: The Album a même terminé comme l’album plus streamé sur Spotify . Clairement, on n’est plus dans le clin d’œil marketing.\nIl faut dire que GTA 6 : The Album ne joue pas petit bras. Le disque aligne 34 morceaux originaux signés par des poids lourds comme Dua Lipa , Travis Scott , SZA ou Lana Del Rey . On y trouve aussi Zara Larsson , Jennie de Blackpink , Keith Richards , Morgan Wallen et Pinkpantheress , entre autres.\nA noter qu’une édition deluxe de GTA 6 : The Album avec 23 titres supplémentaires est disponible depuis le 11 décembre 2026.\nCe raz-de-marée musical se comprend encore mieux avec un chiffre. La maison mère Take-Two Interactive a annoncé que GTA 6 avait généré 3,79 milliards de dollars sur sa première journée. Plus que n’importe quel autre produit de divertissement dans l’histoire.\nEt pour cette série, la musique n’a jamais été un simple habillage. Entre les morceaux sous licence et les bandes originales, Grand Theft Auto a toujours traité le son comme une pièce centrale de son identité. Du coup, voir un album complet cartonner à ce point, c’est énorme. Mais franchement, ce n’est même plus une surprise.\nRédacteur sur Begeek.fr depuis 2014, passionné par les jeux vidéo, les séries TV et le cinéma.\nUne erreur dans cet article ? Nous apportons le plus grand soin à chaque article et nous appuyons sur des sources fiables. Personne n'est à l'abri d'une erreur : si vous en repérez une, signalez-la , nous la corrigerons au plus vite.",
-   "pub": "2026-12-20T10:00:39+01:00"
+   "gn": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9GenJlZFprVWJtbFZwempwTHNiUWhtWm1TV1cxRWtxWXZ6ZnFGZHZGY1U4cWtFZ25MZnBUOGFLSEpLSEdvU19FZFl4dmJpZGVpQnJFOW9taU5UbEo2c0VFMmo1NA?oc=5",
+   "s": "Bleap",
+   "d": "2026-12-20T04:11:16+00:00",
+   "lang": "en",
+   "t": "1 EUR to CYBERLEEK - Euro to CyberLeek Live Exchange Rate",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWWVkYXJoYW9NTEVCM1U3WlhWVnNyVEhZUVJybnJiekZ0STVMMnR1NlB3aXNKRGJOR3o3SUF2RmJYVG80UHZQUGhOcjNORXFZdzkwSzJtOUZPOTBlMUJhWjU0NXdFNXZrZWVQLWVDaF9WREtVdEtjNU0wNlNKMkhDYTFiRWJxcV9lX3c?oc=5",
@@ -382,11 +387,7 @@
    "d": "2026-12-19T04:45:49+00:00",
    "lang": "en",
    "t": "New GTA 6 Leak Shows Nudist Gathering",
-   "u": "https://www.imdb.com/news/ni65990303/",
-   "img": "",
-   "chapeau": "",
-   "txt": "",
-   "pub": "",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -395,7 +396,7 @@
    "d": "2026-12-18T18:30:00+00:00",
    "lang": "en",
    "t": "GTA 6 Could Hit PC By March If Sony's DualSense Leak Proves True",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -455,12 +456,8 @@
    "s": "CoinGlass",
    "d": "2026-12-17T16:24:29+00:00",
    "lang": "fr",
-   "t": "Saisonnalité CyberLeek | CYBERLEEK : rendements mensuels et performances annuelles | CoinGlass",
-   "u": "https://www.coinglass.com/fr/currencies/CYBERLEEK/seasonality",
-   "img": "https://cdn.coinglasscdn.com/static/og/coin.png?v=1",
-   "chapeau": "Performance CYBERLEEK sur la même période chaque année, rendements mensuels, moyenne et nombre d'années de hausse pour chaque mois.",
-   "txt": "",
-   "pub": "",
+   "t": "Saisonnalité CyberLeek | CYBERLEEK : rendements mensuels et performances annuelles",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -494,12 +491,8 @@
    "s": "CoinGlass",
    "d": "2026-12-17T06:53:48+00:00",
    "lang": "fr",
-   "t": "Indicateurs CyberLeek | RSI, moyennes mobiles et force vs BTC | CoinGlass",
-   "u": "https://www.coinglass.com/fr/currencies/CYBERLEEK/indicators",
-   "img": "https://cdn.coinglasscdn.com/static/og/coin.png?v=1",
-   "chapeau": "RSI multi-intervalles, position vs moyennes mobiles, force relative et corrélation vs BTC pour CYBERLEEK.",
-   "txt": "",
-   "pub": "",
+   "t": "Indicateurs CyberLeek",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -520,12 +513,8 @@
    "s": "CoinGlass",
    "d": "2026-12-17T01:33:48+00:00",
    "lang": "fr",
-   "t": "Données futures CyberLeek | CYBERLEEK : open interest, taux de financement et liquidations | CoinGlass",
-   "u": "https://www.coinglass.com/fr/currencies/CYBERLEEK/futures",
-   "img": "https://cdn.coinglasscdn.com/static/og/coin.png?v=1",
-   "chapeau": "Open interest futures CYBERLEEK : $666.13 k (0.00% sur 24 h), taux de financement 0.0100%, liquidations 24 h $0.00. Avec ratios long/short et open interest par exchange.",
-   "txt": "",
-   "pub": "",
+   "t": "Données futures CYBERLEEK : open interest, taux de financement, ratio long/short et liquidations",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -547,7 +536,7 @@
    "d": "2026-12-15T23:25:11+00:00",
    "lang": "en",
    "t": "CZ：未来所有硬件钱包都必须采用透明外壳",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -569,7 +558,7 @@
    "d": "2026-12-15T14:23:43+00:00",
    "lang": "en",
    "t": "CYBERLEEK-USD Interactive Stock Chart | CyberLeek USD Stock",
-   "erreur": "HTTP Error 404: Not Found",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -616,12 +605,8 @@
    "s": "FrenchBreaches",
    "d": "2026-12-13T08:00:00+00:00",
    "lang": "fr",
-   "t": "One moment, please...",
-   "u": "https://frenchbreaches.com/blog/le-pirate-de-gta-6-condamne-a-sept-ans-de-prison-apres-avoir-attaque-rockstar-games-uber-et-revolut",
-   "img": "",
-   "chapeau": "",
-   "txt": "",
-   "pub": "",
+   "t": "Le pirate de GTA 6 condamné à sept ans de prison après avoir attaqué Rockstar Games, Uber et Revolut",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -656,7 +641,7 @@
    "d": "2026-12-10T08:00:00+00:00",
    "lang": "en",
    "t": "Grand Theft Torrent: First Days of the GTA 6 Leak",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -665,7 +650,7 @@
    "d": "2026-12-10T08:00:00+00:00",
    "lang": "en",
    "t": "GTA VI Release Sparks a New Wave of Malware",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -692,19 +677,6 @@
    "chapeau": "Fans are in for a twist as rumors swirl about a 2027 GTA Online launch. What’s Rockstar hiding?",
    "txt": "By Angharad Redden Published Dec 10, 2026, 5:43 AM EST Known as 'Cyberpunk 2077's' biggest fan, Angharad is a Welsh games writer who thrives in anything related to digital storytelling. If a video game explores the intricacies and horrors of womanhood, she is there. Thanks to previous work at GAMINGbible, GameByte, The Loadout, Game Luster, Angharad has built a strong understanding of both the digital world and what fans want from it and is eager to share her thoughts and expertise with readers. Sign in to your ScreenRant account It is hard to believe that, after well over a decade and multiple delays, that Grand Theft Auto VI is finally in our hands. With many of us still enjoying the latest Rockstar release, it is easy to forget that many fans are still yet to play due to a lack of PC port . However, on top of that, another major part of Grand Theft Auto is missing, and that is Grand Theft Auto Online .\nFirst launching back in 2013 for PlayStation 3 and Xbox 360, it arrived just two weeks after Grand Theft Auto V 's release, allowing fans to quickly finish up with the main campaign and cause a whole lot of chaos across Los Santos with friends and strangers alike. However, it seems as though there will be a much longer wait for the latest iteration of Grand Theft Auto Online, if a recent report is to be believed.\nAt the time of writing, Rockstar has yet to produce a comment on the timeframe for Grand Theft Auto Online, but we can safely assume that it will be on the way. However, according to a recent report by Kotaku , \"multiple sources\" have revealed that GTA Online will not launch until summer 2027 or later. The report claims that Rockstar plans to begin rolling out the online mode six months after the launch of the main game, and it could also follow the same rollout as Red Dead Online, which originally launched in a beta state.\nIf this report is true, the news is bittersweet to say the least. Whilst it does give us more time to appreciate Grand Theft Auto 6 ' s main campaign, which in itself has hundreds of hours of content to explore, it is unfortunate for those whose favorite part of GTA V was its online mode. However, if anybody is going to pull it off, it is Rockstar, which has proved that a long development period is needed to produce games such as GTA VI.\nNevertheless, over on r/GTA6 , the recent Kotaku report soon reached fans, and with over 460 comments reached in just fourteen hours, it is safe to say that there are many thoughts to be had about a potential six-month wait.\n\"Am I the only one that feels like summer 2027 is still fast?\" One user asked. \"That time will easily fly by for me.\" Another said, \"I personally don’t really care for online, but I’m guessing they are trying to create something huge with it, so let them cook I guess.\"\nAnother user has a theory about some of the more barren areas of Grand Theft Auto VI 's map, sharing, \"So, my theory is they are letting us learn how to rob and getaway from cops in story mode and then in Online, really let loose with some of the places they have in the game. Driving around there are some areas where it’s detailed, but there’s nothing of value there. I’m assuming these are all areas for GTAO . I haven’t played GTA 5 ’s online mode since it first came out, so I can't remember if they did the same there.\"\nOf course, this recent report has not been verified by Rockstar Games and, at the time of writing, Rockstar is still yet to produce a comment on the release date for Grand Theft Auto Online . However, if it is anything like Grand Theft Auto VI, then we are in for a game-changing experience.\n10 /10 Grand Theft Auto 6 Like Follow Followed Action Adventure Systems OpenCritic Reviews Top Critic Avg: 98 /100 Critics Rec: 100% Released November 19, 2026 ESRB Rating Pending - Likely Mature 17+ Developer(s) Rockstar Games Publisher(s) Rockstar Games Engine Rockstar Advanced Game Engine (RAGE) 8 Images Close FX Wiki Wiki",
    "pub": "2026-12-10T10:43:56Z",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSE9FTkFUUmh6cHdaY0RZb2RHRUJCZG1ZSTgxNlEzZDN4Yl9oQ2lkbzQ3ZmJIR1doTUotTDhNYVJYOVRBaFFJa1Z0NE9EZzdkLXQ3amU1SnM0aXk4MnAwZjhlek9DSUtFWjJqS1pkOTQzbk12aWJGaTBQeDgwWWdsckQwSWVlSjZaZkpGTHprZXNwcFQwZllkODJFVGc4Zm5FeUJNUktTODFEY3BHQzFoc0VrTjdPc29KblRseXhKeUlsSHU2SWdYZ2stQjF3OHRvOTVOUl9R?oc=5",
-   "s": "Frandroid",
-   "d": "2026-12-10T08:00:00+00:00",
-   "lang": "fr",
-   "t": "GTA 6 piraté : pour la première fois, le jeu tourne vraiment sur un PC grand public — Frandroid",
-   "u": "https://www.frandroid.com/produits-android/console/3359419_gta-6-pirate-pour-la-premiere-fois-le-jeu-tourne-vraiment-sur-un-pc-grand-public",
-   "img": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/frandroid-logo-gta-vi-sur-e-crans-gaming-frandroid.png?resize=1600,900&key=11916319",
-   "chapeau": "LARP (CNF Build), une couche de compatibilité qui adapte le code Xbox à Windows, est passée en version stable 1.3.0 le 7 décembre. Elle fait tourner la version Xbox piratée de GTA 6 sur PC avec moins de 9 Go de RAM, contre environ 23 Go pour Darner.",
-   "txt": "Depuis la fuite de l’exécutable Xbox de GTA 6, fin novembre, les portages pirates butaient tous sur la mémoire . Sur la console, le processeur et la puce graphique partagent une seule réserve, alors qu’un PC en a deux, comme nous l’expliquions dans notre récit des dix premiers jours .\nLARP, aussi appelé CNF Build, contourne cet obstacle. Sa version stable 1.3.0 est sortie ce mercredi 9 décembre. Pour la première fois depuis la fuite, GTA 6 devient réellement jouable sur un PC de joueur classique , alors que les portages précédents réclamaient une machine hors norme pour une fluidité à peine acceptable. Avec la version 1.3, le jeu est même jouable sur Linux (via Proton).\nLe code du projet est publié sur GitHub sous licence libre GPL. Il ne contient aucun fichier du jeu, que chacun doit fournir lui-même. Cependant cela ne devrait pas empêcher Take Two de faire supprimer le dépôt assez rapidement .\nJeux, manettes, accessoires : les meilleurs cadeaux PlayStation® Voler avec Astro Bot, se balancer dans les rues de New York avec Spider-Man, enfiler les griffes de Wolverine… Les jeux PlayStation Studios sont des cadeaux qui se vivent longtemps. Ajoutez une manette DualSense pour sentir chaque action au bout des doigts : il y en a pour tous les joueurs !\nCôté mémoire, les relevés de la communauté donnent entre 8,6 et 8,9 Go de mémoire vive consommée, contre environ 23 Go à la même période pour Darner, une autre couche de compatibilité concurrente. D’autres ont mesurés jusqu’à 12 Go de VRAM utilisée, sur des scènes plus gourmandes du jeu.\nPour autant, toutes les sources vont dans le même sens : un PC avec 16 Go de RAM peut tenter sa chance, sous Windows comme sous Linux.\nToutes les cartes graphiques ne sont pas compatibles. Il faut une GeForce RTX 20 ou plus récente, ou une Radeon RX 6000 ou plus récente : les GeForce GTX 10 et 16 ne gèrent pas le Shader Model 6.6 qu’exige la couche de compatibilité.\nDans les relevés publiés par des joueurs, une RTX 5070 affiche 40 à 55 images par seconde en 1440p , avec le DLSS en mode Qualité. Une RTX 5090 tient entre 41 et 50 images par seconde en 4K avec le ray tracing, avant génération d’images.\nSur Reddit , un joueur équipé d’une RTX 5090 et d’un Ryzen 7 9800X3D a verrouillé la version 1.2 à 30 images par seconde dans le centre de Vice City, avec environ 12 Go de mémoire vidéo. Même les 0,1 % d’images les plus lentes restent à ce niveau. Il double ensuite la cadence avec la génération d’images, qui ajoute des images artificielles entre les vraies. Sans verrouillage, il obtient 45 à 50 images par seconde.\nCette nouvelle version a beau être la meilleure à ce jour, elle n’est pas parfaite. Certains joueurs relèvent encore des saccades régulières et des retours fréquents au bureau.\nSurtout, le procédé reste illégal, puisqu’il repose sur des fichiers console extraits sans autorisation. Take-Two a déjà fait retirer près de 14 000 dépôts GitHub depuis le 24 novembre par des demandes de retrait pour atteinte au droit d’auteur, sans arrêter la course .\nAttention, l’exécutable proposé n’est pas signé. De nombreux faux sites de téléchargement proposent des versions vérolées du projet Rockstar n’a toujours pas annoncé de date pour la version PC officielle.\nRetrouvez un résumé du meilleur de l’actu tech tous les matins sur WhatsApp , c’est notre nouveau canal de discussion Frandroid que vous pouvez rejoindre dès maintenant !\nPour nous soutenir gratuitement, dites simplement à Google d’ ajouter Frandroid à vos sources préférées en cliquant ici .\nNvidia GeForce RTX 5070 Fiche technique 7/10 Lire le test Infomax 649 € 649,00 € 649 € 649,00 € Meilleur prix Voir l'offre Voir Cdiscount 1 018 , 49 € 1 018,49 € 1 018 , 49 € 1 018,49 € Voir l'offre Voir Fnac 1 019 , 99 € 1 019,99 € 1 019 , 99 € 1 019,99 € Voir l'offre Voir Voir plus d’offres à partir de 649 € 649,00 € Les meilleurs GPU Toutes les cartes graphiques Nvidia Signaler une erreur dans le texte Sources : Larpcnf , GitHub , Reddit Partager\nChef de rubrique actualités. Passionné de hardware PC et de jeux vidéo depuis l'enfance, j'ai aussi testé tous les systèmes de smartphone (Windows Phone était le meilleur).\nCe contenu est bloqué car vous n'avez pas accepté les cookies et autres traceurs. Ce contenu est fourni par Disqus. Pour pouvoir le visualiser, vous devez accepter l'usage étant opéré par Disqus avec vos données qui pourront être utilisées pour les finalités suivantes : vous permettre de visualiser et de partager des contenus avec des médias so",
-   "pub": "2026-12-10T07:46:16+00:00",
    "cyberleek": true
   },
   {
@@ -773,15 +745,6 @@
    "cyberleek": true
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZ3NfbE1veE1kTVdwNnp5amJBcTJ4dGZ4Z1JxVWxFOU43N0Npbk9GUHdkYjJ5Qkt6ZDY2cmdwWloyNHI2UWtaOGxWajc5Y2dQcy1Pd2Nyb01GSmNyWjhnRUs2WlNha0FKLTVCSXg0QzRvSXZWRmg4RzN6VXVTQ0VEeVBkNlQ2UWJnSWRVSnVTd0hJYkdPajhDVWdKbHVIMnRiSnp2djRrNlB5S3E2djRPM1YySkZydjROdi1ONGJrZ05NVVAzWlE2Vw?oc=5",
-   "s": "World Is Small",
-   "d": "2026-11-29T08:00:00+00:00",
-   "lang": "fr",
-   "t": "GTA 6 : la version Xbox complète a fuité, un portage non officiel sur PC est déjà en préparation",
-   "erreur": "HTTP Error 403: Forbidden",
-   "cyberleek": true
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNkZhcmtaQk5nSUItQVRYOGt0SU9LQXhvRFdoaDN3ckFUQ2JGT3NCUnVXdjZHaV8zTy01cU9TQ1prdmpJbmNESTVtV1JfcFlrN29ORlgwZ2tpQlF3NUthR2hpem9reVA2cUFtNm01eFI5LVVFM3pYZXhMRzRaaV9hVzEydXFqSVVaNUtzTW1GUm9jYTJnWlcyY1MxZHlqRzlPQWNGSExuTi10bTV5U1NxWHctZ28ydGREcFZYVGRYMTRnVkpnVGFKN0xrcGxDMkpzaHp5empYUDV5WC1mbmc?oc=5",
    "s": "La Crème Du Gaming",
    "d": "2026-11-28T08:00:00+00:00",
@@ -821,6 +784,24 @@
    "cyberleek": true
   },
   {
+   "gn": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTGw0dHRFWTJZY2hhMVR4MksyTU9rbGtXN2stMW9VdlNFTm1FOG04ZXEyMjF5QmJ6SkxVbFE2bGV6eUVqd28taHJKbXF5RjlaNTk2NU11S1haUVFJRzFYR3lqVkM2UEpKU2tueTVzaGtHbkc1NDFwRlNIVDdIdldfQ09WNE9WQlFJLTN3MDVDMy1WU0dpZHpXRDI5Ty1abEhBZHlhSmdfRU5aY1ZZek5wMlhrMXhiZXEydFprQUNqX3dHQzdUMUpXVTFfNDhsY3lwVExzZFpYSDJ5U2xxZW5kT2lGSk12UWhzV2NRMQ?oc=5",
+   "s": "Frandroid",
+   "d": "2026-11-26T08:00:00+00:00",
+   "lang": "fr",
+   "t": "GTA 6 sur PC : pourquoi cette fuite PS5 et Xbox inquiète pour votre carte graphique",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYWNkbjYwOGotcEtkOHBMZnl4WXludEdQUTdmeHNjNUNqZnZIbkgzNjh4UGNGczZuTjMxRTliVndaNkZXbnhDRFZiRXg0V29BbGx2TG5IbTlDRUhKZFNQVERGU2ZpTURGRDVLaENLZlFjbmpoT0U3dFFHaW1oY1FUZHM0QUlaaElwMUViMkF2a3BkRjVJYTM3dzJQTzg1dWphYXRfaS00TFdzOENadEwwZTFObU80WDE1?oc=5",
+   "s": "Clubic.com",
+   "d": "2026-11-26T08:00:00+00:00",
+   "lang": "fr",
+   "t": "GTA 6 : une fuite détaille les écarts graphiques entre PS5, PS5 Pro et Xbox",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
    "gn": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQRHVJWjExS0R0U0dBSGJfeTEtd2xsQm40dFdmLWF4ZnVvVy0yWjFtZFMxRE5qT0NGdGFWa0lqbU5mdTdQVTdKT1p5amgzdjladU8zR2pndjRfYm9JajRzM0V4X3hWMmlycmVTZ3lTSVBrUWVjcDdnLVBpc3V3S2FfQlJxcW5QOXEzaE04VGVFUlNaZXI5LVR6RVZLWWhHZndEcHBKZnQzeTlHTkNaMVRRTGZSYUFySjhaZmJfSXBvUi13cXQzNXJRMnp1VW5ObktnSVdIUk90dTh1c3ZoUkJ3M0xmd3hUQmFIaEhTQk1EcUxGLTNvbGt0Uk9oRDFfbjNsbl93T2pNandKcTdrRkpiWTZfU3IyMEk?oc=5",
    "s": "La Crème Du Gaming",
    "d": "2026-11-25T08:00:00+00:00",
@@ -831,19 +812,6 @@
    "chapeau": "Quelques heures après la dernière fuite de Cyberleek, des moddeurs font déjà booter GTA 6 sur PC, écran titre et menus à l’appui. Mais derrière ces exploits spectaculaires, que vaut vraiment ce fameux « GTA 6 jouable sur PC » qui affole les réseaux ?",
    "txt": "Quelques heures après la dernière fuite de Cyberleek, des moddeurs font déjà booter GTA 6 sur PC, écran titre et menus à l’appui. Mais derrière ces exploits spectaculaires, que vaut vraiment ce fameux « GTA 6 jouable sur PC » qui affole les réseaux ?\nQuelques heures après la mise en ligne du fichier exécutable Xbox de GTA 6 par le hacker Cyberleek , des moddeurs sont déjà parvenus à lancer le jeu sur PC. Sur certaines configurations, le logo de Rockstar Games apparaît, l’écran titre se charge, puis la séquence de configuration initiale défile comme sur console avant de planter. Pour un titre officiellement limité à la PS5 et à la Xbox Series, la vitesse des progrès surprend même les habitués de la scène modding.\nTout est parti de la fuite d’une build Xbox Series d’environ 209 Go, publiée le 19 novembre, mais inutilisable sur PC sans son exécutable. D’après Notebookcheck, ce dernier a été ajouté quelques jours plus tard, déclenchant une véritable course contre la montre pour faire booter GTA 6 nativement sous Windows. Où en est vraiment ce portage non officiel, et faut-il déjà croire aux vidéos de « GTA 6 jouable sur PC » qui envahissent les réseaux ?\nLa clé, c’est que la version Xbox Series de GTA 6 repose sur une architecture processeur x86-64, la même famille que la majorité des PC de jeu. Les kits de développement Xbox utilisent des API proches de DirectX 12, ce qui réduit la distance technique à parcourir pour Windows. Plutôt que d’émuler entièrement la console, les moddeurs peuvent réécrire une partie des appels système et traduire les shaders pour qu’ils soient acceptés par un GPU PC.\nRésultat : alors qu’au départ le jeu se contentait de lancer l’exécutable avant de crasher immédiatement, Notebookcheck rapporte qu’il passe désormais l’écran de boot et tout l’outil de configuration initiale. Certaines équipes affirment même atteindre la cinématique d’intro autour de 30 à 40 images par seconde, mais aucun monde ouvert jouable et stable n’a été montré de façon crédible.\nUn moddeur mentionne déjà environ 770 Go occupés sur SSD après décompression du dump Xbox et recompilation de plus de 26 000 shaders, ce qui donne une idée du chantier. À ce stade, l’expérience se limite à faire démarrer l’exécutable Xbox, afficher les menus et observer où le jeu plante pour corriger les appels manquants. Aucun installateur simple ni lanceur Windows « prêt à cliquer » n’existe pour le grand public.\nParallèlement, d’autres bidouilles ont consisté à faire tourner GTA 6 via une PS5 en streaming local sur PC, puis à injecter le DLSS 5 de Nvidia . Le DLSS est une technique qui rend le jeu dans une résolution plus basse puis reconstruit une image plus nette, ce qui permet de débloquer le frame rate au‑delà de 30 fps et d’améliorer la fluidité. Mais là encore, on reste dans le domaine de la démonstration technique, pas d’un port PC natif et distribué.\nNotebookcheck estime qu’au rythme actuel, une build PC non officielle pourrait apparaître sur des sites de piratage dans les jours à venir. Cela ne signifie pas pour autant une version stable : la plupart de ces « GTA 6 PC full version » ont toutes les chances d’être des malwares déguisés , capables de voler mots de passe, comptes de jeu ou cryptomonnaies. Juridiquement, télécharger et exécuter ces fichiers reste de toute façon illégal.\nOfficiellement, Rockstar Games et Take-Two Interactive n’ont annoncé aucun port PC de GTA 6 . La seule façon légale d’y jouer sur ordinateur reste le Remote Play ou le cloud depuis sa propre console. Dans le même temps, l’auteur de la fuite se justifie : selon Notebookcheck, Cyberleek affirme « se battre contre les fonctionnalités verrouillées derrière des paywalls et les 20 dollars facturés en plus pour l’Ultimate Edition », tout en utilisant un memecoin $CYBERLEEK pour financer son projet, sans le rendre obligatoire pour accéder aux fichiers. Rockstar chercherait activement à l’identifier par des moyens juridiques, pour l’instant sans succès.\nAu final, oui, GTA 6 boote déjà sur certains PC de moddeurs, ce qui est un signal fort sur la proximité technique entre Xbox Series et Windows. Mais non, il n’existe toujours pas de « GTA 6 jouable sur PC » accessible, fiable et sûr pour le joueur lambda. Pour l’instant, le feuilleton profite surtout aux passionnés de reverse engineering et aux cybercriminels à l’affût des plus impatients.",
    "pub": "2026-11-25T06:30:00+00:00",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOelRpczB4VzBqM1A3TVFMTXVIVzI2YjlDeWFxN29tS0VLSUI2aTRST1h0UTlsbXIxUzZLMGFoV0Jia0VvSHNFaEJ1Wk5hbmJ0MDBfMEVQYXBGamtUNkNJVUwtRXp6cDFoYzl1UGhIcXpWOGNWeVp3Zkt1bWZ2TEZFbXFmNmZYOEhhY0VEX3RhOTN2cEZP?oc=5",
-   "s": "Journal du Geek",
-   "d": "2026-11-25T08:00:00+00:00",
-   "lang": "fr",
-   "t": "GTA 6 sur PC : la version pirate baisse les voiles",
-   "u": "https://www.journaldugeek.com/2026/11/25/gta-6-sur-pc-la-version-pirate-baisse-les-voiles/",
-   "img": "https://www.journaldugeek.com/app/uploads/2026/11/Grand-Theft-Auto-VI_20261118001447_-1600x900.jpg",
-   "chapeau": "Une semaine après la sortie sur consoles, des bidouilleurs du monde entier essaient de faire tourner GTA 6 sur PC.",
-   "txt": "Une semaine après la sortie sur consoles, des bidouilleurs du monde entier essaient de faire tourner GTA 6 sur PC.\nGTA 6 est sorti le 19 novembre sur PS5 et Xbox Series et, comme d’habitude avec Rockstar, les joueurs PC restent sur le quai . Il n’y a ni annonce ni date officielle, juste une rumeur de source anonyme qui évoque un lancement début 2027 . Une partie de la communauté n’a pourtant aucune envie d’attendre, et elle dispose d’une base de travail inespérée avec une version Xbox du jeu qui circule sur Internet depuis le jour même de la sortie.\nTout part de Cyberleek, un groupe de hackers qui tourne autour de Rockstar depuis des mois. Le 19 novembre, il a partagé via BitTorrent un fichier d’environ 209 Go, présenté comme une version de développement Xbox Series , mais sans l’exécutable principal. Cyberleek a d’abord conditionné la sortie de l’exécutable à la valorisation de son propre jeton crypto, avec un objectif de 15 millions de dollars. Le lundi 23 novembre vers 16 h, le groupe a finalement publié l’exécutable manquant.\nSi cette version Xbox intéresse autant les moddeurs, c’est que le processeur de la Xbox Series appartient à la même famille x 86-64 que celui des PC. Pas besoin d’un émulateur gourmand, on peut faire tourner le code du jeu presque tel quel et se contenter de remplacer ce qui appartient à la console.\nEnviron trois heures après la publication de l’exécutable, des moddeurs affirmaient déjà faire tourner le jeu sous Windows, même s’il ne dépassait pas les écrans de réglages et de mentions légales. Pour décortiquer le code, ils se sont aidés de l’IA qui code pour eux, dont Claude d’Anthropic.\nDepuis, un projet a pris la tête. VIctory a atteint le monde du jeu en une cinquantaine de secondes sur une Radeon RX 6700 XT et affiche le titre de la première mission. La scène reste en grande partie plongée dans le noir, mais la première cinématique se lance avec le son. Par contre, chaque image prend entre 0,5 et 1,8 seconde à s’afficher, et le projet n’a été testé que sur un seul PC. Son concurrent XCL fait à peu près jeu égal, puisque des testeurs le voient passer les menus et faire apparaître piétons et véhicules, alors que l’écran n’affiche que l’icône de chargement.\nLe projet le plus médiatisé n’aura pas vu ce stade. Leonida était mené par NotRexed et son Discord comptait environ 179 000 membres et son dépôt GitHub plus de 32 000 étoiles. Les deux ont récemment disparu. Sur X, NotRexed a lâché un « I quit guys. I’m sorry ». Il accuse Rockstar d’avoir fait fermer le serveur, mais il évoque aussi la pression de ses études, du sport et des gens qui se plaignaient sur Discord. Le contexte juridique, lui, est tendu : en août, Take-Two avait demandé à un tribunal fédéral de New York des assignations visant Microsoft et Discord pour identifier les membres de Cyberleek. Le code survit malgré tout, puisque plus de 3 000 copies et sauvegardes du projet existent.\nNon, pas aujourd’hui. Aucune version jouable n’existe, et aucune n’a été vérifiée de façon indépendante. Il faut surtout se méfier des liens qui promettent le contraire, car de faux sites Cyberleek diffusent des logiciels malveillants ou réclament des paiements en crypto . Le volet légal compte aussi, puisqu’en France, utiliser une copie sans l’autorisation de l’auteur est passible de 3 ans de prison et 300 000 € d’amende.\nL’exploit technique est réel, et on ne serait pas surpris de voir le jeu tourner correctement d’ici quelques semaines. Mais même dans ce cas, il s’agira d’une version de développement volée et probablement bancale. Le vrai enjeu se trouve plutôt du côté de Rockstar, qui aurait tout intérêt à accélérer l’arrivée de sa version officielle.",
-   "pub": "2026-11-25T11:04:23+00:00",
    "cyberleek": true
   }
  ]
