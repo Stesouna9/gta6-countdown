@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-20T19:18:35+00:00",
+ "maj": "2026-12-20T19:38:48+00:00",
  "articles": [
   {
    "gn": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPejJvZjdNOW9qMEprNHNfVmFkRzNPeDRoOVhVSGZxOF9RTF9ZNEVTZUVqZnNrelhfdGNSM2dvN2dmUzZEYkxWVDJoc1FIeVU3aWxway1KR0p5SHVFeFRlUkFYVERWV0VuNENtTWxmZ0JuT3VuYXBrZnI5Z3RPYjhja0FYOWVZVVVuX2hSd00wendRRmJvdE4xeEtCXzlrcUVqNDl3aFNLb2s1dFpGVVY3em4tTmJBRVktQm5MSDZ4MHhjY19tREtfbkVKRnd0UkF6a3FTRHV2bi1yTXdZNmVhajVUcTc1M19yVjVFa3ZiZ2ZtcDQ?oc=5",
@@ -7,7 +7,7 @@
    "d": "2026-12-20T19:10:12+00:00",
    "lang": "fr",
    "t": "La dépendance à GTA 6 fait des ravages : le tournage de cette série retardé à cause de cet acteur de 49 ans accro au jeu",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "HTTP Error 429: Too Many Requests"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTVRTUjNra2xSVUhLLVZlVFBqR3BzRkZ6Z3EtSUl2YmJjdy14Y3JMU21sRnEwSUNPdkM2T0tYdUp3LXc4b3pkeGpIelFJUnFzRGMwX05NS09wZm0zT1FmTnJYaU94UkFxSFdsdUlzSno1bFkzdHRmcUJ2YlFGWHNrRA?oc=5",
@@ -22,12 +22,20 @@
    "pub": "2026-12-20T19:00:18Z"
   },
   {
+   "gn": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOOW5LTTg3TUlHMDY4ZmJBMHY2bEJwS2J4RlE4QXdCSzdFcFFOU2REWHlHVUFJZkc4eThXbHVPOUtGMkFPeHRXc01pMEpacjR6dGR2dmlEOUpiN21JX2tObmRhcVhHRmU4MDRDNy14VVJnU1lYRHB2OXdGdGNkb1FhaVJiRWx6YjVXcEc1RG9ZVnJNTF8zZU43LVY5WG5reHNfRkdya3VCMlVVcHRSVWpzUHRZazNKUjFEZzNXSUdaZmROR2lnRWhhdENsaUl0dw?oc=5",
+   "s": "Orange Actualités",
+   "d": "2026-12-20T18:38:37+00:00",
+   "lang": "fr",
+   "t": "GTA 6 : l'Iran interdit le jeu en raison de ses scènes de violence et de nudité",
+   "erreur": "429 : passage suivant"
+  },
+  {
    "gn": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xS3JiMkpFMjZVaTZhcWNaaXZsQ0s0SGp3V0ZjNjduN2RQMzVyTlJRU1lNNlM5YlhhMWR2YkF1QzlVQnRYQUhNZWtDMmpHQkRCNGtoYnA5ZEJ2OW93c1YwV0VoUmV1MlFadkN2R3NDaHB1Vm9tX1haSC15ZVUzZw?oc=5",
    "s": "destroy all fanboys!",
    "d": "2026-12-20T18:36:28+00:00",
    "lang": "en",
    "t": "GTA 6 Still Holds 55% of Playtime, Open World Data Shows",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNLWVMWnFoY3NXemxrX0p6OHVEQWpZZlZ0Q0I0VGZxM2Z2d3hwTkdlTk43a1Znbm5rR3ZMZERRN1ZFYnR4cFNFeVd2SG5UcUw3SUlJMVFGTVhMT1lEMTJkTVIyWVZEalMtRDhXYTlkUVRDWS04MG9DWHFzZkJJX1hwSU8wRnNmQW5SNFRxWVR2WlltZUVCbTZiaE9oV0lWeVBWVWc?oc=5",
@@ -35,7 +43,7 @@
    "d": "2026-12-20T18:18:10+00:00",
    "lang": "fr",
    "t": "12 missions en coopération pour le mode en ligne trouvées dans les fichiers de GTA 6",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hSjl1TU5Cc3htU1J1VWNMMEZ4LWZfald6NndmYjl0LWVxTzRNU1hnQUxPZ2VuQnFRU0tpY3l0RlRULUxON0I4c3R2QTF1OW5ZanJhdVBfYVF1VUxuYmhEZUN0OHlRcXd2ZEN2Wg?oc=5",
@@ -47,7 +55,8 @@
    "img": "https://pro-gamer.fr/wp-content/uploads/2026/12/gta-6-online-leak-crossplay-lingots-or-fr.webp",
    "chapeau": "Un datamine viral de GTA 6 Online évoque crossplay PS5-Xbox, lingots d'or et 12 missions coop. Analyse des fichiers packs.rpf, du GDK Xbox et des doutes.",
    "txt": "Un mois tout juste après le lancement solo de Grand Theft Auto VI sur PS5 et Xbox Series X|S, un prétendu datamine des fichiers Xbox agite les forums Reddit ce 20 décembre 2026. Crossplay entre consoles, lingots d’or façon Red Dead Online et 12 missions coopératives dès le départ : la liste fait saliver, mais un passage rapide par la documentation technique de Microsoft calme vite l’emballement.\nRockstar Games n’a encore livré aucune feuille de route officielle pour le volet multijoueur, que les derniers échos industriels placent plutôt à l’horizon de l’été 2027 pour GTA 6 Online . Entre vrais résidus d’archives et interprétations très rapides, il convient de trier ce qui repose sur du concret de ce qui sent le montage opportuniste.\nLes informations qui circulent aujourd’hui sur Reddit (notamment sur r/GamingLeaksAndRumours et r/GTA6unmoderated) proviennent d’une analyse communautaire attribuée à une version Xbox Series de GTA 6 . Les auteurs du partage assurent avoir isolé plusieurs blocs de configuration liés à l’infrastructure multijoueur, à l’économie et aux modes de jeu.\nSur le papier, le tableau dessine une refonte complète par rapport au vieux GTA Online de 2013. Quatre chantiers majeurs ressortent des extraits publiés en ligne :\nUn point technique mérite davantage d’attention que les promesses de lingots d’or : le dump mentionne un basculement hors de l’architecture peer-to-peer (P2P) historique de Rockstar vers les services Xbox Gaming Services de Microsoft. Sur l’ancien GTA Online , le modèle P2P a longtemps exposé l’adresse IP des joueurs dans chaque session publique, facilitant les déconnexions forcées, les attaques DDoS et les abus de moddeurs.\nMigrer le matchmaking et l’anti-triche vers une couche serveur mieux encadrée changerait radicalement la stabilité des lobbies et la protection des joueurs consoles comme streamers. Tant que Rockstar n’a pas confirmé la disparition totale du P2P sur ses futurs serveurs, sécuriser sa connexion réseau reste le premier réflexe à garder en tête sur les jeux en ligne très exposés.\nProtéger sa connexion gaming avec NordVPN (Lien partenaire) →\nC’est ici que le vernis technique du leak commence à se fissurer. En vérifiant les quatre chaînes brandies comme preuve du crossplay PS5-Xbox dans la documentation officielle du Microsoft Game Development Kit (GDK) , on s’aperçoit qu’il ne s’agit pas de code spécifique à Rockstar Games.\nCommunicateDuringCrossNetworkPlay correspond en réalité à une constante standard de l’énumération XblPrivacySetting (valeur 30) des API Xbox Services. De la même façon, CrossNetworkUserMustBeFriend appartient à l’énumération système XblPermissionDenyReason (valeur 12), définie dans les en-têtes réseau standards du GDK pour gérer les règles de confidentialité Xbox Live.\nAutrement dit, compiler un jeu avec les bibliothèques réseau Xbox actuelles fait apparaître ces symboles dans les binaires sans que le studio ait forcément activé le crossplay. Historiquement, Rockstar a toujours cloisonné les écosystèmes PlayStation et Xbox sur GTA Online comme sur Red Dead Online .\nLe reste de la fuite a déjà essuyé plusieurs démentis au sein même des fils Reddit qui l’ont popularisée. L’entrée #314 de data.rpf , présentée au départ comme la pièce maîtresse contenant toute la configuration multijoueur, a depuis été corrigée par d’autres fouilleurs : elle renverrait en réalité à un fichier PSO de châssis de véhicule.\nDe nombreux utilisateurs pointent aussi une formulation suspecte autour des « Gold Bars », jugeant que ce copier-coller de la monnaie de Red Dead Online ressemble davantage à une extrapolation ou à un texte partiellement généré par IA qu’à une vraie capture de fichiers vérifiables. Aucune preuve reproductible d’extraction complète n’accompagne pour l’instant ces affirmations.\nSi vous comptez surtout profiter de la campagne solo de Vice City et Leonida en attendant les annonces officielles sur le multijoueur, notre fiche dédiée pour acheter GTA 6 au meilleur prix suit les tarifs consoles en temps réel.\nCôté code, j’ai souri dès que j’ai vu CommunicateDuringCrossNetworkPlay brandi comme un scoop exclusif de Rockstar. Quand on compile un jeu sur Xbox Series avec le GDK de Microsoft, ces énumérations de confidentialité traînent dans les en-têtes réseau par défaut, même sur des titres qui ne verront jamais une seule partie crossplay de leur vie.\nJe serais pourtant la première ravie si Rockstar cassait enfin le mur entre PS5 et Xbox Series pour réunir nos esco",
-   "pub": "2026-12-20T17:44:49+00:00"
+   "pub": "2026-12-20T17:44:49+00:00",
+   "cyberleek": true
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQXBwMjRIemxWekRjUDNrUEhnWW5VYUFLUElVU3MyRm10V3k5TmQ4VE03Yi1HQVJKcDVFN1R5UUFjRkZYR2lwVE84MVZTVlVpbFJpbDhCT0h5bUpDVVhGMFJ6ajNGMTdZTnNidWJ6MnpneUlIYUU3X3JYV0F2YVYyZ0p1eDNUQ19xWUVtZ1QwUURITmNDMlJjU3YzYTc1TmtCa0dpOQ?oc=5",
@@ -134,16 +143,12 @@
    "pub": "2026-12-20T18:03:12+01:00"
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSUmJsT0FTQzIzZFdMT0otOFE5Rk1aaUlXejdRNFA4VzRhM1VWeHFmSElWSjRiekpmQkN6ZkRXOGloS1h4N3A2SEI2aUxweWNyLWozMndHTnUtZ2tlQ21KT3VRdw?oc=5",
-   "s": "www.svg.com",
+   "gn": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB3QnRtTGdqRml3TTc1WXJKazVXZl9mZGFOUGNFbm81cWgyOXdXazVLeTN4Rl83eUJCMHF1SHh5d0NiSmpVN1VQWnlZaENuZXBGaWt0R1F4cE9LaWtQdHAtOHdmbXhKM3Z4U1ZZX1hhUnYza2JHUUZRdEVOOA?oc=5",
+   "s": "Yahoo Tech",
    "d": "2026-12-20T17:00:00+00:00",
    "lang": "en",
-   "t": "5 Best GTA 6 Side Missions (And How To Find Them) - SVG",
-   "u": "https://www.svg.com/2346289/gta-6-best-side-missions/",
-   "img": "https://www.svg.com/img/gallery/5-best-gta-6-side-missions-and-how-to-find-them/l-intro-1797259112.jpg",
-   "chapeau": "Some of the best \"GTA 6\" side missions include helping Kyle with crop dusting and investigating aliens. See why and where to find them in this list.",
-   "txt": "Rockstar Games Keep up with SVG: Add to favorites \"Grand Theft Auto 6\" is a truly massive game, and not just in terms of the map size. The latest installment in Rockstar Games' hugely popular franchise is packed with extra stuff to keep players busy when they're not working their way through the sprawling main narrative.\nFor one thing, \"GTA 6\" has plenty of side activities , including racing and underwater treasure hunts. Otherwise, the major changes to how NPCs work in \"GTA 6\" make the age-old pastime of unleashing criminal carnage on the virtual denizens of Leonida more of a pleasure than it's ever been. Then, there are the side missions.\nThe main narrative in \"GTA 6\" is Rockstar's take on the Bonnie and Clyde story. It sees co-protagonists Jason Duval and Lucia Caminos work their way up through the criminal underworld of Leonida in an attempt to make something of themselves and regain custody of their child. But Rockstar has made sure to cram in a bunch of side missions that, while technically not necessary to complete the game, offer some of the best experiences in \"GTA 6.\"\nIn fact, a lot of the so-called side missions feel just as engaging and important as the main story missions. As such, we've gone and rounded up the best \"GTA 6\" side missions so you can make sure you experience everything the game has to offer.\nRockstar Games Of all the chapters in \"GTA 6,\" Chapter 2 is probably the strangest. Some truly weird stuff goes on in Kelly County, where Jason Duval and Lucia Caminos escape to lay low after the tumultuous events that cap off Chapter 1. But there's nothing quite as out of this world as the UFO missions, which will have you investigating extraterrestrial activity in Leonida, uncovering proof of alien life.\nTo start this particular side quest, you simply need to drive north from the Starlet Motel East of Port Gellhorn at night. On your drive, you should notice an abandoned car with its headlights still on by the side of the road. Follow the path in front of the car, and you'll be led through the woods to a clearing where a woman is being held in the tractor beam of a UFO. Follow the prompts to complete this section.\nAfter this, you need to head back to your motel and go to sleep, where you'll experience a dream. Once it's over, you need to find the location from your dream — a radio tower located North of Key Lento and above Shoeless Keys. We won't spoil what's inside, but it's one of the coolest discoveries in the whole game. It also rewards you with a permanent increase to maximum Health, Stamina, and Focus, so make sure to take both Lucia and Jason to the final mission so they both benefit from the stat upgrade.\nRockstar Games \"GTA 6\" Chapter 1 ends with a twist that essentially results in Lucia Caminos and Jason Duval hiding out in the town of Port Gellhorn on the Western edge of Leonida. This is one of the most detailed locations in the game, and it happens to have several of the best side missions.\nArguably the best of these is the Port Gellhorn serial killer mission, which doesn't actually show up unless you do some investigating of your own. When you first arrive in town at the start of Chapter 2, you'll notice missing posters for three locals in the Starlet Motel lobby. Turns out you can help track them down. But in order to do so, you're going to need to explore the abandoned hangar opposite Moses Watkins' auto shop in Port Gellhorn.\nThis is the building with the curved roof that sits to the right of the Burnout Scooters shop. The main door is locked, but if you walk around the right side of the building, you'll find a small hole in the wall through which you can crawl (a coyote should guide you to the right spot, and you can use focus mode to more quickly identify it). Once inside, you'll find pictures of the missing people alongside images of certain Port Gellhorn locations. From here, it's up to you to investigate those locations, where grizzly discoveries await.\nThere are a few twists to this side mission, which otherwise has some genuinely creepy moments (exploring the aforementioned abandoned hangar being one). It's also one of the few side missions that doesn't appear on your map unless you do some investigating, adding an extra element of mystery and intrigue to the whole thing.\nRockstar Games Bigfoot has been associated with the Grand Theft Auto games ever since rumors emerged of the cryptid stalking the San Andreas wilderness in 2004's \"GTA: San Andreas\" (that was one viral gaming st",
-   "pub": "2026-12-20T17:00:00+00:00"
+   "t": "5 Best GTA 6 Side Missions (And How To Find Them)",
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNV3JxckhVcHJUSW5nSGotOXdHWWpKTlhUVDNzeUh0cURnRGhBMFhtV2pIZm1qZl9PVjFPUnQ0U2VPaU51Ql9JMlhkaDAtMXJMOHdhUjdEUV9BeEhiZTFMT3BVLXhUZjdjRmlqakhlMDVRMUpqTDlnbWdCWTBCLU02OFc1S0RKQURyQWgwSnVSRV9TblBjTzNBM2Q0U0FpUk9lRTFScF9IX0UwZkpJd1lpX2VNQ09ZQTRIMG9vVHZiME5iSC1MZGpNa3pMSGk?oc=5",
@@ -237,11 +242,7 @@
    "d": "2026-12-20T15:38:01+00:00",
    "lang": "fr",
    "t": "GTA 6 a \"offert une étincelle à toute l'industrie\" selon le créateur de BioShock et Judas Ken Levine",
-   "u": "https://fr.ign.com/ghost-story-ken-levine-project/94983/gta-6-a-offert-une-etincelle-a-toute-lindustrie-selon-le-createur-de-bioshock-et-judas-ken-levine",
-   "img": "https://sm.ign.com/t/ign_fr/news/g/gta-6-has-/gta-6-has-given-a-spark-to-the-whole-industry-says-bioshock_e31m.1200.jpg",
-   "chapeau": "Voici une autre citation de Levine : « Si vous ne prenez pas de risques, le consommateur s’en moque. »",
-   "txt": "",
-   "pub": "2026-12-20T15:33:30+00:00"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc1Z0SXZCSjI5ZkszWVlQeDRwV1FMNE9LRWdlVkRzdHFvUW9IOENZYVVHUk1SeWxuQzdzQ3dmOWtHQm5zMEpYYkhrSDgtSUppTk5pSGtkM05tSG9qb1R3WThmMkstYm9nRmFQbV9qOE0tRVRvQlVFLXVFaVBORFN3NmdGbzZNanByckt4b0kxcEoweFF1RGxxSkZzYWdnMURhc3JFTnN4RGJJTUVZejRvWDZzbWs?oc=5",
@@ -353,18 +354,6 @@
    "pub": "2026-12-20T14:02:00+01:00"
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZkZHUzc5YmZmT1A2WF9NT2ttanhkczBmTzNsdDlGX1dJU1JnZ0Y0SVcxOGhwd3RJeGVTOWR5d2FDd3RsMWVseG5JQ1pfa2wydGZZSHpEZUdLT0ZWSlF3bl84VnE1ZGhKUEtuS05JSlNGOWpKa1RxaGJaY3QwQzRNbW41RWJ2eVJiMXNOZ1dGZXE0dWp1dHVtd3VBN18?oc=5",
-   "s": "Begeek",
-   "d": "2026-12-20T13:00:50+00:00",
-   "lang": "fr",
-   "t": "GTA 6 : les fans vont plus vite que Rockstar Games pour le portage PC",
-   "u": "https://www.begeek.fr/gta-6-les-fans-vont-plus-vite-que-rockstar-games-pour-le-portage-pc-444419",
-   "img": "https://www.begeek.fr/wp-content/uploads/2026/06/gta-6.webp.webp",
-   "chapeau": "Des fans font déjà tourner GTA 6 sur PC via des ports non officiels, avec des mods absurdes. De quoi mettre Rockstar et Take-Two sous pression.",
-   "txt": "Des fans font déjà tourner GTA 6 sur PC via des ports non officiels, avec des mods absurdes. De quoi mettre Rockstar et Take-Two sous pression.\nMoins d’un mois. C’est le temps qu’il a fallu pour voir GTA 6 tourner sur PC via des portages non officiels, puis se faire envahir par des mods qui ressemblent déjà à un labo sous caféine. Pour Rockstar Games , le problème n’est plus théorique.\nTout est parti d’une build Xbox mis en circulation par Cyberleek avec son exécutable. Pour les bidouilleurs, c’était la pièce manquante. Ensuite, la machine s’est emballée, notamment avec l’aide d’outils de code dopés à l’IA.\nAu départ, ces versions faisaient un peu prototype sale. Ça tournait mal, l’image n’avait pas le rendu qui fait de GTA 6 une claque technique, et on voyait bien qu’on était loin d’un vrai port propre. Mais ça n’a pas duré longtemps. Et c’est là que ça devient franchement impressionnant.\nCertains de ces ports fans tournent désormais très bien. Suivant la configuration, les réglages et la version installée, on parle de performances comparables à celles de la PS5 , parfois même meilleures, avec des builds capables d’atteindre les 60 FPS sans frame generation.\nEncore plus fou, quelques versions proposent déjà davantage d’options que le jeu commercialisé sur console. Bon, on reste sur du bricolage ultra non officiel. Mais du bricolage qui commence à avoir des muscles.\nGTA 6 : cette nouvelle astuce permet de faire exploser son compte en banque GTA 6 ne laisse aucune chance à la concurrence musicale Noël approche, ces cadeaux tech numériques évitent le piège du retard Mais les mods sont déjà complètement hors contrôle Là, on retrouve l’énergie des grandes années de GTA 5 sur PC, sauf que tout va beaucoup plus vite. Des créateurs ont intégré des danses et emotes de Fortnite , et les PNJ proches de Jason ou Lucia se mettent à les imiter. Résultat, un flash mob géant en plein monde ouvert.\nOn voit aussi passer des scènes avec des ennemis de Minecraft , des vaisseaux de Star Wars et d’autres ajouts du même genre. Et le mod le plus frustrant, clairement, c’est peut-être celui qui ajoute l’achat de maisons et l’adoption d’animaux. Une douzaine d’habitations à acheter, décorer et modifier, plus un chien qui vit avec vous. Oui, même ça.\nDes gens bricolent aussi du multijoueur et du web-swinging. Bref, c’est déjà le chaos créatif total.\nRockstar Games et Take-Two Interactive auraient commencé à envoyer des retraits DMCA pour faire disparaître certains portages et mods. Le souci, c’est la vitesse de propagation. Le truc circule partout, tout le temps, et ça ressemble déjà à un tube de dentifrice impossible à refermer.\nDes joueurs prévoient même de faire toute l’aventure comme ça. Pendant ce temps, d’autres finissent déjà le jeu sur ces versions, avec mods et meilleures performances à la clé. La vraie question, maintenant, c’est la suite. Est-ce que cette pression va pousser Rockstar Games à accélérer son vrai port PC de GTA 6 ?\nEt pour les autres éditeurs, le message est assez brutal. Si le plus gros jeu du moment peut être porté aussi vite par des fans, personne ne doit dormir très tranquille.\nRédacteur sur Begeek.fr depuis 2014, passionné par les jeux vidéo, les séries TV et le cinéma.\nUne erreur dans cet article ? Nous apportons le plus grand soin à chaque article et nous appuyons sur des sources fiables. Personne n'est à l'abri d'une erreur : si vous en repérez une, signalez-la , nous la corrigerons au plus vite.",
-   "pub": "2026-12-20T14:00:50+01:00"
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9GenJlZFprVWJtbFZwempwTHNiUWhtWm1TV1cxRWtxWXZ6ZnFGZHZGY1U4cWtFZ25MZnBUOGFLSEpLSEdvU19FZFl4dmJpZGVpQnJFOW9taU5UbEo2c0VFMmo1NA?oc=5",
    "s": "Bleap",
    "d": "2026-12-20T04:11:16+00:00",
@@ -409,11 +398,7 @@
    "d": "2026-12-19T04:45:49+00:00",
    "lang": "en",
    "t": "New GTA 6 Leak Shows Nudist Gathering",
-   "u": "https://www.imdb.com/news/ni65990303/",
-   "img": "",
-   "chapeau": "",
-   "txt": "",
-   "pub": "",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -422,7 +407,7 @@
    "d": "2026-12-18T18:30:00+00:00",
    "lang": "en",
    "t": "GTA 6 Could Hit PC By March If Sony's DualSense Leak Proves True",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -482,12 +467,8 @@
    "s": "CoinGlass",
    "d": "2026-12-17T16:24:29+00:00",
    "lang": "fr",
-   "t": "Saisonnalité CyberLeek | CYBERLEEK : rendements mensuels et performances annuelles | CoinGlass",
-   "u": "https://www.coinglass.com/fr/currencies/CYBERLEEK/seasonality",
-   "img": "https://cdn.coinglasscdn.com/static/og/coin.png?v=1",
-   "chapeau": "Performance CYBERLEEK sur la même période chaque année, rendements mensuels, moyenne et nombre d'années de hausse pour chaque mois.",
-   "txt": "",
-   "pub": "",
+   "t": "Saisonnalité CyberLeek | CYBERLEEK : rendements mensuels et performances annuelles",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -521,12 +502,8 @@
    "s": "CoinGlass",
    "d": "2026-12-17T06:53:48+00:00",
    "lang": "fr",
-   "t": "Indicateurs CyberLeek | RSI, moyennes mobiles et force vs BTC | CoinGlass",
-   "u": "https://www.coinglass.com/fr/currencies/CYBERLEEK/indicators",
-   "img": "https://cdn.coinglasscdn.com/static/og/coin.png?v=1",
-   "chapeau": "RSI multi-intervalles, position vs moyennes mobiles, force relative et corrélation vs BTC pour CYBERLEEK.",
-   "txt": "",
-   "pub": "",
+   "t": "Indicateurs CyberLeek",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -547,12 +524,8 @@
    "s": "CoinGlass",
    "d": "2026-12-17T01:33:48+00:00",
    "lang": "fr",
-   "t": "Données futures CyberLeek | CYBERLEEK : open interest, taux de financement et liquidations | CoinGlass",
-   "u": "https://www.coinglass.com/fr/currencies/CYBERLEEK/futures",
-   "img": "https://cdn.coinglasscdn.com/static/og/coin.png?v=1",
-   "chapeau": "Open interest futures CYBERLEEK : $666.13 k (0.00% sur 24 h), taux de financement 0.0100%, liquidations 24 h $0.00. Avec ratios long/short et open interest par exchange.",
-   "txt": "",
-   "pub": "",
+   "t": "Données futures CYBERLEEK : open interest, taux de financement, ratio long/short et liquidations",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -574,7 +547,7 @@
    "d": "2026-12-15T23:25:11+00:00",
    "lang": "en",
    "t": "CZ：未来所有硬件钱包都必须采用透明外壳",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -596,7 +569,7 @@
    "d": "2026-12-15T14:23:43+00:00",
    "lang": "en",
    "t": "CYBERLEEK-USD Interactive Stock Chart | CyberLeek USD Stock",
-   "erreur": "HTTP Error 404: Not Found",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -644,7 +617,7 @@
    "d": "2026-12-13T08:00:00+00:00",
    "lang": "fr",
    "t": "Le pirate de GTA 6 condamné à sept ans de prison après avoir attaqué Rockstar Games, Uber et Revolut",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -679,7 +652,7 @@
    "d": "2026-12-10T08:00:00+00:00",
    "lang": "en",
    "t": "Grand Theft Torrent: First Days of the GTA 6 Leak",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -688,7 +661,7 @@
    "d": "2026-12-10T08:00:00+00:00",
    "lang": "en",
    "t": "GTA VI Release Sparks a New Wave of Malware",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
