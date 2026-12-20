@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-20T20:12:40+01:00",
+  "updated_at": "2026-12-20T22:12:32+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -10674,6 +10674,11 @@
       "at": "2026-12-20T20:12:40+01:00",
       "label": "Passage complet (étapes 1 à 7), Claude Haiku",
       "summary": "0 sujet ajouté. data/x_alertes.json est vide (posts: [], dernière maj le 5 décembre 2026 à 16:02 UTC) : aucune matière X nouvelle, source X à relancer. data/presse.json (maj 20/12 18:57 UTC) ne contient que de la presse sans publication sociale d’origine (ex. interdiction iranienne, NPC Hunt, Leonida) : hors périmètre du Buzz, non retenu."
+    },
+    {
+      "at": "2026-12-20T22:12:32+01:00",
+      "label": "Passage complet (étapes 1 à 7), Claude Haiku",
+      "summary": "0 sujet ajouté. data/x_alertes.json reste vide (posts: [], dernière maj le 5 décembre 2026) : aucune matière X à reprendre, relevé X à relancer. data/presse.json (maj 20/12 ~20 h UTC) ne contient que de la presse sans publication sociale d’origine (Rockstar relayé par presse, interdiction en Iran, Game Awards, crossplay du leak) : rien retenu, pas de post X ou Rockstar vérifiable."
     }
   ],
   "coverage": {
