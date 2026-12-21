@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-22T00:12:28+01:00",
+  "updated_at": "2026-12-22T00:13:39+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -8175,6 +8175,11 @@
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-22T00:13:39+01:00",
+      "label": "Veille GTA 6",
+      "summary": "Newswire Rockstar, recherches publiques X/Instagram/TikTok et presse vérifiés. Aucune publication sociale nouvelle admissible avec source originale et vraie image contrôlable ; data/x_alertes.json vide depuis le 5 décembre. Sources sociales directes non exhaustives dans les résultats accessibles ; aucun ancien contenu repris."
+    },
     {
       "at": "2026-12-21T16:14:30+01:00",
       "label": "Veille permanente · recherche et vérification",
