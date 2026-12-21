@@ -1,13 +1,21 @@
 {
- "maj": "2026-12-21T08:13:10+00:00",
+ "maj": "2026-12-21T08:33:26+00:00",
  "articles": [
+  {
+   "gn": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5pZ2ktLWRhdWFkb3ZWeXBlZlJLOFVIQ2Z1bXdWRUtfVlRTeDdwZVQzV0lfeFlRbHVUdjJmVE96XzNMWGVvQVdZbVR3U2VIdVc4MVN0MVpJR0xFelJoZ0I3eEp3MjFhdVUzME1mNV9PSkNrZFR1dTJwZEozSQ?oc=5",
+   "s": "Gameblog",
+   "d": "2026-12-21T08:24:17+00:00",
+   "lang": "fr",
+   "t": "GTA 6 pourrait avoir des DLC après sa sortie, voici 3 lieux où ils pourraient se passer",
+   "erreur": "HTTP Error 429: Too Many Requests"
+  },
   {
    "gn": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYlo2eVpCU2hkZkU0ZUUzVUR6ZXFpT0c2bkVWZzdjTmVEMXlyLWNCYjhVeTVsdkZnRzVCdm9yVmZOMF85ZzVCWVdxeTVrSlFseklQX1dRams5cVpEQ0RQRVdlTmZ5VE8wN2Zhclk4bm52akVoemtpLXF6SG1lX2VzMklPV3h5SnMzT05kVU04b3lJWWV1TlNaMjBOMFBXWkpWT3hiYmtrTVRwaVJBaG5NUFZxbFpJM0UxRTE0RkxSYnAxWDA?oc=5",
    "s": "PhonAndroid",
    "d": "2026-12-21T08:01:08+00:00",
    "lang": "fr",
    "t": "GTA 6 Online va beaucoup changer par rapport à GTA 5 Online, pour le meilleur et pour le pire",
-   "erreur": "HTTP Error 429: Too Many Requests"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPM0otcE1GbURwTUdZRVVLbmd6ZzFNSnAtVzUycjkyb3lNMDJBZlYyYzVOc25nb0JCcFRnQUhtR3lpMnF1akNZdnFOTkVrTklVb3Y0ZWVpeDltU2FQNG5mTl9kSXBWYmtVRXFxd25MQzhDWXNNd3RNRHdtRmYyZEdBR25pS193RGdRdVRKMEhvT0dzNTFTRE43czAxU2Z6TXFxV2JkZ0I2eEJCUks3TmhObWtsZnBnQnlwTlJhUkVxd2ZwanNHRFpBNGo4d2xGaTZ0NmVDTXk2YmY?oc=5",
@@ -48,6 +56,15 @@
    "chapeau": "The reported GTA VI Xbox identifiers match documented Xbox privacy tools, but they do not verify PS5–Xbox crossplay or shared multiplayer sessions.",
    "txt": "Rockstar lists November 19, 2026, as the launch date for Grand Theft Auto VI and identifies PS5 and Xbox Series X|S as its release platforms. Its launch announcement and platform support page establish where the game is available; they don’t announce shared multiplayer sessions, an online feature list, or a launch date for a GTA VI online mode. The new development is a claim about what’s in the Xbox build, not a change in what players on either console can do.\nWindows Report noted that readers had pointed to Microsoft’s Game Development Kit, or GDK, as an alternative explanation for the finding. Microsoft Learn goes further than showing vaguely similar terminology: it documents the exact spellings cited in the post. The four names have distinct roles, and the difference between them is what makes the friends-only interpretation particularly shaky.\nThose definitions come from Microsoft’s privacy and permissions overview and its reference pages for XblPrivacySetting and XblPermissionDenyReason . They establish that the names are part of the Xbox development environment. They don’t establish how the names reached the file Roro describes, whether GTA VI calls the associated functions, or whether the reported executable contains the identifiers at all. A documented name is independently verifiable; its presence and role in a specific game build are separate claims.\nThe last entry is the easiest to misread. CrossNetworkUserMustBeFriend sounds like it might label a lobby option: flip a switch and only friends from other platforms can join. In Microsoft’s documentation, it instead explains why a requested interaction was denied under a privacy setting. And CommunicateDuringCrossNetworkPlay concerns whether communication is permitted, not whether a matchmaker can put two platforms together. Neither identifier names PlayStation, describes a GTA menu, or says which activity a player could join.\nMicrosoft’s Xbox certification guidance makes this distinction concrete. It tells titles that support communication between Xbox and non-Xbox players to check the relevant permissions before allowing it. The guidance distinguishes communication with everyone on another network from communication with in-game friends. Joining an activity and accepting invitations across supported platforms are covered separately. That’s a better way to read the datamine than treating every occurrence of cross-network as another vote for shared lobbies.\nImagine an Xbox player whose privacy preference allows voice and text with in-game friends on other networks. In a title that supports mixed-platform matchmaking, that player could share a session with a stranger from another network without being allowed to chat with them. The privacy setting would explain the quiet lobby, not determine who got into it. Conversely, allowing communication with everyone outside Xbox would not make a title support a platform that its multiplayer service doesn’t already permit. These are examples of the distinction Microsoft documents, not descriptions of GTA VI behavior.\nThat separation also puts the practical benefit in focus. A group split between PS5 and Xbox might care first about sending an invite and joining the same private session. Someone who mostly plays with strangers might care more about whether public matchmaking pulls from both consoles. Those are different questions, and a useful announcement would answer both rather than simply promise “crossplay.” The four reported names don’t distinguish between those possibilities, and the post provides no demonstration of either one working.\nThe existing Grand Theft Auto Online offers a useful Windows comparison. Rockstar’s support documentation for the Xbox app on PC explicitly uses the term cross-network play for sessions involving different PC storefronts or launchers , including the Xbox app, Steam, Epic Games Launcher, and Rockstar Games Launcher. The same page says PC players cannot play with console players. In other words, an Xbox-branded app and a Rockstar guide mentioning cross-network play can coexist without an Xbox console being part of the session. That’s documented behavior for the existing GTA Online, not a clue about the sequel.\nThere’s a practical check here if the rumor sent you into the settings for the existing game. Rockstar documents the following path for GTA Online through the Xbox app on Windows , if you’re unable to enter multiplayer and want to allow it:\nThe expected result, if a blocked permis",
    "pub": "2026-12-21T02:39:12-05:00"
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOb3RXQWNEdFlXYkxDYXl4NzN5cElSZ1pldl83WTI1Y2JDbDZkX0ItXzh6OG81V3JEQWJITkNKYnJkbThjT0hwQ01LLVVZMl9WUXJncjdLTjhUd3ktSEVCUURGSU5yRHZiRFg4T19sTWZPMnRfcUJCVkh2bU5RWnlXT3cyc2w5a2Zlc1J6cTUwYmd6S1BMbUFYX2JMSXozZnZjN0cya0dBVG5CRGo5WmlITnN6cV9wY2FsNkU4dTdPczFqRjZVLWVublV3SWhaSVFVb0Nla05QMFlxWXZyM01Bb0pQcUN0dFN1eHZJ0gHwAUFVX3lxTE1rWFktQl96amd3Y2lwZFVkUTJiZE9mNUdnU0ZfX3NXQTlTWVBKd0Vqc0llUmppMTRyYkV1VUZKQkFRZVFKV0s5WWtVbzhoaXJoZGRuTlU1amVmeDB6ZzVwOG1oR002WEptajFSaF9NOTFiRTctbDFSSXRjTmc4WF9jSnBwYjdmeVBWRTBaNnNfUVo0VmRUSmFrZUN6MWc1T2hZbzVHVlNvTVF3TFFSQVhaWXdCbWdQUVVFMVZXak90QlVxNjhnRzlPdEE5eVFMUEoxdjFkYm9saWppbkhscFQtMDhFVUFoQ1ZCYi1qVEdsNQ?oc=5",
+   "s": "The Times of India",
+   "d": "2026-12-21T07:15:00+00:00",
+   "lang": "en",
+   "t": "GTA 6 Online Leak: Cross-play, co-op missions, and premium currency explained",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbEdZZ1RYYWVyRk5LRmU4QTR3bG96VmVzdXItZ0U5Z3ppckNJQnBpMGxXeEpqd0dmS2dnUkg4bVA3Q1p3dTN2Rk1wV0VfM3VYTXNFYVhVV3J4MVpIYXNQcHRyR2hmdUJNakVvZk1ncnVHVTRSNGFiaUhFQmt5bm5hY1RndnhHUQ?oc=5",
@@ -170,6 +187,15 @@
    "pub": "2026-12-21T04:29:45.975+00:00"
   },
   {
+   "gn": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96YUVKNG9OdE9vYWdxdzFhTFM4Ri13MFo3c1NrVVZmUTJRYkVpdWYtbDZGYXczZl90ZWFGR1NERmNid3ZHVTlOejdkR1c1UXNpamVxQzZHOXhoRTd3VEZ2LWNFQTI2Z9IBa0FVX3lxTFBlMWRxU2JOTkszWWdkOG5IQ1VZV1ZKTFN3M25YczlmVmc4ZmtDS28zUnY2M1lpLXAzSG9Db2hmakVVSHVkM3d4LUM2QkdrSkgxdlJqMmoxYy1EakF0c2ViX0VaTFRpd1o1WU9V?oc=5",
+   "s": "Beebom",
+   "d": "2026-12-21T04:21:28+00:00",
+   "lang": "en",
+   "t": "Massive GTA 6 Online Leak Reveals Cross-Play, Co-op Missions, and a New Premium Currency",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
    "gn": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9TeDdub1F1Y284UFN4Wjd3dzUwR2F1aVQ3ZWtRZ1Y0RFFSaE9YVUxPWTNXLTVQaHhqQnJxREdkOGpLclRiTEplMWgweXZ5MndtbmV1a0tEX2EyY0t6LUxsb0xpdVFJeDk0SU1SS0p6bWdFcTJCLWlhc1MyT18?oc=5",
    "s": "destroy all fanboys!",
    "d": "2026-12-21T03:51:31+00:00",
@@ -238,6 +264,15 @@
    "pub": ""
   },
   {
+   "gn": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxSjAwc29RNDdJV1RWZllLWWRJTzFuVXNpSXl2TVJ5LXNNcFRQQWpZUzdvam8xXzJia21EWEtsUXBsRkJ6NF9FcVp6Sjk1YkJXY1hHMU0zMVBJUnBieHloNUc2Z3pmRWlWMzlkNF93?oc=5",
+   "s": "ScreenRant",
+   "d": "2026-12-21T01:57:00+00:00",
+   "lang": "en",
+   "t": "GTA 6 Online Leak Teases Multiplayer Feature Fans Have Wanted For Years",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
    "gn": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOT3hMLVkzVkYwdEdYTVlRQmM5RENxWEM1RTlkTXhhYUZDSEdsOEt2eEJPcThJdlNYa3F4Y1Vkd3haLUo4RGhnX3l4bF9uMC1yVXdwRUEzSHB0UXZMQ3FaRUJSRjhPY0FpajVfNk9oenhNQUF1ckQ5UkdZeUQ1bjQzd29jT3lIemsyM0k3NmFaQVYxeV9xLTNocmN0TThFR0EzOTF5ODV2VkpxM2ZSeVptbm5qLXA5QTRxalVRUy1OeFc0dXVLSUpMOER2MS12cld1SDdmaXJlRFc?oc=5",
    "s": "Chaos Reign",
    "d": "2026-12-21T00:36:07+00:00",
@@ -288,12 +323,30 @@
    "cyberleek": true
   },
   {
+   "gn": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONVY0aUZveGdpdk1oWVVBa0JzeWl0NnJqMjFHbFlITU0tTXdLcERiRVNNZlAwcFlyc2ZPZ3pDeGpVY3BCbUgxVHhCOVBFYmlxNGpvUEc5bHpveEJ1aGNacjZ4SmtqOEJqNG1vd1dTZjJRcXlnYjVOem00eHFWTXdJZVhKbW1JMUt3?oc=5",
+   "s": "shattered.io",
+   "d": "2026-12-20T20:58:20+00:00",
+   "lang": "en",
+   "t": "GTA 6 Crossplay Rumor: 1 Datamine, 0 Rockstar Confirmations",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
    "gn": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONW50YUYtVDczakZtRFpyNjZGZDZoNUY4ZVVVdEhJQVFmeW1mSzFlbzZTNkpsdm5IdlNaQWpseENkTnR2WTVUTUZYTW1JODJRMHRIZ2xvdm8wTkxSd0sycXgzQVBUUjd2bW8teXcwMm1sTGRJYjlrQXcxMm4zLWRyZTJsNlFaMDFGaE5ZUURDZzhwdS1rdGNvV3hwdHg0aGM?oc=5",
    "s": "EGW.News",
    "d": "2026-12-20T20:24:31+00:00",
    "lang": "fr",
    "t": "Une nouvelle fuite révèle des détails sur GTA 6 Online: cross-play, Gold Bars, gameplay et plus encore",
    "erreur": "429 : passage suivant"
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcHFERkVWbFM0cGo1SDhya2hfNktkMVRnQ3ZwSzh1eTVQMzQ2OHdSNmhyR25uRmEtQmxzQTIyV2FyeUdycVBoamFrSWxISW5BX01CdmFTMEVJV2FaUU1xay1Ma2xKblQwUkNtN2FRZTI5d2l4WDhIeDVMdnVIOUZtazU0Y2t3Z09pbS1XRWJwZHE?oc=5",
+   "s": "Digital Trends",
+   "d": "2026-12-20T20:16:45+00:00",
+   "lang": "en",
+   "t": "GTA 6 Online leak suggests Rockstar has big plans for multiplayer and monetization",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcHhVX285aHhFVTJhTFZPLUJwcnFPSUFmN3R1SldORW9Md0cyTm1CNGtrWGpTNkkwZnVZWk52SVdGZktQYUliTjdCNVZPcmt6OXlIOHpRSHVLVnh2V1ltbi0yclhkRi1sTFViTmt2S0xmVTE5Q0dPLXJVNl9Wd1BWNFIwVHFzT09CVHRSd2xPVUEzN3V0UVRjX2hxVTV4ajNqaUpaaGRTOA?oc=5",
@@ -308,14 +361,6 @@
    "pub": "2026-12-20T22:15:25+02:00"
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPejJvZjdNOW9qMEprNHNfVmFkRzNPeDRoOVhVSGZxOF9RTF9ZNEVTZUVqZnNrelhfdGNSM2dvN2dmUzZEYkxWVDJoc1FIeVU3aWxway1KR0p5SHVFeFRlUkFYVERWV0VuNENtTWxmZ0JuT3VuYXBrZnI5Z3RPYjhja0FYOWVZVVVuX2hSd00wendRRmJvdE4xeEtCXzlrcUVqNDl3aFNLb2s1dFpGVVY3em4tTmJBRVktQm5MSDZ4MHhjY19tREtfbkVKRnd0UkF6a3FTRHV2bi1yTXdZNmVhajVUcTc1M19yVjVFa3ZiZ2ZtcDQ?oc=5",
-   "s": "JeuxVideo.com",
-   "d": "2026-12-20T19:10:12+00:00",
-   "lang": "fr",
-   "t": "La dépendance à GTA 6 fait des ravages : le tournage de cette série retardé à cause de cet acteur de 49 ans accro au jeu",
-   "erreur": "429 : passage suivant"
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hSjl1TU5Cc3htU1J1VWNMMEZ4LWZfald6NndmYjl0LWVxTzRNU1hnQUxPZ2VuQnFRU0tpY3l0RlRULUxON0I4c3R2QTF1OW5ZanJhdVBfYVF1VUxuYmhEZUN0OHlRcXd2ZEN2Wg?oc=5",
    "s": "pro-gamer.fr",
    "d": "2026-12-20T18:05:29+00:00",
@@ -326,6 +371,42 @@
    "chapeau": "Un datamine viral de GTA 6 Online évoque crossplay PS5-Xbox, lingots d'or et 12 missions coop. Analyse des fichiers packs.rpf, du GDK Xbox et des doutes.",
    "txt": "Un mois tout juste après le lancement solo de Grand Theft Auto VI sur PS5 et Xbox Series X|S, un prétendu datamine des fichiers Xbox agite les forums Reddit ce 20 décembre 2026. Crossplay entre consoles, lingots d’or façon Red Dead Online et 12 missions coopératives dès le départ : la liste fait saliver, mais un passage rapide par la documentation technique de Microsoft calme vite l’emballement.\nRockstar Games n’a encore livré aucune feuille de route officielle pour le volet multijoueur, que les derniers échos industriels placent plutôt à l’horizon de l’été 2027 pour GTA 6 Online . Entre vrais résidus d’archives et interprétations très rapides, il convient de trier ce qui repose sur du concret de ce qui sent le montage opportuniste.\nLes informations qui circulent aujourd’hui sur Reddit (notamment sur r/GamingLeaksAndRumours et r/GTA6unmoderated) proviennent d’une analyse communautaire attribuée à une version Xbox Series de GTA 6 . Les auteurs du partage assurent avoir isolé plusieurs blocs de configuration liés à l’infrastructure multijoueur, à l’économie et aux modes de jeu.\nSur le papier, le tableau dessine une refonte complète par rapport au vieux GTA Online de 2013. Quatre chantiers majeurs ressortent des extraits publiés en ligne :\nUn point technique mérite davantage d’attention que les promesses de lingots d’or : le dump mentionne un basculement hors de l’architecture peer-to-peer (P2P) historique de Rockstar vers les services Xbox Gaming Services de Microsoft. Sur l’ancien GTA Online , le modèle P2P a longtemps exposé l’adresse IP des joueurs dans chaque session publique, facilitant les déconnexions forcées, les attaques DDoS et les abus de moddeurs.\nMigrer le matchmaking et l’anti-triche vers une couche serveur mieux encadrée changerait radicalement la stabilité des lobbies et la protection des joueurs consoles comme streamers. Tant que Rockstar n’a pas confirmé la disparition totale du P2P sur ses futurs serveurs, sécuriser sa connexion réseau reste le premier réflexe à garder en tête sur les jeux en ligne très exposés.\nProtéger sa connexion gaming avec NordVPN (Lien partenaire) →\nC’est ici que le vernis technique du leak commence à se fissurer. En vérifiant les quatre chaînes brandies comme preuve du crossplay PS5-Xbox dans la documentation officielle du Microsoft Game Development Kit (GDK) , on s’aperçoit qu’il ne s’agit pas de code spécifique à Rockstar Games.\nCommunicateDuringCrossNetworkPlay correspond en réalité à une constante standard de l’énumération XblPrivacySetting (valeur 30) des API Xbox Services. De la même façon, CrossNetworkUserMustBeFriend appartient à l’énumération système XblPermissionDenyReason (valeur 12), définie dans les en-têtes réseau standards du GDK pour gérer les règles de confidentialité Xbox Live.\nAutrement dit, compiler un jeu avec les bibliothèques réseau Xbox actuelles fait apparaître ces symboles dans les binaires sans que le studio ait forcément activé le crossplay. Historiquement, Rockstar a toujours cloisonné les écosystèmes PlayStation et Xbox sur GTA Online comme sur Red Dead Online .\nLe reste de la fuite a déjà essuyé plusieurs démentis au sein même des fils Reddit qui l’ont popularisée. L’entrée #314 de data.rpf , présentée au départ comme la pièce maîtresse contenant toute la configuration multijoueur, a depuis été corrigée par d’autres fouilleurs : elle renverrait en réalité à un fichier PSO de châssis de véhicule.\nDe nombreux utilisateurs pointent aussi une formulation suspecte autour des « Gold Bars », jugeant que ce copier-coller de la monnaie de Red Dead Online ressemble davantage à une extrapolation ou à un texte partiellement généré par IA qu’à une vraie capture de fichiers vérifiables. Aucune preuve reproductible d’extraction complète n’accompagne pour l’instant ces affirmations.\nSi vous comptez surtout profiter de la campagne solo de Vice City et Leonida en attendant les annonces officielles sur le multijoueur, notre fiche dédiée pour acheter GTA 6 au meilleur prix suit les tarifs consoles en temps réel.\nCôté code, j’ai souri dès que j’ai vu CommunicateDuringCrossNetworkPlay brandi comme un scoop exclusif de Rockstar. Quand on compile un jeu sur Xbox Series avec le GDK de Microsoft, ces énumérations de confidentialité traînent dans les en-têtes réseau par défaut, même sur des titres qui ne verront jamais une seule partie crossplay de leur vie.\nJe serais pourtant la première ravie si Rockstar cassait enfin le mur entre PS5 et Xbox Series pour réunir nos esco",
    "pub": "2026-12-20T17:44:49+00:00",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNV3JxckhVcHJUSW5nSGotOXdHWWpKTlhUVDNzeUh0cURnRGhBMFhtV2pIZm1qZl9PVjFPUnQ0U2VPaU51Ql9JMlhkaDAtMXJMOHdhUjdEUV9BeEhiZTFMT3BVLXhUZjdjRmlqakhlMDVRMUpqTDlnbWdCWTBCLU02OFc1S0RKQURyQWgwSnVSRV9TblBjTzNBM2Q0U0FpUk9lRTFScF9IX0UwZkpJd1lpX2VNQ09ZQTRIMG9vVHZiME5iSC1MZGpNa3pMSGk?oc=5",
+   "s": "Notebookcheck",
+   "d": "2026-12-20T16:59:00+00:00",
+   "lang": "en",
+   "t": "GTA 6 Online leak includes PS5 Xbox crossplay, gambling, and subscription on release date",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10cHV4a2Q2UmZlNnl2SzJwX3E4aE9mOGRvX3NXS2p2eUZxWUdCNVdXS291dEhvMXlzOTdwUTZIM2J5ck4tcEVLVnJ6eUJGbVVwYXJQamV6VTBSNkZIRHlQQ2xFRnRaQVZtWEszSmppendoamc?oc=5",
+   "s": "OpenCritic",
+   "d": "2026-12-20T15:39:24+00:00",
+   "lang": "en",
+   "t": "New GTA 6 Online Details Leaked",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wWnZPUEE1R3dTZHZkMEFNMUJKY2Mtbzk1Mk94cG5OV29oSzFHV2VTNnNITDFqN0M3RloyZXRuVHZTdV9CR0lJbjdEY20xZUdZcHhrRjZrT1A1UUhObHMyQ2dPV1A3OXhTMGc0NkxPTXdrbFZ4UUFiVFRTR1FSdw?oc=5",
+   "s": "VICE",
+   "d": "2026-12-20T15:10:16+00:00",
+   "lang": "en",
+   "t": "GTA 6 Online Crossplay Between PS5 and Xbox Rumored in Alleged Datamine",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc3BtTnYxOV9LZ05ZdTVRd3BoZ0h0LTlXODBpcnVMY2xlMUk5VzE3NWVXbDFwMWJhakhEZ2pLeUgta0FtWWJtOWlVeEpZeXBqc05Ta1FSNGMwSGlHLUZ1WHJ6RXhVdmdCRXh6Zkx1bm5aQjNFOVcyM0FzUTFTWk1WSQ?oc=5",
+   "s": "VICE",
+   "d": "2026-12-20T13:17:50+00:00",
+   "lang": "en",
+   "t": "GTA 6 PC Release Date Rumor Surfaces Over PS5 Controller Leak",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -365,6 +446,60 @@
    "chapeau": "Check the live rate for 1 CYBERLEEK to SOL. Convert CyberLeek to Solana with Bleap, see how much SOL you'll get, and trade with zero fees in the app.",
    "txt": "Card Cashback Trade Savings Brazilian account Tools Compare cards Explore crypto Blog Events About us Careers Legal EN 1 CYBERLEEK to SOL 1 CyberLeek converts to 0.000010924 Solana Live rate CYBERLEEK SOL CYBERLEEK to SOL Historical Price 1 SOL = 91,541.14 CYBERLEEK\nMarket Cap $471.91K Circulating Supply 729.85M CYBERLEEK Max Supply 1,000M CYBERLEEK 24h Volume $1M Market Cap $35.14B Circulating Supply 595.91M SOL Max Supply No data yet 24h Volume $1.90B Convert CYBERLEEK to SOL The CYBERLEEK/SOL rate today is the live price between CyberLeek and Solana. In the tables below you can see common conversions from CyberLeek to Solana, and from Solana to CyberLeek.\nSOL is the native cryptocurrency of the Solana blockchain, a high-performance network designed for decentralized applications and crypto-assets. SOL is used to pay for transaction fees, for staking to… See more\nUse a bank account or transfer from your self-custody wallets\nSwap CyberLeek for Solana, and 2000+ other tokens, without a trading fee.\nYou keep control of your crypto in your own self-custodial wallet.\nSpend your crypto with the Bleap card and get up to 20% cashback.\nSolana is a digital asset that can be traded, transferred, and stored using blockchain-based or digital financial infrastructure.\nDigital assets represent value in digital form and may serve different purposes depending on their design. Some enable payments or decentralized applications, while others represent tokenized versions of traditional financial assets.\nYou can buy Solana (SOL) on digital asset trading platforms that support the asset.\nPlatforms such as Bleap allow users to buy digital assets in one place with no fees.\nWith Bleap, users can access digital asset markets while maintaining control of their funds through a non-custodial MPC wallet and can also use a connected Mastercard card to spend assets globally.\nBlockchain networks maintain a decentralized ledger that records transactions and ensures the security and integrity of digital assets.\nDifferent networks can support different functionalities, such as payments, smart contracts, or tokenized assets.\nCirculating supply refers to the number of tokens currently available and actively trading in the market.\nThis metric is often used to calculate the market capitalization of a digital asset.\nThe highest recorded price of Solana (SOL) was $293.31 , reached on Jan 19, 2025 .\nThe all-time high represents the highest price the asset has ever reached in its trading history. This metric helps provide context about previous market peaks and long-term price performance, allowing users to compare the current price with historical highs.\nThe lowest recorded price of Solana was $0.5008 , reached on May 11, 2020 .\nThe all-time low represents the lowest price observed since the asset began trading publicly.\nTracking historical lows helps illustrate how the asset’s value has evolved over time.\nThe value of Solana is determined by supply and demand in digital asset markets.\nSeveral factors can influence demand for a digital asset, including its use cases, adoption, market liquidity, technological development, and broader market conditions.\nBecause digital asset markets operate globally, prices can change continuously.\nDigital assets like Solana can be stored in digital asset wallets.\nWallets allow users to securely hold and manage their assets, send transactions, and interact with blockchain networks.\nSome wallets are custodial, meaning a platform manages the keys, while others are non-custodial, allowing users to control their own private keys and assets directly.\nImportant: Trading features available in the Bleap app are not regulated under MiCA and do not benefit from MiCA investor protections. Learn more\nAccess to tokenized real-world assets like xStocks, ETFs, and Gold is strictly prohibited for users in the US, UK, and other restricted regions. By using Bleap, you confirm you are eligible to trade these products and understand the risks involved in decentralized markets.\nPreStocks provide economic exposure only to private companies and confer no ownership, voting, dividend, or other legal rights, and are not affiliated with or endorsed by the referenced companies. Access is prohibited for US persons and other ineligible regions; these are high-risk instruments with no guaranteed secondary-market liquidity and may result in total loss of funds.",
    "pub": "",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBMdlp0WXBqY0Z1ZVlndHQ0VDRMMVRVNm9hVkdEZmc3akNNbkd2QlVtUTJHMEh5QlUxVU8tTEUyelNCZWl1LTdWV1FZM1UxQQ?oc=5",
+   "s": "IMDb",
+   "d": "2026-12-19T04:45:49+00:00",
+   "lang": "en",
+   "t": "New GTA 6 Leak Shows Nudist Gathering",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBva0FJZUlBVml1QzRHTnRWRkNuZXFyMjNkclViYTFoX2pNTmhtS2FpTS1mT3BLR0Rzb1VVUnV6bXNhLTZLOFBaLWJtX0ZYaXY5VUlXZzBWQUhrLXRyQXhMcGMxMDNKVFU?oc=5",
+   "s": "HotHardware",
+   "d": "2026-12-18T18:30:00+00:00",
+   "lang": "en",
+   "t": "GTA 6 Could Hit PC By March If Sony's DualSense Leak Proves True",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNHR4ck1xb1ZVTWwzc1UwZXhXeDBUWEZHd0RVdFp5elV0c09ZV2lzM2lEbEsxQVhKVUM2cWc0bjdtNHE2NzQ2WkhqZGVTczBrVGljeUNTa0ZPZGd1SzZZcW1CYk14R3N0YUxlYU1lUHB4WkVsTWNLRW42R29GUG5KXzc3SEFtaklPeHpfMWR1b3BkNk45?oc=5",
+   "s": "shattered.io",
+   "d": "2026-12-18T15:14:46+00:00",
+   "lang": "en",
+   "t": "GTA 6 Lucia Leak Outfit: 3 Items, $37 for 2 Pieces",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUDFEaUVWaHVXZGNUaWVidE5RZWtPX3kyVExSSnJQbklGREdHT0lmUzZDbnR5QVBwUHFUY2h0SzhYenpjXy04U0FobFB6UEV6cUNvX3JMY3RfWHFheVdsYW1wbVQ1R3FXMXJ2czVJaGk5bFBWSVhubDh4d251SWZOUFpiRkJ1RXdfbGxj?oc=5",
+   "s": "NeoTeo",
+   "d": "2026-12-18T09:03:25+00:00",
+   "lang": "en",
+   "t": "GTA 6 leaks: Verified incidents and download risks",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVEMyaEtlQXI3QUNIc01pZW1tU2JpTVEyZWZGWEFnZUIzRjBYTUtTdVdVTEtnM0dfS3E3Wl9HaGxHd3l1dFhzV3lPZWRla2xfdWtCRHZDQXV3MnRVMlY5dnVWZWNMZGdmUXIwMlpZaGlvWUFHeGpDVFhrNFpQWU02eFRVZGszZU11Y183bEdDX244blNwYlpkbW5FTE5ZNlJSRTA2OWRJSElNdWhEZDRwQVljUEZxajRWemJ4dw?oc=5",
+   "s": "Notebookcheck",
+   "d": "2026-12-18T02:16:00+00:00",
+   "lang": "en",
+   "t": "DualSense PC marketing rumored to launch with GTA 6 port release in Q1 2027",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPY3p0MjhhdDRBZE5oZktUUTk3Y3ltNnFkajFzemJtSndjaTlxdVp4VEFhWkNrYjBFMDJrVFpJa3ZMTW1aZWtuNkxrQjU3Y3VkdThkbGxpckxyZ2dwcUpyV2xOTFBSWkNybmIyUzNwNG1WSzJsbWl0NFNyUW1TcnUyX1htWmF6VUJIYVJEakRUOGQ0WnprQ1VvUmZ5OTNSaGNrbm92ekFuQTk2clhwQjJZV1VyeHA3b01Ld3JDVVI1UkpNZw?oc=5",
+   "s": "Notebookcheck",
+   "d": "2026-12-17T22:50:00+00:00",
+   "lang": "en",
+   "t": "Sony touts PS5 console reliability after reports of GTA 6 bricking PlayStations",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -602,141 +737,6 @@
    "chapeau": "Ca travaille dur.",
    "txt": "Take-Two semble s’attaquer aux nombreux portages de GTA 6 sur PC actuellement en cours de développement, suite à la publication présumée par Cyberleek d’une version Xbox non autorisée du jeu. Cette semaine, Cyberleek aurait publié le fichier exécutable de la version Xbox incomplète de GTA 6 qu’il aurait divulguée la semaine précédente, déclenchant ainsi une course au sein de la communauté des développeurs amateurs pour porter cette version sur PC. Il existe même un site web qui recense les différentes tentatives visant à recompiler, émuler ou porter sur PC la version Xbox Series qui a fait l’objet d’une fuite.",
    "pub": "2026-11-25T17:55:57+00:00",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM0hoSGcyUFZId0dTWlM3M1NmUkoyRWtFY2d1QzJ0ejBoM2tNalBUWjJuSGlTd281Q2xaSklBdTF1WVpTbU5URzZPdkVzOUtPMkVOSDNNcmU5cThnU0RKcFdmRWhaQVQwMjlaVlFlcFN6eWtmenNzZWxkRC1odjY4STN5TUdxNXphTk9VSjhmcWY?oc=5",
-   "s": "CoinDCX",
-   "d": "2026-11-25T08:00:00+00:00",
-   "lang": "en",
-   "t": "CyberLeek Coin Down 96% From Peak: GTA 6 Leak Token Risk",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMieEFVX3lxTE12VTc3ZHQtR2xucW9IU0RZNmRsYVVMWUViamJ5Xzh4R3FJc1ZHc1V1STRLeDk1aEJfQ25TbTk1bTk5OVRpU21xSF9hNjNjQTdJNEd5d1pYXy1NU2s5TlhWLTEyOENSa0hPRHBMcVpZOWViY3dRejhjSQ?oc=5",
-   "s": "Mashable",
-   "d": "2026-11-24T23:00:18+00:00",
-   "lang": "en",
-   "t": "Unauthorized 'GTA 6' PC port shut down by Rockstar Games' parent company",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9UTGZtaXNYU1gzNDhoanJMb2hNSFFjaC1RcndrNEd1NUlDXzd5UUtlNmtKTVhXN2wyOEsyRkFuVTVrS2h6NEpfS0lXVWI0YVFkX3d1ektpRWlEckpEN3BsZG90dlJEd1oxcHFFTDBLVmg1TFBWY0ZMNjV0UQ?oc=5",
-   "s": "overclocking.com",
-   "d": "2026-11-24T08:00:00+00:00",
-   "lang": "fr",
-   "t": "GTA VI : Cyberleek distribue l’exécutable du jeu !",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUm5GenBUVUViVzJER0R1bk9jUE1OcEUwM1RYcGtoZ3FYaFQySk5FeEQ2NGUtLWFiUDRXclZHcm5UNVJIOUotZHVzZ1pYcXMxMDBDbEMwQ1F6TEtCbFh4c2t2REloR1JMMTZNZlIwX2FzdE16MzQ0ZXlSWW1EdDNKb0tsYm1qTVZHeUpSZ3hWOUwtcDRKR3hGS2RkbmtRaTVOalpwdDV1OXZUbkE2V0EzMnE0WHZuWjB6VlA2aDZ6bUdWbWszM0FfVVZkQjFhanhQQ3pMbXVMbzE5WlZRcHNqSlc2NHlDT2k4QVgwZ1h0Q2kyeWIydXNv?oc=5",
-   "s": "La Crème Du Gaming",
-   "d": "2026-11-24T08:00:00+00:00",
-   "lang": "fr",
-   "t": "Cyberleek passe à l'acte et publie l'intégralité de GTA 6 sur Xbox et veut désormais le faire tourner sur PC",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVXNpV1YwSjJIX0xBMjVQLVY1R0lEYzh1bTYxbnBRVjVlaHZhVE1CT3ZGbHNlQTBoMDgyOEZaRHo0Ni1fMXJpeFNZMjlibjFjVjllM29jUXV6WTBBNGJadkJGcExsaTJURDV6WnlZbHhVMzZCb09WRmpyM1Uwd05NTW1nMkJJQkp0UUdLd2hiQ1ZJajNNcHZRMnJaQl8waG4yaFp6N0VjRnhMMjMyWWtTTUptdlZScGd3UUtsN1hEV3lhdmwwamFwZmJpczJ0TXVjNFJxUzJqODRYNThKTXRjWTh4M0JDcGtK?oc=5",
-   "s": "Notebookcheck.fr",
-   "d": "2026-11-24T08:00:00+00:00",
-   "lang": "fr",
-   "t": "Cyberleek publie le .exe de la version Xbox de GTA 6, augmentant les chances de voir un portage jouable sur PC",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMieEFVX3lxTE52XzJoTkkwRzBURWtXN2JFcU81bGtFbVplOTN3ejF6ZEJaUzRJQmlfd2Zla2dlZVpxN1pPaGtnZ0U2VmdhX2l6MmpwU0gtOGZWbHpTUUo4dFNVWFEyQ1BFenl3d0F1LXJuNXlYQ1ZPU2dqZm05QlMwVQ?oc=5",
-   "s": "Eurogamer.net",
-   "d": "2026-11-24T08:00:00+00:00",
-   "lang": "en",
-   "t": "Modders already have GTA 6 running on PC, after CyberLeek released a full Xbox build of the game",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOR3NyY0pEVGt0VVhsZDVJOEJIMkZFalJrTHUzMWh6Ym9VeWFMMXJZS1B0UkRwN25SV1BaVElWUGlWbmEtQmV2eEFfV0FvakZYX2o0Z1NheEYwMVBxc2FOOFZMR0c1ZjFnNGxHX0ZXX2RIcnlIOHdCN1lDamhUZXlac2I2TXI0ZFc0U082UnRJUUdfRkVsSnIycFcyNVg2dURhU2xvUTlZbzROdnUxWm5ZNEhlZTRacEcxQkRXZDdhV0JoSXdLSnllUldn?oc=5",
-   "s": "LevelUp",
-   "d": "2026-11-24T08:00:00+00:00",
-   "lang": "en",
-   "t": "CyberLeek Leaks GTA 6’s Executable File, and Modders Are Already Working on a Playable PC Version",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYVc1ZmdkX0JXSFVTUkZSa3VrSGl3QVFwaWhCVkozU2VMSE90ejBJQUlRUmpMaFlzVjlqdU1LVHJKUVJrcThtNExWR2ltZV93SzdOeVdlSE5jc055MWswT1NucUhSRDViLWFDRmRocVM4N0pZeFkyck5kWXpuNnRscTlKZzZjT2RjU0lhQg?oc=5",
-   "s": "80 Level",
-   "d": "2026-11-24T08:00:00+00:00",
-   "lang": "en",
-   "t": "Leaker Cyberleek Releases The Xbox Build Executable for GTA 6",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5RUGNDVmZKTXF1UVlPdUFMcFF3eGloRzc2eXlrNjJ1YXNQYW11SWhQcEVQUG9SUUpZRzB5eG0tcWxLRjFsdndzaHd5Nm9ISkN6S0JpUDZSVjNFanM0RUdfMEFLTEZlOXdiRDdOVkpMc0o2YnR3Q0hGMlhR?oc=5",
-   "s": "RockstarINTEL",
-   "d": "2026-11-24T08:00:00+00:00",
-   "lang": "en",
-   "t": "GTA VI Is Coming To PC Thanks To Major Leak",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQUlaS0t5YzlndmJ2M2RtSzh1QnFWNTE5NU1HbDdYZlZBX0JmQTl4elZpSVF5REU4WGplZU9qZXpBV1ByUmE3WXg5Rk9Kd1ZBYW41WExUQ3ZXMkZGT0d3QlM1NEliNHRLUkZfam9QeUdmZ3FxYTdYQ2QxZ003SUVVcGxuTVd2Z3R6UEFCV21FRG0?oc=5",
-   "s": "overclocking.com",
-   "d": "2026-11-24T08:00:00+00:00",
-   "lang": "en",
-   "t": "GTA VI: Cyberleek is distributing the game’s executable file!",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOOExVallTczdoNUFnZ0xJcHdQb3N0dlhSa1BSeWZJdGZJb3RVZ3Nva2tpdzhoQzI5WEZVaUtRUmtlNk0xb0VkM19xbXRmOUNob2ZydFlfdVhlMFF5cl93WmRkWDMwMVdvNWM5Y1RiWXdZbTJIT1hHcVloalFPbXFDaVlOTFdQa2xOZEF2SXFhWGtCNVhDelRZMDV5Q2dlQml4QUVvcmlVTDUyekNTTU1OTGVPRERPWC1OUnl2a29nOERDZ19ueDNjNEt5T081eWVnN3hnd3JwUFpoVXpk?oc=5",
-   "s": "IGN France",
-   "d": "2026-11-23T08:00:00+00:00",
-   "lang": "fr",
-   "t": "Le leaker GTA 6, Cyberleek, publie un fichier .exe qui correspondrait à un projet de recompilation natif du jeu sur PC, réalisé à partir d'une version Xbox",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYkVnMnhaQzFwZy1PLUhZQ2pwV0ZoTFZVeEM0dlpBSktZd3FTWVgyUzlYeHE0VlFzUFBUUmpHNnZvVzhic0ZqWUJ4VmJ0NEl2ZmZVZEhQV2FEVXVoMDZpQkJQS3FwdTBGbE03TXYwWE5sd2lMRWYtU25xcTl3MkRNNUd6Y0JOVzFtVW5pUndvdEdZVUtWRGd2RnJQZ1V0bkVmZHZsWWQzQmJLdzNkVnhDX2xB?oc=5",
-   "s": "Always For Keyboard",
-   "d": "2026-11-23T08:00:00+00:00",
-   "lang": "fr",
-   "t": "Cyberleek publie enfin l'exécutable de GTA VI qui pourrait accélérer son arrivée sur PC",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWG9wdDM4ZUZtc3MxSDlSRzhLdWZlek15elJiVng3U0J1b0ZHRDNvWFZRZ0VaMXNybEN4cWhUblJIcC1CeEEyazFxR25UeVhOaDB6eF9pTWFSbTVfNG5KUkc3M1dkVVBIeHgxTzRUblpoQm8yUmtzZjRaek05NXBPeXJiOFZXeVpGZHROOV96eUl6SjdmLUxTLWplQUVsUFpD?oc=5",
-   "s": "KultureGeek",
-   "d": "2026-11-23T08:00:00+00:00",
-   "lang": "fr",
-   "t": "GTA 6 sur PC : Cyberleek partage l’exécutable, le portage Leonida progresse",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR3FJel9PSGZ5Uk9ZZ09WX3VBcHhRUVZLVV8tZXNUM3ByNFFFMnVUQUlwdC1xTjVCM25sRWl4TFdYMjJUc18wbXg1bzhTOUJpOFJEUVk5bzI5a2pKTW1zRlZoRHJoal80bl84Ylg4dDF5cWZQbHVhMml0bXkwOEg0cUl0aTRYMkVKSS1VNDRfRl9DcHJjS19iWVRUcnZDWVpEdjdacTNWYzZDTlNEdDFQWWlGOA?oc=5",
-   "s": "Xboxygen",
-   "d": "2026-11-23T08:00:00+00:00",
-   "lang": "fr",
-   "t": "GTA 6 : après les 209 Go de fichiers, Cyberleek aurait diffusé l’exécutable Xbox",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMihwJBVV95cUxObS1EemlMYm1FNGhocVlNNlY2ZG9Cd09sQlpaU1hkWUN6V0NyQUNQZEo5b1JOcm4tV2R6UUxWZXRXRVZrZ3MwZV9ZLWdLeDd2eUVTX1N0UF9HWGo0NEtneEQ0ZDcxLVFvcHJldkZaZGNIZWRPQ1BVUUl5Nl9xXzZoTjVNVHY2VGpmYUdxRDRTV3RNSTlrMmxwRWJUclNGNlZEY0dTNVFqOEt6OXFSbTBwdVFSd0VfTGZzZ0o3di1ud2VBUmlOWjBoZlRsdmNNRElRb05SdXVFRFhQOG5BaEtvc0h2eGtGb19RY0tIeFpnZVUwaFBOMEItYWtjTlBzQkUtUDNOMzAwUQ?oc=5",
-   "s": "Notebookcheck.fr",
-   "d": "2026-11-23T08:00:00+00:00",
-   "lang": "fr",
-   "t": "La version Xbox de GTA 6 qui a fuité via Cyberleek peut-elle être portée sur PC ? Trois projets GitHub s’y essaient, sans l’exécutable",
-   "erreur": "429 : passage suivant",
    "cyberleek": true
   }
  ]
