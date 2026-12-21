@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-21T00:03:41+00:00",
+ "maj": "2026-12-21T00:23:55+00:00",
  "articles": [
   {
    "gn": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOV0xYOVdoNTN1RmNmZWI0bjJLU0ZxMEVEUEt3cDJLRmF4WVlnM2tSU1pzSEFsX3ZCU2JkZmNRRGFHZGMxVmNCLXRFMXFpRjJna3BjZVNaY2ZEX21JWEM2a0J0OTNPbElkZ3J1bmVUUXM2NlVaYmZxTGVHTnpEck5zdVBGY1hXTXVYNWp4YVhHUEJ1XzB0RVhuNHNxMFBURlBScnVsdw?oc=5",
@@ -41,14 +41,6 @@
    "lang": "fr",
    "t": "Une fuite sur GTA 6 Online révèle du crossplay entre PS5 et Xbox, des jeux d’argent et un abonnement dès la sortie",
    "erreur": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkX3hVOFExNVBLeGlGRFRXTjJTWVBDc0ducExsdXRiY3c0d0lWNm1jbEdnbDBveF9PNUxRVUlEN0U0cW9SSlFfaFBmdzJlczZGaTFTVU5ZV0l2QWZYWExoZll3SFkweEU?oc=5",
-   "s": "IMDb",
-   "d": "2026-12-20T22:12:28+00:00",
-   "lang": "en",
-   "t": "‘The Witcher 4’ Director Teases Game-Changing Update for the Highly Anticipated Sequel",
-   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcHFHcTUzYlhORWxlYjdpLUZwQ3RoNVdsVEtKTWtIOG50eWtfZE9sTTRwRlFkQmF1UE44WEEyd3o4Ums3RjJyX2Z0c1lCSWVtNTFkendBVXU1Q3ctRG0xbFlrdndIUmpZSkxKUVgtZGJJUFBPMjY4OGlMX3EtRmlYcll0a3BhVXZqY25zWXpMU3c0RUFKd05YMVdUUWNWcngwRms1TVFUWEdVOHUzTUNabGYyNzhOVXcxRFZvVk04R1NjUQ?oc=5",
@@ -240,6 +232,14 @@
    "txt": "Un mois tout juste après le lancement solo de Grand Theft Auto VI sur PS5 et Xbox Series X|S, un prétendu datamine des fichiers Xbox agite les forums Reddit ce 20 décembre 2026. Crossplay entre consoles, lingots d’or façon Red Dead Online et 12 missions coopératives dès le départ : la liste fait saliver, mais un passage rapide par la documentation technique de Microsoft calme vite l’emballement.\nRockstar Games n’a encore livré aucune feuille de route officielle pour le volet multijoueur, que les derniers échos industriels placent plutôt à l’horizon de l’été 2027 pour GTA 6 Online . Entre vrais résidus d’archives et interprétations très rapides, il convient de trier ce qui repose sur du concret de ce qui sent le montage opportuniste.\nLes informations qui circulent aujourd’hui sur Reddit (notamment sur r/GamingLeaksAndRumours et r/GTA6unmoderated) proviennent d’une analyse communautaire attribuée à une version Xbox Series de GTA 6 . Les auteurs du partage assurent avoir isolé plusieurs blocs de configuration liés à l’infrastructure multijoueur, à l’économie et aux modes de jeu.\nSur le papier, le tableau dessine une refonte complète par rapport au vieux GTA Online de 2013. Quatre chantiers majeurs ressortent des extraits publiés en ligne :\nUn point technique mérite davantage d’attention que les promesses de lingots d’or : le dump mentionne un basculement hors de l’architecture peer-to-peer (P2P) historique de Rockstar vers les services Xbox Gaming Services de Microsoft. Sur l’ancien GTA Online , le modèle P2P a longtemps exposé l’adresse IP des joueurs dans chaque session publique, facilitant les déconnexions forcées, les attaques DDoS et les abus de moddeurs.\nMigrer le matchmaking et l’anti-triche vers une couche serveur mieux encadrée changerait radicalement la stabilité des lobbies et la protection des joueurs consoles comme streamers. Tant que Rockstar n’a pas confirmé la disparition totale du P2P sur ses futurs serveurs, sécuriser sa connexion réseau reste le premier réflexe à garder en tête sur les jeux en ligne très exposés.\nProtéger sa connexion gaming avec NordVPN (Lien partenaire) →\nC’est ici que le vernis technique du leak commence à se fissurer. En vérifiant les quatre chaînes brandies comme preuve du crossplay PS5-Xbox dans la documentation officielle du Microsoft Game Development Kit (GDK) , on s’aperçoit qu’il ne s’agit pas de code spécifique à Rockstar Games.\nCommunicateDuringCrossNetworkPlay correspond en réalité à une constante standard de l’énumération XblPrivacySetting (valeur 30) des API Xbox Services. De la même façon, CrossNetworkUserMustBeFriend appartient à l’énumération système XblPermissionDenyReason (valeur 12), définie dans les en-têtes réseau standards du GDK pour gérer les règles de confidentialité Xbox Live.\nAutrement dit, compiler un jeu avec les bibliothèques réseau Xbox actuelles fait apparaître ces symboles dans les binaires sans que le studio ait forcément activé le crossplay. Historiquement, Rockstar a toujours cloisonné les écosystèmes PlayStation et Xbox sur GTA Online comme sur Red Dead Online .\nLe reste de la fuite a déjà essuyé plusieurs démentis au sein même des fils Reddit qui l’ont popularisée. L’entrée #314 de data.rpf , présentée au départ comme la pièce maîtresse contenant toute la configuration multijoueur, a depuis été corrigée par d’autres fouilleurs : elle renverrait en réalité à un fichier PSO de châssis de véhicule.\nDe nombreux utilisateurs pointent aussi une formulation suspecte autour des « Gold Bars », jugeant que ce copier-coller de la monnaie de Red Dead Online ressemble davantage à une extrapolation ou à un texte partiellement généré par IA qu’à une vraie capture de fichiers vérifiables. Aucune preuve reproductible d’extraction complète n’accompagne pour l’instant ces affirmations.\nSi vous comptez surtout profiter de la campagne solo de Vice City et Leonida en attendant les annonces officielles sur le multijoueur, notre fiche dédiée pour acheter GTA 6 au meilleur prix suit les tarifs consoles en temps réel.\nCôté code, j’ai souri dès que j’ai vu CommunicateDuringCrossNetworkPlay brandi comme un scoop exclusif de Rockstar. Quand on compile un jeu sur Xbox Series avec le GDK de Microsoft, ces énumérations de confidentialité traînent dans les en-têtes réseau par défaut, même sur des titres qui ne verront jamais une seule partie crossplay de leur vie.\nJe serais pourtant la première ravie si Rockstar cassait enfin le mur entre PS5 et Xbox Series pour réunir nos esco",
    "pub": "2026-12-20T17:44:49+00:00",
    "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQXBwMjRIemxWekRjUDNrUEhnWW5VYUFLUElVU3MyRm10V3k5TmQ4VE03Yi1HQVJKcDVFN1R5UUFjRkZYR2lwVE84MVZTVlVpbFJpbDhCT0h5bUpDVVhGMFJ6ajNGMTdZTnNidWJ6MnpneUlIYUU3X3JYV0F2YVYyZ0p1eDNUQ19xWUVtZ1QwUURITmNDMlJjU3YzYTc1TmtCa0dpOQ?oc=5",
+   "s": "GamingBolt",
+   "d": "2026-12-20T18:04:46+00:00",
+   "lang": "en",
+   "t": "GTA 6 Reportedly Accounts for 55 Percent of Total Playtime, per Consultancy Firm",
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NbVVRN1RLUUpReTUwYXFZV2ZDcUI2YXMtNE82VzhCeW4xRXMyRGRyVU5ULTN5dGdUM3ljZ3lXRFFuanpMM3V5dTVYRExvM3VfVGpBM1U3eWtiOTZnSEtjV2tQYno?oc=5",
@@ -492,19 +492,6 @@
    "cyberleek": true
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05Z0oxOHFyNk1IMnU4UTdrclZHSEZVWHU1WEQ0NUV6OXNUdmlOeG1fOG1mcVVzeDFLdjQwZGNMeVpvbEkwemVTQVFXUHJXekhWc3FJUmphN2dNVTlPQW5EUVo0OGJ3QjNrelB5MDdYX0FMRFk3QzdZ?oc=5",
-   "s": "IGN",
-   "d": "2026-12-17T13:25:06+00:00",
-   "lang": "en",
-   "t": "'Sit Tight for the Official PC Version' — Nexus Mods Encourages Patience as GTA 6 Mod Clips Flood Social Media",
-   "u": "https://www.ign.com/articles/nexus-mods-encourages-gta-6-pc-patience",
-   "img": "https://assets-prd.ignimgs.com/2026/12/17/vintage-vice-city-pack-exclusive-looks-04-1797513615540.jpg?width=1280&format=jpg&auto=webp&quality=80",
-   "chapeau": "Nexus Mods has encouraged users to wait for an official GTA 6 PC port instead of messing with unofficial AI-generated ports of Rockstar’s open-world crime-’em-up. The recommendation comes as clips of modded GTA 6 gameplay go viral across social media.",
-   "txt": "Nexus Mods has encouraged users to wait for an official GTA 6 PC port instead of messing with unofficial AI-generated ports of Rockstar’s open-world crime-’em-up. The recommendation comes as clips of modded GTA 6 gameplay go viral across social media.\nRockstar parent company Take-Two has been working overtime to scrub unofficial PC ports of GTA 6 from the internet. Meanwhile, players and modders have been working to get a finalized port over the line, using generative AI tools to recompile the game before its inevitable but so far unannounced official PC launch.\nWhile progress on a PC port was initially thick and fast following the leak of an Xbox build of the game by Cyberleek , it has slowed down as modders work to make it performant, bringing together disparate attempts into one master recomp. According to PortWatch, they’re 93% of the way to completion.\nStill, gameplay of GTA 6 modded in various ways has spread across social media, with some clips going viral to the tune of millions of views.\nOf course, none of this is official or legal, and even downloading something at this scale without platform oversight could damage your PC. Nexus Mods had this to say about the situation:\n\"You may also have spotted videos or posts claiming GTA 6 is already running on PC,\" Nexus said . \"None of these are official. They're based on leaked console files, and Take-Two has already had some of these projects removed from GitHub.\n“Our advice is to sit tight for the official PC version to avoid any headaches from using the unofficial ports. After all, the mods we'll be getting excited about here on Nexus Mods are the ones made for the real deal - the official PC release.\"\nThe modding site also put its GTA 6 hub live, which is where you’ll be able to find proper mods once the game is officially out on PC.\nNexus Mods recently took a stance on the AI debate, forcing modders to disclose AI use when creating mods hosted on Nexus . \"We are pro-human creativity,\" Nexus Mods co-owner Victor 'Foledinho' Folmann said at the time.\nTake-Two takes issue with the common “bring your own files” defence we’ve seen so often from the homebrew community when it comes to unofficial ports of video games. The company insists the various projects all stem from the unauthorized GTA 6 Xbox build Cyberleek leaked online.\n\"The instruction to ‘bring your own files’ attempts to shift the responsibility for supplying files to the user and to make it seems as if this is a general-purpose project,\" Take-Two has said in its DMCA notices posted to GitHub. \"This is intentionally misleading — the timing of the project and its explicit focus on Grand Theft Auto establish that the 'files' the user must provide are the unauthorized GRAND THEFT AUTO VI files (Take-Two’s IP) in open distribution, and that the developers of the project are aware of this fact.\"\nTake-Two stands to make billions of dollars more from the official PC release of GTA 6, so any unofficial version is a business risk. In a recent interview with IGN sister site RPS , former Rockstar North technical director Obbe Vermeij said Rockstar may be keen to port GTA 6 to PC as soon as possible due to the explosion of AI-generated clones and ports.\nWe’ve got the Official Grand Theft Auto 6 guide here on IGN, complete with comprehensive walkthroughs for every chapter and mission. No matter where you are in the story, you’ll want to check our guides to Chapter 1 Missables , Chapter 2 Missables , Chapter 3 Missables , and Chapter 4 Missables before moving on. Our guides and interactive map can also help you track down Standout Vehicles and Unique Weapon Variants , plus animals for Fishing and Hunting , collectibles like Discovered Styles , 1010 Murals , WAiNK Locations , and much more.\nKirk McKeand is a Contributor on IGN News. Find him on Twitter @MckKirk",
-   "pub": "2026-12-17T13:25:05.782Z",
-   "cyberleek": true
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdFM3YVl5enJxS2Y0QXJveU0zbm9wR2M4OUlsb01MU1FQeS1IakpaSF9TVV9FekRIcVdmWjdhNVNGMXZ3YUlDWWRTSk9sZUx5Sm9UeUM3YWZwZl90UTBPcE9ic0VqVUdQbm10NDZhZHFEd1ZKMGlGMnZTUkQ4VzBWVWQ2dm1lT1ZPVXdISGlGdy0?oc=5",
    "s": "shattered.io",
    "d": "2026-12-17T08:00:00+00:00",
@@ -628,6 +615,15 @@
    "cyberleek": true
   },
   {
+   "gn": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZXlXcG5UNDdTcVVGd1NpSGNYTm51ajg4b2J6U1otUXV5dHhZYVZ5bGVMM1l2YzRlelNGODU1RGQ5UkF6WEp3U2RPV0pQdHZxODBJSmpjVEh1VzFqNEpEXzY1SzcxVkxzNW5NNGY4d2l3NndpTlB2THNma096cjFHQ3VWVzVOek5wZ2haVU8tZnk2Zw?oc=5",
+   "s": "shattered.io",
+   "d": "2026-12-12T06:20:49+00:00",
+   "lang": "en",
+   "t": "GTA 6 Leak Recap: 90 Videos, 1 Statement",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
    "gn": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hVjhGUE5zYm5GM1B4WHZvd3lLMFhKTE5fcGphVF9ISU5keFkxRk5HcTBXUHV5ZTctd2hjbHphc3JFbnNORVZ4RzlYQnhla2dNWURpN3ZFR2Q0cmVyenNSbUg5OXhfM01URmlldg?oc=5",
    "s": "Bitsight",
    "d": "2026-12-10T08:00:00+00:00",
@@ -642,15 +638,6 @@
    "d": "2026-12-10T08:00:00+00:00",
    "lang": "en",
    "t": "GTA VI Release Sparks a New Wave of Malware",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSE9FTkFUUmh6cHdaY0RZb2RHRUJCZG1ZSTgxNlEzZDN4Yl9oQ2lkbzQ3ZmJIR1doTUotTDhNYVJYOVRBaFFJa1Z0NE9EZzdkLXQ3amU1SnM0aXk4MnAwZjhlek9DSUtFWjJqS1pkOTQzbk12aWJGaTBQeDgwWWdsckQwSWVlSjZaZkpGTHprZXNwcFQwZllkODJFVGc4Zm5FeUJNUktTODFEY3BHQzFoc0VrTjdPc29KblRseXhKeUlsSHU2SWdYZ2stQjF3OHRvOTVOUl9R?oc=5",
-   "s": "Frandroid",
-   "d": "2026-12-10T08:00:00+00:00",
-   "lang": "fr",
-   "t": "GTA 6 piraté : pour la première fois, le jeu tourne vraiment sur un PC grand public",
    "erreur": "429 : passage suivant",
    "cyberleek": true
   },
@@ -681,15 +668,6 @@
    "cyberleek": true
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPakcxLUZLY2M3bzN2YjVlQ1BtTWNfZXU4XzE0WWYxYkdaUlIzVExQeVdyZHN4dWZaMUZfdDJrLXJqemhzQ0ZtQThsdFpIVEtOMUtZSTU1a0FNcU5lQkVvMXo0ejhDam5ZMFJaV3hiSEpvR0M3eDh1OTUyZE8tSnhVR3BudEpJbHZZMWVXZlRKVjBkeHBlTnJRQkxCRnQ?oc=5",
-   "s": "EGW.News",
-   "d": "2026-12-02T08:00:00+00:00",
-   "lang": "fr",
-   "t": "Les premiers détails de GTA 6 Online ont été révélés",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOV0JlRzhSakl4ZnZ1T0FqRFlIUWlLTlV3MDZPNDlLS2hqX2E0NzdDdGZxaXlDVmhpYzFBWkFFWWxoTTFaX2NsUmVuRDRwV3FGWHJpMmRwb25UeUpWMmk2bXZhNHppZjhZbjFpWi0zMEdES2VBRU9JbWxLSW9UbWFnb01RX01ncXM3dFg1TnUwM0xneFpWY0tKQTlWLTJPdGFJVDlDdlFDUnJ3WU5rOGxxZGZWQQ?oc=5",
    "s": "Notebookcheck.fr",
    "d": "2026-12-01T08:00:00+00:00",
@@ -713,6 +691,24 @@
    "chapeau": "Depuis la fuite d’une version Xbox de GTA 6, des bidouilleurs rêvent de griller la politesse à Rockstar sur PC. Sauf que leur meilleur outil vient de leur filer entre les doigts.",
    "txt": "Depuis la fuite d’une version Xbox de GTA 6, des bidouilleurs rêvent de griller la politesse à Rockstar sur PC. Sauf que leur meilleur outil vient de leur filer entre les doigts.\nGTA 6 n’est disponible que sur consoles, et Rockstar n’a annoncé aucune version PC officielle et si on se fie au précédent GTA 5 , les joueurs PC risquent d’attendre un bon moment. C’était sans compter sur la scène pirate qui a vu ici une ouverture. Selon Take-Two, des fichiers volés d’une version Xbox Series ont été diffusés publiquement le 20 novembre , et un projet baptisé Leonida a ouvert dès le lendemain, avec un objectif simple, faire tourner ce build console sur PC.\nTake-Two n’a pas traîné non plus. Son avis de copyright du 24 novembre a poussé GitHub à traiter une demande visant un réseau de 3 007 dépôts liés à Leonida. Ça n’a pas calmé grand monde : un tracker estimait le projet le plus avancé à plus de 90 % du chemin vers une version jouable, et certains projets parviennent apparemment à lancer le jeu. Un portage tournerait même en 3D avec graphismes, ombres et physique, même si les performances restent saccadées.\nComment des équipes amateurs avancent-elles aussi vite sur un jeu de cette taille ? l’IA bien sûr. Les portages les plus avancés citent nommément Claude Code , l’outil de programmation d’Anthropic qui revient dans toutes les conversations du milieu. Le principe consiste à utiliser l’IA pour décompiler les fichiers, les modifier pour le PC, puis les recompiler. Une méthode qui consomme beaucoup de tokens, mais qui fait gagner un temps fou en plus de ne nécessiter aucune connaissance technique. L’étudiant derrière une version Mac explique qu’une seule journée de relecture de code et de correction de bugs a englouti la moitié de son quota hebdomadaire Claude Pro. En gros, une bonne partie du travail est faite par l’IA, et les moddeurs se chargent surtout de payer l’abonnement.\nLe problème, c’est qu’Anthropic avait déjà commencé à resserrer la vis . Fin octobre, Mashable rapportait que Claude limitait discrètement certaines tâches, dont le modding, la décompilation et la rétro-ingénierie de code de jeux vidéo. Et maintenant que GTA 6 est concerné, les développeurs des portages PC non officiels affirment que Claude refuse désormais de les aider.\nCertains ont trouvé la parade en migrant vers des serveurs Linux privés pour utiliser des modèles d’IA qu’ils font tourner eux-mêmes. Cela permet d’éviter les restrictions, mais clairement, un modèle local ne tiendra jamais la cadence de Claude sur un chantier aussi colossal. Sans leur meilleur outil et avec Take-Two qui fait le ménage sur GitHub, ces portages risquent fort de piétiner.",
    "pub": "2026-12-01T13:46:43+00:00",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNRTZFMWNRcDhxdGdGdmF0Ml9lYy1keG9OLTQtVU1YM0cxNHZzRDZNTm5IbmdaVGdZSFlVcmN3S1IyMUN1S28yNkNkX3pPdHZpR3RNSDhrZy1ZMkdRcFMyZTljQXFLalV1T0VsVzAtSTBxQS1DVnd6eWxPMGpPX0d4S2RaTjdFSkF0bUhXMzhTSFI5SzJGclpWMnFSbTNuc01PSmVwRDRYMDNvX0Q1bVlmcGRfT0hYTFhwaGtSemRDbldyRy16amhhMExMUkxfbVVCNEZ0azVxMF9qQmsxY0V3TGVlT3U?oc=5",
+   "s": "Notebookcheck.fr",
+   "d": "2026-11-30T08:00:00+00:00",
+   "lang": "fr",
+   "t": "Le nombre impressionnant de joueurs de GTA 6 sur PS5 fuite du PSN et continue d’augmenter après la sortie",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNkZhcmtaQk5nSUItQVRYOGt0SU9LQXhvRFdoaDN3ckFUQ2JGT3NCUnVXdjZHaV8zTy01cU9TQ1prdmpJbmNESTVtV1JfcFlrN29ORlgwZ2tpQlF3NUthR2hpem9reVA2cUFtNm01eFI5LVVFM3pYZXhMRzRaaV9hVzEydXFqSVVaNUtzTW1GUm9jYTJnWlcyY1MxZHlqRzlPQWNGSExuTi10bTV5U1NxWHctZ28ydGREcFZYVGRYMTRnVkpnVGFKN0xrcGxDMkpzaHp5empYUDV5WC1mbmc?oc=5",
+   "s": "La Crème Du Gaming",
+   "d": "2026-11-28T08:00:00+00:00",
+   "lang": "fr",
+   "t": "GTA 6 sur PC : une fuite majeure chez Microsoft sur le point d'accélérer le portage du jeu",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
