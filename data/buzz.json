@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-22T22:12:33+01:00",
+  "updated_at": "2026-12-23T00:12:33+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -10824,6 +10824,11 @@
       "at": "2026-12-22T22:12:33+01:00",
       "label": "Passage complet (étapes 1 à 7), Claude Haiku",
       "summary": "0 sujet ajouté. data/x_alertes.json figé depuis le 05/12/2026 16:02 UTC (posts vides) : le relevé horaire du Chrome du Mac ne remonte plus rien. data/presse.json (70 articles) : aucune publication sociale identifiable avec métriques, donc rien de qualifiant (seuil 20 000 vues ou 2 comptes). Aucun doublon."
+    },
+    {
+      "at": "2026-12-23T00:12:33+01:00",
+      "label": "Passage complet (étapes 1 à 7), Claude Haiku",
+      "summary": "0 sujet ajouté. data/x_alertes.json toujours vide (posts : [], maj 05/12/2026 16:02 UTC) : aucune source X à qualifier. data/presse.json (70 articles, jusqu'au 22/12 22:44) : pas de publication sociale identifiable avec métriques ; les sujets réseaux (Travis Scott / Manni L. Perez, panne Xbox) sont des articles de presse sans post vérifié, donc non retenus. Aucun doublon."
     }
   ],
   "coverage": {
