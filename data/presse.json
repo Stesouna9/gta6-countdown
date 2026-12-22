@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-22T14:11:12+00:00",
+ "maj": "2026-12-22T14:31:27+00:00",
  "articles": [
   {
    "gn": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaFExMUV0eTNDM1kwNkFjc1piNXZJWlR3VTJRZk44THBVbHZPTEw2UzBxRTFOOVl6WlRfMGNZYWI0VUltSXpHSUtieS1FdkF4RmJoLUpRVjNWSm80U2l0cUFkZERFLS1aYzVUYjlmSUIweEd1Y3JiMkV1V0RWWEZPYW5kSzhuWFZCWHpOM09WT3RaRUpoYy1GNmNscjJOU3M?oc=5",
@@ -130,6 +130,14 @@
    "pub": "2026-12-22T14:00:00+01:00"
   },
   {
+   "gn": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTGliVUtfb0FIM2U3SHdhQzhQV2FkYl9laEpKNEhHcjVRT3BQUWU0di1qc0hZNXN2RndFRl9QVjdxdXRCeFA1MUJJY3BTdm16OW1adDI1cC01WEtkbmZMVkh6MThHZ05KWlVqNGFYRmxWM0NlYW93OEFaMzhVQkE3bWlxdW41RUZYLUYyTjRZdw?oc=5",
+   "s": "OpenCritic",
+   "d": "2026-12-22T12:59:24+00:00",
+   "lang": "en",
+   "t": "Major Xbox Outage Leaves Gamers Unable To Play GTA 6",
+   "erreur": "429 : passage suivant"
+  },
+  {
    "gn": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CVTkxNWtVRTNDN1JsUmZsSkd5UzM4YmhSUjZnR3lJZW5mM3BBc0EwdnA5bXVyQ2dKc3VUZ0lIMk5QbWtHV2NQV01JXzBBeDZ6b1BsancyWEI2aWh0ZmJJbkk3MlM3ZlhwVFE?oc=5",
    "s": "ScreenRant",
    "d": "2026-12-22T12:56:35+00:00",
@@ -238,14 +246,6 @@
    "erreur": "429 : passage suivant"
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbmtJSWh2dlNxUkx0c0ZmYk1VaU9TOXNfeEEzM3QyQ0luajg4ZE9tUEtJQ1BhMEVPVFRsekQ0QzdzLUlqNjNRQTlsTmlXLUxIT0lpYUo4LTNqNXBEU1RsbWd6QUxONXZJaE5mY19kVDhnLW0takpicUFkYTVvUlZ6aXFiYXctT3Et?oc=5",
-   "s": "IGN",
-   "d": "2026-12-22T12:30:14+00:00",
-   "lang": "en",
-   "t": "Randy's Wish List - All Randy's Car Locations",
-   "erreur": "429 : passage suivant"
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMDRlNWdsUDVMYjc0Wkpiel9HcmNRTEVRSGVSdWpFby0yMmxnR0RmdGdFMnRIMUVpc0NVcjFWdHVia0ZCYmtRc1RTY3psLXpnUUtaRzdyLXVHWnRjcFF4REdDZ0RYUzgxY2hWQTVKakxjSjhVZGYzUnJiczlvMG5aRUNndldDYXZnSWNtaGhuRmRwajZFYm00NWJVLUY5WjNMdUFSVjYyN2VsUWRLTjg3STFUajdZc00tUXhwQ1duQzJUa0I3WWc?oc=5",
    "s": "Journal du Geek",
    "d": "2026-12-22T12:01:06+00:00",
@@ -307,6 +307,60 @@
    "cyberleek": true
   },
   {
+   "gn": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR2Myc3A0bEJzZ0Yzam5yOG5CNzM4TXhleEZsTWpWc2p0bENPSHJYcURxRldEc05OZkJXQmRzTC1XaFNyRDd6dTFOUWE2UEc4YTBCSTlHSl9zUFhRUzhvWmpZZURjeTBqSkZrSjByUWh0YUNVQWVUUDlQeG54OGg0TTBLM1NGQXlVV0xDSnVaVFgxWElSWWljNW9waDI3a2pWdEZNMV9kY3ZMMEVKRGJWY0pIdnk?oc=5",
+   "s": "Around Prague",
+   "d": "2026-12-22T09:54:41+00:00",
+   "lang": "en",
+   "t": "GTA 6 Online Leak: What We Know About the Crossplay and Gold Bars Claims",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZWNwM19vb2QzZXhhdTNseTh6ck5FZzFlekZvLWoySEM1R1RXdkxnbmFZUk1mZ1RGMlNrREJHd2w0VUoxcUNzWVpvbXZfcW1sX090RUZjcDNtMHd4cEVzbV9qQ3JNbXpFNkEzWEZVZFhBX0p4TmJ2dHkxTENvZV8tUGhlQ1Y2X0dPNzFqVjBJNGRDQVI4MWdQSl9PWkNLcUIzTFBPNHBhUEZDUk5VUDlUUFczYk1leTZFX2F2VG0xMXBoRUlxUk83akw2TTUwSWRTaU1sMWRB?oc=5",
+   "s": "Gizbot",
+   "d": "2026-12-22T08:20:25+00:00",
+   "lang": "en",
+   "t": "GTA 6 Online Leak Hints At PS5-Xbox Crossplay And New Currency, But Not Everyone Is Convinced",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1oN0xWTkpFYlhDSW8wT3k1WjB3a1pQbkw1TThWR25TYUUwRGhEQ0U5QzdVcno5UG9zZ3B2RVBkZ1ZoTm1TR1BmZjg4MktFaG8waFlwYkNHYllrZXBCSERzZlJBMGlnNWRuRTdfcVpJWENMUjZONWc?oc=5",
+   "s": "NoobFeed",
+   "d": "2026-12-22T07:19:45+00:00",
+   "lang": "en",
+   "t": "GTA 6 Online Files Hint at 12 Co-Op Missions and 160 PvP Modes",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Lci1qZ2VNcE81RmV6ZG1hYTBIaHZTVk9GdWl1Q0N5M1o3cEZmWnBndFp2eHVLWXlQdU90dzBNQzIzS2NPTFBrcllFanUwdzVZQ2JKQjZfWl9FM1cxZm9uRWNFRmQwQnBNZ3N1Vnhleko?oc=5",
+   "s": "Limapagi",
+   "d": "2026-12-21T23:51:00+00:00",
+   "lang": "en",
+   "t": "GTA 6 Dataminer Challenges Online Mode Leak Claims",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhYm1QOGd4UEd5aGdPU1VHWFlVMjhrQ1lPZ1hyR1pKdHVicnlOaDJMS3JlbkxfcVFzXy00ZkdzSXQyWjJScTliZ1VzNUxMcjlnOV9EREZUWGoyaS11cnlEc0lLbnVGWUItWGlpdmctWk8?oc=5",
+   "s": "FandomWire",
+   "d": "2026-12-21T19:24:11+00:00",
+   "lang": "en",
+   "t": "GTA 6: Online Multiplayer Leaks Officially Debunked",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSVh4Wl9NRWE3T0Z1N0JTRXZpZ1JfUzNfbG1tMmpUbkUxYXlWSkRzUlhOVkI2YjdLeDdNTUYxaTBzek9yV3A0SnBYNTQ4bXlrRTN2OXkxWTliMHN6bUY4NS1xSVl6eElNSzAxZFcwb3lhV1dtT1ZtZU9hWXVoVlJXNDZnMjRtQQ?oc=5",
+   "s": "Yahoo Tech",
+   "d": "2026-12-21T18:54:53+00:00",
+   "lang": "en",
+   "t": "GTA 6 Online Leak Reveals PS5 and Xbox Crossplay, Gambling, and Subscription Plans",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
    "gn": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPVWk2MHhwWFB3YVpjSHowbWs5dUNDcmJXRGx3M1FHbjV2d0JuQllSVVBMRkFzZ2tTNGJmZVdJMkZDMHc0YjNaZmRnZm5aTVhLeTBYLTBaNTRPeWs4WUVEYzAyenNhSjJsZmhyMGFERWg5c0hwT0t4c0duR1NiSTY4d1pia1ZZM3pGSnVxRUs4UDc2U3dja1huT1NaZXM3X0JmVy1ONjNrZXNKUW80c2F1amFTaW5xRWtQMWYzVXo4NEdvR0lsTXhXU2NyU1FIY3ZWcC1xdW1UaEtYbEpYZXpFMGZuTHZpR0F0T3FkUnM2UTZIWl9GLTNyaVM1eFNrMm8?oc=5",
    "s": "La Crème Du Gaming",
    "d": "2026-12-21T18:30:42+00:00",
@@ -333,6 +387,24 @@
    "cyberleek": true
   },
   {
+   "gn": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRmNmQzVmOXdValhVTjFDVmhSeEI2NUVOZHphVzdrU20xZjdCV0hzQzZNZWhKcTY5bGMzbFZ3U3V5RnUweHlFZjNsSjlYOW01bDUtZ3IzWDNRc3pZMGt2MEhQei1QckNoSG52NjVZeVBoQURrNm9Vb28xT3RaZ3VLdkZueXBZbnR2VE15ZlJkNnZxUlFQc1E?oc=5",
+   "s": "ComicBook.com",
+   "d": "2026-12-21T16:59:07+00:00",
+   "lang": "en",
+   "t": "Rockstar Games Insider Comments on New GTA 6 Online Leak",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUW95blo0Nk5xS1A4WERoUWtHZnZ4R2RHRlBOYjZvSEJVcUxnUHFTazRuUTlGWEp3UU10WkdiU0REYmQ0RXhONHF4UGVzWGlJVWFtVVFHOGlaTThkb0pFREFNVnR3eXVTOFBIQmRVSmdIanZ5a0pqNVdTNXpJMWVwYTMxZlFuMDRtamFwMGhWOXJJLTQ?oc=5",
+   "s": "GameGPU",
+   "d": "2026-12-21T16:07:00+00:00",
+   "lang": "en",
+   "t": "A massive GTA 6 Online leak turned out to be false.",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
    "gn": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTFJsZE80cGZXcUpWeUp1YXIwRk5sVGF0Q2cxZ3ZPOHhjYmNpb1Vkd2FLWDBTUUt0UTNHb1Vnd1RndUVCYnNCWXZVX1hOVDRHYW5BN29vazlwcWRuNDlZR1QyMFZRN0VKYS1NV2tVWUowcnFsX1ZVd1hiQjQ4cEcxcVl3eW4zbDl3VGpBX3c0SE5LdU0?oc=5",
    "s": "GameGPU",
    "d": "2026-12-21T16:07:00+00:00",
@@ -343,6 +415,15 @@
    "chapeau": "L",
    "txt": "RU ▾ RU ▾ Une importante fuite concernant GTA 6 Online s'est avérée fausse. Evgen Kovalov JEUX Décembre 21 2026 Vues: 415 Tez2, un informateur et datamineur réputé de Rockstar Games, a démenti une importante fuite de données concernant le mode multijoueur en ligne de GTA 6, provenant de fichiers de la version Xbox Series X de Grand Theft Auto VI. Auparavant, un utilisateur de Reddit avait publié une liste de systèmes prétendument découverts dans les archives du jeu, incluant le crossplay entre PlayStation 5 et Xbox avec une option « amis uniquement », des lingots d'or, des Shark Cards, des données d'abonnement et des configurations de machines à sous. L'auteur affirmait également avoir trouvé 25 services de jeux Microsoft Xbox, 338 animations PvP, 292 animations PvE et 12 fichiers de configuration de missions coopératives. La liste mentionnait aussi les modes Sumo, Capture et Zone, les paris joueur contre joueur, le mode spectateur, ainsi que la détection d'exploits, le suivi de la réputation et le filtrage du chat.\nTez2 a consulté les archives du jeu et a constaté que les données publiées étaient totalement erronées. Il a indiqué que la version Xbox Series X ne contient aucun fichier de configuration pour les Shark Cards, les lingots d'or ou les modes multijoueurs mentionnés. Les chaînes de caractères divulguées, CrossNetworkFriend, MatchmakingService et XStoreQueryConsumableBalanceRemainingAsync, font partie du GDK standard de la Xbox. Elles sont présentes dans la plupart des jeux modernes de l'écosystème Microsoft et ne prouvent en rien les intentions du studio quant à la sortie de fonctionnalités spécifiques. De plus, l'archive packs.rpf est exclusivement destinée aux modèles de personnages, aux squelettes et aux animations de base ; elle ne peut donc pas contenir les scripts des missions en coopération ni la logique des récompenses.\nRockstar Games a soigneusement dissimulé le contenu du futur mode en ligne dans la version actuelle des fichiers du jeu. Les seules traces de multijoueur dans les archives sont d'anciens fragments techniques. Red Dead Redemption 2Cela inclut notamment la limite obsolète de 32 joueurs par session. Des analystes et des sources internes avaient précédemment indiqué que le studio pourrait repousser le lancement complet de GTA 6 Online à l'été 2027, voire plus tard. Les informations officielles concernant le jeu multiplateforme, l'économie du jeu et les modes multijoueurs de Grand Theft Auto VI font actuellement défaut.\nRejoignez la discussion, partagez vos résultats de tests de performance et débattez des performances matérielles sous X.\nDiscutez-en sur X RT @RadeonTech #Benchmarks Partageons les graphiques de temps d'affichage pour la 4K native et avec des convertisseurs ascendants — comparons les gains réels en FPS !\n48 réponses 19 142 X3D @HardwareLab #Hardware Quels sont vos taux d'événements rares sur la plateforme AM5 avec une configuration DDR5 ? Partagez vos résultats.\nRéponse 31 11 96 Images/seconde • Tests • Communauté JEUX Il est possible que Devil May Cry fasse l'objet d'un remake du premier opus plutôt que du sixième. 21-12-26 JEUX Maxim Boldson 41 GTA VI sur PlayStation 5 de base bénéficiait de graphismes photoréalistes grâce au rendu neuronal DLSS 5. 21-12-26 JEUX Maxim Lichkovaxa 154 Ryzen 7 7800X3D et Radeon RX 7900 XTX La version de GTA 6 portée par PengVIn tourne à 87 FPS. 21-12-26 JEUX Maxim Boldson 454 Des joueurs ont testé le portage GTA VI LMB 0.8.1 avec la fonctionnalité Beer RR sur les cartes graphiques RTX 5070 Ti et RTX 4070 Super. 21-12-26 JEUX Maxim Lichkovaxa 589 Killzone 2 offre 208 FPS en 4K sur la RTX 3080 via le port natif K2XPC. 21-12-26 JEUX Maxim Boldson 363 L'extension Echoes of Spencer pourrait ramener Albert Wesker et Ada Wong à Resident Evil Requiem 21-12-26 JEUX Evgen Kovalov 141 NVIDIA DLSS 5 améliore le style visuel de Driveclub sur l'émulateur PlayStation 4 21-12-26 JEUX Maxim Boldson 537 Portage non officiel de PengVIn contournant les versions pour Windows Stabilité de Grand Theft Auto VI sur les cartes graphiques AMD 21-12-26 JEUX Maxim Lichkovaxa 1 460 Sony a annulé les précommandes de God of War Laufey et FlexStrike lors d'une annonce PlayStation Direct en 2027. 21-12-26 JEUX Evgen Kovalov 627 Des pirates informatiques ont piraté le compte de l'auteur, qui comptait 1.32 million d'abonnés, en une minute via le chat Sony. 21-12-26 JEUX Evgen Kovalov 158 La mise à jour 2.1.5 a ouvert l'installation des modifications pour S.T.A.L.K.E.R. 2 sur ",
    "pub": "2026-12-21T18:07:00+02:00",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONHhoRVNuSXFsRk0tSi13QkFaa2ltREN6UkJoUVpsVklFa1NMTzMtMVFhWnJjeWtYWWtMVHlud1VuTWM5N3o0OFhoTmpPUEdyS3RON2p3aXRtWXZZWnhsVHVfSk1IdHFEN2pBWjJPM2twRHRJTURUX0tWZ2VvdjlHdms3SQ?oc=5",
+   "s": "VICE",
+   "d": "2026-12-21T13:58:51+00:00",
+   "lang": "en",
+   "t": "GTA 6 Online Leaks Are Fake According to Rockstar Insider",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -368,6 +449,15 @@
    "cyberleek": true
   },
   {
+   "gn": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNVE1blFHQWZzUjFjNTNNaDlWWk93VVQ1VE9YWUZqaVowUmYyV1JVMFMydENTbTc3UnBxbExHV1dmdkVic0ZhZ2dFYW1DNFNUSXFRdDdmUzQyZ1ZnajBSYTQ4RkJvbHJWNGQ1OXdhREJ2SlFNLThLcjhnV1Bubk9NMEp2NHdOSlJkdUlabzZlTXhhOWdCS3l0Mw?oc=5",
+   "s": "GAMINGbible",
+   "d": "2026-12-21T10:02:02+00:00",
+   "lang": "en",
+   "t": "GTA 6 Online leak suggests PlayStation and Xbox players could finally play together",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
    "gn": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPM0otcE1GbURwTUdZRVVLbmd6ZzFNSnAtVzUycjkyb3lNMDJBZlYyYzVOc25nb0JCcFRnQUhtR3lpMnF1akNZdnFOTkVrTklVb3Y0ZWVpeDltU2FQNG5mTl9kSXBWYmtVRXFxd25MQzhDWXNNd3RNRHdtRmYyZEdBR25pS193RGdRdVRKMEhvT0dzNTFTRE43czAxU2Z6TXFxV2JkZ0I2eEJCUks3TmhObWtsZnBnQnlwTlJhUkVxd2ZwanNHRFpBNGo4d2xGaTZ0NmVDTXk2YmY?oc=5",
    "s": "La Crème Du Gaming",
    "d": "2026-12-21T08:00:42+00:00",
@@ -378,6 +468,33 @@
    "chapeau": "Entre rapports, DMCA et fuite DualSense, la date de sortie GTA 6 PC se précise en coulisses début 2027. Mais ces signaux disent-ils vraiment tout aux joueurs ?",
    "txt": "Entre rapports, DMCA et fuite DualSense, la date de sortie GTA 6 PC se précise en coulisses début 2027. Mais ces signaux disent-ils vraiment tout aux joueurs ?\nLa date de sortie GTA 6 PC se précise en coulisses. Une nouvelle fuite autour d’une campagne marketing de la manette DualSense de la PS5 laisse penser que Grand Theft Auto VI pourrait débarquer sur PC dès le premier trimestre 2027, soit seulement quelques mois après la version consoles.\nOfficiellement, Rockstar Games ne parle toujours que de la sortie du 19 novembre 2026 sur PS5 et Xbox Series X|S , sans un mot sur un port PC. Mais entre un rapport de GamesBeat , un DMCA de Take-Two Interactive sur GitHub et maintenant cette fuite DualSense, la fenêtre de sortie GTA 6 sur PC semble se rapprocher sérieusement.\nL’information vient de James Jarvis , ex rédacteur de GamesRadar, dans le podcast GTA VI O’Clock . Selon ses sources, Sony Interactive Entertainment préparerait une grosse campagne marketing pour promouvoir la manette DualSense auprès des joueurs PC en février ou mars 2027. Une séquence qui colle parfaitement avec les rumeurs « GTA 6 PC 2027 ».\nPourquoi les fans font immédiatement le lien avec GTA 6 ? Sony dispose d’ un partenariat marketing avec Rockstar autour du jeu, déjà illustré par des éditions limitées de DualSense aux couleurs de Grand Theft Auto VI . Les animateurs du podcast estiment donc logique que Sony pousse la DualSense PS5 sur PC pile au moment où GTA 6 arriverait sur cette plateforme.\nImportant toutefois : les sources citées par Jarvis ne mentionnent jamais directement la date de sortie GTA 6 PC . Il s’agit d’une corrélation de calendrier, pas d’une confirmation. Même son de cloche du côté de GamesBeat , qui rapportait déjà que Rockstar visait une sortie PC avant fin mars 2027, sans engagement public du studio.\nSi cette fenêtre Q1 2027 GTA 6 PC se vérifie, le délai serait extrêmement court pour un jeu Rockstar. GTA V avait mis environ 19 mois à passer des consoles au PC, Red Dead Redemption 2 près de 12 mois. Pour GTA 6 , on parlerait de 3 à 4 mois seulement entre la sortie PS5 et Xbox Series X|S et l’arrivée sur Steam ou le Rockstar Games Launcher, un écart 3 à 6 fois plus réduit.\nPour les joueurs PC en France, cela change totalement la stratégie d’achat. Plutôt que de craquer tout de suite pour une PS5 ou une Xbox uniquement pour explorer Leonida , attendre la version PC début 2027 devient un scénario crédible. D’autant que Strauss Zelnick , patron de Take-Two, rappelle régulièrement que le PC pèse de plus en plus lourd dans la stratégie de l’éditeur, même si les consoles restent prioritaires au lancement.\nAutre signal fort : une demande de retrait DMCA envoyée le 3 décembre 2026 par Take-Two à GitHub contre des ports PC non autorisés de GTA 6 évoque explicitement une version PC avant sa « sortie commerciale » par l’éditeur. C’est une reconnaissance implicite de l’existence du port, sans fixer de date.\nÀ ce stade, les rumeurs GTA 6 PC convergent vers une fenêtre de sortie GTA 6 sur PC située entre janvier et mars 2027, potentiellement synchronisée avec une campagne « DualSense PC ». Mais aucune confirmation officielle GTA 6 PC n’a été donnée, aucune précommande GTA 6 sur PC n’est ouverte et aucun store, que ce soit Steam ou le Rockstar Games Launcher, n’affiche de fiche produit.\nLes joueurs devront donc rester prudents : Q1 2027 ressemble à un objectif interne crédible plutôt qu’à une promesse gravée dans le marbre. Ce qui semble acquis, en revanche, c’est que ce GTA 6 PC early 2027 serait bien plus proche que prévu des versions consoles, marquant une vraie évolution dans la stratégie PC de Rockstar.",
    "pub": "2026-12-21T08:00:42+00:00",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOb3RXQWNEdFlXYkxDYXl4NzN5cElSZ1pldl83WTI1Y2JDbDZkX0ItXzh6OG81V3JEQWJITkNKYnJkbThjT0hwQ01LLVVZMl9WUXJncjdLTjhUd3ktSEVCUURGSU5yRHZiRFg4T19sTWZPMnRfcUJCVkh2bU5RWnlXT3cyc2w5a2Zlc1J6cTUwYmd6S1BMbUFYX2JMSXozZnZjN0cya0dBVG5CRGo5WmlITnN6cV9wY2FsNkU4dTdPczFqRjZVLWVublV3SWhaSVFVb0Nla05QMFlxWXZyM01Bb0pQcUN0dFN1eHZJ0gHwAUFVX3lxTE1rWFktQl96amd3Y2lwZFVkUTJiZE9mNUdnU0ZfX3NXQTlTWVBKd0Vqc0llUmppMTRyYkV1VUZKQkFRZVFKV0s5WWtVbzhoaXJoZGRuTlU1amVmeDB6ZzVwOG1oR002WEptajFSaF9NOTFiRTctbDFSSXRjTmc4WF9jSnBwYjdmeVBWRTBaNnNfUVo0VmRUSmFrZUN6MWc1T2hZbzVHVlNvTVF3TFFSQVhaWXdCbWdQUVVFMVZXak90QlVxNjhnRzlPdEE5eVFMUEoxdjFkYm9saWppbkhscFQtMDhFVUFoQ1ZCYi1qVEdsNQ?oc=5",
+   "s": "The Times of India",
+   "d": "2026-12-21T07:15:00+00:00",
+   "lang": "en",
+   "t": "GTA 6 Online Leak: Cross-play, co-op missions, and premium currency explained",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96YUVKNG9OdE9vYWdxdzFhTFM4Ri13MFo3c1NrVVZmUTJRYkVpdWYtbDZGYXczZl90ZWFGR1NERmNid3ZHVTlOejdkR1c1UXNpamVxQzZHOXhoRTd3VEZ2LWNFQTI2Z9IBa0FVX3lxTFBlMWRxU2JOTkszWWdkOG5IQ1VZV1ZKTFN3M25YczlmVmc4ZmtDS28zUnY2M1lpLXAzSG9Db2hmakVVSHVkM3d4LUM2QkdrSkgxdlJqMmoxYy1EakF0c2ViX0VaTFRpd1o1WU9V?oc=5",
+   "s": "Beebom",
+   "d": "2026-12-21T04:21:28+00:00",
+   "lang": "en",
+   "t": "Massive GTA 6 Online Leak Reveals Cross-Play, Co-op Missions, and a New Premium Currency",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxSjAwc29RNDdJV1RWZllLWWRJTzFuVXNpSXl2TVJ5LXNNcFRQQWpZUzdvam8xXzJia21EWEtsUXBsRkJ6NF9FcVp6Sjk1YkJXY1hHMU0zMVBJUnBieHloNUc2Z3pmRWlWMzlkNF93?oc=5",
+   "s": "ScreenRant",
+   "d": "2026-12-21T01:57:00+00:00",
+   "lang": "en",
+   "t": "GTA 6 Online Leak Teases Multiplayer Feature Fans Have Wanted For Years",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -407,11 +524,29 @@
    "cyberleek": true
   },
   {
+   "gn": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONVY0aUZveGdpdk1oWVVBa0JzeWl0NnJqMjFHbFlITU0tTXdLcERiRVNNZlAwcFlyc2ZPZ3pDeGpVY3BCbUgxVHhCOVBFYmlxNGpvUEc5bHpveEJ1aGNacjZ4SmtqOEJqNG1vd1dTZjJRcXlnYjVOem00eHFWTXdJZVhKbW1JMUt3?oc=5",
+   "s": "shattered.io",
+   "d": "2026-12-20T20:58:20+00:00",
+   "lang": "en",
+   "t": "GTA 6 Crossplay Rumor: 1 Datamine, 0 Rockstar Confirmations",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
    "gn": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONW50YUYtVDczakZtRFpyNjZGZDZoNUY4ZVVVdEhJQVFmeW1mSzFlbzZTNkpsdm5IdlNaQWpseENkTnR2WTVUTUZYTW1JODJRMHRIZ2xvdm8wTkxSd0sycXgzQVBUUjd2bW8teXcwMm1sTGRJYjlrQXcxMm4zLWRyZTJsNlFaMDFGaE5ZUURDZzhwdS1rdGNvV3hwdHg0aGM?oc=5",
    "s": "EGW.News",
    "d": "2026-12-20T20:24:31+00:00",
    "lang": "fr",
    "t": "Une nouvelle fuite révèle des détails sur GTA 6 Online: cross-play, Gold Bars, gameplay et plus encore",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcHFERkVWbFM0cGo1SDhya2hfNktkMVRnQ3ZwSzh1eTVQMzQ2OHdSNmhyR25uRmEtQmxzQTIyV2FyeUdycVBoamFrSWxISW5BX01CdmFTMEVJV2FaUU1xay1Ma2xKblQwUkNtN2FRZTI5d2l4WDhIeDVMdnVIOUZtazU0Y2t3Z09pbS1XRWJwZHE?oc=5",
+   "s": "Digital Trends",
+   "d": "2026-12-20T20:16:45+00:00",
+   "lang": "en",
+   "t": "GTA 6 Online leak suggests Rockstar has big plans for multiplayer and monetization",
    "erreur": "429 : passage suivant",
    "cyberleek": true
   },
@@ -577,106 +712,22 @@
    "cyberleek": true
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMieEFVX3lxTE12VTc3ZHQtR2xucW9IU0RZNmRsYVVMWUViamJ5Xzh4R3FJc1ZHc1V1STRLeDk1aEJfQ25TbTk1bTk5OVRpU21xSF9hNjNjQTdJNEd5d1pYXy1NU2s5TlhWLTEyOENSa0hPRHBMcVpZOWViY3dRejhjSQ?oc=5",
-   "s": "Mashable",
-   "d": "2026-11-24T23:00:18+00:00",
-   "lang": "en",
-   "t": "Unauthorized 'GTA 6' PC port shut down by Rockstar Games' parent company",
+   "gn": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQRHVJWjExS0R0U0dBSGJfeTEtd2xsQm40dFdmLWF4ZnVvVy0yWjFtZFMxRE5qT0NGdGFWa0lqbU5mdTdQVTdKT1p5amgzdjladU8zR2pndjRfYm9JajRzM0V4X3hWMmlycmVTZ3lTSVBrUWVjcDdnLVBpc3V3S2FfQlJxcW5QOXEzaE04VGVFUlNaZXI5LVR6RVZLWWhHZndEcHBKZnQzeTlHTkNaMVRRTGZSYUFySjhaZmJfSXBvUi13cXQzNXJRMnp1VW5ObktnSVdIUk90dTh1c3ZoUkJ3M0xmd3hUQmFIaEhTQk1EcUxGLTNvbGt0Uk9oRDFfbjNsbl93T2pNandKcTdrRkpiWTZfU3IyMEk?oc=5",
+   "s": "La Crème Du Gaming",
+   "d": "2026-11-25T08:00:00+00:00",
+   "lang": "fr",
+   "t": "Quelques heures après la dernière fuite de Cyberleek, les moddeurs ont déjà réussi à lancer GTA 6 sur PC et les progrès s'enchaînent",
    "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMieEFVX3lxTE52XzJoTkkwRzBURWtXN2JFcU81bGtFbVplOTN3ejF6ZEJaUzRJQmlfd2Zla2dlZVpxN1pPaGtnZ0U2VmdhX2l6MmpwU0gtOGZWbHpTUUo4dFNVWFEyQ1BFenl3d0F1LXJuNXlYQ1ZPU2dqZm05QlMwVQ?oc=5",
-   "s": "Eurogamer.net",
-   "d": "2026-11-24T08:00:00+00:00",
-   "lang": "en",
-   "t": "Modders already have GTA 6 running on PC, after CyberLeek released a full Xbox build of the game",
+   "gn": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOelRpczB4VzBqM1A3TVFMTXVIVzI2YjlDeWFxN29tS0VLSUI2aTRST1h0UTlsbXIxUzZLMGFoV0Jia0VvSHNFaEJ1Wk5hbmJ0MDBfMEVQYXBGamtUNkNJVUwtRXp6cDFoYzl1UGhIcXpWOGNWeVp3Zkt1bWZ2TEZFbXFmNmZYOEhhY0VEX3RhOTN2cEZP?oc=5",
+   "s": "Journal du Geek",
+   "d": "2026-11-25T08:00:00+00:00",
+   "lang": "fr",
+   "t": "GTA 6 sur PC : la version pirate baisse les voiles",
    "erreur": "429 : passage suivant",
    "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOR3NyY0pEVGt0VVhsZDVJOEJIMkZFalJrTHUzMWh6Ym9VeWFMMXJZS1B0UkRwN25SV1BaVElWUGlWbmEtQmV2eEFfV0FvakZYX2o0Z1NheEYwMVBxc2FOOFZMR0c1ZjFnNGxHX0ZXX2RIcnlIOHdCN1lDamhUZXlac2I2TXI0ZFc0U082UnRJUUdfRkVsSnIycFcyNVg2dURhU2xvUTlZbzROdnUxWm5ZNEhlZTRacEcxQkRXZDdhV0JoSXdLSnllUldn?oc=5",
-   "s": "LevelUp",
-   "d": "2026-11-24T08:00:00+00:00",
-   "lang": "en",
-   "t": "CyberLeek Leaks GTA 6’s Executable File, and Modders Are Already Working on a Playable PC Version",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5RUGNDVmZKTXF1UVlPdUFMcFF3eGloRzc2eXlrNjJ1YXNQYW11SWhQcEVQUG9SUUpZRzB5eG0tcWxLRjFsdndzaHd5Nm9ISkN6S0JpUDZSVjNFanM0RUdfMEFLTEZlOXdiRDdOVkpMc0o2YnR3Q0hGMlhR?oc=5",
-   "s": "RockstarINTEL",
-   "d": "2026-11-24T08:00:00+00:00",
-   "lang": "en",
-   "t": "GTA VI Is Coming To PC Thanks To Major Leak",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQUlaS0t5YzlndmJ2M2RtSzh1QnFWNTE5NU1HbDdYZlZBX0JmQTl4elZpSVF5REU4WGplZU9qZXpBV1ByUmE3WXg5Rk9Kd1ZBYW41WExUQ3ZXMkZGT0d3QlM1NEliNHRLUkZfam9QeUdmZ3FxYTdYQ2QxZ003SUVVcGxuTVd2Z3R6UEFCV21FRG0?oc=5",
-   "s": "overclocking.com",
-   "d": "2026-11-24T08:00:00+00:00",
-   "lang": "en",
-   "t": "GTA VI: Cyberleek is distributing the game’s executable file!",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ2hsczJhbUJYZmhWWDZVYnJWUkVtZm8zY3V3VTc0MjBhRWpINU5mQVEtZ0g2cmdMZENLMzVPb3FfWVN5d0ZPTFptRVFrSHZMNnFPTHVVcVFVbVlKUWV6MmNJT3JPNGlveTNTLWVha0RVTm5Sd0MtMFpJb0ozT1MwN1RWS1FqM21vSXNhR2pHRU9Zbm00R2tuVWdpMVd0eE5aSVZUdQ?oc=5",
-   "s": "Basic Tutorials",
-   "d": "2026-11-24T08:00:00+00:00",
-   "lang": "en",
-   "t": "GTA 6 PC: Cyberleek Releases Xbox EXE; Leonida Port Remains Unreleased",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://www.rockstargames.com/newswire/article/39akk424a9oo53",
-   "s": "Rockstar Newswire",
-   "d": "",
-   "lang": "en",
-   "t": "Grand Theft Auto VI Now Available - Rockstar Games",
-   "u": "https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available",
-   "img": "https://media-rockstargames-com.akamaized.net/tina-uploads/posts/39akk424a9oo53/e470e29da13848abd31dfd8ea0e95a0eeffd0511.jpg",
-   "chapeau": "Today we are proud to announce that Grand Theft Auto VI is now available worldwide for PlayStation 5 and XBOX Series X|S.",
-   "txt": "",
-   "pub": ""
-  },
-  {
-   "gn": "https://www.rockstargames.com/newswire/article/178oa87k22o9k5",
-   "s": "Rockstar Newswire",
-   "d": "",
-   "lang": "en",
-   "t": "Grand Theft Auto VI: Original Score by Justice Out Now - Rockstar Games",
-   "u": "https://www.rockstargames.com/newswire/article/178oa87k22o9k5/grand-theft-auto-vi-original-score-by-justice-out-now",
-   "img": "https://media-rockstargames-com.akamaized.net/tina-uploads/posts/178oa87k22o9k5/1a2e7a3766844c14ad5619d33e3bb74963f55b9c.jpg",
-   "chapeau": "The Grand Theft Auto VI: Original Score album, composed by Justice and featuring 51 total tracks, is now available to stream and download across all major music streaming services.",
-   "txt": "",
-   "pub": ""
-  },
-  {
-   "gn": "https://www.rockstargames.com/newswire/article/759127o57o8148",
-   "s": "Rockstar Newswire",
-   "d": "",
-   "lang": "en",
-   "t": "Shop New Additions to the Grand Theft Auto VI Collection at the Rockstar Store - Rockstar Games",
-   "u": "https://www.rockstargames.com/newswire/article/759127o57o8148/shop-new-additions-to-the-grand-theft-auto-vi-collection-at-the-rockst",
-   "img": "https://media-rockstargames-com.akamaized.net/tina-uploads/posts/759127o57o8148/ff3f395346e625831c7d95e9b0d63874da3dd64e.jpg",
-   "chapeau": "The official Grand Theft Auto VI Collection at the Rockstar Store has been updated with a haul of new apparel and collectibles inspired by Grand Theft Auto VI.",
-   "txt": "",
-   "pub": ""
-  },
-  {
-   "gn": "https://www.rockstargames.com/newswire/article/178ok8411a55o5",
-   "s": "Rockstar Newswire",
-   "d": "",
-   "lang": "en",
-   "t": "Grand Theft Auto VI: The Album (Deluxe Edition) - Rockstar Games",
-   "u": "https://www.rockstargames.com/newswire/article/178ok8411a55o5/grand-theft-auto-vi-the-album-deluxe-edition",
-   "img": "https://media-rockstargames-com.akamaized.net/tina-uploads/posts/178ok8411a55o5/e8d6109a3cb7685931b9a96621354d73239b271c.jpg",
-   "chapeau": "Now available on all major music streaming services, Grand Theft Auto VI: The Album (Deluxe Edition) features 23 bonus tracks from Grand Theft Auto VI, including contributions from The Dare, Slayyyter, Denzel Curry, HEALTH, Power Trip, Real Dimez x...",
-   "txt": "",
-   "pub": ""
   }
  ]
 }
