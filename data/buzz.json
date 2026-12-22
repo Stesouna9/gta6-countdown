@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-22T20:13:33+01:00",
+  "updated_at": "2026-12-22T22:12:33+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -10819,6 +10819,11 @@
       "at": "2026-12-22T20:13:33+01:00",
       "label": "Passage complet (étapes 1 à 7), Codex",
       "summary": "0 sujet ajouté. data/x_alertes.json vide depuis le 05/12/2026 16:02 UTC (zéro post). Newswire Rockstar consulté : aucune annonce GTA VI récente après le 11/12 ; recherches publiques du 22/12 : presse et rumeurs, sans publication sociale originale nouvelle vérifiable avec média source. Aucun doublon."
+    },
+    {
+      "at": "2026-12-22T22:12:33+01:00",
+      "label": "Passage complet (étapes 1 à 7), Claude Haiku",
+      "summary": "0 sujet ajouté. data/x_alertes.json figé depuis le 05/12/2026 16:02 UTC (posts vides) : le relevé horaire du Chrome du Mac ne remonte plus rien. data/presse.json (70 articles) : aucune publication sociale identifiable avec métriques, donc rien de qualifiant (seuil 20 000 vues ou 2 comptes). Aucun doublon."
     }
   ],
   "coverage": {
