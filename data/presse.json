@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-22T02:36:44+00:00",
+ "maj": "2026-12-22T02:56:57+00:00",
  "articles": [
   {
    "gn": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB3aXhHd0Z1TURTZm9FRWRXaXBTcFlKS0pHM2FuaVdvVXZrWkJ6c1JwcmxNM2hGTmNHRnVscy1lOHlybDh4UnN0WXJZamozZ0tvVnBJVTNKR2xzRTlZbEZpTU1B?oc=5",
@@ -19,7 +19,7 @@
    "d": "2026-12-22T01:50:06+00:00",
    "lang": "en",
    "t": "Epic exec uses AI to create virtual Maldives city with 11,000 buildings over the weekend following GTA 6 comments",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xN0hLc2tNZWI4UDU3TzRxNkRZZjlsNHhYLV94TUhFcWY2cUplTTVNdFJWMjZsSnhQOFdMRUpINFJPOTB3cXhEQXJLbFhsU3JEd1VaVmRVYWpVNElwbW1QVkR1VVFuV2I0Umpzb0NR?oc=5",
@@ -39,7 +39,7 @@
    "d": "2026-12-22T01:14:00+00:00",
    "lang": "fr",
    "t": "Le portage non officiel de GTA 6 VODKA v0.9.0 offre 42 FPS sur GeForce RTX 3070 sans génération de trame",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "HTTP Error 429: Too Many Requests"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrbEdlNThELTR5Nmp2STdJWnAxTVBBS1pnVFJvVkIwUTd3aWZIZWp2WFk3SUdFWEJwUDRUNnRiT2V3dXBDWkl5Q3BhVkZyS3Ryc1RkVGd5Sjh4all0YmZUcWhaZlIwdm1qVnZzZnJaTzhWN0RTNW9UTGpIeWUwYXM?oc=5",
@@ -47,7 +47,7 @@
    "d": "2026-12-22T01:11:54+00:00",
    "lang": "en",
    "t": "GTA 6 La Cascara Motel Safe Code and Loot Guide",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMimAFBVV95cUxON1NqWU1YSGQ2TlZrOWZFYzNGcmF1MGVVd1pxYkdTaEdvTFQxWTEzQm53UklyamxPal8yQXRQMWh1cXQxY3NUZ0trT1llRHZHMldkT3BrLWtxM1RxOFFVa3ZlZnFveTg1aWRUd2M0ZWN0bzRaWEFFOWJxbWIxZU5JRU9FWERiWUNqd0RXYzZPU1hqRlgyNURhNNIBngFBVV95cUxQdzZ2S2xWdGNTYTk4ZmJuZHFUbTNZLWRaSkNWSENSWktycDB1SUFna1NZUDlTYmF3TzNaM1JlVjNBYk5sQUVZWEMySmthY3k1MXZ1aHRoNk5DMGpsV0s2OHZmMW0wYTJDckstRjJvdkNEUENtMFpmU0o3bkpzN3NKR2ozTmRDSlNRclowbFFzRkxEN2s0eVIxNkN1ekZxdw?oc=5",
@@ -110,6 +110,14 @@
    "pub": "2026-12-22T00:18:48Z"
   },
   {
+   "gn": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51dTdjbi1XZ0pBZWNidWdMWkVJcnF1eVZKVDU3NnNtSnVwanJDMG9qUmczT3BUT3VXa056b3I2alhjX3h4Z2VHWXJ2b29MU1hIZEt3TjRROUROMk0?oc=5",
+   "s": "Mashable",
+   "d": "2026-12-21T23:54:47+00:00",
+   "lang": "en",
+   "t": "'GTA 6' finally gets a true price drop on PS5 — save $10 now at Woot",
+   "erreur": "429 : passage suivant"
+  },
+  {
    "gn": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Lci1qZ2VNcE81RmV6ZG1hYTBIaHZTVk9GdWl1Q0N5M1o3cEZmWnBndFp2eHVLWXlQdU90dzBNQzIzS2NPTFBrcllFanUwdzVZQ2JKQjZfWl9FM1cxZm9uRWNFRmQwQnBNZ3N1Vnhleko?oc=5",
    "s": "Limapagi",
    "d": "2026-12-21T23:51:00+00:00",
@@ -164,11 +172,7 @@
    "d": "2026-12-21T22:02:05+00:00",
    "lang": "en",
    "t": "James May Played GTA 6 For The First Time. It's Hilarious",
-   "u": "https://www.motor1.com/news/819532/james-may-gta-vi-first/",
-   "img": "",
-   "chapeau": "",
-   "txt": "",
-   "pub": ""
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZTlRazBtYlVhOWpOM1pjQVl6dW9qNFIyeTRPTVVxcVRZeG9ORDNoVUk4cG1BMXBlMm54czRvYkw2akJ2cWlJLXhDZTY1aWpOYVQ2YktRMzZRbkdQaFJKbkdZdkJvMjF2T29HTGg5SnZhbUhtY09tRlF6QzEwQTJsRlV4X2ZrYnpDWU5CdVd2bjFvNlpfT05Fck9ka2dkd0dQdmc?oc=5",
@@ -176,7 +180,7 @@
    "d": "2026-12-21T22:01:10+00:00",
    "lang": "en",
    "t": "GTA 6 Has The Best Wheelchair Action Sequence Since Wolfenstein 2",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YYWNEckppbTNMd0x2QmFRLXh2TUw0VlJfbmlwczFBdGVCUWlHX3ZTcjNUZUN2NTU1YnpMN3NSRENvZU1QTDBSb1NBbUxaY2NESk1nQmREaWVGMGZ2VkRiSUFDVWxOUXZZMlhtemgxT29Velp4dDV3?oc=5",
@@ -203,18 +207,6 @@
    "pub": "2026-12-21T22:00:00+00:00"
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8tMldORzl3V1BLbTZFRTYyTnNoempOTUFxZzdhckJ5Z2JKLUtzT3BURUg5S2JfQTBLVHF1WmlwTWRWOUtWN0FCVjJ2OXNXUGt0NnREYXhkdEUxNmxtMlNzZmpiWGVxbndqOXB1eXVB?oc=5",
-   "s": "IGN",
-   "d": "2026-12-21T21:51:09+00:00",
-   "lang": "en",
-   "t": "Overnight Charges Walkthrough - GTA 6 Guide - IGN",
-   "u": "https://www.ign.com/wikis/gta-6/Overnight_Charges_Walkthrough",
-   "img": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/1/17/Gta6-overnight-charges-01-pilot-wanted.jpg",
-   "chapeau": "Lucia has already had to suffer the motel manager once in Grand Theft Auto VI&#x2019;s What&#x2019;s in the Bag? main mission, but she needs to again to figure",
-   "txt": "Lucia has already had to suffer the motel manager once in Grand Theft Auto VI ’s What’s in the Bag ? main mission, but she needs to again to figure out how much she and Jason owe. This official IGN GTA 6 guide walks you through what goes down in the Chapter 2 mission, Overnight Charges.\nGo to the motel’s front desk and ask how much is owed for the room.\nWalk to the motel lobby to meet with the manager. Before you enter, look at the flyer to the right of the door. Inspecting it places a marker on your map for an optional mission to Check Out McKittrick Farm . It could be good for money later. For now, enter the lobby.\nLinda is already speaking to a guy, Chester, but tells him to leave when you approach. After calling Lucia and Jason trash, she says she wants rent, plus 10% for the trouble, for a total of $900. It’s incredibly unlikely you’ve got $900 on you (you’ll start Chapter 2 with $146 by default), so you’ll only have the following options:\nEither way, Linda says she’ll need collateral to make sure Lucia is good for the payment. Linda asks to hold on to Lucia’s necklace. You’re given a prompt to hand over the necklace. Even if you don’t press it in time, Lucia gives it to Linda. With that, the mission is complete.\nBefore leaving the lobby, there are a few helpful things you can do. Look at the local map on the wall across from Linda’s desk with L2 / LT to get a few activities and shops across Kelly County added to your map. Then, walk around toward the table and look back to the desk for more items to interact with.\nLook at the missing posters on the wall to add the Optional Exploration Mission: “Gellhorn’s Missing Tourists” to your map . Then, look at the pamphlets to get a raceway added.\nOn the table by the window in the lobby, you’ll also find a book called “Help Me Help You Help Me: The Pyramid of Success” by Cecilia Richardson, the CEO of Cellerica. This book is everywhere, so you may have already added it to your collection. If you don’t, pick it up to add it. You can keep track of all the collectible books and magazines in GTA 6 with our collections list .\nOnce you’re done in the office side of the lobby, take the glass door through to the other side where you’ll find a display with even more pamphlets of local activities. Activities can be added to your map by driving past them. Sometimes, a passenger in your car calls them out. Alternatively, you can look at pamphlets like these to add them.\nAfter you’ve looked through them, swing around the corner to the bathroom door and enter.\nYou’ll spot a collectible card in the Starlet Motel lobby bathroom. It’s right next to the toilet tucked in a magazine. This one is the standard version of the Delights Dancers cards for Vicki. You can sell the card to a collector later.\nRent can be raised multiple times throughout the chapter as you progress through missions, so it’s best to get this paid as soon as you have the money.\nOnce you’ve left the motel office, you’ll get a tracker called Behind on Payments that shows how much rent you owe against the total cash you have. Again, try to prioritize getting this taken care of.\nFor now, it’s time to lose some of that money with the short mission, Just Moved In .",
-   "pub": "2026-11-19T05:23:22Z"
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOHI2dHQzZC16VzNGQzIzYjBqSmhPUlVNNkg5aGFUc0J4TnNJOUhhTDdRZjVrV1VtMHAxSG92T2dzcUVqMTFjRVZuUjFsMXVhWVdYeEF2cDRBcy1jblJvdnRwdkZURzZXanhwZGpqb3ZObE1VTFJ5bzAzVUNRcTE2bDNiYTA5X1NXdFZZTkNn?oc=5",
    "s": "Dexerto.fr",
    "d": "2026-12-21T21:40:35+00:00",
@@ -232,7 +224,7 @@
    "d": "2026-12-21T21:01:06+00:00",
    "lang": "fr",
    "t": "Auchan vend par palettes le nouveau pack PS5 Pro + GTA 6 avec la manette édition limitée ce mardi 22 décembre",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOb0Njc2o3OFkyUkJkTl9UMUl2T3JDb3lhdklFVUx5MXlLaEttNjhVOFY4c1pKcVItTlhMRmpvMUozelRKdlgwUlV6WEstMm9Zb011VGhrR2hpcThNbjlwSVRvT3AzdGFnN2VMRms2eFFINlRBR3V5ZkJ6OWNrbWdlMUlSNFFWV0dJdXJnUkk3R1RVaF9KajJRdG1EcG9CcEt2cnJ5LTRSLUdIblRSamxIWldYUGVhaW9rVXNjbW1FTnZMZVlTYTVVUg?oc=5",
@@ -252,7 +244,7 @@
    "d": "2026-12-21T19:24:11+00:00",
    "lang": "en",
    "t": "GTA 6: Online Multiplayer Leaks Officially Debunked",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -261,7 +253,7 @@
    "d": "2026-12-21T18:58:04+00:00",
    "lang": "fr",
    "t": "« Stranger Than Heaven » sortira en janvier comme alternative à GTA 6",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSVh4Wl9NRWE3T0Z1N0JTRXZpZ1JfUzNfbG1tMmpUbkUxYXlWSkRzUlhOVkI2YjdLeDdNTUYxaTBzek9yV3A0SnBYNTQ4bXlrRTN2OXkxWTliMHN6bUY4NS1xSVl6eElNSzAxZFcwb3lhV1dtT1ZtZU9hWXVoVlJXNDZnMjRtQQ?oc=5",
@@ -306,7 +298,7 @@
    "d": "2026-12-21T18:35:30+00:00",
    "lang": "fr",
    "t": "Le taux d'achèvement de GTA 6 s'élève à 11 % un mois après sa sortie",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPVWk2MHhwWFB3YVpjSHowbWs5dUNDcmJXRGx3M1FHbjV2d0JuQllSVVBMRkFzZ2tTNGJmZVdJMkZDMHc0YjNaZmRnZm5aTVhLeTBYLTBaNTRPeWs4WUVEYzAyenNhSjJsZmhyMGFERWg5c0hwT0t4c0duR1NiSTY4d1pia1ZZM3pGSnVxRUs4UDc2U3dja1huT1NaZXM3X0JmVy1ONjNrZXNKUW80c2F1amFTaW5xRWtQMWYzVXo4NEdvR0lsTXhXU2NyU1FIY3ZWcC1xdW1UaEtYbEpYZXpFMGZuTHZpR0F0T3FkUnM2UTZIWl9GLTNyaVM1eFNrMm8?oc=5",
@@ -492,7 +484,7 @@
    "d": "2026-12-21T07:15:00+00:00",
    "lang": "en",
    "t": "GTA 6 Online Leak: Cross-play, co-op missions, and premium currency explained",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -566,7 +558,7 @@
    "d": "2026-12-20T20:24:31+00:00",
    "lang": "fr",
    "t": "Une nouvelle fuite révèle des détails sur GTA 6 Online: cross-play, Gold Bars, gameplay et plus encore",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -691,12 +683,8 @@
    "s": "CoinGlass",
    "d": "2026-12-17T16:24:29+00:00",
    "lang": "fr",
-   "t": "Saisonnalité CyberLeek | CYBERLEEK : rendements mensuels et performances annuelles | CoinGlass",
-   "u": "https://www.coinglass.com/fr/currencies/CYBERLEEK/seasonality",
-   "img": "https://cdn.coinglasscdn.com/static/og/coin.png?v=1",
-   "chapeau": "Performance CYBERLEEK sur la même période chaque année, rendements mensuels, moyenne et nombre d'années de hausse pour chaque mois.",
-   "txt": "",
-   "pub": "",
+   "t": "Saisonnalité CyberLeek | CYBERLEEK : rendements mensuels et performances annuelles",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -704,12 +692,8 @@
    "s": "CoinGlass",
    "d": "2026-12-17T06:53:48+00:00",
    "lang": "fr",
-   "t": "Indicateurs CyberLeek | RSI, moyennes mobiles et force vs BTC | CoinGlass",
-   "u": "https://www.coinglass.com/fr/currencies/CYBERLEEK/indicators",
-   "img": "https://cdn.coinglasscdn.com/static/og/coin.png?v=1",
-   "chapeau": "RSI multi-intervalles, position vs moyennes mobiles, force relative et corrélation vs BTC pour CYBERLEEK.",
-   "txt": "",
-   "pub": "",
+   "t": "Indicateurs CyberLeek",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -783,7 +767,7 @@
    "d": "2026-12-10T08:00:00+00:00",
    "lang": "en",
    "t": "Grand Theft Torrent: First Days of the GTA 6 Leak",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -792,7 +776,7 @@
    "d": "2026-12-10T08:00:00+00:00",
    "lang": "en",
    "t": "GTA VI Release Sparks a New Wave of Malware",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -801,7 +785,7 @@
    "d": "2026-12-07T08:00:00+00:00",
    "lang": "fr",
    "t": "Des fans recréent la carte de GTA 6, y compris les zones supprimées, d'après la fuite de 2022",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
