@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-23T08:12:50+00:00",
+ "maj": "2026-12-23T08:33:38+00:00",
  "articles": [
   {
    "gn": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQS183OEl6QkxVejVNTDZFU0M0SHRhMUp3WEIwUFF4SXVWUVc3TnYxbUtqTEVLbDFjU0VyWVFhbnd3TzhpanJSWk5GbGpQNXhxR0ZkOG1uSUJHZ0JJdzVQaWhVdl9BY0V0d3d4R0JnSVhUV184QnJKSXV1T2FPSzBNZjRkUHBYYXh1UmFvVE5ORlUxODJxU0FKS0dBTHYtc1MzQlY0VWdYY0MtNzhBMHBvTUtHWUg3LU05OFZtdEhYaE53c2ZuWERtcWo3TW5faUhEUW90em9rcnhwSXVLeHAtNktUQUxoOEVmLURXejZSdjk2Z1gxakE?oc=5",
@@ -7,15 +7,23 @@
    "d": "2026-12-23T08:00:00+00:00",
    "lang": "fr",
    "t": "Alors que des joueurs terminent déjà GTA 6 sur PC, Take-Two fait supprimer des milliers de projets de portages",
-   "erreur": "HTTP Error 429: Too Many Requests"
+   "u": "https://www.buzzarena.com/alors-que-des-joueurs-terminent-deja-gta-6-sur-pc-take-two-fait-supprimer-des-milliers-de-depots-github-pour-stopper-les-portages-4570385",
+   "img": "https://www.buzzarena.com/wp-content/uploads/2026/09/GTA-6-11.jpg",
+   "chapeau": "Take-Two a fait supprimer 2 441 dépôts GitHub pour stopper Vodka, l'un des portages les plus populaires de GTA 6 sur PC. Au total, l'éditeur a visé plus",
+   "txt": "Take-Two a fait supprimer 2 441 dépôts GitHub pour stopper Vodka, l’un des portages les plus populaires de GTA 6 sur PC. Au total, l’éditeur a visé plus de 19 400 dépôts, mais les développeurs n’abandonnent pas et continuent leur travail en dehors de GitHub.\nRappelons que Rockstar n’a même pas annoncé de date pour la sortie de GTA 6 sur PC alors que le jeu est commercialisé sur PS5 et Xbox Series. Et depuis que le groupe de pirates Cyberleek a publié l’exécutable de la version Xbox , les projets de portage sous Windows se multiplient. Take-Two, la maison mère de Rockstar, répond par des demandes de retrait.\nDans les archives publiques des notifications DMCA, GitHub précise que les 2 441 dépôts correspondent au dépôt Vodka et aux copies qui lui sont rattachées . Quand un développeur copie un projet sur GitHub pour travailler sur sa propre version du logiciel, on parle de fork. GitHub a donc supprimé tout ce réseau de copies en plus du dépôt d’origine.\nC’est le même procédé que pour Leonida puisque Take-Two a déjà fait supprimer 3 007 dépôts GitHub . L’éditeur a aussi visé LarpCity et ses plus de 1 600 forks. Au total, Take-Two a déjà fait supprimer plus de 19 400 dépôts GitHub . Et en plus de Vodka, Take-Two s’attaque à une variante du logiciel dédiée aux cartes graphiques AMD et à cinq projets de multijoueur, dont VIMP et ViceM.\nVodka est une couche de compatibilité qui traduit les instructions du jeu conçu pour la Xbox Series pour que le PC les exécute sous Windows . Les développeurs travaillent notamment sur l’adaptation des instructions graphiques à des puces différentes de celle de la console de Microsoft .\nEt pour Take-Two, même si les joueurs fournissent eux-mêmes les fichiers du jeu, le logiciel facilite l’exploitation de fichiers piratés et le portage porte atteinte à ses droits d’auteur.\nMais le retrait des dépôts n’a pas mis fin à Vodka . Selon H4NK, qui teste les différents portages de GTA 6 sur PC, l’équipe déplace le projet vers son propre serveur. SKUZA, le développeur derrière Vodka, a déjà alerté les joueurs sur les fausses versions du logiciel qui contiennent des programmes malveillants.\nLors des premiers essais, le titre de Rockstar tournait entre deux et quatre images par seconde . Pourtant, un joueur a terminé l’histoire de GTA 6 avec une GeForce RTX 5060 de 8 Go en passant notamment par LarpCity puis Vodka.\nAvec une mise à jour de Vodka, SKUZA a annoncé 92 % de saccades en moins et une baisse d’environ 900 Mo de la consommation de mémoire vidéo . La version 0.9.0 réduit encore les blocages de l’image lors des déplacements en voiture selon le développeur.\nPortWatch VI recense 58 tests sur GeForce RTX 5080 avec le ray tracing activé et une médiane de 37 images par seconde. Un joueur équipé de cette carte graphique rapporte même sur Reddit des pointes à 60 images par seconde en intérieur avec un affichage en 4K , sans génération d’images, mais entre 30 et 34 dans le monde ouvert.\nEt les développeurs ne se contentent plus de porter le jeu sous Windows puisque certains proposent déjà des outils de personnalisation . On trouve notamment un mod pour faire apparaître près de 15 000 véhicules, personnages et objets .\nMais la pression de Take-Two dépasse les retraits sur GitHub. Selon une communication de l’équipe de Whiplash relayée par H4NK, deux moddeurs ont reçu une mise en demeure de Take-Two et ont quitté le projet. Les autres membres poursuivent le développement.",
+   "pub": "2026-12-23T08:00:00+00:00"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOODk4OEJmS1hQcFFPcGRDeF9TYVJkUU1rckc0eWEyejdvV0RlaXQtcTFubmp3T1JlRi11d1RCWDBDRDBycjlaSVdKblpGYXlWRHF5REFaTm1hZU0yblR6QnlJLWJfdG1qN0N2SEFxS2x5OW5sM3hVODZCcVFYMDYzc21aX2V5TzNNN0swcjdGQ1hKbmR3c0JmUXZRTTg?oc=5",
    "s": "Gameblog",
    "d": "2026-12-23T07:59:16+00:00",
    "lang": "fr",
-   "t": "« C’est un titre comme on en voit qu’une fois par génération » Réputé pour ses promesses non tenues, le créateur de Fable salue GTA 6, qui a tenu les siennes",
-   "erreur": "429 : passage suivant"
+   "t": "« C’est un titre comme on en voit qu’une fois par génération » Réputé pour ses promesses non tenues, le créateur de Fable salue GTA 6, qui a tenu les siennes",
+   "u": "https://www.gameblog.fr/jeu-video/ed/news/gta-6-declaration-peter-molyneux-createur-fable-729146",
+   "img": "https://cdn-uploads.gameblog.fr/img/news/723155_6aabe0718e6f8.jpg",
+   "chapeau": "Connu pour être le créateur de Fable, Peter Molyneux s’est lui aussi lancé à la découverte de GTA 6 récemment, et il n’hésite pas à faire savoir son admiration envers Rockstar Games.",
+   "txt": "Connu pour être le créateur de Fable, Peter Molyneux s’est lui aussi lancé à la découverte de GTA 6 récemment, et il n’hésite pas à faire savoir son admiration envers Rockstar Games.\nGTA 6 a beau n’être sorti que le 19 novembre dernier, cela ne l’a pas empêché de s’imposer comme l’un des titres les plus remarquables de l’année… et plus encore. Car à ce stade, ce n’est pas seulement 2026 que Rockstar Games aura réussi à marquer avec son dernier jeu, mais bien l’industrie du jeu vidéo dans son ensemble. Il suffit de voir la façon dont il réussit à impressionner les plus grands créateurs du milieu, de Naughty Dog à CD Projekt RED , en passant également par Peter Molyneux, qui n’est autre que le créateur de Fable .\nCar à l’instar de beaucoup d’autres personnalités de l’industrie, ce dernier n’a pas hésité à le déclarer haut et fort sur son compte X : « Je suis époustouflé par GTA 6. Réussir à faire fonctionner en parfaite harmonie autant de systèmes et à créer un univers aussi abouti est un exploit colossal. C’est un titre comme on en voit qu’une fois par génération » . Un propos on ne peut plus élogieux envers le titre de Rockstar, donc, qui dispose au passage de l’extraordinaire capacité à le faire réfléchir sur la façon dont le studio a pu rendre tout cela possible.\n« J’adore ces moments dans les jeux qui vous font vous arrêter et vous demander : mais comment ont-ils fait ça ?! J’en ai déjà vécu beaucoup jusqu’à présent. Félicitations à Rockstar Games » .\nDe quoi ajouter une très belle prise supplémentaire au long palmarès de GTA 6, qui ne semble donc vraiment pas avoir volé son prestigieux titre de GOTY aux Game Awards 2026 . D’ailleurs, de nombreux messages laissés par les internautes sous le tweet de Molyneux sont également là pour le prouver. « Je joue aux jeux vidéo depuis plus de 40 ans, et c’est vraiment la plus grande réussite de l’industrie à ce jour » , affirme par exemple un journaliste auprès du créateur de Fable. « Je pense qu’on ne peut pas contester cela sans passer pour un idiot… » .\n« Honnêtement, c’est l’une des œuvres d’art / l’un des médias les plus impressionnants que j’ai jamais vus » , clame un autre sans détour de son côté. « C’est exactement ce que j’ai ressenti en jouant à Black and White pour la première fois » , déclare enfin un dernier, en référence à l’un des jeux développés par le créateur en 2001. Un bien joli compliment, donc. Et le bon côté des choses, c’est que l’aventure GTA 6 pourrait bien ne pas être encore terminée, puisque des DLC pourraient désormais être en préparation du côté de chez Rockstar.",
+   "pub": "2026-12-23T08:57:34+00:00"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNb1VzREpEdnF3NG1IY2xnWXBCNTdrV2tUcUVFTVlXRjZody0tVmpiN0tXWEw0eVhzNkM2ZHNmTjE0N3VxZ0lGVUtJX3JZTnVya2VtaW5TZl9FRFhWN0xCblNfMUFHRDZZaXlWMkViWjR1aDc0RUdRc2ZodjNIcnpNV1dqc19OSXJYbTBwdUNoaFNDbkJfd0RxMVRiSk9pc0xKeDQ4T2pqZ3hDSGtjRUtPckxiZFhrWDZxRm1NLVh0SXRSSkFJLVA2ZVNydUVZZ2RZbjRQREtkaEpMUDlNZWc?oc=5",
@@ -23,7 +31,11 @@
    "d": "2026-12-23T07:56:05+00:00",
    "lang": "fr",
    "t": "Alien GTA 6 : comment déclencher la rencontre avec l'OVNI et décrocher le trophée caché",
-   "erreur": "429 : passage suivant"
+   "u": "https://www.sortiraparis.com/loisirs/gaming/articles/360690-alien-gta-6-comment-declencher-la-rencontre-avec-l-ovni-et-decrocher-le-trophee-cache",
+   "img": "https://cdn.sortiraparis.com/images/80/66131/1351184-ovni-gta-6-ou-le-trouver-et-comment-debloquer-le-trophee-the-truth-is-out-there.jpg",
+   "chapeau": "Et si les extraterrestres s'étaient posés à Leonida ? Dans GTA 6, un OVNI attend les joueurs les plus curieux au fond des bois. Comment provoquer l'enlèvement et décrocher le trophée caché ? On vous explique.",
+   "txt": "Depuis les soucoupes volantes cachées de GTA San Andreas jusqu'aux observations nocturnes de GTA V , les extraterrestres hantent la saga de Rockstar Games . Grand Theft Auto VI (GTA 6) ne déroge pas à la tradition, et pousse même le clin d'œil plus loin que jamais.\nQuelque part dans les bois de Leonida, une rencontre du troisième type attend les joueurs les plus curieux, avec à la clé un trophée caché au nom tout droit sorti de X-Files : \" The Truth Is Out There \" (\" La Vérité est ailleurs \" en français). Encore faut-il être au bon endroit, au bon moment. Où trouver l' OVNI , à quelle heure s'y rendre et comment déclencher l'enlèvement ? On vous dit tout sur l' easter egg extraterrestre de GTA 6 .\nOui. GTA 6 cache une véritable scène d'enlèvement extraterrestre, scénarisée de bout en bout, que l'on peut déclencher en jeu libre. Elle ne figure nulle part sur la carte et aucune mission ne vous y conduit : c'est à vous de la trouver. Elle débloque au passage un trophée caché, \" The Truth Is Out There \", dont la description donne le ton : \" What the hell just happened? \". Autrement dit, \"Mais qu'est-ce qui vient de se passer ?\".\nDeux conditions doivent être réunies. D'abord, avoir terminé le chapitre 1 : la rencontre n'est accessible qu'à partir du chapitre 2 . Ensuite, s'y rendre en pleine nuit. L'événement se déclenche entre le milieu de la nuit et le petit matin, et le créneau le plus sûr se situe après 2 h du matin, heure du jeu. Vous pouvez vérifier l'heure en ouvrant la carte.\nSi le soleil brille encore sur Leonida, inutile d'attendre devant votre écran : dormez dans le lit de votre planque et choisissez \"Nuit\" comme heure de réveil.\nGTA 6 : comment dormir pour passer du jour à la nuit ? Une mission qui ne se lance que la nuit, une maison qui ne s'ouvre qu'en journée ? Dans GTA 6, l'heure compte. Voici comment la changer quand vous le voulez. [Lire la suite]\nUn dernier conseil avant de partir : faites une sauvegarde manuelle, et partez seul. La scène se déclenche lorsque vous ne contrôlez qu'un seul personnage, sans votre partenaire à vos côtés. Jason comme Lucia peuvent vivre la rencontre.\nDirection Kelly County , dans les bois situés à l'est de Port Gellhorn , non loin du Starlet Motel où Jason et Lucia logent au chapitre 2. C'est ici que tout commence. Le signe qui ne trompe pas : une voiture rouge arrêtée au bord de la route, portières ouvertes et feux de détresse clignotants, sans personne à l'intérieur. Si vous tombez dessus en pleine nuit, vous êtes au bon endroit.\nUne fois la voiture abandonnée repérée, la marche à suivre est la suivante :\nL'écran devient blanc, votre personnage perd connaissance... et le trophée \" The Truth Is Out There \" tombe à ce moment précis. Vous vous réveillez ensuite allongé dans l'herbe, en plein jour, quelque part dans Kelly County. Votre partenaire vous appelle aussitôt, paniqué : vous avez disparu pendant trois jours.\nLe trophée \"The Truth Is Out There\", en bronze sur PS5 , et le succès équivalent sur Xbox Series . Il fait partie des trophées secrets du jeu, et il ne peut pas être raté : si vous ne le décrochez pas du premier coup, la rencontre reste accessible en jeu libre.\nGTA 6 : 28 trophées cachés, et comment venir à bout des plus durs Cocktail avec vue, showroom défoncé, quilles renversées en voiture… Les trophées cachés de GTA 6 réservent quelques surprises. Voici comment les débloquer, ainsi que les plus difficiles. [Lire la suite]\nNon, et c'est là que l' easter egg prend une tout autre dimension. Cet enlèvement n'est que le premier acte d'une quête secrète en plusieurs étapes, qui passe par un rêve pour le moins étrange et mène jusqu'à une base extraterrestre cachée quelque part dans Leonida.\nLes amateurs d'extraterrestres peuvent aussi jeter un œil du côté d' Ambrosia , où une maison cache un autre clin d'œil aux OVNI , à découvrir elle aussi en pleine nuit. Et si vous préférez les créatures plus terrestres, Leonida a aussi son Bigfoot.\nGTA 6 : comment capturer le Bigfoot ? La quête du Skunk Ape pas à pas Vous avez aperçu une créature velue près de Cottonmouth Lake dans GTA 6 ? Ce n'est pas une hallucination. Voici comment suivre sa piste, mission après mission, jusqu'à la traque finale. [Lire la suite]\nCette page peut contenir des éléments assistés par IA, plus d’information ici .\nRéférencez votre établissement, cliquez ici Communiquez sur votre évènement, cliquez ici",
+   "pub": ""
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBIdzUxenQ4VTdycTlLOThzOUYyUFBXZFhNRElxX3hjNW1XejBTMWNTWWw0NW5YUXlhcGx3ekFyWF9ZalpJZmZ5ZVlnU3RDWXJwQ1NlMXVJaERndnZmNENJUFNQaVpMMDFIUS02a2tscVRUWmVfT015X1kwQ1A?oc=5",
@@ -31,7 +43,11 @@
    "d": "2026-12-23T07:45:00+00:00",
    "lang": "en",
    "t": "Xbox down: GTA6 and Minecraft among games hit by major outage",
-   "erreur": "429 : passage suivant"
+   "u": "https://uk.news.yahoo.com/xbox-down-latest-gta6-minecraft-142325991.html",
+   "img": "https://s.yimg.com/lo/mysterio/api/bf9bb9b263a8ae5893f5fc8e18fb3417f525ea549fd8b7b13b9009f289b23090/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_independent_577%2F2fad36401c5e9e97633c26726585b536.png",
+   "chapeau": "Microsoft confirmed a major Xbox Live outage on Tuesday, impacting GTA 6, Minecraft and other games. Users reported being unable to sign into their accounts, with Microsoft blaming technical issues fo...",
+   "txt": "Microsoft confirmed a major Xbox Live outage on Tuesday, impacting GTA 6, Minecraft and other games.\nUsers reported being unable to sign into their accounts, with Microsoft blaming technical issues for Xbox Live being down for \"some players\".\nThe Xbox status page warned users: \"You may not be able to sign-in to your XBOX profile, may be disconnected while signed in, or have other related problems.\"\nThe company also warned that features that require sign-in, like most games, apps and social activity, are not available.\n\"We're aware some players may be having trouble with signing in to Xbox Live,\" the Xbox support account posted on X.\n\"Our team is investigating and working to get things back to normal as soon as possible. Thank you for your patience.\"\nThe issue was resolved on Tuesday afternoon, with Microsoft blaming a \"syncing error in our servers\".\nto our coverage of the Xbox Live outage. We'll have all the latest news and updates right here.\nThe outage appears to be impacting thousands of Xbox Live players, according to figures from Down Detector.\nMicrosoft claims that it is \"close to resolving the issue\", but the service remains down.\n(Microsoft) Xbox Live players vent frustrations Tuesday 22 December 2026 14:28 , Anthony Cuthbertson\nUsers have been responding to the message from the Xbox Support account on X, with some demanding free gift cards for everyone affected.\n\"When services are down I have nothing to play since everything is digitally stored,\" one user wrote. \"I am so angry with Microsoft.\"\nOthers complained that games they have bought and own should be playable offline when such outages occur.\n\"I can't wait until there's some type of legislation to prevent y'all from keeping games we've purchased behind a wall when YOUR servers go down,\" a user wrote. \"No reason we can't play offline games rn!\"\nIt seems that Xbox Live isn't the only one of Microsoft's products suffering from an outage.\nReports on Downdetector suggest that Microsoft 365 is also experiencing issues, as well as the Microsoft Store.\nOther outages listed on the site appear to be a result of the Xbox Live outage, with Fortnite, Minecraft and GTA 6 players all struggling to connect.\n(Downdetector) Xbox Live going down follows major Micrsosoft outage Tuesday 22 December 2026 14:46 , Anthony Cuthbertson\nThe latest Xbox Live outage follows a major issue last month impacting Microsoft Outlook.\nUsers were unable to access their emails and accounts for more than 18 hours after servers crashed and became unavailable.\nMicrosoft said at the time that the outage was neither the result of a cyber attack nor the result of rogue AI agents.\nApologising for the outage, Microsoft stated: \"The incident was introduced by an issue during an earlier network capacity upgrade that surfaced following a recent network change.\"\nMicrosoft outage is 'one of the most economically damaging in history'\nA new post from the Xbox Support account on X claims there is a \"gradual recovery\" with this Xbox Live outage.\n\"Our teams are working hard to get everyone back to playing ASAP,\" it states. \"We are seeing gradual recovery, but until it's fully resolved, some players may keep having trouble signing in or playing online.\"\nThe Xbox Support page is now claiming that the outage is \"taking longer than expected\" to fix.\nIt previously stated that it was \"close to resolving the issue\".\n(Microsoft) Downdetector Tuesday 22 December 2026 15:32 , Anthony Cuthbertson\nDespite Microsoft claiming that the Xbox Live service is slowly returning, Downdetector is still receiving thousands of reports from users unable to sign in.\n(Downdetector) Microsoft reveals cause of Xbox Live outage Tuesday 22 December 2026 16:13 , Anthony Cuthbertson\nThe Xbox Support account on X has just released a new statement, detailing why Xboc Live went down today.\nIt also claims that most players will now be able to get online. The latest outage reports from Downdetector suggest that the outage is almost over.\n\"Today's issue was caused by a syncing error in our servers,\" the statement reads.",
+   "pub": ""
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOajVuSnA1QnZUN2luUjFRSVJ4TkFEN2cwYzFvUndEVlU2UlY0NWZZTUlubDdscy1zQXliNXFrRGlNY1lMakNRdTFKeVRoMHFUdHV0WTNDendpQmlORGdDRXFiR2FIekktN2hpb0NWSDBRRnNuNGd1a1I2X3NtemFKaWFPcW5Nc1F4NFl2X1JMd2tLSW9XaXo1cy1TcEpKalduWTl4a0h3bXhYQmcyR1ZIbUhNeXp5WUg3M3BNRmdsVnRqS0toZk9zRHl1VEY1TFRoR05HaVhWTmtrQlFWbnc?oc=5",
@@ -39,7 +55,7 @@
    "d": "2026-12-23T07:40:08+00:00",
    "lang": "fr",
    "t": "Combien ça coûte de faire GTA 6 sur PC en une demie journée avec une IA ? Un pirate dévoile ses chiffres",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxObGNobXlhYnEwZVNWRXpnc2FmdUFPOUJtbDRjYmY5d3BqOTVhTGt6Zm9pVUV4Y2NITTR6emM4dm5ELWVPVGhNa1ZxSXhYdkZoVUV1c29jQk1qdzdKRFBqV1F0TnJVQkdkOElFVFZlckpyUmt3dzRQSGVzV0RFTUJVOWhNYWRzSjBSWGpyckp3QzhuMHBESlUySFZiVDdNNmRnNTlBSG9YcE40MjE5YmJsSlY4eWtjM0FfQWw3ejJoT0FYUnp4a2VRSWF3SDdjWl9jRHltUnE5LVJwM1RUX2w3U253MA?oc=5",
@@ -76,6 +92,14 @@
    "chapeau": "On en a vu des modding, des idées de foufou utilisant du matos de zinzin pour une prouesse technique, mais celle-là, on ne s",
    "txt": "On en a vu des modding, des idées de foufou utilisant du matos de zinzin pour une prouesse technique, mais celle-là, on ne s'y attendait franchement pas !\nLa stratégie de Rockstar vole en éclats avec l'avènement de l'IA. Non content de devoir lutter contre des centaines de projets de portages de GTA VI sur PC, le développeur reste muet sur ses intentions alors que le monde entier voit bien qu'un portage PC rapide est plus que possible, voire très probable. Par conséquent, les joueurs PC qui ne veulent pas se faire spoiler doivent slalommer entre les millions de viséos sur TonTube, et se font narguer sur les forums par les joueurs console, encore que jouer dans ces conditions ne fait pas rêver le moindre joueur PC un peu aguerri. Eh bien après GTA VI sur Steam Deck, sur PS5, sur Xbox, voici GTA VI sur un test de grossesse électronique Clear Blue.\nUn coquin a réussi à tripoter le test, et affiche le jeu sur le minuscule écran du test, remplacé pour l'anecdote par un écran LCD de 160 x 80 pixels en lieu et place d'un monochrome de la même définition. Le tout est piloté par un microcontrôleur ESP32-S3 . Le jeu est \"jouable\" par le biais d'une manette de la Xboâte. Jouable est un bien grand mot, mais au-delà de la performance, c'est clairement l'ironie qui domine dans cette vidéo, une belle pique adressée à Rockstar qui manifestement perd pied dans sa lutte contre les idées des moddeurs et électroniciens. L'ère de l'IA s'est beaucoup accélérée ces derniers mois, permettant des choses avancées et qui prenaient des années auparavant, les choses ne vont pas aller en s'arrangeant. En attendant, cette vidéo est bien marrante et vraiment insolite.",
    "pub": ""
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOajYxdWdjQ2lYS2xxeVo0cHhMY256bmptZ1VQZkduQUhjOXhxZVFNdGpjV2hVWkdLcWlVaW1CeEt1WW9Uc0JHWkxNVXRpX3JqWTJPaG5ONVZWbk1xX0Q1Q0F2ZGxYanM0TFFVMlZ0SEx2TjlxN0IyYWZMTGI1MDVwczd0WUNBM1JseWhmaW9UVldyc0NOVmFjS0NlU0RFSHNiYVk1X1hKUQ?oc=5",
+   "s": "DSOGaming",
+   "d": "2026-12-23T07:10:45+00:00",
+   "lang": "en",
+   "t": "Take-Two Shuts Down GTA 6 PC Port VODKA, But Version 0.9.1 Is Already Out",
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZEF6b09Da2kyYlJyMG9sd1c0a1RYRHpLdC1DdUtOUVRfa0NlN0x4SV9FcXp3X2RPcWVSeVRjc1lwUnhoZjFHTHlnc2MwZHFxZUhBYzd3Z09jaFFSYUJyYnJ1M0FWWFlvMi1kQUJ0a3BkOWFsd1BPYUtrcjRfWGhnQkVPVWZ4M3VoeFREeUVHc040T0dC?oc=5",
@@ -152,10 +176,14 @@
   {
    "gn": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMFVmNnZ6VlJNalVQeGpjdzk1ZU00V0JzanJDS3pRU3ZzTWdKZzY4eUR0QzF2TEZpUGpZZUdEYy1ya1dfZ1RaTDRNamxnaDVvYjZzOVB4OFAtRlo2Qm54RmZHZ0dmT1lneUZCMWhlMDNlYXNybElDaEZzb1UzUmRaQlF6X25iczd0UlgyUlVJMmdiTE45YTZVYzJ5aEdIY0xReGRCVmRDcF9fMEk?oc=5",
    "s": "Top Gear",
-   "d": "2026-12-23T05:26:37+00:00",
+   "d": "2026-12-23T05:26:15+00:00",
    "lang": "en",
    "t": "GTA 6 Bravado Buffalo review: a modern muscle car with huge mod potential",
-   "erreur": "429 : passage suivant"
+   "u": "https://www.topgear.com/car-news/gaming/gta-6-bravado-buffalo-review-a-modern-muscle-car-huge-mod-potential",
+   "img": "https://www.topgear.com/sites/default/files/images/news-article/2026/12/fb7b82e7246c8a7b798ed4f16b48f6b2/Grand%20Theft%20Auto%20VI_20261214191836_.jpg?w=1280&h=720",
+   "chapeau": "Is this the ultimate tuning platform? We 'drive' the 2019 Bravado Buffalo",
+   "txt": "",
+   "pub": "2026-12-23T05:00:00+00:00"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNUnNZUGw2NjJ4VjNnajUzX25RVUNXMk5VU0lPSWZENDVXS0oxTkllNkgzdXZ4QnVPdGd6cmI2XzdWWXg1OVZxZU5NZUFfXzd1TFNmWkxwazNQdEo3SC1NcjlJNVNveU83eE1Uenh1YWpfV1gyUUdqNjhUaklwM0lrSEx6bEV4ZGM5WDRwMWRGTUNuX2RNR1UxVFM2bmJQRjB6eU1uRkxqMWQxWXNUaXc2Z1FuTnRJVUplMjNLdDBaVHRhcWE3NUtjaWJqb2ZxN21aZXhsT3RNRGx0TnRJZnphS0RTRnZiaGZvWlJMVGM4SEprTjJyVkdxc3BqMXdRV21F?oc=5",
@@ -175,8 +203,12 @@
    "s": "Le Monde.fr",
    "d": "2026-12-23T05:00:06+00:00",
    "lang": "fr",
-   "t": "« GTA VI » et le personnage de Lucia, illustration de la défaite des machos du jeu vidéo",
-   "erreur": "429 : passage suivant"
+   "t": "Client Challenge",
+   "u": "https://www.lemonde.fr/pixels/article/2026/12/23/gta-vi-et-le-personnage-de-lucia-illustration-de-la-defaite-des-machos-du-jeu-video_6824839_4408996.html",
+   "img": "",
+   "chapeau": "",
+   "txt": "",
+   "pub": ""
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOd3NnTzR6eFlnNFZTUGY2Zm1oVEw3d1RoLUNJUEd3X2dFX1lXS3RfYUFDdTExQWlxSks4NTVMRTNoREVnbkhOOThQb0E4NFJtTmRBTnFwMXk2eU5hZll4ZnlCTFoxajlQRU1EMmp6ZWxiSmNoaUdNZzJtbHVHUWRHNU5vNmo0ckY4cXJPSUJtNFdMRkhJVExpZko1NDNFcVZ6b1dqUHNsSklVYUtBWE5HLTBUcE9EX1d0cDV0UmZhSWdhY3EyVVJ2UGVVcmcyZEthNG1oLTZlbmJHTnBTaUJFQ1VBbnh2MUo0ZU9nNURQVjhUWWxUU2NBanhXS0ludXNRRm1jWkhCVlNhRHFxcU81YkdoNUJjLUVDRTFRcV9UbDl6akpoNXc?oc=5",
@@ -215,20 +247,36 @@
    "pub": "2026-12-23T04:22:40.248+00:00"
   },
   {
+   "gn": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9HNW51MUZkN1hUampqeE92UFlQa0ZvMDBGQ3NwakhPYjV3aVlRcmlsMWZDN3FOeXJZUkVwQm53VmFpYmVpTWJvcnFSdmNlMGNTLUdYY3dKamVuRWZaRUtKUE1NVzhsMWlNbXQ0QXFfSEkwNlNPZEJiVUpJQmJWdw?oc=5",
+   "s": "IGN",
+   "d": "2026-12-23T04:16:00+00:00",
+   "lang": "en",
+   "t": "UFO Abduction - Dream Mysterious Location - GTA 6 Guide - IGN",
+   "u": "https://www.ign.com/wikis/gta-6/UFO_Abduction_-_Dream_Mysterious_Location",
+   "img": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/b/b9/Stage_3_Start_Location.jpg",
+   "chapeau": "During Part 2 of the UFO Abduction Mission, you have a dream involving a series of mysterious rooms. In one of these rooms, you interact with a globe",
+   "txt": "During Part 2 of the UFO Abduction Mission , you have a dream involving a series of mysterious rooms. In one of these rooms, you interact with a globe representing Earth in the Solar System, and the fisheye image shows you a specific part of Vice City: a building next to a big tower. This is where you need to go for Part 3 of the UFO mission. Here's where to find it!\nThe mysterious location from your dream is just north of Key Lento. As you drive over the Shoeless Keys bridge heading towards Hamlet, the facility is to the left of the end of the bridge.\nIf you GPS to this spot on your map, it should bring you right up to the front gate.\nAs you get closer, you'll see the small building next to the giant tower. You can drive straight through the gates.\nTo get in on foot, you’ll need to hop the fence. Approach the fence and follow it around to the left, toward the big, broken-down satellite.\nThere’s a smaller tower in front of the satellite. Climb up the ladder to the tower, and get off after just one story.\nOnce up there, you’ll see a metal vent below, which follows the back side of the fence and eventually curves over it. Hop the railing and land on the vent. Slowly follow the vent forward and around the curve, which ends with you over the fence.\nNow that you're in, head to our complete UFO Abduction Mysterious Facility walkthrough for the next steps!",
+   "pub": "2026-11-30T13:10:59Z"
+  },
+  {
    "gn": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOU2N6VGNSZ0FqYm1VTmtYTUpBcjVxZGdhQXVIYTVJUmF4Y0hBLUpWZ0JQM2xHT0NlcjNmQWhsdmVTQjNJd0RvYmwwb2czUWVDbDZQQzhDNXFqZXREOFNmaFBpdER1UVZJZ0NFX2RSTzhFaHNmbUlvNGxiMlpZdmRzelhkV3QwMlZFVDNTc1I1a2tVNXZo?oc=5",
    "s": "GameSpot",
    "d": "2026-12-23T04:05:33+00:00",
    "lang": "en",
    "t": "The Worst Alligator Hunter in GTA 6 – Leonida Man: Chapter 5",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUDVmd1E5em5ZNXVFSTZPNnBvaUJpeWd3bGYzVmdxX3BWUmhKaTJtcENCV25leEVSZGtpaTNDNUFsdE9FcC1ZX09nZkNxTU82eklhLU9KQzNHckJvVVJtdFlnV1V4MHF5el9icHdjTEsxcmFRc0w5eGlwSGVnUS1NTw?oc=5",
    "s": "IGN",
    "d": "2026-12-23T04:01:00+00:00",
    "lang": "en",
-   "t": "Wyman's Cars and Locations (Ultimate Edition Exclusive)",
-   "erreur": "429 : passage suivant"
+   "t": "Wyman's Cars and Locations (Ultimate Edition Exclusive) - GTA 6 Guide - IGN",
+   "u": "https://www.ign.com/wikis/gta-6/Wyman%27s_Cars_(Ultimate_Edition_Exclusive)",
+   "img": "https://oyster.ignimgs.com/mediawiki/apis.ign.com/gta-6/6/67/WymanHeaderImage.jpg",
+   "chapeau": "Find Cars for Wyman is a mission that sees you finding Wyman&#x2019;s untowable project cars, where you&#x2019;ll scan wrecked versions of classic cars for",
+   "txt": "Find Cars for Wyman is a mission that sees you finding Wyman’s untowable project cars, where you’ll scan wrecked versions of classic cars for Wyman. With these scans, he’ll be able to restore a working version of each type of car for you to use, and some of these classic cars are really great to drive around. Here’s how to find each untowable project car for Wyman for the Motel Scrapper optional quest.\nUse the below headings to jump to the particular car you're looking for assistance with, or read on from here to see the full guide:\nYou meet Wyman at the motel in Chapter 2 , and after you complete the Thrillbillies main mission, he will text Jason and Lucia, asking if they’re interested in project cars. You then get a waypoint sent to you for the Paradise RV Park garage, where Wyman has left his first project car, the Dominator Buggy , for you to collect. Some time after you collect the buggy, he will message you about the first new bucket of bolts he wants your help to restore.\nCompleting these objectives for Wyman involves finding 15 run-down wrecks of classic cars. Once you find them, scan them with the WAiNK app (by holding D-pad Up when on foot, then scanning a wreck with R1 / RB ), then your character will inform Wyman of the wreck’s location. Wyman will send you $50 through BuckMe for each scan. When you find all possible scans for a particular model, Wyman will be able to restore one functional working car that you can then collect from his scrap yard once he finishes rebuilding the car.\nAfter you pay Wyman for the cost of labor ($1,500 per vehicle), you can collect each car from Wyman’s scrapyard. Once collected, you can then register that vehicle or store it in an owned garage to keep it in your collection. If you don’t register or store these cars, you can also always return to the scrapyard to find any of these restored cars whenever you like.\nThe three scans for the Transgressor can each be found in and around Port Gellhorn. See Transgressor Locations for a complete walkthrough.\nThe three scans for the Riata Classic can each be found in the south of the map. See Riata Locations for a complete walkthrough.\nThree of the four scans for the Mamba GT can be found in Kelly County, near the center of the map. The fourth scan is further north in Moreau. See Mamba GT Locations for a complete walkthrough.\nThe Reynolds Kit Car has 5 scans that can be found across the entirety of Leonida. See Reynolds Kit Car Locations for a complete walkthrough.\nAfter you collect all four of the above vehicles and a decent amount of time has passed, Wyman will eventually call you up and ask if you want a Deviant, as a token of Wyman’s appreciation for your help with fixing the other cars.\nAfter the call, he’ll send you a BuckMe request for $1,500 dollars, and once you pay it, you’ll get a marker for Wyman’s garage once again.\nWhen you arrive to pick it up, it won’t be out in the driveway waiting for you like the others. You’ll have to interact with the nearby barn door to start a cutscene. Wyman comes flying out of the barn in the Deviant, and he quickly brings it around to park right in front of you.\nJust like that, the Born Free Deviant is yours! Not only that, but Wyman’s Cars in the Collections menu will be filled out completely. Now there’s nothing left to do but enjoy the fruits of your labor!\nFor more help finding collectibles and other unique items, visit IGN’s official collectibles hub.",
+   "pub": "2026-11-19T05:57:16Z"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Ia3pkN2xtdkpWMmRwMkJNMEFQdWF5LUNya3RueVRPMkdUSnNvY2F4T2xBOTczS1hyTVcwc1JQZVA5X0lMQ05tOFBlZHg2UTgyU3FMdDIySkYtcXktNnhkS0VHVzlvVEtyUlhtbQ?oc=5",
@@ -273,7 +321,8 @@
    "d": "2026-12-23T02:13:29+00:00",
    "lang": "en",
    "t": "Is Liberty City coming to GTA 6? Rockstar hasn't said, but players found a hidden district",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden",
+   "cyberleek": true
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQalc2bGpOemFVeF81MmU0VGZkX3Nmb0dERzAza0dYMXdHU184VmpqdWpLcG5VNmNSdFFyaWJnMlJxQWxkcDdMa0F6QjRVT041RUEtX1NCc0daLTFvX1ZFazhvTEhKS05ySm1ZcGFUWllJNDlqZEcwbmRhVnhXRURMYjRlcEE1VVlOZFlvNGZwVmlPeEp6YUlGamc2dGx0X1BQN3FjWVkwejhvUEhJLVJxSmxvVHZ3TDE2a0tZYWFGb0E3WWE3MXN6NUJJVjJCUVRCSFhIRkxXUXNhWEZMYlM4QkQxWjNiNnNPRkhnd3FjTWVkYXJZY1FRVFF2a01yZ0lsLWc?oc=5",
@@ -288,24 +337,12 @@
    "pub": ""
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wSDZGWGdZSHljMkwtWV8xakN6OVJFQ2JseHQxWm1QSGMyZkNKMnJXaExpQzBsLTJKNTAxODdSZUthQ2JwZlc1S0I3ZmNkZ0l0UTVXWmNHdmIzN0FqUnVJYjBKOWVDQW9mU2xoSg?oc=5",
-   "s": "HotCars",
-   "d": "2026-12-23T01:30:00+00:00",
-   "lang": "en",
-   "t": "GTA 6: This Free Stand Out Grotti Cheetah In Chapter 3 Is Easy To Miss",
-   "u": "https://www.hotcars.com/gta-6-free-stand-out-grotti-cheetah/",
-   "img": "https://static0.hotcarsimages.com/wordpress/wp-content/uploads/2026/12/1010-grotti-cheetah-hood.jpg?w=1600&h=900&fit=crop",
-   "chapeau": "Miss this Chapter 3 quest in GTA 6 and you lose a free custom supercar forever. Five murals stand between you and a garage spot in Vice City.",
-   "txt": "By Allison Barfield Published Dec 22, 2026, 8:30 PM EST As an off-roading enthusiast, Allison runs towards trucks and SUVs like a spider monkey. Her beagle Bruce helps her review vehicles with honesty and when they aren't adventuring they're watching the Gamecocks. Sign in to your HotCars account Whoa, slow down in Chapter Three of Grand Theft Auto VI . You could completely miss a wild free car that comes with a garage space. This hidden supercar is a perfect and affordable option for street racing and heists. Plus, you can get it before cash really starts rolling in by the middle and end of the chapter. Just pay attention to your phone and scout a few locations with hidden murals. Then you’ll get the code to unlock a garage conveniently located in South Vice City.\n1010 Grotti Cheetah GTA 6 Allison Barfield/HotCars You can only trigger the 1010 Grotti Cheetah quest to get the free Standout vehicle early in Chapter Three with a story completion rate of between about 47% and 55%. It becomes available during the Dealer’s Choice mission when Jason decides between selling pure cocaine or a product that has been cut with baby powder. Then you have until you start the Cartel Heist arc.\nAfter picking whatever type of cocaine you would like to sell, open your phone and scroll through the Snapmatic app. You’ll see a 1010 x Grotti collab post that features the rear bumper and taillight of a pink and purple car. Click to view the comments on the post, and the quest will register.\nIf you’re around 52% completion in the story, don’t panic. The quest can still trigger; you just need to get Snapmatic to refresh. This can be achieved by switching between Jason and Lucia while they are far apart. Then scroll through the posts and like everything that’s related to street art and cars.\n1010 Grotti Cheetah Snapmatic Post GTA 6 Allison Barfield/HotCars Also, check the comments. Sleeping, spending time in cars, and reloading your latest save point can help too. Some people recommend heading to the 1010 Cheetah garage at Southside Storage, north of Slator Towing, to trigger the post. But without completing the quest properly, you can’t access the keypad to open the garage.\n1010 Grotti Cheetah Quest Mural GTA 6 Allison Barfield/HotCars Keep your phone ready, because once the quest triggers, you have five murals to find and photograph. There are black and white orbs painted on the ground at ideal spots for you to stand on to look down and see the murals. Take a photo of them with your phone, and it will automatically be put away when a photo counts.\n1. Loophole Architecture: Access the roof of Parlor apartments in southern Rockridge and look down over the left side of the building.\n2. Compliance Theater: Check out the Picker Financial Center radio tower in southern downtown, west of Port Vice City.\n3. Extraction Service: Head downtown to get on the rooftop of New Quay Plaza. The nearby helicopter pads can make this process easier.\n4. Privatized Pans Socialized Gains: Go across the street from the lower level of the painted parking garage by northwestern Ocean Beach.\n5. You Signed the Terms and Conditions: Head to a marker facing the Crosstown railroad bridge and wait for a vibrantly painted rainbow train to arrive and stop.\n1010 Grotti Cheetah Garage GTA 6 Allison Barfield/HotCars After you capture all five murals, you’ll receive a WhatUp message from 1010, and you can head to southern Salton to the Southside Storage garage. Enter “1010” on the keypad and behold your new custom pink and purple ‘95 Grotti Cheetah and unlock the garage space. Don’t forget to register it immediately for $32,750, or you can sell it for $22,950.\n1010 Grotti '95 Cheetah GTA 6 Allison Barfield/HotCars 1991 Ferrari Testarossa Bring A Trailer Yes, the 1010 Grotti Cheetah is an excellent option from the Standout Vehicle Ultra-Luxe set. It’s a unique variant of the 1995 Grotti Cheetah that’s based on the 1991 Ferrari Testarossa . The custom purple-and-pink finish pairs with white rims and black trim pieces to stand out against boring cars crowding the Vice City streets. Plus, the retro wedge-shaped hood gets my motor pumping!\nThe real-life 1991 Ferrari Testarossa uses a naturally aspirated 4.9-liter flat-12 engine that delivers 385 hp and 361 lb-ft of torque. It can accelerate from 0 to 60 mph in roughly 5.0 seconds and finish a quarter-mile in around 13.3 seconds at about 107 mph. It also features a top speed of 180 mph.\nSo naturally, the car’s athletic spirit is incor",
-   "pub": "2026-12-23T01:30:14Z"
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWElNc19wd0dvY3VCUWMzbnh4WXhrYUR4N09DUjA1TVp5RnVIZjR6dEdCQ2ZQM2FHTXRsOHhJRnFMeW5tT0lLWnpiYVhUWTE2OFhkc0FKZmJFS0IwRHRTTjlfaVZBaFN3ZWJYbjZTdWtZUERnenp1eXcyYjhCeExrUTlPWDdBaHA5elA2RFdSamdOOEtGX0lBeVFGaVZCWkpfcU02Mk03NkJ3cUd6R3lyY0h3UmdJemtMWmhmaWk4cEVzME0?oc=5",
    "s": "GameGPU",
    "d": "2026-12-23T01:29:38+00:00",
    "lang": "fr",
    "t": "Le portage amateur de GTA 6 VODKA a dépassé les 40 FPS en 4K avant d'être à nouveau interdit par Take-Two.",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTGh4d1ZNWUE1b2E3NzZiT0xQWXRvVXVrS1hnbDRRWVcxcHdWOTB4aVRVTnpqeVlhTlMwOF9zNzhnclI2WkdPaE9Oc0N5azhFY1l4QWd5UTk5R3liNl92UXZ5akdoeG83d09yMXMwTGlGNkZTSllqZzZoUTVJRGM2eFZWQQ?oc=5",
@@ -364,7 +401,7 @@
    "d": "2026-12-22T17:35:00+00:00",
    "lang": "en",
    "t": "GTA 6 Online Leak Sparks PS5 And Xbox Crossplay Hype But There's A Catch",
-   "erreur": "429 : passage suivant",
+   "erreur": "HTTP Error 403: Forbidden",
    "cyberleek": true
   },
   {
@@ -451,7 +488,7 @@
    "d": "2026-12-21T19:24:11+00:00",
    "lang": "en",
    "t": "GTA 6: Online Multiplayer Leaks Officially Debunked",
-   "erreur": "429 : passage suivant",
+   "erreur": "HTTP Error 403: Forbidden",
    "cyberleek": true
   },
   {
@@ -629,7 +666,7 @@
    "d": "2026-12-20T20:24:31+00:00",
    "lang": "fr",
    "t": "Une nouvelle fuite révèle des détails sur GTA 6 Online: cross-play, Gold Bars, gameplay et plus encore",
-   "erreur": "429 : passage suivant",
+   "erreur": "HTTP Error 403: Forbidden",
    "cyberleek": true
   },
   {
@@ -742,7 +779,7 @@
    "d": "2026-12-10T08:00:00+00:00",
    "lang": "en",
    "t": "Grand Theft Torrent: First Days of the GTA 6 Leak",
-   "erreur": "429 : passage suivant",
+   "erreur": "HTTP Error 403: Forbidden",
    "cyberleek": true
   },
   {
@@ -751,7 +788,7 @@
    "d": "2026-12-10T08:00:00+00:00",
    "lang": "en",
    "t": "GTA VI Release Sparks a New Wave of Malware",
-   "erreur": "429 : passage suivant",
+   "erreur": "HTTP Error 403: Forbidden",
    "cyberleek": true
   },
   {
@@ -799,20 +836,7 @@
    "d": "2026-11-25T08:00:00+00:00",
    "lang": "fr",
    "t": "GTA 6 sur PC : la version pirate baisse les voiles",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWHV0NF9DbU5VMHNKLTV3ZVVxcjQ5X2ZYcHZfQ2JrOUpqTlJ0TC1xZFVsdkpjcjdZM0F6cEY5b2NxNHplZVRVZWIwOTJhNnhUX3ZwVUxuWGR3dWdOeFJvbDFmZzJwZlZ1Y01fNDFsVS03UHZmclJvWjVSVkQ5djh1YU5tMERjUEVjZTBTa1RsQXlVdzNIMnRmaldWbW5UVTQwOUR6T1doYXJ4dEluT1NYRF9CeDJzdXdlUjhyWjNGVU42SktDamNuQWJhY2szSHZVZnNERzZUaEhtZ254?oc=5",
-   "s": "IGN France",
-   "d": "2026-11-25T08:00:00+00:00",
-   "lang": "fr",
-   "t": "Take-Two semble en plein nettoyage de portage PC de GTA 6, tandis que les vibecoders font la course à première place",
-   "u": "https://fr.ign.com/grand-theft-auto-6/94276/take-two-semble-en-plein-nettoyage-de-portage-pc-de-gta-6-tandis-que-les-vibecoders-font-la-course-a",
-   "img": "https://sm.ign.com/t/ign_fr/news/t/take-two-a/take-two-appears-to-be-trying-to-scrub-gta-6-pc-ports-from-t_xeqp.1200.jpg",
-   "chapeau": "Ca travaille dur.",
-   "txt": "Take-Two semble s’attaquer aux nombreux portages de GTA 6 sur PC actuellement en cours de développement, suite à la publication présumée par Cyberleek d’une version Xbox non autorisée du jeu. Cette semaine, Cyberleek aurait publié le fichier exécutable de la version Xbox incomplète de GTA 6 qu’il aurait divulguée la semaine précédente, déclenchant ainsi une course au sein de la communauté des développeurs amateurs pour porter cette version sur PC. Il existe même un site web qui recense les différentes tentatives visant à recompiler, émuler ou porter sur PC la version Xbox Series qui a fait l’objet d’une fuite.",
-   "pub": "2026-11-25T17:55:57+00:00",
+   "erreur": "HTTP Error 403: Forbidden",
    "cyberleek": true
   }
  ]
