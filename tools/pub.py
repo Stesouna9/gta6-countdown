@@ -756,10 +756,10 @@ for l in T:
     URLS.append((url, l, "0.9"))
 
 # ------------------------------------------------------------------ 4e. Bible GTA 6 : encyclopédie (27/10/2026, demande de Gabriel du 22/10 ; plan docs/BIBLE_GTA6.md)
-# data/bible.json (id, rub perso/lieu/acheter/guide, img assets/img/rockstar/, st conf/rapp, date, src [[nom, url, date]], art [ids], liens [ids])
+# data/bible.json (id, rub perso/lieu/jeu/vehicule/arme/acheter/guide, img assets/img/rockstar/, st conf/rapp, date, src [[nom, url, date]], art [ids], liens [ids])
 # textes : clés i18n bb_<id>_t (titre), _r (réponse directe), _c1.._cN (puces confirmées), _s1t/_s1p.. (sections du corps : titre, paragraphe) ; un segment par clé car Google Traduction écrase les sauts de ligne
 BIB = json.load(open("data/bible.json", encoding="utf-8")) if os.path.exists("data/bible.json") else []
-_RUBS = ("perso", "lieu", "acheter", "guide")
+_RUBS = ("perso", "lieu", "jeu", "vehicule", "arme", "acheter", "guide")
 _ART_ID = {a["id"]: a for a in ARTS}
 def _bb_url(l, f=None): return f"{BASE}{'' if l == 'fr' else l + '/'}" + (f"bible/{f}.html" if f else "bible.html")
 def _bb_date(d, l): return d if l in ("ja", "zh", "tw", "ko") else ".".join(reversed(d.split("-")))

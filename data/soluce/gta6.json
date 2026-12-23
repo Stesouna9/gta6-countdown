@@ -1,7 +1,7 @@
 {
  "game": "gta6",
  "title": "GTA VI",
- "maj": "2026-12-21",
+ "maj": "2026-12-23",
  "note": "Fiches GTA 6 (schéma data/soluce/schema.json). Rempli par la routine gtavifrance-solutions : uniquement des infos vérifiées (2 sources ou officiel). Missions d'histoire = spoiler (masquées par défaut sur missions.html). Noms de missions : liste officielle des trophées PSN. Chapitres : au moins 4 + mission finale (trophées).",
  "chapitres_connus": 4,
  "etrangers_total": 8,
@@ -3008,7 +3008,24 @@
      "opt": true,
      "perso": "",
      "manquable": false,
-     "statut": "confirme"
+     "statut": "confirme",
+     "w": {
+      "fr": [
+       "Ouvrez l'icône d'histoire de la carte : la mission apparaît après « Dealer's Choice » et n'a pas de marqueur.",
+       "Récupérez un véhicule mis en fourrière via l'application Scooter Bros (environ 700 à 900 $ de frais de récupération et de livraison).",
+       "Ou immatriculez un autre véhicule dans un Pay 'n' Spray (il faut être sous la limite de véhicules enregistrés ; achetez un garage au besoin).",
+       "Un seul véhicule suffit pour terminer la mission."
+      ],
+      "en": [
+       "Open the map's story icon: the mission appears after \"Dealer's Choice\" and has no marker.",
+       "Recover an impounded vehicle through the Scooter Bros app (roughly $700-$900 in retrieval and delivery fees).",
+       "Or register another vehicle at a Pay 'n' Spray (you must be under the registered-vehicle limit; buy a garage if needed).",
+       "Only one vehicle is required to complete the mission."
+      ]
+     },
+     "src": [
+      "https://www.powerpyx.com/gta-6-get-your-wheels-walkthrough/"
+     ]
     },
     {
      "t": "Join a Street Race",
@@ -3076,16 +3093,48 @@
     {
      "t": "Send Money to Lorena",
      "opt": false,
-     "perso": "",
+     "perso": "Lucia",
      "manquable": false,
-     "statut": "confirme"
+     "statut": "confirme",
+     "w": {
+      "fr": [
+       "Attendez l'appel de Lorena après « Mami Knows Best » ; la mission s'affiche dans la liste d'histoire de la carte.",
+       "Ouvrez l'application BuckMe sur le téléphone de Lucia.",
+       "Envoyez 5 000 $ à Lorena depuis votre compte courant."
+      ],
+      "en": [
+       "Wait for Lorena's call after \"Mami Knows Best\"; the mission shows in the map's story list.",
+       "Open the BuckMe app on Lucia's phone.",
+       "Send $5,000 to Lorena from your checking account."
+      ]
+     },
+     "src": [
+      "https://www.powerpyx.com/gta-6-send-money-to-lorena-walkthrough/"
+     ]
     },
     {
      "t": "Encrypted Hard Drive",
      "opt": false,
-     "perso": "",
+     "perso": "Jason",
      "manquable": false,
-     "statut": "a_confirmer"
+     "statut": "a_confirmer",
+     "w": {
+      "fr": [
+       "Retournez à l'appartement de Bayside après les premières missions du chapitre 3 : Cal tente de pirater le disque dur chiffré, sans succès.",
+       "Cal vous appelle : Brian tarde à répondre, car il est à la retraite.",
+       "Jouez d'autres missions principales en attendant.",
+       "Environ un jour en jeu plus tard, Brian appelle : « Meet the Heders » démarre et la mission se termine seule."
+      ],
+      "en": [
+       "Return to the Bayside apartment after the early Chapter 3 missions: Cal tries to hack the encrypted drive but fails.",
+       "Cal calls to say Brian is slow to answer because he is retired.",
+       "Play other main missions in the meantime.",
+       "About one in-game day later, Brian calls: \"Meet the Heders\" starts and the mission completes on its own."
+      ]
+     },
+     "src": [
+      "https://www.powerpyx.com/gta-6-encrypted-hard-drive-walkthrough/"
+     ]
     },
     {
      "t": "Boobie Time",
@@ -3276,7 +3325,22 @@
      "opt": false,
      "perso": "",
      "manquable": false,
-     "statut": "confirme"
+     "statut": "confirme",
+     "w": {
+      "fr": [
+       "Quelques jours en jeu après « Send Money to Lorena », Lorena vous envoie des photos de Tommy par SMS.",
+       "La mission apparaît dans la liste d'histoire de la carte.",
+       "Ouvrez BuckMe et envoyez à nouveau 5 000 $ à Lorena : la mission se termine aussitôt."
+      ],
+      "en": [
+       "A few in-game days after \"Send Money to Lorena\", Lorena texts you pictures of Tommy.",
+       "The mission appears in the map's story list.",
+       "Open BuckMe and send Lorena another $5,000: the mission completes instantly."
+      ]
+     },
+     "src": [
+      "https://www.powerpyx.com/gta-6-send-more-money-to-lorena-walkthrough/"
+     ]
     },
     {
      "t": "Top Billing",
@@ -3471,7 +3535,24 @@
      "opt": false,
      "perso": "",
      "manquable": false,
-     "statut": "a_confirmer"
+     "statut": "a_confirmer",
+     "w": {
+      "fr": [
+       "Terminez d'abord « Credit Check (Meet Raul's Crew) ».",
+       "Attendez que Raul appelle ou écrive (jusqu'à environ une journée en jeu) ; il n'y a pas de marqueur.",
+       "Faites d'autres missions ou dormez pour faire passer le temps.",
+       "La mission se termine quand Raul appelle et que « Sinfrontera National Bank (Scope Out the Bank) » est assignée."
+      ],
+      "en": [
+       "First complete \"Credit Check (Meet Raul's Crew)\".",
+       "Wait for Raul to call or message you (up to about one in-game day); there is no map marker.",
+       "Do other missions or sleep to pass the time.",
+       "The mission completes when Raul calls and \"Sinfrontera National Bank (Scope Out the Bank)\" is assigned."
+      ]
+     },
+     "src": [
+      "https://www.powerpyx.com/gta-6-rauls-next-job-walkthrough/"
+     ]
     },
     {
      "t": "Race Against Yago",
@@ -3598,7 +3679,22 @@
      "opt": false,
      "perso": "",
      "manquable": false,
-     "statut": "confirme"
+     "statut": "confirme",
+     "w": {
+      "fr": [
+       "La mission apparaît après « Security Expert », sans marqueur sur la carte.",
+       "Terminez les missions de préparation du braquage : Sinfrontera National Bank, Security Expert, Company Property, Safe Word, The Missing Link et Hidden Charges.",
+       "Lancez ensuite la dernière mission du chapitre, « The Cartel Heist » : Heist Planning se termine alors automatiquement."
+      ],
+      "en": [
+       "The mission appears after \"Security Expert\", with no map marker.",
+       "Complete the heist prep missions: Sinfrontera National Bank, Security Expert, Company Property, Safe Word, The Missing Link and Hidden Charges.",
+       "Then start the chapter's final mission, \"The Cartel Heist\": Heist Planning completes automatically."
+      ]
+     },
+     "src": [
+      "https://www.powerpyx.com/gta-6-heist-planning-walkthrough/"
+     ]
     },
     {
      "t": "Company Property",
@@ -4061,16 +4157,62 @@
     {
      "t": "Heavy Lifting",
      "opt": false,
-     "perso": "",
+     "perso": "Jason et Lucia",
      "manquable": false,
-     "statut": "confirme"
+     "statut": "confirme",
+     "w": {
+      "fr": [
+       "Récupérez le disque dur au garde-meuble en prenant l'ascenseur du bâtiment.",
+       "Montez sur la péniche du comté de Leonard et prenez l'escalier de droite jusqu'au pont supérieur pour rencontrer Karim.",
+       "Conduisez le bateau vers le sud jusqu'à l'Ajax Gym et accostez au ponton.",
+       "À l'intérieur du gym, Lucia entre la première, Jason la suit ; parlez à la réceptionniste en débardeur bleu.",
+       "Suivez J-Wang pour la visite (Jason), changez-vous au casier indiqué et fouillez le sac de Raina (Lucia).",
+       "Faites le tapis de course (Jason) puis le leg extension (Lucia) en suivant les boutons demandés.",
+       "Allez au salon de bronzage, passez l'employé, retrouvez Nate dans la deuxième pièce à droite et enfermez-le avec le lit de bronzage.",
+       "Fouillez son sac, lisez ses messages dans WhatUp sur son téléphone, puis libérez Nate.",
+       "Sortez du gym, puis suivez les bodybuilders de nuit en voiture sans trop vous approcher (la flèche doit rester blanche).",
+       "Suivez-les jusqu'au Grand Majestic Aparthotel, dans l'ascenseur, puis montez jusqu'au toit pour finir la mission."
+      ],
+      "en": [
+       "Collect the hard drive at the storage locker by taking the building's elevator.",
+       "Board the Leonard County houseboat and take the right-hand stairs to the upper deck to meet Karim.",
+       "Drive the boat south to Ajax Gym and pull up to the dock.",
+       "Inside the gym, Lucia goes in first and Jason follows; talk to the receptionist in the blue tank top.",
+       "Follow J-Wang on the tour (Jason), change at the marked locker and search Raina's backpack (Lucia).",
+       "Do the treadmill (Jason) then the leg extension (Lucia), pressing the prompted buttons.",
+       "Go to the tanning salon, get past the employee, find Nate in the second room on the right and trap him with the tanning bed.",
+       "Search his bag, read his messages in WhatUp on his phone, then let Nate out.",
+       "Leave the gym, then tail the bodybuilders by car at night, staying far enough back that the arrow stays white.",
+       "Follow them to the Grand Majestic Aparthotel, into the elevator, then ride to the top and head out to the roof to finish."
+      ]
+     },
+     "src": [
+      "https://www.powerpyx.com/gta-6-heavy-lifting-bring-raul-the-hard-drive-walkthrough/"
+     ]
     },
     {
      "t": "It's A Date!",
      "opt": true,
-     "perso": "",
+     "perso": "Jason et Lucia",
      "manquable": false,
-     "statut": "confirme"
+     "statut": "confirme",
+     "w": {
+      "fr": [
+       "Cette mission facultative se déroule dans le quartier de Stockyard.",
+       "Allez au Courtyard Bar.",
+       "Achetez une boisson.",
+       "Quittez le bar et revenez dans la rue : la mission se termine. Elle améliore seulement la relation du couple."
+      ],
+      "en": [
+       "This optional mission takes place in the Stockyard district.",
+       "Go to the Courtyard Bar.",
+       "Buy a drink.",
+       "Leave the bar and walk back to the street: the mission completes. It only improves the couple's relationship."
+      ]
+     },
+     "src": [
+      "https://www.powerpyx.com/gta-6-its-a-date-walkthrough/"
+     ]
     },
     {
      "t": "Party Hard",
@@ -4108,7 +4250,22 @@
      "opt": false,
      "perso": "",
      "manquable": false,
-     "statut": "a_confirmer"
+     "statut": "a_confirmer",
+     "w": {
+      "fr": [
+       "Après « Party Hard », vous recevez un SMS du cabinet d'avocats d'Abe (Lureatia Law Group).",
+       "Ouvrez l'application BuckMe.",
+       "Envoyez 75 000 $ au cabinet : la mission se termine aussitôt. Elle est obligatoire."
+      ],
+      "en": [
+       "After \"Party Hard\", you get a text from Abe's law firm (Lureatia Law Group).",
+       "Open the BuckMe app.",
+       "Send $75,000 to the law firm: the mission completes instantly. It is mandatory."
+      ]
+     },
+     "src": [
+      "https://www.powerpyx.com/gta-6-pay-abes-fee-walkthrough/"
+     ]
     },
     {
      "t": "Photo/Shoot",
@@ -4203,7 +4360,22 @@
      "opt": true,
      "perso": "",
      "manquable": false,
-     "statut": "a_confirmer"
+     "statut": "a_confirmer",
+     "w": {
+      "fr": [
+       "Quelques jours en jeu après « Photo/Shoot », Dre'Quan vous contacte et marque un lieu sur la carte, à La Perle.",
+       "Rendez-vous dans la ruelle derrière le Pay'n'Spray de La Perle.",
+       "Récupérez le cadeau de Dre'Quan : la moto de course KD's SFB 1000, que vous pouvez garder ou vendre."
+      ],
+      "en": [
+       "A few in-game days after \"Photo/Shoot\", Dre'Quan contacts you and marks a spot on the map in La Perle.",
+       "Go to the alley behind the Pay'n'Spray in La Perle.",
+       "Collect Dre'Quan's gift: the KD's SFB 1000 race bike, which you can keep or sell."
+      ]
+     },
+     "src": [
+      "https://www.powerpyx.com/gta-6-drequans-gift-walkthrough/"
+     ]
     },
     {
      "t": "Making Gainz",
@@ -4237,156 +4409,636 @@
     {
      "t": "Blood Sweat and Gear",
      "opt": false,
-     "perso": "lucia",
+     "perso": "Lucia",
      "manquable": false,
-     "statut": "confirme"
+     "statut": "confirme",
+     "w": {
+      "fr": [
+       "Rendez-vous à l'Ajax Gym de Washington Beach et allez à l'étage Trauma.",
+       "Changez-vous au casier de droite.",
+       "Descendez les marches et parlez à Nate.",
+       "Entraînez-vous aux appareils indiqués : près de Raina, puis près de Nate et Francisco, puis au développé couché sur l'estrade où se trouve Kordell.",
+       "Kordell vient parler à Lucia : répondez comme vous voulez, puis parlez aux autres membres de l'équipe.",
+       "Quittez le gym une fois que vous avez parlé à tout le monde."
+      ],
+      "en": [
+       "Go to Ajax Gym on Washington Beach and head to the Trauma Floor.",
+       "Change at the locker on the right.",
+       "Go down the steps and talk to Nate.",
+       "Work out at the marked equipment: near Raina, then near Nate and Francisco, then at the deadlift setup on the stage where Kordell is.",
+       "Kordell comes to talk to Lucia: answer however you like, then speak to the other crew members.",
+       "Leave the gym once you have spoken to everyone."
+      ]
+     },
+     "src": [
+      "https://www.powerpyx.com/gta-6-blood-sweat-and-gear-work-out-walkthrough/"
+     ]
     },
     {
      "t": "Too Much Baggage",
      "opt": false,
-     "perso": "jason",
+     "perso": "Jason",
      "manquable": false,
-     "statut": "confirme"
+     "statut": "confirme",
+     "w": {
+      "fr": [
+       "Au parking de l'aéroport de Vice City (VCIA), parlez au garde, entrez et garez-vous.",
+       "Allez au bureau, rencontrez Andrea, puis entrez dans l'aéroport avec Omar en scannant les boîtes blanches jusqu'à ce qu'elles deviennent vertes.",
+       "Suivez Omar à pied, montez dans le tracteur à bagages et reculez pour atteindre les deux remorques.",
+       "Conduisez vers le sud-est jusqu'à l'avion et lancez les bagages à Omar (maintenez la touche de lancer et relâchez vers la moitié de la jauge).",
+       "Excusez-vous auprès d'Omar, sortez de la soute, longez le mur vers le sud et entrez par la dernière double porte à gauche.",
+       "Entrez dans le bureau de sécurité (porte bleue à droite), puis dans les toilettes juste à droite.",
+       "Posez l'appareil derrière les toilettes, ressortez et dites à Omar que vous voulez le travail."
+      ],
+      "en": [
+       "At the Vice City airport (VCIA) parking lot, talk to the guard, drive in and park.",
+       "Go to the office, meet Andrea, then ride into the airport with Omar, scanning the white boxes until they turn green.",
+       "Follow Omar on foot, get in the baggage tug and reverse into the two trailers.",
+       "Drive southeast to the plane and throw bags to Omar (hold the throw button and release near the halfway point of the bar).",
+       "Excuse yourself from Omar, leave the loading bay, go south along the wall and enter the last double doors on the left.",
+       "Enter the security office (blue door on the right), then the restroom right next to it.",
+       "Plant the device behind the toilet, step out and tell Omar you want the job."
+      ]
+     },
+     "src": [
+      "https://www.powerpyx.com/gta-6-too-much-baggage-scope-out-the-airport-walkthrough/"
+     ]
     },
     {
      "t": "Watch It",
      "opt": false,
-     "perso": "jason",
+     "perso": "Jason",
      "manquable": false,
-     "statut": "confirme"
+     "statut": "confirme",
+     "w": {
+      "fr": [
+       "Retrouvez Dre'Quan dans le magasin indiqué, montez à l'étage et attendez qu'il ait fini avec le vendeur.",
+       "Suivez-le dehors et montez dans votre voiture, puis conduisez vers le sud jusqu'au parking Cruda.",
+       "Montez à l'étage supérieur et garez-vous près de la voiture marquée, chez le concessionnaire Crowex.",
+       "Aidez Dre'Quan à se battre contre les hommes de la voiture, puis éliminez ceux qui arrivent en voiture et par les escaliers.",
+       "Remontez dans votre voiture et partez avant l'arrivée de la police.",
+       "Allez chez Nola, au sud d'Ocean Beach : choisissez l'une des deux tenues des mannequins, Dre'Quan paie.",
+       "Conduisez vers le nord jusqu'à l'hôtel Doight d'Or, suivez Dre'Quan à travers l'hôtel et jusqu'à l'arrière : la mission se termine quand il a fini de parler au propriétaire."
+      ],
+      "en": [
+       "Meet Dre'Quan in the marked store, go upstairs and wait for him to finish with the clerk.",
+       "Follow him outside and get in your car, then drive south to the Cruda parking lot.",
+       "Go to the top floor and park near the marked car at the Crowex dealer.",
+       "Help Dre'Quan fight the men in the car, then take out the enemies arriving by car and from the stairs.",
+       "Get back in your car and leave before the police arrive.",
+       "Go to Nola, near the south end of Ocean Beach: pick one of the two outfits on the mannequins and Dre'Quan pays.",
+       "Drive north to the Doight d'Or hotel and follow Dre'Quan through the hotel and out the back: the mission ends once he finishes talking to the proprietor."
+      ]
+     },
+     "src": [
+      "https://www.powerpyx.com/gta-6-watch-it-walkthrough/"
+     ]
     },
     {
      "t": "Amateur Hour",
      "opt": false,
-     "perso": "lucia",
+     "perso": "Lucia",
      "manquable": false,
-     "statut": "confirme"
+     "statut": "confirme",
+     "w": {
+      "fr": [
+       "Allez à l'étage Trauma de l'Ajax Gym et parlez à Francisco, qui fait du soulevé de terre sur l'estrade.",
+       "Après le SMS reçu par Lucia, changez de tenue à son casier.",
+       "Suivez Francisco par la porte de derrière jusqu'à sa voiture pendant que Lucia est au téléphone.",
+       "Conduisez vers le nord jusqu'au lieu de rendez-vous sur Washington Island et garez-vous à l'emplacement indiqué.",
+       "Attendez sur le banc voisin que Francisco se cache et que le camping-car arrive.",
+       "Poursuivez le Coochie Camper et tirez dans ses pneus pour l'arrêter ; Francisco tire aussi.",
+       "Attendez que Judd sorte et que Francisco récupère son argent.",
+       "Ramenez Francisco à l'arrière de l'Ajax Gym et garez sa voiture à sa place pour finir (récompense : 1 000 $)."
+      ],
+      "en": [
+       "Go to the Trauma Floor in Ajax Gym and talk to Francisco, who is deadlifting on the stage.",
+       "After Lucia gets a text, change outfits at her locker.",
+       "Follow Francisco out the back door to his car while Lucia is on the phone.",
+       "Drive north to the pick-up spot on Washington Island and park in the marked space.",
+       "Wait on the nearby bench while Francisco hides and the camper arrives.",
+       "Chase the Coochie Camper and shoot its tires to stop it; Francisco shoots too.",
+       "Wait for Judd to step out and for Francisco to get his money back.",
+       "Drive Francisco back behind Ajax Gym and park his car in his spot to finish (reward: $1,000)."
+      ]
+     },
+     "src": [
+      "https://www.powerpyx.com/gta-6-amateur-hour-walkthrough/"
+     ]
     },
     {
      "t": "Call Nate",
      "opt": false,
-     "perso": "lucia",
+     "perso": "Lucia",
      "manquable": false,
-     "statut": "a_confirmer"
+     "statut": "a_confirmer",
+     "w": {
+      "fr": [
+       "Terminez d'abord « Amateur Hour » et jouez Lucia (la mission n'est pas disponible avec Jason) : Nate lui envoie un SMS peu après, et la mission apparaît dans la liste d'histoire de la carte, sans marqueur.",
+       "Appelez Nate depuis le téléphone, ou sélectionnez la mission sur la carte et appuyez sur la touche d'action.",
+       "Nate marque « Cash Injections » sur la carte : la mission est terminée."
+      ],
+      "en": [
+       "First finish \"Amateur Hour\" and play as Lucia (the mission is not available as Jason): Nate texts her shortly after, and the mission appears in the map's story list, with no marker.",
+       "Call Nate from the phone, or select the mission on the map and press the action button.",
+       "Nate marks \"Cash Injections\" on the map: the mission is complete."
+      ]
+     },
+     "src": [
+      "https://www.powerpyx.com/gta-6-call-nate-walkthrough/"
+     ]
     },
     {
      "t": "Cash Injections",
      "opt": false,
-     "perso": "lucia",
+     "perso": "Lucia",
      "manquable": false,
-     "statut": "confirme"
+     "statut": "confirme",
+     "w": {
+      "fr": [
+       "Suivez Nate hors de la plage, depuis la salle de sport Muscle Beach d'Ocean Beach, jusqu'à sa voiture et montez dedans.",
+       "Conduisez quelques rues vers le nord jusqu'à la ruelle du deal.",
+       "Quand Nate le demande, ouvrez son coffre pour prendre le sac, puis repoussez l'arme de l'homme à côté de vous quand l'invite s'affiche.",
+       "Éliminez les ennemis proches pour protéger Nate, puis montez dans la voiture restée dans la ruelle.",
+       "Poursuivez la voiture de Nate (vous ne pouvez pas tirer sur le conducteur).",
+       "Dans la ruelle du motel, battez les ennemis qui surgissent, puis récupérez la voiture de Nate sur le parking.",
+       "Montez dedans, quittez les lieux en semant la police si besoin, et allez au magasin du nord de Vice Beach pour finir."
+      ],
+      "en": [
+       "Follow Nate off the beach (from the Muscle Beach gym in Ocean Beach) to his car and get in.",
+       "Drive a few blocks north to the back-alley deal.",
+       "When Nate asks, open his trunk to grab the bag, then knock the gun away from the man beside you when prompted.",
+       "Defeat nearby enemies to protect Nate, then get in the car left in the alley.",
+       "Chase Nate's car (you can't shoot the driver).",
+       "In the motel alley, defeat the enemies who jump out, then retrieve Nate's car from the parking area.",
+       "Get in, leave the area and lose the cops if spotted, then drive to the market shop in northern Vice Beach to finish."
+      ]
+     },
+     "src": [
+      "https://www.powerpyx.com/gta-6-cash-injections-hang-out-with-nate-walkthrough/"
+     ]
     },
     {
      "t": "Dirty Work",
      "opt": false,
-     "perso": "",
+     "perso": "Jason et Lucia",
      "manquable": false,
-     "statut": "confirme"
+     "statut": "confirme",
+     "w": {
+      "fr": [
+       "Rendez-vous au Velvet Palm Motel, à Tequesta (vous jouez Jason).",
+       "Lucia choisit un point d'observation : les conteneurs indiqués par Jason offrent une vue directe sur les fenêtres du motel.",
+       "Prenez Raina en photo à travers la fenêtre où Jason est visible ; Jason doit d'abord résister à Raina en appuyant sur les touches demandées jusqu'à ouvrir la fenêtre.",
+       "Lucia s'en va seule après quelques clichés.",
+       "Retrouvez Lucia dans la ruelle en contournant le bâtiment (Jason).",
+       "Le lendemain, à la salle de sport, montez à l'étage puis sortez jusqu'à la piscine (Lucia).",
+       "Parlez à Nate, assis sur l'un des transats."
+      ],
+      "en": [
+       "Go to the Velvet Palm Motel in Tequesta (playing as Jason).",
+       "Lucia picks a vantage point: the containers Jason points out give a straight view into the motel windows.",
+       "Photograph Raina through the window where Jason is visible; Jason must first push back against Raina by pressing the prompted buttons until he opens a window.",
+       "Lucia walks away on her own after a few shots.",
+       "Regroup with Lucia in the alley by driving around the building (Jason).",
+       "The next day, at the gym, go upstairs and outside to the pool (Lucia).",
+       "Talk to Nate, who is sitting in one of the chairs."
+      ]
+     },
+     "src": [
+      "https://www.powerpyx.com/gta-6-dirty-work-deal-with-raina-walkthrough/"
+     ]
     },
     {
      "t": "Nate Will Be in Touch",
      "opt": false,
-     "perso": "",
+     "perso": "Lucia",
      "manquable": false,
-     "statut": "a_confirmer"
+     "statut": "a_confirmer",
+     "w": {
+      "fr": [
+       "Mission d'attente, sans marqueur : terminez d'abord toutes les missions restantes de Jason, dont Child's Play.",
+       "Jouez ensuite Lucia et attendez l'appel de Nate, qui lance Power Play."
+      ],
+      "en": [
+       "This is a waiting mission with no marker: first finish all of Jason's remaining missions, including Child's Play.",
+       "Then play as Lucia and wait for Nate's call, which starts Power Play."
+      ]
+     },
+     "src": [
+      "https://www.powerpyx.com/gta-6-nate-will-be-in-touch-walkthrough/"
+     ]
     },
     {
      "t": "Adventures in Babysitting",
      "opt": false,
-     "perso": "jason",
+     "perso": "Jason",
      "manquable": false,
-     "statut": "confirme"
+     "statut": "confirme",
+     "w": {
+      "fr": [
+       "Conduisez jusqu'au club The Vault et escortez Andrés à l'intérieur.",
+       "Commandez un verre pour Andrés au barman à gauche de la première piste, puis donnez-le-lui dans le coin près des escaliers.",
+       "Prenez Andrés en photo avec ses amis.",
+       "À l'étage, parlez au groupe de filles à droite et suivez-les jusqu'au carré d'Andrés ; confirmez la commande à un barman proche.",
+       "Asseyez-vous sur le canapé, parlez à la sécurité de Donatello à l'autre carré, puis revenez voir Andrés et prenez le verre qu'il vous offre.",
+       "Retrouvez Andrés dans la dernière cabine des toilettes, puis parlez au dealer dans la voiture au bout de la ruelle, dehors.",
+       "Retrouvez Andrés au bar, dans l'angle sud-est, et protégez-le jusqu'à la voiture ; utilisez une mitrailleuse légère contre les véhicules qui vous poursuivent.",
+       "Suivez Paulo dans le bâtiment, aidez Andrés à traverser les voies, montez en ascenseur jusqu'à l'héliport sur le toit et poussez Andrés dans l'hélicoptère.",
+       "Défendez Andrés depuis l'hélicoptère : visez les rotors de queue ennemis, puis tirez au lance-roquettes sur les hélicoptères."
+      ],
+      "en": [
+       "Drive to The Vault nightclub and escort Andrés inside.",
+       "Order a drink for Andrés from the bartender left of the first dance floor, then give it to him in the corner by the stairs.",
+       "Take a picture of Andrés with his friends.",
+       "Upstairs, talk to the group of girls on the right and follow them to Andrés's booth; confirm the order with a nearby bartender.",
+       "Sit on the couch, talk to Donatello's security at the other booth, then return to Andrés and take the drink he offers.",
+       "Find Andrés in the last bathroom stall, then talk to the dealer in the car at the end of the alley outside.",
+       "Return to Andrés at the bar in the southeast corner and protect him to the car; use an LMG against pursuing vehicles.",
+       "Follow Paulo through the building, help Andrés across the train tracks, take the elevator up to the rooftop helipad and push Andrés into the helicopter.",
+       "Defend Andrés from the helicopter: target enemy tail rotors, then use the rocket launcher on the enemy choppers."
+      ]
+     },
+     "src": [
+      "https://www.powerpyx.com/gta-6-adventures-in-babysitting-work-security-for-andres-walkthrough/"
+     ]
     },
     {
      "t": "Rafa's Kidnapping",
      "opt": false,
-     "perso": "jason",
+     "perso": "Jason",
      "manquable": false,
-     "statut": "a_confirmer"
+     "statut": "a_confirmer",
+     "w": {
+      "fr": [
+       "Mission d'attente, sans marqueur : jouez Jason après Adventures in Babysitting.",
+       "Terminez les autres missions principales disponibles de Jason (Watch It et Fresh Evidence font partie de celles de Dre'Quan).",
+       "Peu après, l'avocat Abe Gonzalez vous appelle : il veut que vous récupériez Rafa.",
+       "À la fin de l'appel, Child's Play apparaît sur la carte."
+      ],
+      "en": [
+       "This is a waiting mission with no marker: play as Jason after Adventures in Babysitting.",
+       "Finish Jason's other available main missions (Watch It and Fresh Evidence are Dre'Quan's).",
+       "Shortly after, lawyer Abe Gonzalez calls you: he wants you to get Rafa back.",
+       "When the call ends, Child's Play is marked on the map."
+      ]
+     },
+     "src": [
+      "https://www.powerpyx.com/gta-6-rafas-kidnapping-walkthrough/"
+     ]
     },
     {
      "t": "Fresh Evidence",
      "opt": false,
-     "perso": "jason",
+     "perso": "Jason",
      "manquable": false,
-     "statut": "confirme"
+     "statut": "confirme",
+     "w": {
+      "fr": [
+       "Suivez Dre'Quan jusqu'à la voiture dans la ruelle, derrière le Jack of Hearts.",
+       "Rendez-vous au manoir de Dante, sur Starfish Island, et entrez de nuit en escaladant le mur là où Dre'Quan s'arrête.",
+       "Assommez le garde de la salle de sport et cachez-le dans le placard que Dre'Quan ouvre.",
+       "Trouvez la chambre en évitant le tigre, puis prenez la carte d'accès sur la table de chevet gauche.",
+       "Suivez Dre'Quan sur le balcon et sautez jusqu'aux cabanas.",
+       "Lancez une bouteille prise au bar pour distraire les gardes, puis attirez le tigre avec de la viande crue du frigo jetée dans le salon.",
+       "Prenez l'ascenseur avec Dre'Quan et trouvez la salle de surveillance au sous-sol, la pièce ronde ornée d'une fresque dorée.",
+       "Jouez à pierre-feuille-ciseaux avec Dre'Quan pour savoir qui ouvre la porte ; si vous perdez, prenez l'objet au symbole de la main tenant un micro, placez-le dans le trou du mur, puis ouvrez la porte.",
+       "Parcourez les dossiers pendant la copie des preuves.",
+       "Retournez à l'ascenseur en vous battant dans la maison, fuyez en hors-bord depuis le ponton, puis semez la police."
+      ],
+      "en": [
+       "Follow Dre'Quan out to the car in the alley behind Jack of Hearts.",
+       "Go to Dante's mansion on Starfish Island and enter at night, climbing the wall where Dre'Quan stops.",
+       "Knock out the guard in the workout room and hide him in the closet Dre'Quan opens.",
+       "Find the bedroom while avoiding the tiger, then take the key card from the left bedside table.",
+       "Follow Dre'Quan onto the balcony and drop down to the cabanas.",
+       "Throw a bottle from the bar to distract the guards, then lure the tiger by throwing raw meat from the fridge into the living room.",
+       "Take the elevator with Dre'Quan and find the surveillance room in the basement, the round room with the gold mural.",
+       "Play Rock Paper Scissors with Dre'Quan to see who opens the door; if you lose, take the item with the microphone-hand symbol, insert it in the hole in the wall, then open the door.",
+       "Browse the files while the evidence copies.",
+       "Fight back to the elevator, escape by speedboat from the dock, then lose the cops."
+      ]
+     },
+     "src": [
+      "https://www.powerpyx.com/gta-6-fresh-evidence-walkthrough/"
+     ]
     },
     {
      "t": "Child's Play",
      "opt": false,
-     "perso": "",
+     "perso": "Jason et Lucia",
      "manquable": false,
-     "statut": "confirme"
+     "statut": "confirme",
+     "w": {
+      "fr": [
+       "Rendez-vous à la carrière, au sud de VCIA ; continuez de rouler après le poste de contrôle de l'entrée, Lucia descend de la voiture.",
+       "Avec les jumelles (Lucia), repérez Rafa à l'étage supérieur du bâtiment, à la rangée de lumières rouges.",
+       "Rejoignez la pièce de Rafa avec le pistolet silencieux de Lucia.",
+       "Protégez Andrés (Jason) en reculant vers les voitures et repoussez les ravisseurs.",
+       "Repassez sur Lucia, portez Rafa sur la passerelle au nord, puis descendez l'échelle jusqu'au sol.",
+       "Confiez Rafa à Gustavo à la porte, puis pourchassez-le en voiture et passez sur Lucia pour tirer sur les ennemis.",
+       "Après le retournement de la voiture, repoussez les ennemis et défendez Andrés, puis prenez une moto proche (Lucia à l'arrière, qui tire) pour poursuivre les véhicules et affronter l'hélicoptère.",
+       "Libérez Rafa du SUV sur les voies ferrées, puis suivez Gustavo jusqu'à l'autoroute."
+      ],
+      "en": [
+       "Go to the quarry south of VCIA; keep driving past the entrance checkpoint and Lucia gets out of the car.",
+       "Use the binoculars (Lucia) to spot Rafa on the building's upper level, by the row of red lights.",
+       "Reach Rafa's room using Lucia's silenced pistol.",
+       "Protect Andrés (Jason) by backing toward the cars and fighting off the kidnappers.",
+       "Switch to Lucia, carry Rafa along the north walkway, then down the ladder to ground level.",
+       "Hand Rafa to Gustavo at the door, then chase Gustavo by car, switching to Lucia to shoot enemies.",
+       "After the car flips, fight off the enemies and defend Andrés, then take a nearby bike (Lucia on the back, shooting) to chase the vehicles and deal with the helicopter.",
+       "Free Rafa from the SUV on the train tracks, then follow Gustavo to the highway."
+      ]
+     },
+     "src": [
+      "https://www.powerpyx.com/gta-6-childs-play-rescue-rafa-from-kidnappers-walkthrough/"
+     ]
     },
     {
      "t": "This is a Free Call From...",
      "opt": true,
-     "perso": "lucia",
+     "perso": "Lucia",
      "manquable": true,
-     "statut": "a_confirmer"
+     "statut": "a_confirmer",
+     "w": {
+      "fr": [
+       "Mission optionnelle et limitée dans le temps : l'appel arrive quand Lucia passe à Hamlet.",
+       "Allez chercher Shayna à la prison, puis conduisez-la chez son petit ami Raph, à Southside.",
+       "Suivez-la à l'intérieur ; vous pouvez fouiller la cuisine et la chambre (environ 1 500 $). Quand Shayna sort une arme, vous pouvez la laisser tirer ou la calmer.",
+       "Quand les membres du gang entrent, calmez-les ou tirez sur eux.",
+       "Partagez le sac de drogue avec Shayna (votre moitié vaut environ 5 000 $) et quittez vite la zone avant la police."
+      ],
+      "en": [
+       "Optional, time-limited mission: the call comes when Lucia drives through or near Hamlet.",
+       "Pick up Shayna at the prison, then drive her to her boyfriend Raph's house in Southside.",
+       "Follow her inside; you can loot the kitchen and bedroom (about $1,500). When Shayna pulls a gun, you can let her shoot or talk her down.",
+       "When the gang members enter, talk them down or shoot them.",
+       "Split the bag of drugs with Shayna (your half is worth about $5,000) and leave the area quickly before the police arrive."
+      ]
+     },
+     "src": [
+      "https://www.powerpyx.com/gta-6-this-is-a-free-call-from-pick-up-shayna-walkthrough/"
+     ]
     },
     {
      "t": "Power Play",
      "opt": false,
-     "perso": "lucia",
+     "perso": "Jason et Lucia",
      "manquable": false,
-     "statut": "confirme"
+     "statut": "confirme",
+     "w": {
+      "fr": [
+       "À la base de Salton, demandez Kordell à la réceptionniste, puis allez dans la pièce au bout du couloir à gauche.",
+       "Avec Jason, montez par l'échelle à droite du bâtiment, traversez le toit, descendez sur le niveau inférieur et entrez par la porte ouverte.",
+       "Descendez au rez-de-chaussée et ouvrez la porte de droite au Snap Gun pour entrer discrètement dans la salle de planification.",
+       "Photographiez les éléments de la pièce, puis retournez le tableau blanc et photographiez son verso.",
+       "Avec Lucia, prenez les cônes dans le camion et posez-les en ligne sur la route pour bloquer la circulation.",
+       "Suivez Kordell, puis prenez le fusil d'assaut après qu'il a ouvert l'arrière d'un coup de pied.",
+       "Couvrez le gang pendant le braquage du fourgon blindé et repoussez la police venue de tous côtés.",
+       "Suivez Kordell sous l'autoroute, dans le chantier à gauche, montez les étages et sautez sur l'autoroute depuis l'angle du bâtiment.",
+       "Volez la petite voiture tournée vers la route, au bout de la zone ; évitez les voitures qui vous font face, car cette route est bloquée.",
+       "Semez la police : prenez la première à droite sur l'autoroute pour éviter le barrage, puis continuez sur l'autoroute pour fuir."
+      ],
+      "en": [
+       "At the Salton base, ask the receptionist about Kordell, then go to the room down the hall on the left.",
+       "With Jason, climb the ladder on the right side of the building, cross the roof, drop to the lower level and enter the open door.",
+       "Go down to the ground floor and open the door on the right with the Snap Gun to enter the planning room quietly.",
+       "Photograph the items in the room, then flip the whiteboard and photograph its other side.",
+       "With Lucia, take the cones from the truck and drop them in a line on the road to block traffic.",
+       "Follow Kordell, then pick up the assault rifle after he kicks over the back.",
+       "Cover the gang while they rob the armored truck, and fend off police arriving from all directions.",
+       "Follow Kordell under the highway, into the construction site on the left, climb the floors and jump to the highway from the building's corner.",
+       "Steal the small car facing down the road at the end of the area; avoid the cars facing you, since that road is blocked.",
+       "Lose the cops: take the first right on the highway to avoid the roadblock, then keep following the highway to escape."
+      ]
+     },
+     "src": [
+      "https://www.powerpyx.com/gta-6-power-play-help-kordells-crew-walkthrough/"
+     ]
     },
     {
      "t": "Close Surveillance",
      "opt": false,
-     "perso": "jason",
+     "perso": "Jason",
      "manquable": false,
-     "statut": "confirme"
+     "statut": "confirme",
+     "w": {
+      "fr": [
+       "Faites voler le drone jusqu'au Calique et cherchez les culturistes sous le petit toit blanc, côté nord.",
+       "Suivez Nate et Francisco d'assez près pour remplir la jauge et les entendre.",
+       "Quand ils prennent l'ascenseur, allez dans la ruelle à sa droite pour trouver leur voiture et suivez-la à distance sans descendre au niveau de la rue.",
+       "Suivez-les jusqu'à l'appartement, montez au troisième balcon indiqué par Karim et entrez par la porte ouverte.",
+       "Posez des caméras près de la télé et sur l'étagère du mur opposé, en évitant Omar.",
+       "Quand Omar quitte la cuisine, posez des micros sur l'angle du comptoir, sur le frigo et sur l'étagère près de la porte d'entrée ; posez le dernier sur l'étagère à droite du lit.",
+       "Changez de caméra pour suivre Nate et Cisco pendant l'interrogatoire d'Omar.",
+       "Sortez le drone de l'appartement avant qu'ils ne le trouvent, puis récupérez-le sur le fourgon marqué en vert (bonus Professionnel).",
+       "Montez dans la voiture avec Lucia et déposez-la dans la ruelle près de la salle Ajax."
+      ],
+      "en": [
+       "Fly the drone to The Calique and search for the bodybuilders under the smaller white roof on the north side.",
+       "Follow Nate and Francisco closely enough to fill the bar and hear them.",
+       "When they take the elevator, go to the alley on its right to find their car and follow it at a distance without dropping to street level.",
+       "Follow them to the apartment, fly up to the third balcony Karim specifies and enter through the open door.",
+       "Place cameras beside the TV and on the shelf on the opposite wall, staying away from Omar.",
+       "When Omar leaves the kitchen, plant bugs on the counter corner, on top of the fridge and on the shelf near the front door; place the last one on the shelf right of the bed.",
+       "Switch cameras to follow Nate and Cisco as they interrogate Omar.",
+       "Fly the drone out of the apartment before they find it, then land it on the green-marked van (Professional bonus).",
+       "Get in the car with Lucia and drop her off in the alley near Ajax gym."
+      ]
+     },
+     "src": [
+      "https://www.powerpyx.com/gta-6-close-surveillance-spy-on-the-bodybuilders-walkthrough/"
+     ]
     },
     {
      "t": "Delivery Method",
      "opt": false,
-     "perso": "jason",
+     "perso": "Jason",
      "manquable": false,
-     "statut": "confirme"
+     "statut": "confirme",
+     "w": {
+      "fr": [
+       "Partez à moto de la salle de planification vers le sud, jusqu'à la barrière de sécurité de l'aéroport.",
+       "Une fois passé, entrez à droite dans les bureaux de Transport Security Services (TSS) et parlez à la réceptionniste.",
+       "Quand elle part, passez derrière son bureau et branchez la clé sur l'ordinateur ; retirez-la à la fin du piratage.",
+       "Déclenchez l'alarme incendie derrière l'accueil pour faire évacuer le bâtiment.",
+       "Montez au deuxième étage, au département de sécurité de l'aéroport, et branchez vite la clé sur l'ordinateur du bureau au fond à gauche ; retirez-la après le piratage.",
+       "Quittez l'aéroport à moto en passant le point de rassemblement, de l'autre côté du parking ; devant l'ordinateur de la base de données, dépêchez-vous, sinon quelqu'un revient et vous êtes signalé pour intrusion."
+      ],
+      "en": [
+       "Ride the bike south from the planning room to the airport security gate.",
+       "Once through, go right into the Transport Security Services (TSS) office and talk to the receptionist.",
+       "When she leaves, go behind her desk and plug the drive into the computer; remove it when the hack finishes.",
+       "Pull the fire alarm behind the reception desk to evacuate the building.",
+       "Go upstairs to the Airport Security Department and quickly plug the drive into the computer in the back-left office; remove it after the hack.",
+       "Ride out of the airport past the muster point across the parking lot; at the database computer, hurry or someone returns and you are reported for trespassing."
+      ]
+     },
+     "src": [
+      "https://www.powerpyx.com/gta-6-delivery-method-help-andrea-walkthrough/"
+     ]
     },
     {
      "t": "Team Building",
      "opt": false,
-     "perso": "lucia",
+     "perso": "Lucia",
      "manquable": false,
-     "statut": "confirme"
+     "statut": "confirme",
+     "w": {
+      "fr": [
+       "Rendez-vous à la salle Ajax, après Power Play, puis suivez Kordell dehors et montez dans sa voiture dans la ruelle.",
+       "Conduisez jusqu'à l'entrepôt indiqué par Kordell, contournez-le par la gauche et entrez par la porte.",
+       "Gagnez le combat en cage : battez le premier puis le deuxième combattant, puis finissez les autres avec l'aide de Kordell quand un troisième arrive.",
+       "Après le départ d'Arlo, remontez dans la voiture de Kordell et conduisez jusqu'au Riverbank Waterside Bar.",
+       "Suivez Kordell dans le bar jusqu'à la scène finale."
+      ],
+      "en": [
+       "Go to Ajax gym after Power Play, then follow Kordell outside and get in his car in the alley.",
+       "Drive to the warehouse Kordell specifies, go around the left side and enter through the doorway.",
+       "Win the cage fight: beat the first fighter, then the second, and finish the rest with Kordell's help when a third enters.",
+       "After Arlo leaves, get back in Kordell's car and drive to Riverbank Waterside Bar.",
+       "Follow Kordell into the bar area for the closing scene."
+      ]
+     },
+     "src": [
+      "https://www.powerpyx.com/gta-6-team-building-meet-kordell-walkthrough/"
+     ]
     },
     {
      "t": "Fully Catered",
      "opt": false,
      "perso": "",
      "manquable": false,
-     "statut": "confirme"
+     "statut": "confirme",
+     "w": {
+      "fr": [
+       "Rendez-vous au VCIA et volez le camion de restauration en évitant les employés, qui vous signalent pour intrusion s'ils vous repèrent.",
+       "Contournez le bâtiment par la droite, grimpez sur la partie basse jusqu'au toit et traversez jusqu'aux camions.",
+       "Descendez à gauche du camion du milieu, là où il n'y a personne, et volez-le vite au Slim Jim.",
+       "Sortez de l'aéroport et livrez le camion au point marqué, à Rockridge.",
+       "De retour dans la salle de planification avec Raul, prenez les faux billets du tas et rangez-les dans les sacs ; répétez jusqu'à la fin."
+      ],
+      "en": [
+       "Go to VCIA and steal the catering truck while avoiding workers, who report you for trespassing if they spot you.",
+       "Go around the right side of the building, climb the lower section to the roof and cross to the catering trucks.",
+       "Drop down to the left of the middle truck, where no workers are, and steal it quickly with the Slim Jim.",
+       "Drive out of the airport and deliver the truck to the marked drop-off in Rockridge.",
+       "Back in the planning room with Raul, pick up the fake cash from the pile and load it into the bags; repeat until done."
+      ]
+     },
+     "src": [
+      "https://www.powerpyx.com/gta-6-fully-catered-steal-a-catering-truck-walkthrough/"
+     ]
     },
     {
      "t": "Heist Plans in Place",
      "opt": false,
-     "perso": "",
+     "perso": "Lucia",
      "manquable": false,
-     "statut": "a_confirmer"
+     "statut": "a_confirmer",
+     "w": {
+      "fr": [
+       "Mission d'attente, sans marqueur : elle commence par un message de Raul le matin suivant Fully Catered.",
+       "Terminez la série de Dre'Quan : Watch It et Fresh Evidence (Jason uniquement), puis Headliners.",
+       "Jouez Lucia et attendez l'appel de Nate, le matin après Headliners : il enchaîne sur VCIA Takedown."
+      ],
+      "en": [
+       "This is a waiting mission with no marker: it starts with a message from Raul the morning after Fully Catered.",
+       "Finish the Dre'Quan questline: Watch It and Fresh Evidence (Jason only), then Headliners.",
+       "Play as Lucia and wait for Nate's call, which comes the morning after Headliners and leads into VCIA Takedown."
+      ]
+     },
+     "src": [
+      "https://www.powerpyx.com/gta-6-heist-plans-in-place-walkthrough/"
+     ]
     },
     {
      "t": "Headliners",
      "opt": false,
-     "perso": "",
+     "perso": "Jason et Lucia",
      "manquable": false,
-     "statut": "confirme"
+     "statut": "confirme",
+     "w": {
+      "fr": [
+       "Testez les lumières à la cabine du DJ, puis sortez (Lucia).",
+       "Choisissez trois groupes pour les tables VIP et confirmez (Jason) ; la page suggère Donatello Lambrini, le développeur de jeux et KD.",
+       "Rendez-vous au carré de Maleek Rivers et réglez les lumières pour le mettre en valeur (Lucia) ; si vous avez laissé entrer KD, prenez-le en photo à sa table (Lucia).",
+       "Au hall (Jason), vous pouvez expulser l'homme déjà entré, puis sortez voir Dre'Quan et ouvrez la portière du véhicule à sa droite.",
+       "Escortez le groupe de Sexxy Red jusqu'à la piste du bas puis la zone VIP (Jason) ; retirez un des trois groupes précédents pour libérer une table.",
+       "Dans la loge, suivez Jason sur le balcon, arrachez DWNPLY de la scène et battez-vous contre son équipe (Lucia).",
+       "À l'étage, affrontez le colosse avec un couteau pris sur le comptoir du bar (Jason).",
+       "Dans la loge, frappez DWNPLY pour lui prendre son arme et l'assommer (Lucia).",
+       "Regardez les Dimez sur la piste, puis dites à Dre'Quan de rester ou de partir."
+      ],
+      "en": [
+       "Test the lights at the DJ booth, then exit (Lucia).",
+       "Choose three groups for the VIP tables and confirm (Jason); the page suggests Donatello Lambrini, the Game Developer and KD.",
+       "Visit Maleek Rivers at the marked booth and change the lights to highlight him (Lucia); if you let KD in, take his photo at his table (Lucia).",
+       "In the lobby (Jason), you can boot the guy who is already inside, then exit to Dre'Quan and open the door of the vehicle to his right.",
+       "Escort Sexxy Red's group to the lower dance floor and into the VIP area (Jason); remove one of the three earlier groups to free a table.",
+       "In the green room, follow Jason onto the balcony, pull DWNPLY off the stage and fight his crew (Lucia).",
+       "Upstairs, fight the large opponent with a knife from the bar counter (Jason).",
+       "In the green room, melee DWNPLY to take his gun and knock him out (Lucia).",
+       "Watch the Dimez perform on the dance floor, then tell Dre'Quan whether to stay or leave."
+      ]
+     },
+     "src": [
+      "https://www.powerpyx.com/gta-6-headliners-help-with-the-launch-party-walkthrough/"
+     ]
     },
     {
      "t": "VCIA Takedown",
      "opt": false,
-     "perso": "",
+     "perso": "Jason et Lucia",
      "manquable": false,
-     "statut": "confirme"
+     "statut": "confirme",
+     "w": {
+      "fr": [
+       "Suivez Nate dans l'aéroport (Lucia), puis rendez-vous au terminal de fret en conduisant le camion de restauration (Jason).",
+       "Suivez Nate avec le sommelier, puis Janice jusqu'aux toilettes et assommez-la (Lucia).",
+       "Suivez le directeur de la chambre forte dans l'ascenseur (Lucia) ; pendant ce temps, rendez-vous au terminal réseau sur le toit de l'aéroport, avec 5 minutes de limite (Jason).",
+       "Entrez dans la chambre forte avec le directeur, inspectez la caisse de vin et ouvrez les portes avec les deux boutons du couloir (Lucia).",
+       "Suivez Francisco jusqu'à l'ascenseur (Lucia), assommez Omar et placez-le dans le conteneur (Jason).",
+       "Conduisez les bagages jusqu'au terminal sud et chargez-les dans l'avion (Lucia).",
+       "Rejoignez Lucia en vous battant vers l'avion (Jason), puis défendez-vous contre la police (Lucia).",
+       "Poursuivez l'avion en camion et approchez-vous du train d'atterrissage pour que Lucia puisse monter (Jason).",
+       "Affrontez Raina (Lucia), puis poursuivez le camion en tirant sur Cisco quand il lance des objets (Jason) ; inspectez le camion après son accident.",
+       "Retrouvez Raul dans l'avion (Lucia), défendez Andrea contre les agents du NOOSE, puis montez dans la camionnette quand Andrea vous appelle (Jason)."
+      ],
+      "en": [
+       "Follow Nate through the airport (Lucia), then drive the catering truck to the cargo terminal (Jason).",
+       "Follow Nate leading the wine sommelier, then follow Janice into the bathroom and knock her out (Lucia).",
+       "Follow the vault manager into the elevator (Lucia); meanwhile, go to the network terminal on the airport rooftop with a 5-minute time limit (Jason).",
+       "Enter the vault with the manager, inspect the wine crate and open the gates using the two buttons in the hallway (Lucia).",
+       "Follow Francisco back to the elevator (Lucia), knock out Omar and put him in the container (Jason).",
+       "Drive the baggage to the south terminal and load it onto the plane (Lucia).",
+       "Fight toward the plane to reach Lucia (Jason), then defend yourself against the police (Lucia).",
+       "Chase the airplane in a truck and drive close to the landing gear so Lucia can climb in (Jason).",
+       "Fight Raina (Lucia), then chase the truck and shoot Cisco when he throws items (Jason); investigate the truck after it crashes.",
+       "Find Raul in the plane (Lucia), defend Andrea against NOOSE agents, then get in the van when Andrea calls out (Jason)."
+      ]
+     },
+     "src": [
+      "https://www.powerpyx.com/gta-6-vcia-takedown-walkthrough/"
+     ]
     },
     {
      "t": "Tie Up Loose Ends",
      "opt": false,
      "perso": "",
      "manquable": false,
-     "statut": "confirme"
+     "statut": "confirme",
+     "w": {
+      "fr": [
+       "Mission d'attente, sans marqueur, disponible après VCIA Takedown : occupez-vous d'autres activités en attendant le message de Valentina au sujet du disque dur."
+      ],
+      "en": [
+       "This is a waiting mission with no marker, available after VCIA Takedown: do other activities while you wait for Valentina's message about the hard drive."
+      ]
+     },
+     "src": [
+      "https://www.powerpyx.com/gta-6-tie-up-loose-ends-walkthrough/"
+     ]
     },
     {
      "t": "That's Where The Money Is...",
@@ -4424,21 +5076,72 @@
      "opt": false,
      "perso": "",
      "manquable": false,
-     "statut": "a_confirmer"
+     "statut": "a_confirmer",
+     "w": {
+      "fr": [
+       "Après VCIA Takedown, appelez Valentina depuis le téléphone de Jason ou de Lucia, ou sélectionnez l'objectif sur la carte pour l'appeler automatiquement ; cela fait apparaître Sunset plus tôt."
+      ],
+      "en": [
+       "After VCIA Takedown, call Valentina back from Jason's or Lucia's phone, or select the objective on the map to call her automatically; this makes Sunset appear sooner."
+      ]
+     },
+     "src": [
+      "https://www.powerpyx.com/gta-6-call-valentina-back-walkthrough/"
+     ]
     },
     {
      "t": "Sunset",
      "opt": false,
-     "perso": "",
+     "perso": "Jason et Lucia",
      "manquable": false,
-     "statut": "confirme"
+     "statut": "confirme",
+     "w": {
+      "fr": [
+       "Rendez-vous au port de plaisance, au sud de Vice Beach, puis marchez sur le ponton jusqu'à la péniche de Raul et entrez.",
+       "Cherchez Raul à l'intérieur : deuxième porte à gauche, puis la petite salle de bains.",
+       "Fuyez avec Jason : traversez la police jusqu'au bout du ponton et abattez l'hélicoptère qui apparaît.",
+       "Montez vite dans le bateau.",
+       "Défendez le bateau contre les ennemis en bateau et en hélicoptère ; les munitions sont limitées et vous changez de personnage quand celles du fusil d'assaut sont épuisées. Quittez la zone pour terminer."
+      ],
+      "en": [
+       "Go to the marina on the south side of Vice Beach, then walk down the dock to Raul's houseboat and enter.",
+       "Look for Raul inside: second door on the left, then the small bathroom.",
+       "Escape with Jason: fight through the police to the end of the dock and take out the helicopter that appears.",
+       "Get in the boat quickly.",
+       "Defend the boat against enemies on boats and helicopters; ammo is limited and you switch characters when assault rifle ammo runs out. Get out of the area to finish."
+      ]
+     },
+     "src": [
+      "https://www.powerpyx.com/gta-6-sunset-stop-by-the-front-desk-walkthrough/"
+     ]
     },
     {
      "t": "Starting From Zero",
      "opt": false,
-     "perso": "",
+     "perso": "Jason et Lucia",
      "manquable": false,
-     "statut": "confirme"
+     "statut": "confirme",
+     "w": {
+      "fr": [
+       "Allez à l'Aqua Stadium en voiture (la police fouille la ville) et retrouvez Andrea dans les gradins, côté sud-ouest.",
+       "Volez une voiture au sud du stade, près du stockage de bateaux, et rendez-vous à Big House Storage Inc., à Crosstown, pour récupérer le disque dur.",
+       "Prenez l'ascenseur (Lucia), puis suivez l'hôtesse jusqu'à la table.",
+       "Prenez l'ascenseur vers la terrasse, puis passez sur Jason pour monter sur le toit.",
+       "Suivez Giorgio dans son penthouse.",
+       "Suivez Giorgio, puis Dardan jusqu'à la chambre ; Jason et Lucia vont se coucher et la mission se termine."
+      ],
+      "en": [
+       "Drive to Aqua Stadium (police are searching the city) and find Andrea in the stands, toward the southwest end.",
+       "Steal a car south of the stadium near the boat storage and go to Big House Storage Inc. in Crosstown to get the hard drive.",
+       "Take the elevator (Lucia), then follow the hostess to the table.",
+       "Take the elevator to the terrace, then switch to Jason and go up to the rooftop.",
+       "Follow Giorgio around his penthouse.",
+       "Follow Giorgio, then Dardan to the bedroom; Jason and Lucia go to bed and the mission ends."
+      ]
+     },
+     "src": [
+      "https://www.powerpyx.com/gta-6-starting-from-zero-walkthrough/"
+     ]
     }
    ]
   },
@@ -4448,79 +5151,321 @@
     {
      "t": "Bird in the Hand",
      "opt": false,
-     "perso": "",
+     "perso": "Jason et Lucia",
      "manquable": false,
-     "statut": "confirme"
+     "statut": "confirme",
+     "w": {
+      "fr": [
+       "Changez de tenue à la garde-robe de l'appartement-terrasse, puis rejoignez Giorgio dans la salle de sport.",
+       "Pilotez l'hélicoptère jusqu'à la base des garde-côtes ; Lucia repère les gardes, le chien, les ponts-levis et le bateau à quai.",
+       "Volez vers le pont à l'ouest de Vice City, puis vers le point marqué près de Key Lento pour retrouver Kevin.",
+       "Sautez au-dessus de la base aérienne, ouvrez le parachute et atterrissez sur le bateau.",
+       "Conduisez le bateau jusqu'au point marqué au sud de la base militaire, puis suivez Vinny ; à la nuit tombée, utilisez la vision nocturne.",
+       "Ouvrez la grille de l'égout (maintenez le bouton de découpe et balayez le stick), puis suivez Vinny dans l'égout jusqu'à la base.",
+       "Restez dans l'ombre jusqu'au hangar ; vous pouvez siffler pour attirer les gardes et les assommer.",
+       "Montez les échelles du hangar et entrez par la trappe du toit (le bonus « Professionnel » demande de ne pas être repéré jusque-là).",
+       "Avec Lucia, ouvrez les portes du hangar à la console, puis éliminez vite les soldats qui entrent.",
+       "Montez dans l'hélicoptère, défendez-le, puis détruisez les deux jets au lance-roquettes : visez, attendez que le marqueur devienne rouge, tirez."
+      ],
+      "en": [
+       "Change outfits at the wardrobe in the penthouse, then meet Giorgio in the gym.",
+       "Fly the helicopter to the coast guard base; Lucia scopes out the guards, the dog, the drawbridges and the boat in the dock.",
+       "Fly west to the bridge on the edge of Vice City, then south to the marked spot near Key Lento to meet Kevin.",
+       "Jump out over the air base, deploy the parachute and land on the boat.",
+       "Drive the boat to the marked spot south of the military base, then follow Vinny; use night vision once night falls.",
+       "Open the sewer grate (hold the cut button and sweep the stick), then follow Vinny through the sewer into the base.",
+       "Stay in the shadows to the hangar; you can whistle to lure guards and knock them out.",
+       "Climb the hangar ladders and enter through the roof hatch (the Professional bonus requires reaching it undetected).",
+       "As Lucia, open the hangar doors at the console, then quickly defeat the soldiers who enter.",
+       "Board the helicopter, defend it, then destroy both jets with the rocket launcher: aim, wait for the marker to turn red, fire."
+      ]
+     },
+     "src": [
+      "https://www.powerpyx.com/gta-6-bird-in-the-hand-walkthrough/",
+      "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+     ]
     },
     {
      "t": "Taking Liberties",
      "opt": false,
      "perso": "",
      "manquable": false,
-     "statut": "confirme"
+     "statut": "confirme",
+     "w": {
+      "fr": [
+       "Après Bird in the Hand, retournez chez Giorgio, à Tequesta Retreat.",
+       "Rejoignez la pièce marquée près de la salle de sport : Giorgio est au spa.",
+       "Quand il sort, suivez-le jusqu'à son bureau.",
+       "Une scène se déclenche dans le bureau et la mission se termine."
+      ],
+      "en": [
+       "After Bird in the Hand, return to Giorgio's place at Tequesta Retreat.",
+       "Go to the marked room near the gym: Giorgio is in the spa.",
+       "When he leaves, follow him to his office.",
+       "A cutscene plays in the office and the mission ends."
+      ]
+     },
+     "src": [
+      "https://www.powerpyx.com/gta-6-taking-liberties-walkthrough/",
+      "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+     ]
     },
     {
      "t": "Doggie Bag",
      "opt": false,
-     "perso": "",
+     "perso": "Lucia",
      "manquable": false,
-     "statut": "confirme"
+     "statut": "confirme",
+     "w": {
+      "fr": [
+       "Parlez à Vinny sur le balcon, près de la piscine de l'appartement-terrasse.",
+       "Avec Lucia, entrez dans le garage ouvert du navire, prenez le couloir de gauche et traversez la porte bleue « Storage » avec le Snap Gun.",
+       "Assommez l'ouvrier de la pièce suivante pour passer ; l'arme silencieuse de Lucia est non létale.",
+       "Attendez que les gardes s'éloignent du pont, traversez-le, puis montez au pont supérieur et prenez l'ascenseur.",
+       "Dehors, allez vers le sud-est en assommant les gardes, puis descendez par les escaliers : Rocco est vers la piscine.",
+       "Quand Rocco s'approche, visez-le et donnez-lui le biscuit drogué, puis portez-le une fois endormi.",
+       "Rejoignez l'extrémité sud-est du navire et montez dans l'hélicoptère pour fuir."
+      ],
+      "en": [
+       "Talk to Vinny on the balcony by the penthouse pool.",
+       "As Lucia, enter the open garage on the ship, take the left hallway and go through the blue Storage door with the Snap Gun.",
+       "Knock out the worker in the next room to get past; Lucia's silenced gun is non-lethal.",
+       "Wait for the guards to leave the bridge, cross it, then reach the upper deck and take the elevator.",
+       "Outside, head southeast knocking out guards, then take the stairs down: Rocco is near the pool area.",
+       "When Rocco comes close, focus him and feed him the drugged biscuit, then pick him up once he falls asleep.",
+       "Reach the far southeast end of the ship and board the helicopter to escape."
+      ]
+     },
+     "src": [
+      "https://www.powerpyx.com/gta-6-doggie-bag-meet-vinny-walkthrough/",
+      "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+     ]
     },
     {
      "t": "VC Baby",
      "opt": false,
      "perso": "",
      "manquable": false,
-     "statut": "confirme"
+     "statut": "confirme",
+     "w": {
+      "fr": [
+       "Rejoignez Kat et Mattia dans l'appartement-terrasse, puis suivez-les jusqu'à l'ascenseur.",
+       "Mattia vous demande de l'aider à rejoindre Kat. Si vous refusez, la mission s'arrête ; si vous acceptez, elle continue et modifie une scène de générique.",
+       "Attendez que Lucia distraie Dardan, et dès qu'elle jette son téléphone dans la piscine, prenez la clé de voiture sur le canapé.",
+       "Retournez voir Mattia à l'ascenseur à voitures, descendez au garage et choisissez une voiture de Giorgio.",
+       "Conduisez Mattia à l'hôpital, au nord-est, en un peu moins de 4 minutes ; arriver à temps donne un bonus supérieur à « Professionnel ».",
+       "Suivez Mattia à l'intérieur : la mission se termine."
+      ],
+      "en": [
+       "Join Kat and Mattia in the penthouse, then follow them to the elevator.",
+       "Mattia asks for your help reaching Kat. Refusing ends the mission; accepting continues it and changes a credits scene.",
+       "Wait while Lucia distracts Dardan, and when she throws his phone into the pool, grab the key fob from the couch.",
+       "Return to Mattia at the car elevator, go down to the garage and pick one of Giorgio's cars.",
+       "Drive Mattia to the hospital in the northeast in just under 4 minutes; arriving in time earns a bonus above Professional.",
+       "Follow Mattia inside: the mission ends."
+      ]
+     },
+     "src": [
+      "https://www.powerpyx.com/gta-6-vc-baby-talk-to-mattia-walkthrough/",
+      "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+     ]
     },
     {
      "t": "Operation Savage Glory",
      "opt": false,
-     "perso": "",
+     "perso": "Jason et Lucia",
      "manquable": false,
-     "statut": "confirme"
+     "statut": "confirme",
+     "w": {
+      "fr": [
+       "Retrouvez Vinny à l'étage de l'appartement-terrasse.",
+       "Avec Lucia, conduisez le bateau jusqu'au pont, accostez près de la jetée et posez des explosifs de chaque côté du pilier (le voyant doit passer au vert vif).",
+       "Avec Jason en hélicoptère, éliminez les ennemis du cargo au fusil de précision, puis atterrissez et suivez Rocco.",
+       "Découpez le conteneur supérieur à l'outil de coupe ; traitez l'hélicoptère ennemi sur la gauche.",
+       "Posez des explosifs sur deux conteneurs, puis sur le dernier ; tenez le pont jusqu'à l'arrivée de l'hélicoptère et faites détoner le navire.",
+       "Avec Lucia, assommez le garde de la salle de contrôle du pont, levez le pont, puis posez et déclenchez les explosifs sur les commandes.",
+       "Plongez avec le masque, suivez Vinny, posez les explosifs sous le bateau, puis dévissez la grille à la perceuse pour entrer dans le tunnel.",
+       "Infiltrez les bureaux des garde-côtes, éliminez les gardes du garage et ouvrez le rideau.",
+       "Survolez la base en hélicoptère pour couvrir Lucia, qui défend la cargaison, puis accrochez-la à l'hélicoptère.",
+       "Pendant le vol au-dessus de la ville, utilisez le lance-grenades (munitions illimitées) et passez à droite du filet quand Kevin prévient de la tour puis du train."
+      ],
+      "en": [
+       "Find Vinny upstairs in the penthouse.",
+       "As Lucia, drive the boat to the bridge, dock by the pier and plant explosives on both sides of the pillar (the light must turn bright green).",
+       "As Jason in the helicopter, snipe the enemies on the cargo ship, then land and follow Rocco.",
+       "Cut open the upper container with the Cut-off Tool; deal with the enemy helicopter on the left.",
+       "Plant explosives on two containers, then the final one; hold the deck until the helicopter arrives, then detonate the ship.",
+       "As Lucia, knock out the guard in the bridge control building, raise the bridge, then plant and detonate explosives on the controls.",
+       "Put on the scuba mask, follow Vinny, plant explosives under the boat, then unscrew the grate with the drill to enter the tunnel.",
+       "Sneak into the Coast Guard offices, clear the garage guards and open the shutter.",
+       "Fly over the base in the helicopter to cover Lucia as she defends the cargo, then attach the hook to it.",
+       "During the flight over the city, use the unlimited grenade launcher and move to the right side of the net when Kevin warns of the tower, then the train."
+      ]
+     },
+     "src": [
+      "https://www.powerpyx.com/gta-6-operation-savage-glory-walkthrough/",
+      "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+     ]
     },
     {
      "t": "Honest Abe",
      "opt": false,
      "perso": "",
      "manquable": false,
-     "statut": "confirme"
+     "statut": "confirme",
+     "w": {
+      "fr": [
+       "Quittez l'appartement-terrasse : la mission démarre toute seule.",
+       "Rendez-vous au bureau d'Abe, à Downtown.",
+       "Assistez à la scène avec Abe ; en sortant du bureau, le monde ouvert est de nouveau accessible."
+      ],
+      "en": [
+       "Leave the penthouse: the mission starts automatically.",
+       "Travel to Abe's office in Downtown.",
+       "Watch the scene with Abe; when you leave the office, open-world access is restored."
+      ]
+     },
+     "src": [
+      "https://www.powerpyx.com/gta-6-honest-abe-negotiate-a-deal-with-abe-walkthrough/",
+      "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+     ]
     },
     {
      "t": "Unfinished Business",
      "opt": false,
      "perso": "",
      "manquable": false,
-     "statut": "confirme"
+     "statut": "confirme",
+     "w": {
+      "fr": [
+       "Après Honest Abe, profitez du monde ouvert : c'est la dernière occasion avant la fin de l'histoire.",
+       "Déposez tout votre argent en liquide sur l'épargne familiale : ce que vous avez sur vous est perdu au début de la fin.",
+       "Envoyez 150 000 $ par BuckMe au cabinet d'Abe (voir Pay Abe's Fee).",
+       "Retournez ensuite au bureau d'Abe pour lancer Protective Custody."
+      ],
+      "en": [
+       "After Honest Abe, free-roam: this is your last chance before the story's ending.",
+       "Move all your cash into Family Savings: money on hand is lost when the ending starts.",
+       "Send $150,000 via BuckMe to Abe's law firm (see Pay Abe's Fee).",
+       "Then return to Abe's office to start Protective Custody."
+      ]
+     },
+     "src": [
+      "https://www.powerpyx.com/gta-6-unfinished-business-walkthrough/",
+      "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+     ]
     },
     {
      "t": "Pay Abe's Fee",
      "opt": false,
      "perso": "",
      "manquable": false,
-     "statut": "a_confirmer"
+     "statut": "a_confirmer",
+     "w": {
+      "fr": [
+       "Terminez Honest Abe : la mission apparaît alors dans la liste de l'histoire sur la carte, sans marqueur.",
+       "Envoyez 150 000 $ au cabinet Lucretia Law Group via BuckMe.",
+       "Si vous manquez d'argent, braquer une grande chambre forte de banque est la méthode la plus rapide."
+      ],
+      "en": [
+       "Finish Honest Abe: the mission then appears in the story list on the map, without a marker.",
+       "Send $150,000 to Lucretia Law Group via BuckMe.",
+       "If you are short on cash, robbing a large bank vault is the fastest way."
+      ]
+     },
+     "src": [
+      "https://www.powerpyx.com/gta-6-pay-abes-fee-walkthrough-chapter-5/",
+      "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+     ]
     },
     {
      "t": "Protective Custody",
      "opt": false,
-     "perso": "",
+     "perso": "Jason et Lucia",
      "manquable": false,
-     "statut": "confirme"
+     "statut": "confirme",
+     "w": {
+      "fr": [
+       "Rendez-vous au bureau d'Abe, puis rentrez à l'appartement-terrasse.",
+       "Avec Lucia, réussissez le coup de la 8 en faisant rebondir la bille trois fois sur les bandes.",
+       "Avec Jason, allez au coin sud-est de Panos Plaza, asseyez-vous sur le banc marqué, puis retournez voir Dardan.",
+       "Allez à la cellule de Fitzroy au commissariat ; Lucia, dans le fourgon, doit se libérer en maintenant L2/LT + R2/RT et en martelant X/A.",
+       "Lucia récupère une arme, fuit l'embuscade, puis rejoint Jason à moto vers le sud.",
+       "Évadez-vous du commissariat avec Fitzroy : barricadez la porte avec un casier, montez, rejoignez la sortie est, puis l'armurerie.",
+       "Défendez le commissariat avec les armes longues, dégagez un chemin vers l'entrepôt et tenez la porte face à l'assaut des NOOSE.",
+       "Avec Lucia, traversez Hamlet jusqu'à l'entrepôt et éliminez les ennemis marqués ; battez la force d'intervention de Méndez en utilisant les couvertures."
+      ],
+      "en": [
+       "Go to Abe's office, then drive back to the penthouse.",
+       "As Lucia, sink the 8-ball by banking it off the walls three times.",
+       "As Jason, go to the southeast corner of Panos Plaza, sit on the marked bench, then walk back to Dardan.",
+       "Go to Fitzroy's cell at the police station; Lucia in the transport must break free by holding L2/LT + R2/RT and mashing X/A.",
+       "Lucia grabs a weapon, escapes the ambush, then rides a bike south to reach Jason.",
+       "Escape the precinct with Fitzroy: barricade the door with a locker, go upstairs, reach the east exit, then the armory.",
+       "Defend the precinct with the long guns, clear a path to the warehouse and hold its door against the NOOSE assault.",
+       "As Lucia, cross Hamlet to the warehouse and take out the marked enemies; beat Méndez's task force using cover."
+      ]
+     },
+     "src": [
+      "https://www.powerpyx.com/gta-6-protective-custody-walkthrough/",
+      "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+     ]
     },
     {
      "t": "The End of the Road",
      "opt": false,
-     "perso": "",
+     "perso": "Jason et Lucia",
      "manquable": false,
-     "statut": "confirme"
+     "statut": "confirme",
+     "w": {
+      "fr": [
+       "Au hangar de Brian, à Key Lento, prenez armes, gilet pare-balles et explosifs, puis quittez la zone.",
+       "Avec Lucia à la tourelle, tirez sur les ennemis des balcons de l'appartement-terrasse.",
+       "Avec Jason, rejoignez le bureau de Giorgio et branchez le matériel de Cal à l'ordinateur ; Lucia le couvre depuis l'hélicoptère.",
+       "Retournez au bureau et ramassez le disque dur.",
+       "Avec Lucia, courez au bout de la grue et sautez pour entrer dans l'appartement-terrasse.",
+       "Descendez par la cage d'ascenseur jusqu'au garage, éliminez les ennemis et libérez Lucia des gravats.",
+       "Sortez du garage en voiture, esquivez l'hélicoptère puis abattez ses deux tireurs.",
+       "Prenez l'ascenseur du chantier, puis conduisez jusqu'à la maison de Cal et enfin vers Fleming Key, où se fait le choix final."
+      ],
+      "en": [
+       "At Brian's hangar in Key Lento, take weapons, body armor and explosives, then leave the area.",
+       "As Lucia on the turret, shoot enemies on the penthouse balconies.",
+       "As Jason, reach Giorgio's office and plug Cal's equipment into the computer; Lucia covers you from the helicopter.",
+       "Return to the office and pick up the hard drive.",
+       "As Lucia, run to the end of the crane and jump to get into the penthouse.",
+       "Go down the elevator shaft to the garage, defeat the enemies and free Lucia from the rubble.",
+       "Escape the garage by car, dodge the helicopter, then shoot its two gunners.",
+       "Take the construction-site elevator, then drive to Cal's house and on to Fleming Key, where the final choice is made."
+      ]
+     },
+     "src": [
+      "https://www.powerpyx.com/gta-6-the-end-of-the-road-walkthrough/",
+      "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+     ]
     },
     {
      "t": "Endings",
      "opt": false,
      "perso": "",
      "manquable": false,
-     "statut": "confirme"
+     "statut": "confirme",
+     "w": {
+      "fr": [
+       "Lors de Protective Custody, vous pouvez abattre Méndez ou accepter son accord : ce choix oriente la fin.",
+       "D'autres choix suivent dans les scènes finales ; la fin dépend aussi de votre profil criminel, de la relation entre Jason et Lucia et des 2 millions $ d'épargne familiale.",
+       "Après l'histoire, le jeu revient avant les deux dernières missions pour tenter d'autres fins."
+      ],
+      "en": [
+       "In Protective Custody, you can shoot Méndez or take his deal: this choice steers the ending.",
+       "Further choices follow in the final scenes; the ending also depends on your criminal profile, the state of Jason and Lucia's relationship and the $2 million in Family Savings.",
+       "After the story, the game resets before the final two missions so you can pursue other endings."
+      ]
+     },
+     "src": [
+      "https://www.powerpyx.com/gta-6-all-endings-guide/",
+      "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+     ]
     }
    ]
   }
