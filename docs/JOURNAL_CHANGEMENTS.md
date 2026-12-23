@@ -1,0 +1,9 @@
+# Journal des changements du site (marathon 23-25/12/2026)
+
+## 23/12/2026 soir (session Claude, marathon GTA VI France)
+- Soluce : les 46 missions sans pas-à-pas sont rédigées (chapitres 3, 4, 5) : 151/151 missions ont leur soluce. Source par mission : page PowerPyx de la mission (champ "src" dans data/soluce/gta6.json), contrôlée par un second agent qui a retiré les détails non soutenus.
+- Bible : 46 fiches (16 avant). Nouvelles rubriques "jeu", "vehicule", "arme" (tools/pub.py _RUBS, clés bb_rub_*). 30 nouvelles fiches (véhicules, armes, argent, braquages, collection, activités, téléphone, planques, police, Étrangers et Freaks, radios, 5 personnages) et 14 fiches persos/lieux réécrites avec les faits d'après la sortie (doubleurs, rôle, lieux). Image : fichier de assets/img/rockstar/ ou chemin complet d'une image d'article (_bb_img).
+- Journal : relecture des 1560 articles FR. 99 fautes corrigées, 41 incohérences internes corrigées (décomptes de jours, préchargement du 10/11, sources mal attribuées), 3 liens morts réparés. Corrections faites en français seulement : les traductions ne sont pas retouchées.
+- Accueil : titre et description d'après la sortie (fini « compte à rebours avant le 19 novembre »), h1 « GTA 6 : actualité, soluce et guides en français ».
+- IndexNow : 1887 URL envoyées (bible, missions, 17 langues).
+- Laissé tel quel : 309 descriptions de plus de 170 caractères et 168 titres de plus de 80 caractères (coupés par Google, sans gravité) ; incohérences qui demandent une vérification externe (Poynter, Kotaku, Ultimate physique…).
