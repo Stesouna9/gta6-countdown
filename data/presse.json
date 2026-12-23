@@ -1,21 +1,54 @@
 {
- "maj": "2026-12-23T00:03:39+00:00",
+ "maj": "2026-12-23T00:24:27+00:00",
  "articles": [
+  {
+   "gn": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTGh4d1ZNWUE1b2E3NzZiT0xQWXRvVXVrS1hnbDRRWVcxcHdWOTB4aVRVTnpqeVlhTlMwOF9zNzhnclI2WkdPaE9Oc0N5azhFY1l4QWd5UTk5R3liNl92UXZ5akdoeG83d09yMXMwTGlGNkZTSllqZzZoUTVJRGM2eFZWQQ?oc=5",
+   "s": "OpenCritic",
+   "d": "2026-12-23T00:19:27+00:00",
+   "lang": "en",
+   "t": "GTA 6 Leak Points to Over 500 Missing Songs",
+   "u": "https://opencritic.com/news/41976/gta-6-leak-points-to-over-500-missing-songs",
+   "img": "https://img.opencritic.com/article/o/2JreY7ArnpyAefujRdpkP19sMlOve7P1.jpg",
+   "chapeau": "Grand Theft Auto 6 could be missing over 500 songs from its soundtrack, according to newly datamined info that suggests heavy cuts before launch.",
+   "txt": "GTA 6 Leak Points to Over 500 Missing Songs From GameRant (Written by Drew Swanson) on December 23, 2026 | OpenCritic\nA new leak suggests Grand Theft Auto 6 may have cut 500 songs from its soundtrack before launch. Grand Theft Auto 6 already features a massive selection of songs, with 742 songs spanning 21 in-game radio stations. However, newly uncovered data points toward an even bigger library of tunes to enjoy while exploring Leonida.\nGTA 6 is already a massive game, with tracked PlayStation Trophies showing that almost 90% of GTA 6 players haven't completed the main story . Beyond the game's main missions, players have uncovered a variety of different GTA 6 Easter eggs and secrets hidden around its enormous map. Now, players are digging deeper into the game's files and making some surprising discoveries about GTA 6 's cut content.\nRockstar finally lifts the lid on Grand Theft Auto 6's major Chapter 5 cameo.\nAccording to a datamine from user MGgames100 on GTA Forums, data for over 500 unused songs is present in the files for GTA 6. These songs cover a variety of genres and likely were planned to appear on GTA 6's in-game radio stations before being cut. Rockstar hasn't commented on these cut tracks, and there isn't any firm confirmation that the entries for...",
+   "pub": "",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcVlKREpMNjZnbWU1MFhNTFdPNmhBZkViMkE2VGdJdTItcVhOUV92RVBJSjV4TDBrRjdRYkRhMi0yZElkcEE1c0s4RXRyX29GeVRmS1dnSTJSeVIxM2VIZW9ZdDdSV0g2M3p0N3FJdnVCMl82aXIwdmFOc2NaNjRNbklPVVY0b0Yxa0E?oc=5",
+   "s": "MakeUseOf",
+   "d": "2026-12-23T00:00:00+00:00",
+   "lang": "en",
+   "t": "How to fix GTA 6’s annoying input delay on Xbox and PlayStation",
+   "u": "https://www.makeuseof.com/how-fix-gta-6s-annoying-input-delay-on-xbox-playstation/",
+   "img": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/ps5-controller-playing-gta-6.jpeg?w=1600&h=900&fit=crop",
+   "chapeau": "Don't let input delay come in the way of you enjoying GTA 6's Vice City.",
+   "txt": "By Suman Biswas Published Dec 22, 2026, 7:00 PM EST Suman is a Computer Science graduate with a passion for gaming and technology. His love for technology started when he first got his hands on an NES. An avid gamer and PC enthusiast at heart, Suman started his writing journey back in 2023. While gaming takes up most of his free time, Suman also dabbles in tinkering with PC builds and consoles. Sign in to your MakeUseOf account Input delay is one of the most annoying issues in any game, especially on consoles where you usually only have controllers. However, you can tolerate or even overlook input delay if the game's base frame rate is high enough, or it's delivered without frame-pacing issues. Unfortunately, GTA 6 suffers from an annoying input-delay issue that seems tied to its targeted base frame rate of 30fps across all consoles.\nHowever, after hours of testing and trying different settings, I found a few tweaks that helped with the infuriating input delay in GTA 6.\nSuman Biswas/MUO Suman Biswas/MUO Suman Biswas/MUO Suman Biswas/MUO Suman Biswas/MUO Close Suman Biswas/MUO Suman Biswas/MUO Suman Biswas/MUO Suman Biswas/MUO Suman Biswas/MUO GTA 6 is built using developer Rockstar Games's proprietary RAGE engine, which is very different from something like Unreal Engine or Unity. While RAGE offers some of the most stunning real-time visuals, along with incredibly impressive CPU-driven physics systems, it struggles with performance, especially in a CPU-limited environment. This is precisely why both Red Dead Redemption 2 and now GTA 6 are capped at 30fps, even on current-gen consoles.\nIn fact, even GTA 5 with its \"Definitive Edition\" upgrade targets 60fps on both PS5 and Xbox Series X|S. This boils down to the fact that current-gen consoles, despite the GPU headroom on offer, are limited by their Zen 2 CPUs. These CPUs have aged well, but given Zen 2 first launched in 2019, it's difficult to extract more performance.\nWhile 30fps isn't \"unplayable\" by any metric, it makes the input lag inherent to most consoles much more noticeable. In GTA 6's case, Rockstar Games seems to have tied some of the physics to the game's frame rate, though the company hasn't specifically acknowledged this. That makes input delay even more noticeable during specific actions or scenarios in-game.\nHowever, two in-game settings can substantially reduce input delay: Aim Response Curve and Deadzone . Here are the recommended settings that helped improve the input delay during combat:\nAim Response Curve essentially tries to match the raw input given by your controller's sticks to the actions performed in-game. It only applies to the right stick's inputs. Linear is the best preset for this setting, as opposed to Standard, which the game defaults to. Linear essentially makes it so that your aim responsiveness matches your exact inputs on the controller.\nIt essentially removes the deadzone-related delay that's in place on other presets, to facilitate aim assist. Naturally, Linear does require a bit more precision on the player's part while turning the camera.\nTweaking the deadzone made the biggest difference when it comes to aiming, even when the frame rate dropped below 30 FPS.\nAnother setting that makes a huge difference is Deadzone. In controllers, the deadzone essentially corresponds to the areas where the stick inputs aren't read by the game/application. By default, most controllers have a wide deadzone, which makes it easier to read inputs where you're pressing the sticks fully or partially.\nHowever, in some cases, a wider deadzone can also result in input lag. To avoid this, you can reduce the stick deadzone, which makes it easier to register your inputs without having to press the sticks fully.\nSuman Biswas/MUO Suman Biswas/MUO Suman Biswas/MUO Suman Biswas/MUO Suman Biswas/MUO Close Suman Biswas/MUO Suman Biswas/MUO Suman Biswas/MUO Suman Biswas/MUO Suman Biswas/MUO Another thing that really helped me improve the input lag in GTA 6 was tweaking the stick curvature settings externally for the DualSense Edge . This can be done via Settings > Accessories > DualSense Edge Controller Settings . Similarly, you can find identical settings on Xbox, under the Xbox Accessories App . The only caveat here is that on PS5, these settings are only available for the DualSense Edge. For the regular DualSense, there are no options on the PS5 to tweak the deadzone.\nOn the Xbox side of things, you do have deadzone compensation options for the regular Xbox Seri",
+   "pub": "2026-12-23T00:00:15Z"
+  },
   {
    "gn": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNWlZdjN5YUJIeWtHQ1ZuQU1nLU5fWmE0Skp3ZHBtNUhPTmR5eW81R0licVVFSlUwY0xnTkpOQmkzV2xvZzBpWkZIMGxWakVnUUNIa0k5bjY5LW9yUXhZeU9EY0FvNExIbWpkSWdwNXZ4QlhlR1E3VjZqenN1WnZnQWJTbEM5cFJmR1ZCSGZZUVRCVVhpLXJQSndVUk9XdDFWVERVVVF2WTZfeUFSR2x3MTl3QVJjM2lVYl8wUWNfemNFTUdYWHF3a3hpQ05CV1FreUdsMUxR?oc=5",
    "s": "Inven Global",
    "d": "2026-12-22T23:08:16+00:00",
    "lang": "en",
    "t": "GTA 6's Lucia actress drops first look at Travis Scott's \"Burn This Shit Down\" video, out December 23",
-   "erreur": "429 : passage suivant"
+   "u": "https://www.invenglobal.com/articles/30347/gta-6s-lucia-actress-drops-first-look-at-travis-scotts-burn-this-shit-down-video-out-december-23",
+   "img": "https://static.invenglobal.com/upload/image/2026/12/22/i1797980891040894.jpeg",
+   "chapeau": "Manni L. Perez, the actress who plays Lucia Caminos in Grand Theft Auto VI, shared a 70-second Instagram teaser on December 22, 2026, for Travis Scott's \"Burn This Shit Down\" music video, which is due",
+   "txt": "Add us on Manni L. Perez, the actress who plays Lucia Caminos in Grand Theft Auto VI, shared a 70-second Instagram teaser on December 22, 2026, for Travis Scott's \"Burn This Shit Down\" music video, which is due December 23.\nThe clip was posted as an Instagram reel on Perez's verified account . Its caption reads \"Burn This Shit Down. TOMORROW.\" and tags Scott, which points to a December 23, 2026 release. The caption does not give a release time or say where the full video will be available.\nThe caption also does not use the words \"music video.\" Entertainment account DiscussingFilm described the project that way in a December 22 post on X, saying Scott \"will release a music video\" for the song and that it stars Perez.\nThe preview shows Perez in close-up with blood and bruising on the nose and forehead. Other shots include a man in dark sunglasses holding a finger to his lips, a convenience store interior, a police cruiser with its lights flashing at night and a building in flames.\nThe caption does not say what role Perez plays in the video, or whether the character is connected to Lucia. Fan account GTA 6 Updates named Gabriel Moses as the director in an X post that included an on-set photo.\nThe teaser follows earlier reports of a shoot in Florida. On December 9, TMZ reported , citing unnamed sources, that a crew was filming a video for the song in Miami's Little Haiti neighborhood and that Perez had been picked to appear in it.\n\"Burn This Shit Down\" is track 36 on Grand Theft Auto VI: The Album (Deluxe Edition), according to Rockstar Games' official music page . The 63-track release also includes another Scott song, \"RHYNO,\" at number five.\nAccording to Rockstar Games, the original soundtrack album was created in partnership with Atlantic Records and launched on November 19 alongside the game. The company announced in a November 23 Newswire post that the Deluxe Edition was available on major music streaming services.\nThe teaser's caption does not mention Rockstar Games or Grand Theft Auto VI.\nI'm the captain of the Inven Global, but I'm doing all sorts of chores. When can I end my journey around the world? :)\nvito@invenglobal.com Articles you might be interested in more + VODKA's unofficial GTA VI PC port disappears from GitHub after Take-Two DMCA notice GitHub has disabled VODKA, a project that Take-Two Interactive says helps run leaked console builds of Grand Theft Auto VI on PC, after processing a copyright takedown notice from the publisher posted\nManni L. Perez, the actress who plays Lucia Caminos in Grand Theft Auto VI, shared a 70-second Instagram teaser on December 22, 2026, for Travis Scott's \"Burn This Shit Down\" music video, which is due\nLevel Infinite's mobile action game Monster Hunter Outlanders generated more than $45 million in revenue and over 4.6 million downloads worldwide in its first month after launching on October 29, 2026",
+   "pub": "2026-12-22T23:08:16+00:00"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVjlIdWlqZkFtRHp2TjhzR0dJLTMxNTZDSThFTWpUam9reURVRUY3TTcwVUlubW9sYmJYVEdGbHlGc0lFTm02UWR6QXVza0ZQT3QyV25YUzBfUWZKSWllTXNsNzRkb0ZlVnRmNWphWk9BT0plMGs2c2hBYlNLVk5RejFYbFh2cWsyX3A2aNIBkgFBVV95cUxPRGZuTUwwSDdaYVRTbXVnWGdyX2RTZjdvazRkQUtfN0Z5UHg3cWs0QWpvdGpzV1lmdkVFbHRaN1lYNGVja2VRaGxKM0pBLWhEY01XSm9IdktuZzFvUXJLM2Q5OVVabWhXa3RldzNKTGpGczFCaHZfMWJkT01qTURJMnV1ZjFKVU42NVFWeG5iNy1wQQ?oc=5",
    "s": "PlayStation LifeStyle",
    "d": "2026-12-22T22:47:54+00:00",
    "lang": "en",
-   "t": "GTA 6 Rumor Teases Major Expansion as Rockstar Plans More Content",
-   "erreur": "429 : passage suivant"
+   "t": "GTA 6 Rumor Teases Major Expansion as Rockstar Plans More Content - PlayStation LifeStyle",
+   "u": "https://www.playstationlifestyle.net/2026/12/22/gta-6-major-expansion-rumor-rockstar",
+   "img": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/16.jpg?resize=1200,630",
+   "chapeau": "Rockstar Games may be planning to add more story chapters to Grand Theft Auto VI, if a new rumor is to be believed.",
+   "txt": "",
+   "pub": "2026-12-22T22:47:54+00:00"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcks2bUhLaEljaDBfTHNFU0ViMmJZcTkzUzNfaVRjSU5LdWg4cjJwbnE0QTNkeEFjdVlDcHF5Yzk1MXNQS1pZaEpIVU9ad29jem5xRUJrSllfT3dKMm03OUJraklNMkpUbnB4cTV5NG1Cb0RBVTQ3OHRBTHJleDNxUm0xS1hDallVQU44NEZXVVBHb0FSYjZOT0IxbVVfMGM?oc=5",
@@ -23,7 +56,7 @@
    "d": "2026-12-22T22:44:20+00:00",
    "lang": "fr",
    "t": "Le directeur général d'IO Interactive pense que le report de GTA 6 a été bénéfique pour 007 First Light",
-   "erreur": "HTTP Error 429: Too Many Requests"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMGxkbG9ZZXF0THdsbnM2cHFHQ2VlSXB0WmlqYzgtUy00S0tNWTdHdW1Lb2JoaUl4RVdVdVhFWk9mS2ZhS2lZaWcwTTNUN243OFJmcnBZWmNWcEUyRVR1b1FPSnVuVm15VW83SllheDA3dEgwR0VKT3ZKNk5DZ2dmbUNyNXcxWndtam5QOGR2aTBNckpjZ3pPN1k4d0otTzI4MHA3WXB3SmtwbzBCZ21SX0dvUQ?oc=5",
@@ -55,7 +88,7 @@
    "d": "2026-12-22T22:12:48+00:00",
    "lang": "fr",
    "t": "GTA 5 a enregistré une forte hausse de ses ventes lors du lancement de GTA 6",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMmxfTlY1V0xCYlNaalBMUzRoOVctQlRkZVdRa1pBVFVXdUpieGd2MkFLVmxuM2Z5YmpHcmNJTVp0Ri1wMmVZZ0JPOWdSYnZJSF80MmI3VFVqbmR0VC1XcXJCN1MtMTNoMGg3azhSd1otWnQ4YnVDRlpwU1lvZENTc0pZS2lFeGthRC14TDNXd3FSSHh2YmxFbTZ5Z1Yzc3RHd09RX2dEMF95WUc2TS1VZHJ5a1FQaC1NUGk0MkVwSFREM3Rr?oc=5",
@@ -63,7 +96,7 @@
    "d": "2026-12-22T22:09:54+00:00",
    "lang": "en",
    "t": "Rockstar Explains the Reason There Is No GTA 6 Postgame",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ2U0UVZHdHoxSGVJZWRNVnpnNjI0SXV1ME5qQWdmV0IwMnBHcTViQ244WmswNEt0b3hJYTZTbnE5YVE3ZllINkYtemYtdnE4cFh1Z0N1SE42Nk9CYkM5aVVtZTFrSVVyaXg3NWlvSk16MEIxdkNKM0Rzem5iYUlyMFdvZmlWTWVuZTlsSg?oc=5",
@@ -178,8 +211,12 @@
    "s": "PlayStation LifeStyle",
    "d": "2026-12-22T21:36:55+00:00",
    "lang": "en",
-   "t": "GTA 6 Bank Heist Takes a Hilarious Turn With an Unexpected Trick",
-   "erreur": "429 : passage suivant"
+   "t": "GTA 6 Bank Heist Takes a Hilarious Turn With an Unexpected Trick - PlayStation LifeStyle",
+   "u": "https://www.playstationlifestyle.net/2026/12/22/gta-6-bank-heist-unexpected-trick-gameplay",
+   "img": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/GTA-6-bank-heist.jpg?resize=1200,630",
+   "chapeau": "GTA 6 player manages to rob the bank as Lucia while using a surprisingly funny and shocking gameplay technique.",
+   "txt": "",
+   "pub": "2026-12-22T21:36:55+00:00"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSHRfczZlTDBBR1BaOXg0bjVRRTZqTUN0UXpISWRkLUVVOTNQOG9ZYUJ6cTdWU29aVURfMncwaEpsNFVfNl8wX25xRk01bmFOSUt3cW9jX2lwRElUaE9wMVBIWVhkS3BjY21IQ2JFczRuLVFHS2ZVbGVrQk5tenRkWmZ6QktGSEdwX1NrSHRmbW5iQ0xlUW9xSi1nMA?oc=5",
@@ -194,24 +231,12 @@
    "pub": "2026-12-22T16:34:14.000Z"
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZnphemN6R2VhalQyX1ZxYWswNTZKTW4wZGd1dVZFWF9ZeEZ5MV9KTG4wUXgtWVhkd05vNVBIQ3lnRHZUbDAxVENSUFpESXlxVnlweXpOQ3RWb3hxNmlzMUpnOW5rRHF6RmtnZDFB?oc=5",
-   "s": "Mashable",
-   "d": "2026-12-22T21:11:56+00:00",
-   "lang": "en",
-   "t": "Xbox's AI mod banned 'GTA 6' players who earned an achievement",
-   "u": "https://mashable.com/entertainment/gta-6-xbox-ban-achievement",
-   "img": "https://helios-i.mashable.com/imagery/articles/05vZRqrcXViZ5kYwzhDNWau/hero-image.fill.size_1200x675.v1797302173.jpg",
-   "chapeau": "The AI moderator reportedly identified the achievement's name as violating its community guidelines.",
-   "txt": "Xbox 's automated AI moderation has been allegedly suspending Grand Theft Auto VI ( GTA 6 ) players for earning a specific achievement. Fortunately, Xbox is now lifting these mistaken suspensions, and has issued a fix to prevent it from happening again.\nMultiple GTA 6 players complained that they'd received unwarranted Xbox bans earlier this week, blaming the suspensions on the platform's AI moderation system. Specifically, players accused Xbox's AI of suspending them after a GTA 6 achievement's name showed up in their activity feeds.\nThe achievement in question is called \"Tits Ass Drug Money,\" which players automatically earn by completing the main missions in Chapter 2 of GTA 6 . Depending on a player's account settings, Xbox may automatically share achievements to their activity feed as they earn them. This feed is a log of a player's achievements and activities on Xbox, and can be public depending upon their account settings.\nUnfortunately, the term \"tits\" appears to violate Xbox's policy on profane or vulgar content . After other users reported the achievement, multiple players whose activity feeds automatically displayed the \"Tits Ass Drug Money\" achievement were hit with a two-day suspension.\nReddit user u/JoeByeden was among those suspended , complaining and sharing a screenshot of the Xbox achievement in r/GTA6. In the image, Xbox had automatically censored the word \"tits.\" u/JoeByeden further noted that the suspension added a strike to their account. Under Xbox's enforcement system , earning eight strikes within six months results in a one-year ban from the platform's social features, such as multiplayer and messaging.\n\"From a user perspective this is ridiculous that I’m getting a 2 day suspension because I completed a mission on a game,\" u/JoeByeden wrote.\nThe Verge writer Tom Warren also received an Xbox suspension apparently tied to the GTA 6 achievement. In an email from Xbox that Warren shared on X, the company stated that his profile had violated its community standards and was \"subject to enforcement via automated processes.\"\n\"The violation was either brought to our attention by complaints from other players or discovered in the course of moderating the Xbox service,\" read the email. \"Members of the Xbox team have reviewed evidence of the violation and appropriate consequences.\"\nFortunately, Xbox has since been made aware of the issue. It is now working to reverse suspensions tied to GTA 6 's \"Tits Ass Drug Money\" achievement, and working to ensure it doesn't happen again.\n\"Some Xbox accounts were incorrectly suspended by our systems after achievements containing profanity were automatically shared online and reported by other players,\" the official Xbox support X account stated. \"We've since issued a fix and began removing any suspensions that were given for this reason.\"\nXbox introduced its AI-enabled moderation tool Xbox Automod in Feb. 2024. The company says its autonomous and AI-enabled moderation systems processed 97 percent of all reports in 2025 .\n\"Xbox Automod reactively classifies and takes action on text, once a player uses the reporting feature, by identifying words or phrases that are likely to be unwanted or harmful,\" Xbox stated in its 2024 H1 Transparency Report. \"This tool uses a sophisticated language model to analyze the reported text and make quick decisions.\"\nXbox's Community Standards say that sharing in-game content \"can't come at the expense of other players’ positive experiences,\" and that \"mature content that makes sense in a game might not be appropriate elsewhere in the Xbox community.\" The standards also note that auto-upload may be on by default.\nTo check whether Xbox is sharing all your achievements to your activity feed and to change this setting, first press the Xbox button on your controller. From there, select Profile & system, Settings, Preferences, and then Activity feed.\nWant more tech and digital culture news delivered to your inbox daily or sent straight to your device? Sign up for Mashable's Top Stories newsletter or get Mashable push alerts today.\nAmanda Yeo is an Assistant Editor at Mashable, covering entertainment, culture, tech, science, and social good. Based in Australia, she writes about everything from video games and K-pop to movies and gadgets.",
-   "pub": "2026-12-15T03:14:24+00:00"
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYXVoSEl5TkluUWhzNUVJRXpESVo1TDY5TzhCc0t2ZzFnb2NmR1B2Qy1JZnMwRThGRnB6OUR1TkxwTS1SWUhUdk1tS2E0Ti0xM0RHaUxZNE5uVXJJR24zT3JPMGY0TG04clN5NFhCOVBVQmx1a0g5OXh5dGF6VWhESGlZdURmM0ZKbEcxakpzMjBxN1FSVHNFMVJvMVN5LWJHbWZiTjFBaGplNlY5MU1lZy1BUllUdWVabGFjelJpMFNvdVlkb1BIQmxFdkJyVGdiNW9PUk9wOGxHbTA3cl8w?oc=5",
    "s": "JeuxVideo.com",
    "d": "2026-12-22T20:51:59+00:00",
    "lang": "fr",
    "t": "GTA 6 : 1 mois après sa sortie record, seuls 11 % des joueurs ont fini l'histoire, et voici ce qui les bloque",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNXh0c25iZ2Z0SWZvTlBvRjYyRndXb0xmT21IcDhYTGVRS2RkRmgxMlJTQUZ1UzZrMVQzejZDYWhCRE9XbzJ6Q2pjakk1OUkyMl9DNU1oZzlxMXNWTU1KZ3lLc0VCaXVKRXlodTZSakpMMFFiVVZ0Z2ZTWl9TY2JXY2F0LVJwYVotdGFORHZzMDF3SjB4Y0FxVGowVENVZFhzc05qUXpnUWRwc1hmUWlLdUdIRkl4NnVFU0I3OTBCQXczSG1o?oc=5",
@@ -219,7 +244,7 @@
    "d": "2026-12-22T20:39:58+00:00",
    "lang": "fr",
    "t": "GTA 6 a donné un nouvel élan à toute l’industrie du jeu vidéo, selon le créateur de BioShock",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSnIybTBHaHREMG1yNVg3bm5KZXgzSjQ1ZDlQa3h6OWNRQTd2S2xCQVJYazZEQ0JlNHlSOVpWYXVUWG5YUDRubkUtT25FWDRwSV9CYUpCczU0MjF3eF9hb2R3dFdld3plVFJvUFVOSTludWJMYkROaVBoLUNRTWZpanI5ZkptUFhOVDR2ZXZ4UTRRbERfenNDbHpOYm5Rdw?oc=5",
@@ -227,7 +252,7 @@
    "d": "2026-12-22T20:25:29+00:00",
    "lang": "fr",
    "t": "Un moddeur a ajouté le fils de Jason et Lucia à GTA 6 en tant que troisième personnage.",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOa0tSdldMeFRCUjZtOTNzeDhRQUVtOHBORzB3bHd6Ym5tSTFpVkRLQnJCZk9LVmlfTmphcXRwNUFVNWZXdHBDWWgyc1VNQmhhOGdtNnVibVFWVE01NEtpOGN3ZTNXTkxzRW84dW0tdW5HVnNFbElqeWFJX2tHb1luTWZFVEd6YnJ5S2tuV3MtRHRReEtpVmttMWpOZVpiaE1YREZLcnRuRldSVFVyT0Q0SUNoeG5lNHRibDFKZUJyby1mbHo0RjBhOG9Ec1lhUFpQNjF2amlNeGlaMFc5TWdldg?oc=5",
@@ -235,15 +260,19 @@
    "d": "2026-12-22T20:20:08+00:00",
    "lang": "fr",
    "t": "La mise à jour stable VODKA v0.9.0 pour GTA 6 sur PC a réduit la variance du taux d'images de 91 % et a fixé le seuil de VRAM à 8 Go.",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWExXZ0VDbThJeTdVeHJFU1NORDRMM0JlNklFTlB1WTRQeW1vYnhEMllJNGI2cHVucnNpRGtKY0Jnd3N4NmxuT1RtZGQtWTE5ek9HeTY4LWxoTFY5b3QzYWZUa1o5cHpMd2FZb01pOHFkRDNEbS1lMDhSSHdUa2tPdDVQSkdQVHE4Z1o4V2RhdzVZY1k3eVZyVkEwM1VWSDF1SHRyVHVTSzl2b2Y4cUE1aHE5SXlPV1g2amQxeHFJdjdzZjdmUFVBZmlUVEZOa0RfcDY2bTkwVVk?oc=5",
    "s": "Courrier international",
    "d": "2026-12-22T19:43:13+00:00",
    "lang": "fr",
-   "t": "Top 2026. Les cinq meilleurs jeux vidéo d’action et de RPG de l’année, en dehors de “GTA VI”",
-   "erreur": "429 : passage suivant"
+   "t": "Client Challenge",
+   "u": "https://www.courrierinternational.com/article/top-2026-les-cinq-meilleurs-jeux-video-d-action-et-de-rpg-de-l-annee-en-dehors-de-gta-vi_294297",
+   "img": "",
+   "chapeau": "",
+   "txt": "",
+   "pub": ""
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaFExMUV0eTNDM1kwNkFjc1piNXZJWlR3VTJRZk44THBVbHZPTEw2UzBxRTFOOVl6WlRfMGNZYWI0VUltSXpHSUtieS1FdkF4RmJoLUpRVjNWSm80U2l0cUFkZERFLS1aYzVUYjlmSUIweEd1Y3JiMkV1V0RWWEZPYW5kSzhuWFZCWHpOM09WT3RaRUpoYy1GNmNscjJOU3M?oc=5",
@@ -263,7 +292,7 @@
    "d": "2026-12-22T19:35:39+00:00",
    "lang": "fr",
    "t": "Des joueurs ont comparé les performances de GTA 6 sur différentes cartes graphiques. Radeon RX 7800 XT и Radeon RX 9070 XT",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvRGdhNWVEYkotOUp0ekVNbXNreV93Y3dkdEdBQjZDRmVoZzl2S1YwX1pPSVZSUjNxUjhRMGl1NmtxQTBhMEF0S0xGdWlBVVhmc1RlZzBROTVhSTVIdnJrTVlNdFNFVWdkQXJV?oc=5",
@@ -271,7 +300,11 @@
    "d": "2026-12-22T19:14:00+00:00",
    "lang": "fr",
    "t": "En Floride, un fan de GTA VI tente de voler un pick-up et finit tasé par la police",
-   "erreur": "429 : passage suivant"
+   "u": "https://fr.motor1.com/news/819709/rodeo-gta-vi-floride-loi/",
+   "img": "",
+   "chapeau": "",
+   "txt": "",
+   "pub": ""
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWHNfMHUtODdldDBJYjlUR3FSRjZielJKQWZ5S3E5SGFnYWgzaVpEcDhEMmZOa3psaUpoOF9ybjViTkRFVzY5bkxDekc3UXJBeHBraWg1c29pXzlZVlFmeEZ3cmVqVktUUEJnRmVEYU5QczdvUUJEUWxGNjJpRXlSNkFCN2tLNk5JNUE?oc=5",
@@ -329,7 +362,7 @@
    "d": "2026-12-22T17:35:00+00:00",
    "lang": "en",
    "t": "GTA 6 Online Leak Sparks PS5 And Xbox Crossplay Hype But There's A Catch",
-   "erreur": "429 : passage suivant",
+   "erreur": "HTTP Error 403: Forbidden",
    "cyberleek": true
   },
   {
@@ -403,7 +436,7 @@
    "d": "2026-12-21T19:24:11+00:00",
    "lang": "en",
    "t": "GTA 6: Online Multiplayer Leaks Officially Debunked",
-   "erreur": "429 : passage suivant",
+   "erreur": "HTTP Error 403: Forbidden",
    "cyberleek": true
   },
   {
@@ -555,7 +588,7 @@
    "d": "2026-12-21T07:15:00+00:00",
    "lang": "en",
    "t": "GTA 6 Online Leak: Cross-play, co-op missions, and premium currency explained",
-   "erreur": "429 : passage suivant",
+   "erreur": "HTTP Error 403: Forbidden",
    "cyberleek": true
   },
   {
@@ -611,25 +644,12 @@
    "cyberleek": true
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONVY0aUZveGdpdk1oWVVBa0JzeWl0NnJqMjFHbFlITU0tTXdLcERiRVNNZlAwcFlyc2ZPZ3pDeGpVY3BCbUgxVHhCOVBFYmlxNGpvUEc5bHpveEJ1aGNacjZ4SmtqOEJqNG1vd1dTZjJRcXlnYjVOem00eHFWTXdJZVhKbW1JMUt3?oc=5",
-   "s": "shattered.io",
-   "d": "2026-12-20T20:58:20+00:00",
-   "lang": "en",
-   "t": "GTA 6 Online Crossplay: 1 Datamine, 0 Confirmations",
-   "u": "https://shattered.io/gta-6-online-crossplay-ps5-xbox-datamine-unconfirmed-dec-20/",
-   "img": "https://shattered.io/wp-content/uploads/2026/12/gta-6-online-crossplay-ps5-xbox-datamine-unconfirmed-dec-20-img13.webp",
-   "chapeau": "GTA 6 Online crossplay between PS5 and Xbox is rumored in an unverified datamine. Rockstar has confirmed nothing. Here is what is known.",
-   "txt": "Image: Rockstar Games A fresh rumor says GTA 6 Online crossplay between PS5 and Xbox may be in the works. VICE reported on an alleged datamine that supposedly points to PlayStation 5 and Xbox Series X|S players sharing the same online world. The report carries two hard caveats. Nobody has verified the datamine, and Rockstar Games has not confirmed any crossplay feature.\nGameRant has also covered the crossplay chatter, which is why the topic is climbing search charts today, December 20, 2026. Still, repetition across outlets does not turn a rumor into a feature. Players have spent weeks asking where GTA 6 Online stands, and our own tracking of a year-end prediction market on GTA 6 Online shows how little traders believed in a near-term launch. This analysis separates what the sources support from what fans want to hear.\nHere is the short version. Grand Theft Auto VI is an official Rockstar product. The rumored crossplay is unconfirmed. The datamine’s authenticity is unconfirmed. Everything else in this story is context, analysis, and a framework for judging the next leak when it lands.\nGoogle · Preferred Sources Don't miss new tech stories on Google\nAdd Shattered once in the Google app and our stories show up in your news suggestions.\nAccording to VICE, the alleged datamine suggests that GTA 6 Online could let PS5 and Xbox players group up and play together. The outlet frames the material as a rumor and says it has not verified where the data came from or whether it reflects shipping code. That framing matters. A datamine is a pull of strings, file names, or flags from a build or a patch, and reading intent into those fragments is guesswork.\nThe reported claim is narrow. It concerns crossplay between the two console families that Rockstar lists for the game. It does not, in the reporting available to us, explain how matchmaking would work, how accounts would link, or whether progress would carry across platforms. Fans filled those gaps with assumptions within hours, which is the usual pattern.\nSo what do we actually know? The game exists, it is out, and it runs on PS5 and Xbox Series X|S. The Take-Two investor relations site carries a release notice titled Rockstar Games Announces Grand Theft Auto VI Now Available , and Rockstar’s own support site maintains a page on GTA VI platforms, editions and versions . Neither source, as far as the verified material shows, promises crossplay.\nRelated guides: From the same topic area, our evergreen pick is PS5 Pro vs Xbox Series X , a page we keep current rather than a story that dates; the Shattered guides page groups it with the other setup guides and comparisons we maintain, each listed with a one-line description written for it.\nRumor stories blur the line between fact and speculation, so the table below keeps them apart. We limited the confirmed column to items that Rockstar, Take-Two, or the VICE report itself supports.\nTwo rows deserve emphasis. The first is that the datamine’s authenticity is itself an open question, so the rumor sits on top of another rumor. The second is that silence from Rockstar is not a denial. The studio rarely comments on leaks, and it has a long record of letting speculation run.\nAnyone who has followed game leaks knows the cycle. A string appears in a file, a community turns it into a headline, and weeks later the feature turns out to be a cut idea, a test flag, or a misread label. Crossplay is especially prone to this, because networking code often carries placeholders for platforms a team considered and then dropped.\nA real datamine can reveal asset names, menu text, config keys, and sometimes the shape of a network protocol. If a build includes a shared lobby identifier for two console families, that is a decent hint. It still falls short of proof, because developers often stage infrastructure long before they decide to ship a feature.\nA datamine cannot tell you whether a feature is enabled, whether platform holders approved it, or whether the studio will launch it. It also cannot confirm its own origin. If the source is a single account on social media, nobody outside that account can check the files. VICE flagged exactly this weakness by saying the authenticity has not been verified.\nNote that this is not a knock on the reporters. Covering a rumor responsibly means saying what you know and what you do not. VICE did that. Readers who skip the caveat and share the headline are the ones who turn a maybe into a certainty.\nRockstar has not offici",
-   "pub": "2026-12-20T20:25:12+00:00",
-   "cyberleek": true
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONW50YUYtVDczakZtRFpyNjZGZDZoNUY4ZVVVdEhJQVFmeW1mSzFlbzZTNkpsdm5IdlNaQWpseENkTnR2WTVUTUZYTW1JODJRMHRIZ2xvdm8wTkxSd0sycXgzQVBUUjd2bW8teXcwMm1sTGRJYjlrQXcxMm4zLWRyZTJsNlFaMDFGaE5ZUURDZzhwdS1rdGNvV3hwdHg0aGM?oc=5",
    "s": "EGW.News",
    "d": "2026-12-20T20:24:31+00:00",
    "lang": "fr",
    "t": "Une nouvelle fuite révèle des détails sur GTA 6 Online: cross-play, Gold Bars, gameplay et plus encore",
-   "erreur": "429 : passage suivant",
+   "erreur": "HTTP Error 403: Forbidden",
    "cyberleek": true
   },
   {
@@ -755,7 +775,7 @@
    "d": "2026-12-10T08:00:00+00:00",
    "lang": "en",
    "t": "Grand Theft Torrent: First Days of the GTA 6 Leak",
-   "erreur": "429 : passage suivant",
+   "erreur": "HTTP Error 403: Forbidden",
    "cyberleek": true
   },
   {
@@ -764,7 +784,7 @@
    "d": "2026-12-10T08:00:00+00:00",
    "lang": "en",
    "t": "GTA VI Release Sparks a New Wave of Malware",
-   "erreur": "429 : passage suivant",
+   "erreur": "HTTP Error 403: Forbidden",
    "cyberleek": true
   },
   {
