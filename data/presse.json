@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-23T09:34:29+00:00",
+ "maj": "2026-12-23T09:55:16+00:00",
  "articles": [
   {
    "gn": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbG40elN4RFZMZ3M4WVNHTUJJbWZGcnNPX3Q3a0hZa2hLNnV5YVp5UXVmRWNrSEpUQmJLWWxFZ1Q3bkJSaWlXNkR0c1VyaU9ZOU1tdG5EWGVYQTJjUHZEMmZQZXJicjlaMzF0Nksta29qZ2h6cVZIYkNGQXlPNk5sWVNfQVhBVzFTa1MtYlQzOVM1YlhOZVpXRmZKRDVVamtvbXFkRDVWZGtMazdWaWVKV2xzMm9PRFMyWjc4dVlLbHJUd185Z1ZrUA?oc=5",
@@ -7,15 +7,19 @@
    "d": "2026-12-23T09:30:09+00:00",
    "lang": "fr",
    "t": "One Eyed Willies GTA 6 : Où trouver l'atelier tout-terrain exclusif à l'édition Ultimate ?",
-   "erreur": "HTTP Error 429: Too Many Requests"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPdEVsQjdQamhDNjlua0R3VlVETGhLdUxYSy1xZDBuXzNzNVhzMTBzYlVnNUFtSlFzLW9MUllOTExwYjROWmZMUkw0czNxZk9XbmtfaE5iNlBYMi1yRWd6QWl4R1c3V1pjcEVVLUtHNUk2ZkFPQUNMaHlIVUUwLUpwR2RySnVMdTl3U2J6SDFDUXZQQmotNzQxc1ppU2hONF9UblF5RG5zbUdEMTM3R0lJMjNraUZVRnppUDFIRDZLbHNuUlRRSFBHQ2wxM0JUWVAyaHhraUFzdXhVOVBrckc1SXkwa1J3UHpDWHIxZ1hkdWxiQnpiUzZF?oc=5",
    "s": "Frandroid",
    "d": "2026-12-23T09:28:02+00:00",
    "lang": "fr",
-   "t": "GTA 6 sur PC : Take-Two fait bloquer 2 441 dépôts GitHub, le développeur promet de continuer « comme d’habitude",
-   "erreur": "429 : passage suivant"
+   "t": "GTA 6 sur PC : Take-Two fait bloquer 2 441 dépôts GitHub, le développeur promet de continuer « comme d’habitude » — Frandroid",
+   "u": "https://www.frandroid.com/produits-android/console/3375545_gta-6-sur-pc-take-two-fait-bloquer-2-441-depots-github-le-developpeur-promet-de-continuer-comme-dhabitude",
+   "img": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/11/gta-vi-tv-00001.jpeg?resize=1600,900&key=cf9221d6",
+   "chapeau": "À la demande de Take-Two, GitHub a bloqué 2 441 dépôts liés aux portages non officiels de GTA 6 sur PC, dont Vodka, qui a déjà permis à un",
+   "txt": "Les portages non officiels de GTA 6 sur PC avancent si vite qu’un joueur a eu le temps d’en changer deux fois au cours de sa partie. Parti entre 10 et 15 images par seconde au milieu des plantages, il est passé sur LarpCity à 30 % de l’histoire, puis sur Vodka à 84 %, jusqu’à voir défiler le générique de fin sur un PC équipé d’une GeForce RTX 5060 .\nHuit jours après notre récit, la page GitHub de Vodka a laissé place à une demande de retrait publiée le 22 décembre par Take-Two, la maison mère de Rockstar Games.\nVodka fonctionne comme une couche de compatibilité, un interprète entre la version Xbox de GTA 6 et Windows. Le projet fournit des correctifs pour faire tourner le titre sur PC, mais laisse au joueur le soin de se procurer les fichiers du jeu. Take-Two juge cette présentation « délibérément trompeuse » : l’outil se présente comme générique alors que la première ligne du fichier patches.rs cible directement GTA 6. Comme acheter le jeu sur Xbox ne donne pas de fichiers d’installation pour Windows, l’éditeur pointe vers les versions consoles qui circulent sans autorisation depuis le 20 novembre environ.\nJeux, manettes, accessoires : les meilleurs cadeaux PlayStation® Voler avec Astro Bot, se balancer dans les rues de New York avec Spider-Man, enfiler les griffes de Wolverine… Les jeux PlayStation Studios sont des cadeaux qui se vivent longtemps. Ajoutez une manette DualSense pour sentir chaque action au bout des doigts : il y en a pour tous les joueurs !\nPour traiter la demande, GitHub a retenu le motif de « secondary copyright infringement ». L’éditeur accuse les auteurs de Vodka de faciliter la violation de ses droits, même si les fichiers du jeu sont hébergés ailleurs. La plateforme a appliqué le retrait dans le cadre du DMCA, la loi américaine sur le droit d’auteur, sans que cette décision ne vaille jugement.\nLe document publié par GitHub ne liste en réalité que neuf adresses, dont Vodka, une variante pour cartes graphiques AMD et plusieurs projets multijoueurs. Le total de 2 441 dépôts s’explique par les forks , ces copies créées en un clic sur GitHub pour modifier du code sans toucher à l’original. Même une copie laissée à l’abandon compte pour un. Take-Two estimant que la quasi-totalité posent le même problème, GitHub a bloqué l’ensemble, originaux compris. On est loin de 2 441 équipes qui auraient chacune réussi à faire tourner GTA 6 sur PC.\nComme lors des précédentes vagues de retraits , le coup d’arrêt pourrait rester temporaire. D’après le message de SKUZA relayé par 3DM , le développeur de Vodka préparait déjà son propre serveur et assure que le travail continue malgré le blocage.\nPour aller plus loin GTA 6 fini de bout en bout sur un PC milieu de gamme : le cauchemar de Take-Two, et le vrai danger pour les joueurs pressés\nDeux jours avant le retrait, SKUZA alertait déjà sur les sites pirates imitant Vodka. Gridinsoft décrit un piège assez vicieux : pour rassurer les visiteurs méfiants, le lien vers le code source en bas de page renvoie bien vers le vrai projet GitHub, mais le bouton « Télécharger » juste au-dessus mène vers un tout autre fichier.\nLes chercheurs de Huntress ont repéré trois campagnes distinctes qui utilisent GTA 6 sur PC comme appât, pour prendre le contrôle de la machine à distance ou voler identifiants et cookies de connexion (ce qui permet parfois de reprendre une session déjà ouverte sans mot de passe). Ces attaques ne mettent pas en cause le contenu de Vodka, et GitHub ne garantissait rien non plus, puisque de faux installeurs y circulaient déjà.\nSi vous en avez lancé un, Huntress recommande de déconnecter le PC du réseau, puis de changer vos mots de passe et fermer vos sessions ouvertes depuis un appareil sain, en commençant par votre messagerie.\nÀ ce jour, Rockstar ne liste officiellement que la PS5 et les Xbox Series X et S , sans date de sortie ni configuration minimale sur Windows. Nos calculs pour jouer à 30 ou 60 images par seconde sur PC restent donc des estimations.\nRetrouvez tous les articles de Frandroid directement sur Google. Abonnez-vous à notre profil Google pour ne rien manquer !\nLe meilleur moyen de nous donner un coup de pouce, c’est d’ajouter Frandroid à vos sources préférées sur Google .\nUlrich Rozier Co-fondateur et directeur de publication Frandroid\nJe suis un passionné de technologie et j'ai co-fondé Frandroid pour partager cette passion avec d'autres fans de tech. Je m'intéresse aux smartphones, au monde du PC, à l'écosystème Apple mais aussi aux voitures ",
+   "pub": "2026-12-23T09:27:59+00:00"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRXUybkk0ZTViR1BablNLMVk2R2pqajIyYnROaE9yS2oxSHJZQmNIUVcwQUt1Q3NvRi1CYl9iZEtSelU5b09BLVFmX3lVc0N5bHBuYldSeXE3bzNTMmUtUmdsRTNkckJvOHFRNjJsbXZMcVlNUzNCOGo4WEJYczdmSktHOExleUhwOG81c1dyeHVhSjdLSzdIVGp4Y0V1RjZhSDMybmJNYlktdmRhSUFJeHU0TQ?oc=5",
@@ -23,23 +27,31 @@
    "d": "2026-12-23T09:11:00+00:00",
    "lang": "fr",
    "t": "La console portable de Valve offre jusqu'à 45 images par seconde dans les scènes lumineuses de GTA 6.",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU1AzdE5vdW1IQjJqdG1lME5wbnNiY3pMSFFYMmlVYV9yOWVaNm5MaHNNQnBzX25HejRrWVM0SUxoM0h4R2tQeU12X2NwNlZfcFlFMkxwVDIxU2VZZTRyTjhET0JqYnh3RFVaeVhiSU5WYzM5VHZzUkd5aWhqVVdiSy1Dek5KTmtCT2NuOEQwd2s4c1RMUnZ4VENJRk1NalpvczZuRDgyUnJRLU4xMGc?oc=5",
    "s": "Begeek",
    "d": "2026-12-23T09:00:08+00:00",
    "lang": "fr",
-   "t": "Cette chanson dans GTA 6 pourrait devenir votre meilleure alliée en cas d’urgence",
-   "erreur": "429 : passage suivant"
+   "t": "Cette chanson dans GTA 6 pourrait devenir votre meilleure alliée en cas d",
+   "u": "https://www.begeek.fr/cette-chanson-dans-gta-6-pourrait-devenir-votre-meilleure-alliee-en-cas-durgence-444545",
+   "img": "https://www.begeek.fr/wp-content/uploads/2026/06/gta-6.webp.webp",
+   "chapeau": "British Heart Foundation détourne un moment fort de GTA 6 pour parler réanimation. Le morceau de Carly Rae Jepsen tourne au bon tempo.",
+   "txt": "British Heart Foundation détourne un moment fort de GTA 6 pour parler réanimation. Le morceau de Carly Rae Jepsen tourne au bon tempo.\nUn morceau remis en orbite par GTA 6 sert maintenant à parler de réanimation. Oui, vraiment. Et pour une fois, ce n’est pas un détournement forcé, l’idée tient parce que Run Away With Me de Carly Rae Jepsen tourne à 119 battements par minute, le tempo que British Heart Foundation présente comme idéal pour pratiquer une RCP (réanimation cardiopulmonaire).\nSur TikTok , l’association britannique explique que la bande-son de GTA 6 peut aussi aider à sauver une vie. Son message est simple, presque malin dans sa forme, le morceau devenu viral grâce au jeu donne le bon rythme pour les compressions. Le post était accompagné d’une petite carte façon mission, avec un clin d’œil à Lucia , qui apprécierait qu’on apprenne la RCP. Franchement, l’idée est bien vue.\nLe morceau apparaît dans le premier chapitre de GTA 6 , au milieu d’une séquence qui a déjà marqué pas mal de joueurs, entre jetski, montage ultra stylé et voiture de sport lancée sur l’autoroute. C’est le genre de moment qui grave une chanson dans le cerveau. Là, en plus, ça dépasse le simple kiff pop.\nGTA 6 : seuls 11% des joueurs ont déjà fini l’histoire principale GTA 6 : Rockstar Games s’amuse à détourner les codes de la télévision GTA 6 : le profil criminel est une mécanique centrale du jeu Le morceau profite à fond de l’effet GTA 6 Ce retour n’a rien d’anecdotique. Sorti en 2015, Run Away With Me n’avait atteint que la 58ème place au Royaume-Uni , avec un meilleur score mondial à la 9ème place en Suède . Aujourd’hui, le titre est entré au Billboard Hot 100 et cumule 3,4 millions de streams officiels aux États-Unis .\nOn connaît l’effet d’un gros jeu sur une musique, mais là il est assez violent. GTA 6 ne s’est pas contenté de remettre un vieux banger sur la table, il l’a carrément rebranché à l’actualité pop. Résultat, un morceau qui avait raté l’explosion commerciale à l’époque se retrouve avec une seconde vie. Pas mal pour une chanson de 2015.\nDe son côté, Carly Rae Jepsen a célébré l’intégration du titre dans le jeu sur les réseaux sociaux, en repartageant la séquence où sa chanson apparaît. Mais elle ne s’est pas arrêtée là.\nAprès avoir promis de devenir une gameuse sur le tard en s’achetant une PS5 , la chanteuse est revenue avec des images d’elle en train de jouer à GTA 6 . Et elle a choisi la mission Day Release , justement celle qui embarque Run Away With Me . Le genre de boucle pop culture qu’on n’avait pas vu venir, mais qui marche très bien.\nRédacteur sur Begeek.fr depuis 2014, passionné par les jeux vidéo, les séries TV et le cinéma.\nUne erreur dans cet article ? Nous apportons le plus grand soin à chaque article et nous appuyons sur des sources fiables. Personne n'est à l'abri d'une erreur : si vous en repérez une, signalez-la , nous la corrigerons au plus vite.",
+   "pub": "2026-12-23T10:00:08+01:00"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNay1KTDl1eWlfUXJCTnRTT0ROUGhtN2kzX3djcnAzRmg1TnF6X0RKR0pkMWg2eExSVlY4NkJDSEYycG5rWHB1V24wS2VacWg3YUZGa0t6eF9qZ1hFYjRqM3NCV2lJNzkzLUlLMlFyYmNCeEFoaWppR01uNEFlUVJyV2hnQWlkNFk1aW9r?oc=5",
    "s": "s2pmag",
    "d": "2026-12-23T08:48:54+00:00",
    "lang": "fr",
-   "t": "GTA 6 : les dessous d’une bande-son à plusieurs millions de dollars",
-   "erreur": "429 : passage suivant"
+   "t": "GTA 6 : les dessous d’une bande-son à plusieurs millions de dollars - s2pmag",
+   "u": "https://s2pmag.ch/gta-6-les-dessous-dune-bande-son-a-plusieurs-millions-de-dollars/",
+   "img": "https://s2pmag.ch/wp-content/uploads/2026/12/GTA-6-bande-son-une.webp",
+   "chapeau": "Au-delà de ses ambitions techniques et de son succès commercial phénoménal, Grand Theft Auto VI se d",
+   "txt": "Eric Rivera 23 décembre 2026 News , Toute l'actu , Une Laisser un commentaire\nAu-delà de ses ambitions techniques et de son succès commercial phénoménal, Grand Theft Auto VI se distingue par la richesse de son univers musical. Pour constituer le catalogue de ses stations de radio virtuelles, Rockstar Games aurait adopté un système de rémunération standardisé, reposant sur la popularité commerciale des artistes. Une stratégie financière particulièrement efficace, mais qui suscite également des interrogations quant à la rémunération des musiciens.\nPour appréhender l’ampleur des investissements consentis dans la bande originale de GTA 6, il convient de s’intéresser davantage aux mécanismes d’acquisition des droits musicaux qu’au seul montant de la facture finale.\nFace à l’immensité du répertoire nécessaire pour alimenter les différentes stations de radio du jeu, Rockstar Games aurait privilégié une politique tarifaire forfaitaire, plutôt que de multiplier les négociations individuelles avec les artistes et leurs maisons de disques.\nLe dispositif reposerait sur un principe relativement singulier : la rémunération serait déterminée par le plus important succès commercial enregistré au cours de la carrière d’un artiste, indépendamment de la popularité du morceau sélectionné.\nAinsi, un musicien n’ayant jamais décroché de disque d’or percevrait environ 6 875 dollars. Cette somme atteindrait 7 500 dollars pour un artiste auréolé d’un disque d’or, 10 000 dollars pour une double certification platine, 15 000 dollars pour cinq disques de platine et jusqu’à 20 000 dollars pour une certification décuple platine.\nÀ ces montants viendrait s’ajouter une rémunération équivalente destinée aux maisons de disques, doublant ainsi le coût global d’acquisition de chaque titre.\nCette approche, qui s’apparente davantage à une logique industrielle qu’à une négociation artistique traditionnelle, permettrait à Rockstar Games de rationaliser ses dépenses tout en constituant un patrimoine musical particulièrement étoffé.\nSelon les estimations avancées, l’acquisition des droits relatifs aux chansons préexistantes diffusées sur les stations de radio de GTA 6 représenterait un investissement compris entre 11 et plus de 16 millions de dollars.\nCette enveloppe, pourtant considérable, ne tiendrait pas compte des compositions originales spécialement réalisées pour le sixième volet de Grand Theft Auto.\nLe titre bénéficie notamment de nouvelles productions musicales signées Travis Scott, Morgan Wallen et Keith Richards, auxquelles s’ajoutent des créations associant Michael McDonald, The Weeknd et le duo français Justice. Autant de contributions susceptibles d’alourdir sensiblement le budget consacré à l’identité sonore du jeu.\nLe cas de U2 illustre parfaitement la mécanique financière adoptée par Rockstar Games. Le groupe irlandais aurait ainsi représenté une dépense de 80 000 dollars pour l’intégration de deux morceaux à la programmation musicale.\nCette somme ne découlerait pas nécessairement du succès individuel des chansons retenues, mais de la certification décuple platine obtenue par l’album The Joshua Tree.\nEn fondant sa grille tarifaire sur l’apogée commerciale des artistes, l’éditeur américain disposerait ainsi d’un cadre relativement prévisible pour maîtriser les coûts d’un projet aux dimensions hors normes.\nSi les modalités financières proposées par Rockstar Games peuvent paraître restrictives, elles s’accompagnent néanmoins d’un avantage considérable : une exposition médiatique d’une ampleur exceptionnelle.\nAvec près de 3,8 milliards de dollars de recettes générées dès sa première journée de commercialisation, selon les chiffres avancés, GTA 6 s’impose comme un phénomène culturel dépassant largement les frontières du divertissement vidéoludique.\nPour les artistes figurant dans sa programmation radiophonique, cette visibilité constitue une occasion privilégiée de toucher de nouvelles générations d’auditeurs, voire de redonner une seconde jeunesse à des compositions parfois anciennes.\nCarly Rae Jepsen en aurait récemment fait l’expérience. Son titre Run Away With Me, initialement commercialisé en 2015, aurait enregistré une progression spectaculaire de 940 % de ses écoutes sur Spotify aux États-Unis après son intégration au jeu. La chanson aurait également retrouvé une place dans plusieurs classements musicaux.\nCe regain de popularité illustre la capacité de Grand Theft Auto à influencer les habitudes de consommation musicale. Les stations de radi",
+   "pub": "2026-12-23T08:45:04+00:00"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQS183OEl6QkxVejVNTDZFU0M0SHRhMUp3WEIwUFF4SXVWUVc3TnYxbUtqTEVLbDFjU0VyWVFhbnd3TzhpanJSWk5GbGpQNXhxR0ZkOG1uSUJHZ0JJdzVQaWhVdl9BY0V0d3d4R0JnSVhUV184QnJKSXV1T2FPSzBNZjRkUHBYYXh1UmFvVE5ORlUxODJxU0FKS0dBTHYtc1MzQlY0VWdYY0MtNzhBMHBvTUtHWUg3LU05OFZtdEhYaE53c2ZuWERtcWo3TW5faUhEUW90em9rcnhwSXVLeHAtNktUQUxoOEVmLURXejZSdjk2Z1gxakE?oc=5",
@@ -78,24 +90,12 @@
    "pub": ""
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBIdzUxenQ4VTdycTlLOThzOUYyUFBXZFhNRElxX3hjNW1XejBTMWNTWWw0NW5YUXlhcGx3ekFyWF9ZalpJZmZ5ZVlnU3RDWXJwQ1NlMXVJaERndnZmNENJUFNQaVpMMDFIUS02a2tscVRUWmVfT015X1kwQ1A?oc=5",
-   "s": "Yahoo News UK",
-   "d": "2026-12-23T07:45:00+00:00",
-   "lang": "en",
-   "t": "Xbox down: GTA6 and Minecraft among games hit by major outage",
-   "u": "https://uk.news.yahoo.com/xbox-down-latest-gta6-minecraft-142325991.html",
-   "img": "https://s.yimg.com/lo/mysterio/api/bf9bb9b263a8ae5893f5fc8e18fb3417f525ea549fd8b7b13b9009f289b23090/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_independent_577%2F2fad36401c5e9e97633c26726585b536.png",
-   "chapeau": "Microsoft confirmed a major Xbox Live outage on Tuesday, impacting GTA 6, Minecraft and other games. Users reported being unable to sign into their accounts, with Microsoft blaming technical issues fo...",
-   "txt": "Microsoft confirmed a major Xbox Live outage on Tuesday, impacting GTA 6, Minecraft and other games.\nUsers reported being unable to sign into their accounts, with Microsoft blaming technical issues for Xbox Live being down for \"some players\".\nThe Xbox status page warned users: \"You may not be able to sign-in to your XBOX profile, may be disconnected while signed in, or have other related problems.\"\nThe company also warned that features that require sign-in, like most games, apps and social activity, are not available.\n\"We're aware some players may be having trouble with signing in to Xbox Live,\" the Xbox support account posted on X.\n\"Our team is investigating and working to get things back to normal as soon as possible. Thank you for your patience.\"\nThe issue was resolved on Tuesday afternoon, with Microsoft blaming a \"syncing error in our servers\".\nto our coverage of the Xbox Live outage. We'll have all the latest news and updates right here.\nThe outage appears to be impacting thousands of Xbox Live players, according to figures from Down Detector.\nMicrosoft claims that it is \"close to resolving the issue\", but the service remains down.\n(Microsoft) Xbox Live players vent frustrations Tuesday 22 December 2026 14:28 , Anthony Cuthbertson\nUsers have been responding to the message from the Xbox Support account on X, with some demanding free gift cards for everyone affected.\n\"When services are down I have nothing to play since everything is digitally stored,\" one user wrote. \"I am so angry with Microsoft.\"\nOthers complained that games they have bought and own should be playable offline when such outages occur.\n\"I can't wait until there's some type of legislation to prevent y'all from keeping games we've purchased behind a wall when YOUR servers go down,\" a user wrote. \"No reason we can't play offline games rn!\"\nIt seems that Xbox Live isn't the only one of Microsoft's products suffering from an outage.\nReports on Downdetector suggest that Microsoft 365 is also experiencing issues, as well as the Microsoft Store.\nOther outages listed on the site appear to be a result of the Xbox Live outage, with Fortnite, Minecraft and GTA 6 players all struggling to connect.\n(Downdetector) Xbox Live going down follows major Micrsosoft outage Tuesday 22 December 2026 14:46 , Anthony Cuthbertson\nThe latest Xbox Live outage follows a major issue last month impacting Microsoft Outlook.\nUsers were unable to access their emails and accounts for more than 18 hours after servers crashed and became unavailable.\nMicrosoft said at the time that the outage was neither the result of a cyber attack nor the result of rogue AI agents.\nApologising for the outage, Microsoft stated: \"The incident was introduced by an issue during an earlier network capacity upgrade that surfaced following a recent network change.\"\nMicrosoft outage is 'one of the most economically damaging in history'\nA new post from the Xbox Support account on X claims there is a \"gradual recovery\" with this Xbox Live outage.\n\"Our teams are working hard to get everyone back to playing ASAP,\" it states. \"We are seeing gradual recovery, but until it's fully resolved, some players may keep having trouble signing in or playing online.\"\nThe Xbox Support page is now claiming that the outage is \"taking longer than expected\" to fix.\nIt previously stated that it was \"close to resolving the issue\".\n(Microsoft) Downdetector Tuesday 22 December 2026 15:32 , Anthony Cuthbertson\nDespite Microsoft claiming that the Xbox Live service is slowly returning, Downdetector is still receiving thousands of reports from users unable to sign in.\n(Downdetector) Microsoft reveals cause of Xbox Live outage Tuesday 22 December 2026 16:13 , Anthony Cuthbertson\nThe Xbox Support account on X has just released a new statement, detailing why Xboc Live went down today.\nIt also claims that most players will now be able to get online. The latest outage reports from Downdetector suggest that the outage is almost over.\n\"Today's issue was caused by a syncing error in our servers,\" the statement reads.",
-   "pub": ""
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOajVuSnA1QnZUN2luUjFRSVJ4TkFEN2cwYzFvUndEVlU2UlY0NWZZTUlubDdscy1zQXliNXFrRGlNY1lMakNRdTFKeVRoMHFUdHV0WTNDendpQmlORGdDRXFiR2FIekktN2hpb0NWSDBRRnNuNGd1a1I2X3NtemFKaWFPcW5Nc1F4NFl2X1JMd2tLSW9XaXo1cy1TcEpKalduWTl4a0h3bXhYQmcyR1ZIbUhNeXp5WUg3M3BNRmdsVnRqS0toZk9zRHl1VEY1TFRoR05HaVhWTmtrQlFWbnc?oc=5",
    "s": "JeuxVideo.com",
    "d": "2026-12-23T07:40:08+00:00",
    "lang": "fr",
    "t": "Combien ça coûte de faire GTA 6 sur PC en une demie journée avec une IA ? Un pirate dévoile ses chiffres",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxObGNobXlhYnEwZVNWRXpnc2FmdUFPOUJtbDRjYmY5d3BqOTVhTGt6Zm9pVUV4Y2NITTR6emM4dm5ELWVPVGhNa1ZxSXhYdkZoVUV1c29jQk1qdzdKRFBqV1F0TnJVQkdkOElFVFZlckpyUmt3dzRQSGVzV0RFTUJVOWhNYWRzSjBSWGpyckp3QzhuMHBESlUySFZiVDdNNmRnNTlBSG9YcE40MjE5YmJsSlY4eWtjM0FfQWw3ejJoT0FYUnp4a2VRSWF3SDdjWl9jRHltUnE5LVJwM1RUX2w3U253MA?oc=5",
@@ -139,7 +139,7 @@
    "d": "2026-12-23T07:10:45+00:00",
    "lang": "en",
    "t": "Take-Two Shuts Down GTA 6 PC Port VODKA, But Version 0.9.1 Is Already Out",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZEF6b09Da2kyYlJyMG9sd1c0a1RYRHpLdC1DdUtOUVRfa0NlN0x4SV9FcXp3X2RPcWVSeVRjc1lwUnhoZjFHTHlnc2MwZHFxZUhBYzd3Z09jaFFSYUJyYnJ1M0FWWFlvMi1kQUJ0a3BkOWFsd1BPYUtrcjRfWGhnQkVPVWZ4M3VoeFREeUVHc040T0dC?oc=5",
@@ -171,7 +171,7 @@
    "d": "2026-12-23T06:03:33+00:00",
    "lang": "en",
    "t": "GTA 6 Mushroom Trip Location – Permanent Stamina Boost Guide",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQLW14cXVIcnFPcmtCVnFGQVN2c1ktRlZXZDhIbjd0ZVBIWmJaOU02NV9jUHNkM0VmaXc0TnZiVmpjRkV5N0thbk1KQ3NyLVlfZzdTbXY1ZzFlSDhMQ2dfdERuM1o3RnI1dFNJa3J0VTFlQ3ZfUlpLT0RQM0VLeDJON0tST2d2ZkpFUzVUME9NQlFsU2Fhd0o1YQ?oc=5",
@@ -224,10 +224,14 @@
   {
    "gn": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMFVmNnZ6VlJNalVQeGpjdzk1ZU00V0JzanJDS3pRU3ZzTWdKZzY4eUR0QzF2TEZpUGpZZUdEYy1ya1dfZ1RaTDRNamxnaDVvYjZzOVB4OFAtRlo2Qm54RmZHZ0dmT1lneUZCMWhlMDNlYXNybElDaEZzb1UzUmRaQlF6X25iczd0UlgyUlVJMmdiTE45YTZVYzJ5aEdIY0xReGRCVmRDcF9fMEk?oc=5",
    "s": "Top Gear",
-   "d": "2026-12-23T05:26:15+00:00",
+   "d": "2026-12-23T05:26:37+00:00",
    "lang": "en",
    "t": "GTA 6 Bravado Buffalo review: a modern muscle car with huge mod potential",
-   "erreur": "429 : passage suivant"
+   "u": "https://www.topgear.com/car-news/gaming/gta-6-bravado-buffalo-review-a-modern-muscle-car-huge-mod-potential",
+   "img": "https://www.topgear.com/sites/default/files/images/news-article/2026/12/fb7b82e7246c8a7b798ed4f16b48f6b2/Grand%20Theft%20Auto%20VI_20261214191836_.jpg?w=1280&h=720",
+   "chapeau": "Is this the ultimate tuning platform? We 'drive' the 2019 Bravado Buffalo",
+   "txt": "",
+   "pub": "2026-12-23T05:00:00+00:00"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNUnNZUGw2NjJ4VjNnajUzX25RVUNXMk5VU0lPSWZENDVXS0oxTkllNkgzdXZ4QnVPdGd6cmI2XzdWWXg1OVZxZU5NZUFfXzd1TFNmWkxwazNQdEo3SC1NcjlJNVNveU83eE1Uenh1YWpfV1gyUUdqNjhUaklwM0lrSEx6bEV4ZGM5WDRwMWRGTUNuX2RNR1UxVFM2bmJQRjB6eU1uRkxqMWQxWXNUaXc2Z1FuTnRJVUplMjNLdDBaVHRhcWE3NUtjaWJqb2ZxN21aZXhsT3RNRGx0TnRJZnphS0RTRnZiaGZvWlJMVGM4SEprTjJyVkdxc3BqMXdRV21F?oc=5",
@@ -284,7 +288,7 @@
    "d": "2026-12-23T04:05:33+00:00",
    "lang": "en",
    "t": "The Worst Alligator Hunter in GTA 6 – Leonida Man: Chapter 5",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUDVmd1E5em5ZNXVFSTZPNnBvaUJpeWd3bGYzVmdxX3BWUmhKaTJtcENCV25leEVSZGtpaTNDNUFsdE9FcC1ZX09nZkNxTU82eklhLU9KQzNHckJvVVJtdFlnV1V4MHF5el9icHdjTEsxcmFRc0w5eGlwSGVnUS1NTw?oc=5",
@@ -297,18 +301,6 @@
    "chapeau": "Find Cars for Wyman is a mission that sees you finding Wyman&#x2019;s untowable project cars, where you&#x2019;ll scan wrecked versions of classic cars for",
    "txt": "Find Cars for Wyman is a mission that sees you finding Wyman’s untowable project cars, where you’ll scan wrecked versions of classic cars for Wyman. With these scans, he’ll be able to restore a working version of each type of car for you to use, and some of these classic cars are really great to drive around. Here’s how to find each untowable project car for Wyman for the Motel Scrapper optional quest.\nUse the below headings to jump to the particular car you're looking for assistance with, or read on from here to see the full guide:\nYou meet Wyman at the motel in Chapter 2 , and after you complete the Thrillbillies main mission, he will text Jason and Lucia, asking if they’re interested in project cars. You then get a waypoint sent to you for the Paradise RV Park garage, where Wyman has left his first project car, the Dominator Buggy , for you to collect. Some time after you collect the buggy, he will message you about the first new bucket of bolts he wants your help to restore.\nCompleting these objectives for Wyman involves finding 15 run-down wrecks of classic cars. Once you find them, scan them with the WAiNK app (by holding D-pad Up when on foot, then scanning a wreck with R1 / RB ), then your character will inform Wyman of the wreck’s location. Wyman will send you $50 through BuckMe for each scan. When you find all possible scans for a particular model, Wyman will be able to restore one functional working car that you can then collect from his scrap yard once he finishes rebuilding the car.\nAfter you pay Wyman for the cost of labor ($1,500 per vehicle), you can collect each car from Wyman’s scrapyard. Once collected, you can then register that vehicle or store it in an owned garage to keep it in your collection. If you don’t register or store these cars, you can also always return to the scrapyard to find any of these restored cars whenever you like.\nThe three scans for the Transgressor can each be found in and around Port Gellhorn. See Transgressor Locations for a complete walkthrough.\nThe three scans for the Riata Classic can each be found in the south of the map. See Riata Locations for a complete walkthrough.\nThree of the four scans for the Mamba GT can be found in Kelly County, near the center of the map. The fourth scan is further north in Moreau. See Mamba GT Locations for a complete walkthrough.\nThe Reynolds Kit Car has 5 scans that can be found across the entirety of Leonida. See Reynolds Kit Car Locations for a complete walkthrough.\nAfter you collect all four of the above vehicles and a decent amount of time has passed, Wyman will eventually call you up and ask if you want a Deviant, as a token of Wyman’s appreciation for your help with fixing the other cars.\nAfter the call, he’ll send you a BuckMe request for $1,500 dollars, and once you pay it, you’ll get a marker for Wyman’s garage once again.\nWhen you arrive to pick it up, it won’t be out in the driveway waiting for you like the others. You’ll have to interact with the nearby barn door to start a cutscene. Wyman comes flying out of the barn in the Deviant, and he quickly brings it around to park right in front of you.\nJust like that, the Born Free Deviant is yours! Not only that, but Wyman’s Cars in the Collections menu will be filled out completely. Now there’s nothing left to do but enjoy the fruits of your labor!\nFor more help finding collectibles and other unique items, visit IGN’s official collectibles hub.",
    "pub": "2026-11-19T05:57:16Z"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Ia3pkN2xtdkpWMmRwMkJNMEFQdWF5LUNya3RueVRPMkdUSnNvY2F4T2xBOTczS1hyTVcwc1JQZVA5X0lMQ05tOFBlZHg2UTgyU3FMdDIySkYtcXktNnhkS0VHVzlvVEtyUlhtbQ?oc=5",
-   "s": "Mashable",
-   "d": "2026-12-23T03:25:03+00:00",
-   "lang": "en",
-   "t": "Does it snow in 'GTA 6'? Yes and no.",
-   "u": "https://mashable.com/entertainment/gta-6-snow-will-it-happen",
-   "img": "https://helios-i.mashable.com/imagery/articles/07puh3ccHqsjE7Ru2EgW3Z1/hero-image.fill.size_1200x675.v1797873069.jpg",
-   "chapeau": "It's snowing in Vice City for some gamers. Here's why.",
-   "txt": "It's going to be a white Christmas in Vice City for Grand Theft Auto VI gamers. Well, at least for some of them.\nVideos have been popping up online of snow in the biggest game of the year, GTA 6 . And while it is snowing for some, most gamers exploring Vice City aren't seeing any snowfall. There's a good reason why.\nSnow is not officially part of GTA 6 . But it's also not not officially part of GTA 6 . Let's explain.\nThere aren't any missions or weird side quests that include snowfall or can make it snow. There's no seasonal snow related to the month or time of day either. However, earlier this month, a few GTA 6 fans, such as Nima on X, discovered snow in the game files and created mods to enable it in their versions of the game.\nAs YouTube channel Game Point + explains , these modders dug into the GTA 6 game files, which contain \"snow shaders for the ground, some materials, and a few models,\" and patched them together to achieve snow in GTA 6 .\nThe snow in GTA 6 , as Game Point + points out, is clearly unfinished. The channel's video about the GTA 6 snow shows how some trees remain snowless, black-colored snowflakes, and Jason's pants glowing at night for some reason as a result of the snow mod.\nVideos from other YouTube channels, such as Mr Creeper HD , show similar snow-related issues in their modded versions of GTA 6 .\nWith that said, it seems some time was put into creating these snow-related files, so they must be included on purpose. For example, the snow accumulates on the ground and reacts to the characters, such as tracking footprints and tire marks.\nSo, why is snow included in the game files if it doesn't, well, snow in the game? Rockstar Games has not yet shared any information on snow in GTA 6 . It's worth remembering that GTA 6 is set in the fictional state of Leonida, inspired by Florida, where snowfall is relatively rare.\nThere is plenty of speculation, though. Perhaps the snow was created for a mission or feature that was later removed from the game. Or Rockstar Games is planning to include seasonal weather changes in a later update.\nIt's also possible that snow was included for the future launch of GTA 6 Online . As Vice points out, Rockstar Games has previously rolled out snowfall in GTA Online to celebrate Christmas.\nWhile snowfall might not be something you'd typically associate with Florida, that doesn't mean Leonida has to follow the same rules. Whether the snow files are leftovers from a scrapped feature or a hint at future seasonal weather, there's still a chance that Vice City could get its own white Christmas someday.\nMatt Binder joined Mashable's tech vertical in 2018, where he covers social media, tech policy, cybersecurity, online scams, cryptocurrency, AI, creator news, weird tech, and other related tech beats.",
-   "pub": "2026-12-21T17:58:56+00:00"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWkVsMlhuaDJTNS05YVozdEhDOHFEbUNMck9uNkFEZXp3anprcEROQmMxNUprc1lUVWpBQXlVYkpvSzBZWlZ6RzRWdmVQOERBMnlSeW9mZTFEdXo2X3NhZmpxVlFSQWhPMlRJY3FJVDJYZFluUEtFdXYxT1VRUjlNNkF1MHNySmQ4a1R3Y1pWN0JwT1N6SnpJ?oc=5",
@@ -324,13 +316,24 @@
    "cyberleek": true
   },
   {
+   "gn": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeTRhUWZ4Z3A4YjkwbUk0QVh3eV9lWDZsdnlVM2VhRl9mYzNFbVlUUXJCMzI3bmpSOTNrY2c4RlJMdWV2M3FMZFlES2dYQUJoUmRQOHM2MEtCQlhQdDUxVW1vR21TZUFTY3dyeGZENDlZN3lUVnBtV0hlZHl5TzJ4S2dzUkl1bnRYQzFrelg2eWJoUEJfWWtvWk9fNnNodTZu?oc=5",
+   "s": "GTA BOOM",
+   "d": "2026-12-23T02:37:16+00:00",
+   "lang": "en",
+   "t": "Ocarina of Time Beats Game of the Year Winner GTA 6 in Famitsu’s Poll | GTA BOOM",
+   "u": "https://www.gtaboom.com/gta-6-beat-zelda-at-the-game-awards-but-famitsu-picked-ocarina-of-time-f7d6",
+   "img": "https://media.gtaboom.com/variants/1920/media/images/f1/b8/gta-6-beat-zelda-at-the-game-awards-but-famitsu-picked-ocarina-of-time-1.jpg",
+   "chapeau": "Famitsu asked 186 Japanese game creators and celebrities which 2026 game hooked them most. The Ocarina of Time remake won and GTA 6 came second.",
+   "txt": "Grand Theft Auto VI has finished second in Famitsu's yearly poll of the Japanese games industry. The top spot went to Nintendo's Switch 2 remake of The Legend of Zelda: Ocarina of Time , the same game GTA VI beat for Game of the Year at The Game Awards.\nThe poll is Famitsu's Super Popular Game Awards 2026. It isn't a critics' award or a sales chart. Famitsu asked 186 game creators and game-loving celebrities, including voice actors, VTubers and manga artists, to name the five games they got most hooked on this year. Each pick earned points based on where it was ranked and the totals decided the order. Resident Evil Requiem came third, Pokémon Pokopia fourth and Onimusha: Way of the Sword fifth, so Capcom has two games in the top five.\nFamitsu's results page lists every voter. The names include Hideki Kamiya, Hironobu Sakaguchi, Naoki Yoshida, Yoko Taro, Goichi Suda and Katsuhiro Harada, along with staff from Capcom, Square Enix, Sega, Bandai Namco and Konami. It doesn't say who picked what. Each voter's answers and the full top 20 run in the next Weekly Famitsu , the combined January 7 and 14 issue, which goes on sale December 24.\nWeekly Famitsu editor-in-chief Hiroko Saga pointed to the original Ocarina of Time , which shaped 3D action games after it came out on the Nintendo 64 in 1998. In our translation, she said a remake of a game born 28 years ago getting this much support made her feel its greatness all over again. She also noted that the top three are all new entries in long-running series. The Zelda series turned 40 this year and Resident Evil turned 30. She added that the Grand Theft Auto series turns 30 in 2027, since the first game came out in 1997.\nZoom image: Famitsu November 2026 Japan sales chart with Ocarina of Time at 688,080 copies on Switch 2 and GTA 6 at 248,883 copies on PS5. Famitsu's November chart counts physical retail copies only, from October 26 to November 29. Famitsu's result flips the order from The Game Awards. GTA VI won Game of the Year and seven more awards at The Game Awards on December 10. The Ocarina of Time remake took the only category GTA VI lost that night, Best Art Direction. A week later, PlayStation players voted GTA VI the best PS5 game of 2026 and gave it nine Platinums, art direction included. The difference is in what each one asks. Famitsu asks people which game they got hooked on, not which one was best. Its past winners show the poll doesn't shut out games from outside Japan either: Marvel's Spider-Man won in 2018, Ghost of Tsushima in 2020 and Clair Obscur: Expedition 33 last year.\nThe remake also had a head start in Japan. In Famitsu's own November sales chart, which counts physical retail copies only, Ocarina of Time sold 688,080 copies on Switch 2 against 248,883 for GTA VI on PS5. The chart ran from October 26 to November 29 while Ocarina of Time launched on November 5 and GTA VI on November 19. Japanese players got their own build of the game too, with Jason in his briefs in the shower, no blood intensity slider and a CERO rating without the sexual content icon .\nNone of this rivalry is new. Back in September, we expected GTA VI to miss most of awards season because of its late release date. Nintendo dated the remake for November 5, two weeks before GTA VI . Saturday Night Live then pitted Link against Jason Duval on Weekend Update. One GameStop's preorder whiteboard had them at 82 to 80 while GTA VI went on to tie the all-time Metacritic record with a 99 , the score the original Ocarina of Time had held alone. After The Game Awards, a Nintendo YouTuber even said GTA VI did in 2026 what Ocarina of Time did in 1998 .\nFamitsu's poll put the remake ahead, but only by one spot. When Weekly Famitsu prints all 186 answers, we'll get to see which of them put GTA VI first.\nVeteran · 827 rep Dec 23, 2026 Losing to Ocarina of Time in a Japanese industry poll is about the most respectable second place a game can get.",
+   "pub": "2026-12-23T02:35:02.418+00:00"
+  },
+  {
    "gn": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSTJEUGZ4WXB6N0h5Q1JYNVFobXZ1ZTVEc3Y3SlZUajRGZVVlak5lRXZnbHhrMjJTejVQRElzZDFFalRnYnFKT05OTHJ4Xzhic04yXzZ3YWxsLXRPRDVPbW51QmFueHI2VkpYQ1F6QUpWa01BMkloczlVT2xrQTctYU56ZWZrdU15OEFlSmJIM20xVk14RTBtZTZtX0NJSEV5ZTMzeUhScXZxQnAw?oc=5",
    "s": "Nacionale",
    "d": "2026-12-23T02:13:00+00:00",
    "lang": "en",
    "t": "Is Liberty City coming to GTA 6? Rockstar hasn't said, but players found a hidden district",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTGh4d1ZNWUE1b2E3NzZiT0xQWXRvVXVrS1hnbDRRWVcxcHdWOTB4aVRVTnpqeVlhTlMwOF9zNzhnclI2WkdPaE9Oc0N5azhFY1l4QWd5UTk5R3liNl92UXZ5akdoeG83d09yMXMwTGlGNkZTSllqZzZoUTVJRGM2eFZWQQ?oc=5",
@@ -377,7 +380,7 @@
    "d": "2026-12-22T17:35:00+00:00",
    "lang": "en",
    "t": "GTA 6 Online Leak Sparks PS5 And Xbox Crossplay Hype But There's A Catch",
-   "erreur": "429 : passage suivant",
+   "erreur": "HTTP Error 403: Forbidden",
    "cyberleek": true
   },
   {
@@ -464,7 +467,7 @@
    "d": "2026-12-21T19:24:11+00:00",
    "lang": "en",
    "t": "GTA 6: Online Multiplayer Leaks Officially Debunked",
-   "erreur": "429 : passage suivant",
+   "erreur": "HTTP Error 403: Forbidden",
    "cyberleek": true
   },
   {
@@ -572,6 +575,15 @@
    "cyberleek": true
   },
   {
+   "gn": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOXE5RERmdmEyc0ppc3E2cS1kOERCeTZYZ1RjZ1UwaVB0cDFEcVBQMFlINHM0TVJNSWtfMHNzaXp4VWtxTUxsc2RIZlBiX3pWWldOZG5kMjNsN000Q250dFdGZ3ZWVnl4YjlRMHZKMlBpaUdtdDBCQzBUdHZ0Y0Y0QVczNzJtUQ?oc=5",
+   "s": "games.gg",
+   "d": "2026-12-21T13:29:50+00:00",
+   "lang": "fr",
+   "t": "GTA 6 Online : crossplay PS5-Xbox et Gold Bars en fuite",
+   "erreur": "HTTP Error 403: Forbidden",
+   "cyberleek": true
+  },
+  {
    "gn": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNVE1blFHQWZzUjFjNTNNaDlWWk93VVQ1VE9YWUZqaVowUmYyV1JVMFMydENTbTc3UnBxbExHV1dmdkVic0ZhZ2dFYW1DNFNUSXFRdDdmUzQyZ1ZnajBSYTQ4RkJvbHJWNGQ1OXdhREJ2SlFNLThLcjhnV1Bubk9NMEp2NHdOSlJkdUlabzZlTXhhOWdCS3l0Mw?oc=5",
    "s": "GAMINGbible",
    "d": "2026-12-21T10:02:02+00:00",
@@ -629,7 +641,7 @@
    "d": "2026-12-20T20:24:31+00:00",
    "lang": "fr",
    "t": "Une nouvelle fuite révèle des détails sur GTA 6 Online: cross-play, Gold Bars, gameplay et plus encore",
-   "erreur": "429 : passage suivant",
+   "erreur": "HTTP Error 403: Forbidden",
    "cyberleek": true
   },
   {
@@ -659,6 +671,19 @@
    "cyberleek": true
   },
   {
+   "gn": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWWVkYXJoYW9NTEVCM1U3WlhWVnNyVEhZUVJybnJiekZ0STVMMnR1NlB3aXNKRGJOR3o3SUF2RmJYVG80UHZQUGhOcjNORXFZdzkwSzJtOUZPOTBlMUJhWjU0NXdFNXZrZWVQLWVDaF9WREtVdEtjNU0wNlNKMkhDYTFiRWJxcV9lX3c?oc=5",
+   "s": "Brief IA",
+   "d": "2026-12-19T10:07:11+00:00",
+   "lang": "fr",
+   "t": "GTA VI : des fans adaptent sur PC une fuite avec l’IA | Brief IA",
+   "u": "https://www.briefia.fr/article/gta-vi-des-fans-adaptent-sur-pc-une-fuite-avec-l-ia",
+   "img": "https://uknohvstpdmdzjugegft.supabase.co/storage/v1/object/public/article-images/articles/gta-vi-des-fans-adaptent-sur-pc-une-fuite-avec-l-ia.jpg",
+   "chapeau": "Des amateurs ont adapté sur PC une version de développement Xbox de GTA VI avec des outils d’IA. GitHub a publié le 15 décembre des avis de retrait de…",
+   "txt": "Tout Modèles & LLM Outils IA Recherche Business Régulation IA Créative Code & Dev Cas d'usage GTA VI : des fans adaptent sur PC une fuite avec l’IA Brief IA Tom Levy · 19 décembre 2026 · 5 min Des amateurs ont adapté sur PC une version de développement Xbox de GTA VI avec des outils d’IA, permettant à certains joueurs d'accéder à Vice City avant la sortie officielle. Take-Two a émis des avis de retrait le 15 décembre, mais Doug Creutz, analyste chez TD Cowen, estime que ces adaptations n'affecteront pas le calendrier de sortie officielle prévu pour 2027 et que leur impact sur les ventes sera insignifiant.\nSauvegarder Partager En bref 1 Des amateurs ont adapté sur PC une version de développement Xbox de GTA VI avec des outils d’IA. 2 GitHub a publié le 15 décembre des avis de retrait de Take-Two visant notamment LARP et Foxhound. 3 Doug Creutz, chez TD Cowen, envisage une sortie PC officielle en 2027. Pourquoi c'est important : ces adaptations donnent à certains joueurs PC accès à Vice City sans attendre la sortie officielle, mais leur installation demeure techniquement contraignante. Des amateurs ont fait fonctionner sur PC une version de développement Xbox de GTA VI ayant fuité, avec l’aide d’outils de programmation par IA, après la sortie sur consoles du 19 novembre. Rockstar Games n’a fixé aucune date pour une édition PC officielle. Take-Two réclame le retrait de plusieurs adaptations, dont les analystes anticipent un effet limité sur les ventes.\nDoug Creutz, analyste chez TD Cowen, envisage une commercialisation PC en 2027 et doute que les adaptations amateurs aient modifié ce calendrier. Il juge leur effet probable sur les ventes officielles « insignifiant ». Avec Narinder Kapur, analyste senior chez Niko Partners, il estime notamment que les joueurs souhaitant rejoindre le multijoueur de Rockstar auraient toujours besoin d’une copie officielle.\nPour Doug Creutz, les acheteurs rechercheront aussi les correctifs et les mises à jour du produit officiel. L’analyste estime que le jeu en ligne a apporté près de la moitié des recettes cumulées de GTA V ; pour GTA VI, il prévoit que les dépenses récurrentes en ligne finiront par constituer la majorité des revenus. Rockstar revendique déjà 3,79 milliards de dollars de ventes au détail pour la première journée sur consoles.\nL’échelonnement des sorties donne aussi à Rockstar l’occasion de vendre deux fois le jeu à certains propriétaires de PC et de console, souligne Doug Creutz. Précipiter l’édition PC pourrait, selon lui, leur offrir une expérience moins satisfaisante.\nDeux semaines après le lancement, une partie sur PC montrait déjà un joueur parcourant Vice City, prenant une mission de vol puis visitant un club de plage. Sur le rivage, il affrontait ensuite les forces de police, avec hélicoptères, équipes SWAT et explosions. Cette adaptation tournait légèrement sous 30 images par seconde, près des performances sur consoles, sur une machine équipée d’une Nvidia GeForce RTX 4070 Super, d’un AMD Ryzen 7 7800X3D et de 32 Go de RAM.\nCes accès anticipés à Vice City ne constituent pas nécessairement une installation à la portée du grand public. Le créateur du site de suivi PortWatch, connu sous le pseudonyme 4lwayz, explique agréger les mesures de centaines de testeurs : les résultats diffèrent suivant l’adaptation et la configuration. Narinder Kapur prévoit donc une adoption limitée, même si les performances rejoignent celles des consoles, à cause des manipulations requises. Sur les 13 marchés d’Asie, du Moyen-Orient et d’Afrique du Nord suivis par Niko Partners, le cabinet évalue pourtant le public PC à environ 595 millions de joueurs, contre 100 millions sur consoles.\nLes cas d’usage qui marchent vraiment, décryptés chaque soir en 5 min. Gratuit.\nInclus dès l'inscription : notre sélection des meilleurs guides & comparatifs IA.\nPour 4lwayz, ces projets relèvent de la passion et répondent au refus d’acheter une console pour un jeu unique. En 2011, Gabe Newell, cofondateur de Valve, développeur et plateforme de jeux, associait déjà généralement le piratage aux difficultés d’accès, de commodité et de localisation, plutôt qu’au seul prix. Rockstar avait commercialisé Grand Theft Auto V sur PC en avril 2015, environ 19 mois après les consoles ; Narinder Kapur rappelle un décalage d’environ un an pour Red Dead Redemption 2. GTA VI n’est, lui, disponible officiellement que sur PlayStation et Xbox.\nLe développeur Java a affiché sur X, le 26 novembre, un tableau de bord faisant état",
+   "pub": "2026-12-19T10:07:11.645+00:00",
+   "cyberleek": true
+  },
+  {
    "gn": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1FZkk5SXJ3QW1ZdmtJRV9qa2VuMl9IX2JINXZQNERXcXlFdUlNRmlJRjExUEJlWnpXVFVKSHc0cmZDSHVlMWhzcmN0UTR4ZERXV3pvZU8tZW5ITkptQTBlM0Fn?oc=5",
    "s": "Bleap",
    "d": "2026-12-19T08:20:03+00:00",
@@ -682,24 +707,6 @@
    "chapeau": "Live CYBERLEEK CVD (Cumulative Volume Delta) chart: spot and futures CVD, taker buy/sell volume by exchange, and CVD divergences.",
    "txt": "CVD stands for Cumulative Volume Delta, also called cumulative delta. It tells you which side put more money to work over a stretch of price action: aggressive buyers or aggressive sellers.\nEvery trade has an aggressive side, the taker. A market buy that lifts the offer is a taker buy; a market sell that hits the bid is a taker sell. Taker buy volume minus taker sell volume within a bar is that bar's Delta (volume delta). Add up each bar's Delta one after another and you get CVD. A rising line means taker buyers spent more than taker sellers over that period; a falling line means the opposite.\nPrice shows the result, CVD shows who did the pushing. Price up with CVD up means real money is chasing. Price up while CVD flattens or drops is what traders call a CVD divergence: the rally lacks aggressive buying and may just be shorts covering or asks being pulled, and moves like that tend to be fragile.\nSay BTC rallies from 64,000 to 64,600 in an hour, futures CVD climbs $80M and spot CVD drops $12M. The money came from futures while spot sold into it: a perp-driven, leveraged move that can unwind just as fast. The \"Spot vs futures\" card on this page shows which case you're in right now.",
    "pub": "",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNSXdTTTd1cTB4NzVWSjItWTdJUjRwblI0ZkFlSEZEZlZ2YmhpZVpLb0hMOFA3bGI0YlJNWFNrTEswOUI0WHVySUJuN29aU0VaUE1QcWxoZnk5NTgyaXFMa1VETURscFhLbVp5WXBRT1hyVDlqNmlSTlZZRlA1S2JqSnExc3Z0U0hLdDhRZ1J0ZXNHN1NjM2NPZVpvbnZnemNITWhSQllveTRPb1VJdWlZd3Q2MC1mY1owY0NQb0xHUWRnWlZiTHpudWNPNUxoRXoxQzZwMlNhZzhLdWZMR19EWWtXN2NtbEpObk05OUlKclhPS0E?oc=5",
-   "s": "La Crème Du Gaming",
-   "d": "2026-12-17T05:00:32+00:00",
-   "lang": "fr",
-   "t": "GTA 6 : un joueur découvre une astuce improbable pour échapper à la police avec cinq étoiles de recherche",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPQURYQkFTMXRraWk3VVJ4MGRZUVpIdlRxdk4yakJ3QUFRSnhBMGdXOUZUNVVtTjg4Y3ZaaGlPZFFwYTBleHk3RWlUZmxHTkFoWFdmaVBGODhvcnRlUy1vWU9ub01pMFN3OGltdmRQdEFqa2ZjcW9NSFNlTy1lNDhmWldPZ0cya3JmXzBzNnRuT3lQNkFnWDM3bjFtMnBhSm8tMm1mZ1NLeC0xSTRuVHREUC1jdXItZW85TVZpRjBXSkpnWmhqZ3BxbXhsZ3A2MnF1bVpiUEZEeGxzblZiYmJfRGhFUDNiX1U1NWdvSnZEbnc4QUd0OWcyNDMybU8?oc=5",
-   "s": "La Crème Du Gaming",
-   "d": "2026-12-15T05:00:50+00:00",
-   "lang": "fr",
-   "t": "GTA 6 Online : une nouvelle fuite évoque sa date de sortie, et les joueurs risquent de devoir patienter longtemps",
-   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -747,7 +754,7 @@
    "d": "2026-12-10T08:00:00+00:00",
    "lang": "en",
    "t": "Grand Theft Torrent: First Days of the GTA 6 Leak",
-   "erreur": "429 : passage suivant",
+   "erreur": "HTTP Error 403: Forbidden",
    "cyberleek": true
   },
   {
@@ -756,7 +763,7 @@
    "d": "2026-12-10T08:00:00+00:00",
    "lang": "en",
    "t": "GTA VI Release Sparks a New Wave of Malware",
-   "erreur": "429 : passage suivant",
+   "erreur": "HTTP Error 403: Forbidden",
    "cyberleek": true
   },
   {
@@ -804,7 +811,20 @@
    "d": "2026-11-25T08:00:00+00:00",
    "lang": "fr",
    "t": "GTA 6 sur PC : la version pirate baisse les voiles",
-   "erreur": "429 : passage suivant",
+   "erreur": "HTTP Error 403: Forbidden",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWHV0NF9DbU5VMHNKLTV3ZVVxcjQ5X2ZYcHZfQ2JrOUpqTlJ0TC1xZFVsdkpjcjdZM0F6cEY5b2NxNHplZVRVZWIwOTJhNnhUX3ZwVUxuWGR3dWdOeFJvbDFmZzJwZlZ1Y01fNDFsVS03UHZmclJvWjVSVkQ5djh1YU5tMERjUEVjZTBTa1RsQXlVdzNIMnRmaldWbW5UVTQwOUR6T1doYXJ4dEluT1NYRF9CeDJzdXdlUjhyWjNGVU42SktDamNuQWJhY2szSHZVZnNERzZUaEhtZ254?oc=5",
+   "s": "IGN France",
+   "d": "2026-11-25T08:00:00+00:00",
+   "lang": "fr",
+   "t": "Take-Two semble en plein nettoyage de portage PC de GTA 6, tandis que les vibecoders font la course à première place",
+   "u": "https://fr.ign.com/grand-theft-auto-6/94276/take-two-semble-en-plein-nettoyage-de-portage-pc-de-gta-6-tandis-que-les-vibecoders-font-la-course-a",
+   "img": "https://sm.ign.com/t/ign_fr/news/t/take-two-a/take-two-appears-to-be-trying-to-scrub-gta-6-pc-ports-from-t_xeqp.1200.jpg",
+   "chapeau": "Ca travaille dur.",
+   "txt": "Take-Two semble s’attaquer aux nombreux portages de GTA 6 sur PC actuellement en cours de développement, suite à la publication présumée par Cyberleek d’une version Xbox non autorisée du jeu. Cette semaine, Cyberleek aurait publié le fichier exécutable de la version Xbox incomplète de GTA 6 qu’il aurait divulguée la semaine précédente, déclenchant ainsi une course au sein de la communauté des développeurs amateurs pour porter cette version sur PC. Il existe même un site web qui recense les différentes tentatives visant à recompiler, émuler ou porter sur PC la version Xbox Series qui a fait l’objet d’une fuite.",
+   "pub": "2026-11-25T17:55:57+00:00",
    "cyberleek": true
   }
  ]
