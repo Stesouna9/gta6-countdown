@@ -761,12 +761,13 @@ for l in T:
 BIB = json.load(open("data/bible.json", encoding="utf-8")) if os.path.exists("data/bible.json") else []
 _RUBS = ("perso", "lieu", "jeu", "vehicule", "arme", "acheter", "guide")
 _ART_ID = {a["id"]: a for a in ARTS}
+def _bb_img(f): return f["img"] if "/" in f["img"] else f"assets/img/rockstar/{f['img']}"  # img : fichier de assets/img/rockstar/ ou chemin complet (image d'article)
 def _bb_url(l, f=None): return f"{BASE}{'' if l == 'fr' else l + '/'}" + (f"bible/{f}.html" if f else "bible.html")
 def _bb_date(d, l): return d if l in ("ja", "zh", "tw", "ko") else ".".join(reversed(d.split("-")))
 for l in T:
     px = "" if l == "fr" else l + "/"; url = _bb_url(l)
     tag = lambda f: f'<span class="bb-tag bb-{f["st"]}">{e(tr(l, "bb_" + f["st"]))}</span>'
-    carte = lambda f: (f'<a class="bb-carte" href="bible/{f["id"]}.html" data-goatcounter-click="bible-fiche"><img src="assets/img/rockstar/{f["img"]}" alt="{e(tr(l, "bb_" + f["id"] + "_t"))}" loading="lazy" width="640" height="360">'
+    carte = lambda f: (f'<a class="bb-carte" href="bible/{f["id"]}.html" data-goatcounter-click="bible-fiche"><img src="{_bb_img(f)}" alt="{e(tr(l, "bb_" + f["id"] + "_t"))}" loading="lazy" width="640" height="360">'
                        f'<span class="bb-carte-txt">{tag(f)}<strong>{e(tr(l, "bb_" + f["id"] + "_t"))}</strong><span>{e(tr(l, "bb_" + f["id"] + "_r"))}</span></span></a>')
     # --- sommaire
     rubs = "".join(f'<section class="bb-rub" id="{r}"><div class="rubrique rv"><span class="num">{i + 1:02d}</span><h2>{e(tr(l, "bb_rub_" + r))}</h2></div><div class="bb-grille">'
@@ -788,7 +789,7 @@ for l in T:
     URLS.append((url, l, "0.9"))
     # --- fiches
     for f in BIB:
-        k = "bb_" + f["id"]; fu = _bb_url(l, f["id"]); img = f"assets/img/rockstar/{f['img']}"
+        k = "bb_" + f["id"]; fu = _bb_url(l, f["id"]); img = _bb_img(f)
         conf = "".join(f"<li>{e(tr(l, k + '_c' + str(i)))}</li>" for i in range(1, 20) if (k + "_c" + str(i)) in I18N["fr"])
         corps = "".join((f"<h2>{e(tr(l, k + f'_s{i}t'))}</h2>" if (k + f"_s{i}t") in I18N["fr"] else "") + f"<p>{e(tr(l, k + f'_s{i}p'))}</p>" for i in range(1, 20) if (k + f"_s{i}p") in I18N["fr"])
         srcs = "".join(f'<li><a href="{e(u)}" target="_blank" rel="noopener">{e(n)}</a> · {_bb_date(d, l)}</li>' for n, u, d in f.get("src", []))
