@@ -7,3 +7,4 @@
 - Accueil : titre et description d'après la sortie (fini « compte à rebours avant le 19 novembre »), h1 « GTA 6 : actualité, soluce et guides en français ».
 - IndexNow : 1887 URL envoyées (bible, missions, 17 langues).
 - Laissé tel quel : 309 descriptions de plus de 170 caractères et 168 titres de plus de 80 caractères (coupés par Google, sans gravité) ; incohérences qui demandent une vérification externe (Poynter, Kotaku, Ultimate physique…).
+- Objets de collection (data/carte.json) : +141 points sans coordonnées (108 WAiNK, 18 séries de cartes, 6 sites de courses, 9 activités) et notes de couches corrigées (méditation : 9 lieux × 2 personnages ; courses : 20 victoires sur 40 courses ; zones : dévoiler toute la carte, pas de liste de 52 zones publiée).

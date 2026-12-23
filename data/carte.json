@@ -253,8 +253,8 @@
    "total": 18,
    "trophee": "positive-mental-attitude",
    "couleur": "#62d4ff",
-   "note_fr": "Seul trophée manquable : la première méditation se fait au chapitre 1.",
-   "note_en": "Only missable trophy: the first meditation happens in Chapter 1.",
+   "note_fr": "Méditation : 9 lieux dédiés (PowerPyx en compte 10 en incluant celui du chapitre 1, facultatif et inutile pour le trophée). Chaque lieu se fait avec Jason puis avec Lucia ; le neuvième (Ascension) ne se débloque qu'après tous les autres. Le trophée « Positive Mental Attitude » exige tous les lieux dédiés ; la liste 100 % n'en demande que 15 sur 18. Les sources divergent sur le décompte exact (18 ou 19) : à confirmer.",
+   "note_en": "Meditation: 9 dedicated spots (PowerPyx counts 10 including the optional Chapter 1 one, not needed for the trophy). Each spot is done with Jason then Lucia; the ninth (Ascent) unlocks only after all others. The Positive Mental Attitude trophy requires all dedicated spots; the 100% checklist needs 15 of 18. Sources differ on the exact count: to confirm.",
    "icone": "assets/img/carte/icones/meditation.svg"
   },
   {
@@ -319,8 +319,8 @@
    "total": 100,
    "trophee": "you-wainker",
    "couleur": "#a63ccf",
-   "note_fr": "",
-   "note_en": "",
+   "note_fr": "108 scans WAiNK recensés (31 sites emblématiques, 35 curiosités, 23 sculptures, 4 panneaux Peewees, 15 marquages No Flusher) ; 100 suffisent pour le trophée You WAiNKer. Scan via l'app téléphone : vibration et son à proximité.",
+   "note_en": "108 WAiNK scans listed (31 landmarks, 35 curiosities, 23 sculptures, 4 Peewees billboards, 15 No Flusher tags); 100 are enough for the You WAiNKer trophy. Scan with the phone app: vibration and sound cue nearby.",
    "icone": "assets/img/carte/icones/wainK.svg"
   },
   {
@@ -330,8 +330,8 @@
    "total": 18,
    "trophee": "dont-touch-my-deck",
    "couleur": "#9be37a",
-   "note_fr": "18 séries, 480 cartes. 3 séries complètes pour le trophée Don't Touch My Deck, 15 pour le 100 %.",
-   "note_en": "18 sets, 480 cards. 3 full sets for Don't Touch My Deck, 15 for 100% completion.",
+   "note_fr": "18 séries, 480 cartes. 3 séries complètes pour le trophée Don't Touch My Deck, 15 pour le 100 %. Cartes cachées dans des intérieurs, sur des toits, dans des coffres-forts et des lieux isolés de Leonida. Chaque variante de couleur compte. Certaines cartes deviennent inaccessibles en changeant de chapitre : sauvegardez avant.",
+   "note_en": "18 sets, 480 cards. 3 full sets for Don't Touch My Deck, 15 for 100% completion. Cards hidden in interiors, on rooftops, in safes and isolated spots across Leonida. Each color variant counts. Some cards become inaccessible when the chapter changes: save first.",
    "icone": "assets/img/carte/icones/cartes.svg"
   },
   {
@@ -341,8 +341,8 @@
    "total": 52,
    "trophee": "the-goodtime-state",
    "couleur": "#8fa3b8",
-   "note_fr": "",
-   "note_en": "",
+   "note_fr": "The Goodtime State : « Explorer tout Leonida », soit dévoiler entièrement le brouillard de la carte (avion conseillé). Aucune source consultée ne fournit de liste de 52 zones.",
+   "note_en": "The Goodtime State = 'Explore all of Leonida': fully unfog the map (flying recommended). No source read lists 52 zones.",
    "icone": "assets/img/carte/icones/zones.svg"
   },
   {
@@ -352,8 +352,8 @@
    "total": 20,
    "trophee": "earn-cash-not-kudos",
    "couleur": "#ff6b4a",
-   "note_fr": "20 courses différentes à gagner.",
-   "note_en": "Win 20 different races.",
+   "note_fr": "Le trophée demande de gagner 20 courses uniques différentes sur 40 (30 pour le 100 %), réparties sur 6 sites ; rejouer une course ne compte pas. Les noms individuels ne sont pas encore établis de façon fiable.",
+   "note_en": "The trophy needs 20 different unique race wins out of 40 (30 for 100%), spread over 6 venues; replaying a race does not count. Individual race names are not yet reliably established.",
    "icone": "assets/img/carte/icones/courses.svg"
   },
   {
@@ -363,8 +363,8 @@
    "total": 9,
    "trophee": "master-of-none",
    "couleur": "#f2e8d5",
-   "note_fr": "9 types d'activités à essayer.",
-   "note_en": "Try 9 activity types.",
+   "note_fr": "Trophée Master of None : tenter chaque type d'activité une fois (inutile de gagner).",
+   "note_en": "Master of None trophy: try each activity type once (winning is not required).",
    "icone": "assets/img/carte/icones/activites.svg"
   }
  ],
@@ -2102,6 +2102,2476 @@
    "x": null,
    "y": null,
    "fr": "Rodgers Ranch & Shooting Range"
+  },
+  {
+   "id": "activites-01",
+   "couche": "activites",
+   "x": null,
+   "y": null,
+   "region": null,
+   "fr": "Jeux vidéo",
+   "en": "Video Games",
+   "statut": "confirme",
+   "sources": [
+    "https://www.videogameschronicle.com/guide/gta-6-activities-master-of-none-trophy-achievement-guide/",
+    "https://xboxplay.games/gta-6/gta-6-master-of-none-trophy-all-activity-locations-guide-78014"
+   ],
+   "note_fr": "À la maison (JoySystem sur la TV : Tenebrae Lux, Street Trash III, Time Jackers Rewind) ; souvent validé automatiquement pendant la mission « Feng Shui » (chapitre 1). Inutile de finir le jeu.",
+   "note_en": "At your home bases (JoySystem on the TV: Tenebrae Lux, Street Trash III, Time Jackers Rewind); often auto-completed during the 'Feng Shui' mission (Chapter 1). No need to finish the game.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "activites-02",
+   "couche": "activites",
+   "x": null,
+   "y": null,
+   "region": null,
+   "fr": "Pêche",
+   "en": "Fishing",
+   "statut": "confirme",
+   "sources": [
+    "https://www.videogameschronicle.com/guide/gta-6-activities-master-of-none-trophy-achievement-guide/",
+    "https://xboxplay.games/gta-6/gta-6-master-of-none-trophy-all-activity-locations-guide-78014"
+   ],
+   "note_fr": "Depuis n'importe quel bateau sur l'eau (canne à pêche dans la roue des armes) ; souvent validée automatiquement pendant la mission « Recalibration » (chapitre 1). Un seul poisson suffit.",
+   "note_en": "From any boat on the water (fishing rod on the weapon wheel); often auto-completed during the 'Recalibration' mission (Chapter 1). A single catch is enough.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "activites-03",
+   "couche": "activites",
+   "x": null,
+   "y": null,
+   "region": "leonida-keys",
+   "fr": "Basket-ball",
+   "en": "Basketball",
+   "statut": "confirme",
+   "sources": [
+    "https://www.videogameschronicle.com/guide/gta-6-activities-master-of-none-trophy-achievement-guide/",
+    "https://xboxplay.games/gta-6/gta-6-master-of-none-trophy-all-activity-locations-guide-78014"
+   ],
+   "note_fr": "Panier de la maison de Jason (Key Lento), dispo dès le chapitre 1 ; autre panier près du prêteur sur gages Dorado (Rockridge, Vice City). Il faut tirer quelques paniers, pas besoin de gagner.",
+   "note_en": "Hoop at Jason's house (Key Lento), available from Chapter 1; another hoop next to the Dorado Pawn Shop (Rockridge, Vice City). Sink a few shots; winning is not required.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "activites-04",
+   "couche": "activites",
+   "x": null,
+   "y": null,
+   "region": "leonida-keys",
+   "fr": "Billard",
+   "en": "Pool",
+   "statut": "confirme",
+   "sources": [
+    "https://www.videogameschronicle.com/guide/gta-6-activities-master-of-none-trophy-achievement-guide/",
+    "https://xboxplay.games/gta-6/gta-6-master-of-none-trophy-all-activity-locations-guide-78014"
+   ],
+   "note_fr": "Au bar The Rusty Anchor (Key Lento) : défiez l'adversaire à la table, sans obligation de gagner. La partie imposée par l'histoire ne compte pas.",
+   "note_en": "At The Rusty Anchor bar (Key Lento): challenge the opponent at the pool table; winning is not required. The story-mandated game does not count.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "activites-05",
+   "couche": "activites",
+   "x": null,
+   "y": null,
+   "region": "port-gellhorn",
+   "fr": "Stand de tir",
+   "en": "Shooting Range",
+   "statut": "confirme",
+   "sources": [
+    "https://www.videogameschronicle.com/guide/gta-6-activities-master-of-none-trophy-achievement-guide/",
+    "https://xboxplay.games/gta-6/gta-6-master-of-none-trophy-all-activity-locations-guide-78014"
+   ],
+   "note_fr": "Rodgers Ranch & Shooting Range, au nord de Port Gellhorn : faites n'importe quel défi (niveau débutant au pistolet). Accessible à partir du chapitre 2.",
+   "note_en": "Rodgers Ranch & Shooting Range, north of Port Gellhorn: do any challenge (beginner level with a pistol). Available from Chapter 2.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "activites-06",
+   "couche": "activites",
+   "x": null,
+   "y": null,
+   "region": null,
+   "fr": "Chasse",
+   "en": "Hunting",
+   "statut": "confirme",
+   "sources": [
+    "https://www.videogameschronicle.com/guide/gta-6-activities-master-of-none-trophy-achievement-guide/",
+    "https://xboxplay.games/gta-6/gta-6-master-of-none-trophy-all-activity-locations-guide-78014"
+   ],
+   "note_fr": "Via Bret (sa maison, comté de Lummox) : terminez un « Hunting Deck » ou rapportez un animal ; disponible au chapitre 2 après l'avoir rencontré avec Jason.",
+   "note_en": "Via Bret (his house, Lummox County): complete one Hunting Deck or bring him an animal; available in Chapter 2 after meeting him as Jason.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "activites-07",
+   "couche": "activites",
+   "x": null,
+   "y": null,
+   "region": "grassrivers",
+   "fr": "Golf",
+   "en": "Golf",
+   "statut": "confirme",
+   "sources": [
+    "https://www.videogameschronicle.com/guide/gta-6-activities-master-of-none-trophy-achievement-guide/",
+    "https://xboxplay.games/gta-6/gta-6-master-of-none-trophy-all-activity-locations-guide-78014"
+   ],
+   "note_fr": "Mini-golf à King Gator Adventure Golf (Buckskin Swamp) ou Frontier Adventure Golf : terminez les 9 premiers trous, sans obligation de gagner.",
+   "note_en": "Mini-golf at King Gator Adventure Golf (Buckskin Swamp) or Frontier Adventure Golf: play the first 9 holes; winning is not required.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "activites-08",
+   "couche": "activites",
+   "x": null,
+   "y": null,
+   "region": null,
+   "fr": "Course",
+   "en": "Racing",
+   "statut": "a_confirmer",
+   "sources": [
+    "https://www.videogameschronicle.com/guide/gta-6-activities-master-of-none-trophy-achievement-guide/",
+    "https://xboxplay.games/gta-6/gta-6-master-of-none-trophy-all-activity-locations-guide-78014"
+   ],
+   "note_fr": "Toute course compte (rue, tout-terrain, course de drones). Pistes citées : Thrillbilly Mud Club (chapitre 2, le plus rapide selon une source) ou course de drones Top Fun (camionnette Top Fun, scan du QR code, selon l'autre). Les deux sources citent des lieux différents.",
+   "note_en": "Any race counts (street, off-road, drone). Spots cited: Thrillbilly Mud Club (Chapter 2, fastest per one source) or Top Fun drone race (Top Fun van, scan the QR code, per the other). The two sources cite different places.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "activites-09",
+   "couche": "activites",
+   "x": null,
+   "y": null,
+   "region": null,
+   "fr": "Base jump",
+   "en": "Base Jump",
+   "statut": "confirme",
+   "sources": [
+    "https://www.videogameschronicle.com/guide/gta-6-activities-master-of-none-trophy-achievement-guide/",
+    "https://xboxplay.games/gta-6/gta-6-master-of-none-trophy-all-activity-locations-guide-78014"
+   ],
+   "note_fr": "Antenne Bluegrass Antenna Mast : grimpez au sommet, sautez avec un parachute, traversez les anneaux et battez le temps de référence.",
+   "note_en": "Bluegrass Antenna Mast: climb to the top, jump with a parachute, fly through the rings and beat the par time.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "cartes-01",
+   "couche": "cartes",
+   "x": null,
+   "y": null,
+   "region": null,
+   "fr": "Vice City Flamingos (24 cartes)",
+   "en": "Vice City Flamingos (24 cards)",
+   "statut": "confirme",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-collectible-card-sets-locations",
+    "https://www.gfinityesports.com/article/gta-6-all-collectible-cards-guide-sets-locations-100-rules"
+   ],
+   "note_fr": "À ramasser dans le monde ; vendable en prêteur sur gages (de 20 à 1 000 $), sans perdre la progression de collection. Équipe de baseball fictive de Vice City. Variantes bronze/argent/or, chacune compte. Compléter la série débloque le code Bubblegum.",
+   "note_en": "To find in the world; sellable at pawn shops ($20 to $1,000) without losing collection progress. Fictional Vice City baseball team. Bronze/silver/gold variants each count. Completing the set unlocks the Bubblegum cheat.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "cartes-02",
+   "couche": "cartes",
+   "x": null,
+   "y": null,
+   "region": null,
+   "fr": "Vice City Narcos (24 cartes)",
+   "en": "Vice City Narcos (24 cards)",
+   "statut": "confirme",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-collectible-card-sets-locations",
+    "https://www.gfinityesports.com/article/gta-6-all-collectible-cards-guide-sets-locations-100-rules"
+   ],
+   "note_fr": "À ramasser dans le monde ; vendable en prêteur sur gages (de 20 à 1 000 $), sans perdre la progression de collection. Équipe de basket fictive de Vice City. Certaines cartes sont dans des coffres-forts (combinaison ou bombes collantes) ; faire sauter un coffre peut abîmer la carte.",
+   "note_en": "To find in the world; sellable at pawn shops ($20 to $1,000) without losing collection progress. Fictional Vice City basketball team. Some cards sit in safes (combination or sticky bombs); blowing a safe can damage the card.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "cartes-03",
+   "couche": "cartes",
+   "x": null,
+   "y": null,
+   "region": null,
+   "fr": "Vice City Manatees (24 cartes)",
+   "en": "Vice City Manatees (24 cards)",
+   "statut": "confirme",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-collectible-card-sets-locations",
+    "https://www.gfinityesports.com/article/gta-6-all-collectible-cards-guide-sets-locations-100-rules"
+   ],
+   "note_fr": "À ramasser dans le monde ; vendable en prêteur sur gages (de 20 à 1 000 $), sans perdre la progression de collection. Équipe de football américain fictive de Vice City. Une carte est dans le coffre d'un 24/7 : la combinaison s'obtient en braquant le magasin.",
+   "note_en": "To find in the world; sellable at pawn shops ($20 to $1,000) without losing collection progress. Fictional Vice City football team. One card is in a 24/7 safe; the combination comes from robbing the store.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "cartes-04",
+   "couche": "cartes",
+   "x": null,
+   "y": null,
+   "region": null,
+   "fr": "Vice City Club de Fútbol (30 cartes)",
+   "en": "Vice City Club de Futbol (30 cards)",
+   "statut": "confirme",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-collectible-card-sets-locations",
+    "https://www.gfinityesports.com/article/gta-6-all-collectible-cards-guide-sets-locations-100-rules"
+   ],
+   "note_fr": "À ramasser dans le monde ; vendable en prêteur sur gages (de 20 à 1 000 $), sans perdre la progression de collection. Équipe de soccer fictive de Vice City, inspirée de l'Inter Miami CF.",
+   "note_en": "To find in the world; sellable at pawn shops ($20 to $1,000) without losing collection progress. Fictional Vice City soccer team, based on Inter Miami CF.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "cartes-05",
+   "couche": "cartes",
+   "x": null,
+   "y": null,
+   "region": null,
+   "fr": "Liberty City Swingers (24 cartes)",
+   "en": "Liberty City Swingers (24 cards)",
+   "statut": "confirme",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-collectible-card-sets-locations",
+    "https://www.gfinityesports.com/article/gta-6-all-collectible-cards-guide-sets-locations-100-rules"
+   ],
+   "note_fr": "À ramasser dans le monde ; vendable en prêteur sur gages (de 20 à 1 000 $), sans perdre la progression de collection. Équipe de baseball fictive de Liberty City, parodie des Yankees de New York.",
+   "note_en": "To find in the world; sellable at pawn shops ($20 to $1,000) without losing collection progress. Fictional Liberty City baseball team, a parody of the New York Yankees.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "cartes-06",
+   "couche": "cartes",
+   "x": null,
+   "y": null,
+   "region": null,
+   "fr": "Liberty City Penetrators (24 cartes)",
+   "en": "Liberty City Penetrators (24 cards)",
+   "statut": "confirme",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-collectible-card-sets-locations",
+    "https://www.gfinityesports.com/article/gta-6-all-collectible-cards-guide-sets-locations-100-rules"
+   ],
+   "note_fr": "À ramasser dans le monde ; vendable en prêteur sur gages (de 20 à 1 000 $), sans perdre la progression de collection. Équipe de basket professionnelle fictive de Liberty City.",
+   "note_en": "To find in the world; sellable at pawn shops ($20 to $1,000) without losing collection progress. Fictional Liberty City pro basketball team.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "cartes-07",
+   "couche": "cartes",
+   "x": null,
+   "y": null,
+   "region": null,
+   "fr": "Liberty City Wrath (24 cartes)",
+   "en": "Liberty City Wrath (24 cards)",
+   "statut": "confirme",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-collectible-card-sets-locations",
+    "https://www.gfinityesports.com/article/gta-6-all-collectible-cards-guide-sets-locations-100-rules"
+   ],
+   "note_fr": "À ramasser dans le monde ; vendable en prêteur sur gages (de 20 à 1 000 $), sans perdre la progression de collection. Équipe de football américain fictive de Liberty City. Certaines cartes sont en coffre-fort.",
+   "note_en": "To find in the world; sellable at pawn shops ($20 to $1,000) without losing collection progress. Fictional Liberty City football team. Some cards are in safes.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "cartes-08",
+   "couche": "cartes",
+   "x": null,
+   "y": null,
+   "region": null,
+   "fr": "Los Santos Corkers (24 cartes)",
+   "en": "Los Santos Corkers (24 cards)",
+   "statut": "confirme",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-collectible-card-sets-locations",
+    "https://www.gfinityesports.com/article/gta-6-all-collectible-cards-guide-sets-locations-100-rules"
+   ],
+   "note_fr": "À ramasser dans le monde ; vendable en prêteur sur gages (de 20 à 1 000 $), sans perdre la progression de collection. Équipe de baseball fictive de Los Santos. Certaines cartes sont en coffre-fort.",
+   "note_en": "To find in the world; sellable at pawn shops ($20 to $1,000) without losing collection progress. Fictional Los Santos baseball team. Some cards are in safes.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "cartes-09",
+   "couche": "cartes",
+   "x": null,
+   "y": null,
+   "region": null,
+   "fr": "Los Santos Panic (24 cartes)",
+   "en": "Los Santos Panic (24 cards)",
+   "statut": "confirme",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-collectible-card-sets-locations",
+    "https://www.gfinityesports.com/article/gta-6-all-collectible-cards-guide-sets-locations-100-rules"
+   ],
+   "note_fr": "À ramasser dans le monde ; vendable en prêteur sur gages (de 20 à 1 000 $), sans perdre la progression de collection. Équipe de basket fictive de Los Santos. Certaines cartes sont en coffre-fort.",
+   "note_en": "To find in the world; sellable at pawn shops ($20 to $1,000) without losing collection progress. Fictional Los Santos basketball team. Some cards are in safes.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "cartes-10",
+   "couche": "cartes",
+   "x": null,
+   "y": null,
+   "region": null,
+   "fr": "Los Santos Pounders (24 cartes)",
+   "en": "Los Santos Pounders (24 cards)",
+   "statut": "a_confirmer",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-collectible-card-sets-locations"
+   ],
+   "note_fr": "À ramasser dans le monde ; vendable en prêteur sur gages (de 20 à 1 000 $), sans perdre la progression de collection. Série sportive de Los Santos (24 cartes d'après la liste PowerPyx). Détails non vérifiés dans une seconde source.",
+   "note_en": "To find in the world; sellable at pawn shops ($20 to $1,000) without losing collection progress. Los Santos sports set (24 cards per the PowerPyx list). Details not checked in a second source.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "cartes-11",
+   "couche": "cartes",
+   "x": null,
+   "y": null,
+   "region": null,
+   "fr": "Backyard Wrestling (B.A.M.) (12 cartes)",
+   "en": "B.A.M. Backyard Wrestling (12 cards)",
+   "statut": "confirme",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-collectible-card-sets-locations",
+    "https://www.gfinityesports.com/article/gta-6-all-collectible-cards-guide-sets-locations-100-rules"
+   ],
+   "note_fr": "À ramasser dans le monde ; vendable en prêteur sur gages (de 20 à 1 000 $), sans perdre la progression de collection. Catcheurs B.A.M., cartes dans des lieux ruraux de Leonida (caravanes, lieux de rencontre, intérieur et extérieur). La carte de Luke X peut demander le Snap Gun.",
+   "note_en": "To find in the world; sellable at pawn shops ($20 to $1,000) without losing collection progress. B.A.M. wrestlers, cards in rural Leonida spots (trailers, hangouts, indoor and outdoor). Luke X's card may need the Snap Gun.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "cartes-12",
+   "couche": "cartes",
+   "x": null,
+   "y": null,
+   "region": null,
+   "fr": "America's Next Top Hooker (24 cartes)",
+   "en": "America's Next Top Hooker (24 cards)",
+   "statut": "confirme",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-collectible-card-sets-locations",
+    "https://www.gfinityesports.com/article/gta-6-all-collectible-cards-guide-sets-locations-100-rules"
+   ],
+   "note_fr": "À ramasser dans le monde ; vendable en prêteur sur gages (de 20 à 1 000 $), sans perdre la progression de collection. Parodie de l'émission de mannequins America's Next Top Model, version télé fictive de Leonida.",
+   "note_en": "To find in the world; sellable at pawn shops ($20 to $1,000) without losing collection progress. Parody of America's Next Top Model, a fictional Leonida TV show.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "cartes-13",
+   "couche": "cartes",
+   "x": null,
+   "y": null,
+   "region": null,
+   "fr": "Delights Dancers (18 cartes)",
+   "en": "Delight Dancers (18 cards)",
+   "statut": "confirme",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-collectible-card-sets-locations",
+    "https://www.gfinityesports.com/article/gta-6-all-collectible-cards-guide-sets-locations-100-rules"
+   ],
+   "note_fr": "À ramasser dans le monde ; vendable en prêteur sur gages (de 20 à 1 000 $), sans perdre la progression de collection. Danseuses du cabaret Delights, à Port Gellhorn. La carte de Vicki est manquable après le chapitre 2 ; celle de Jason n'est disponible qu'au chapitre 3.",
+   "note_en": "To find in the world; sellable at pawn shops ($20 to $1,000) without losing collection progress. Dancers from the Delights cabaret in Port Gellhorn. Vicki's card is missable after Chapter 2; Jason's is only available in Chapter 3.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "cartes-14",
+   "couche": "cartes",
+   "x": null,
+   "y": null,
+   "region": null,
+   "fr": "Jack of Hearts Dancers (36 cartes)",
+   "en": "Jack of Hearts Dancers (36 cards)",
+   "statut": "confirme",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-collectible-card-sets-locations",
+    "https://www.gfinityesports.com/article/gta-6-all-collectible-cards-guide-sets-locations-100-rules"
+   ],
+   "note_fr": "À ramasser dans le monde ; vendable en prêteur sur gages (de 20 à 1 000 $), sans perdre la progression de collection. 12 danseuses du club Jack of Hearts (Crosstown, Vice City), 3 variantes de couleur chacune. Certaines cartes sont en coffre-fort.",
+   "note_en": "To find in the world; sellable at pawn shops ($20 to $1,000) without losing collection progress. 12 dancers from the Jack of Hearts club (Crosstown, Vice City), 3 color variants each. Some cards are in safes.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "cartes-15",
+   "couche": "cartes",
+   "x": null,
+   "y": null,
+   "region": null,
+   "fr": "Nine1Nine Dancers (36 cartes)",
+   "en": "NINE1NINE Dancers (36 cards)",
+   "statut": "confirme",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-collectible-card-sets-locations",
+    "https://www.gfinityesports.com/article/gta-6-all-collectible-cards-guide-sets-locations-100-rules"
+   ],
+   "note_fr": "À ramasser dans le monde ; vendable en prêteur sur gages (de 20 à 1 000 $), sans perdre la progression de collection. Danseuses de NINE1NINE, variantes bronze, argent, or, rose, violet et rouge foncé, dispersées dans tout Leonida.",
+   "note_en": "To find in the world; sellable at pawn shops ($20 to $1,000) without losing collection progress. NINE1NINE dancers, Bronze, Silver, Gold, Pink, Purple and Deep Red variants, found all over Leonida.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "cartes-16",
+   "couche": "cartes",
+   "x": null,
+   "y": null,
+   "region": null,
+   "fr": "The Legends of Ratface (36 cartes)",
+   "en": "The Legends of Ratface (36 cards)",
+   "statut": "confirme",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-collectible-card-sets-locations",
+    "https://www.gfinityesports.com/article/gta-6-all-collectible-cards-guide-sets-locations-100-rules"
+   ],
+   "note_fr": "À ramasser dans le monde ; vendable en prêteur sur gages (de 20 à 1 000 $), sans perdre la progression de collection. Parodie de comics de super-héros classiques (Batman et Robin), variantes de couleur.",
+   "note_en": "To find in the world; sellable at pawn shops ($20 to $1,000) without losing collection progress. Parody of classic superhero comics (Batman and Robin), color variants.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "cartes-17",
+   "couche": "cartes",
+   "x": null,
+   "y": null,
+   "region": null,
+   "fr": "Right Wing: America's Hero (36 cartes)",
+   "en": "Right Wing: America's Hero (36 cards)",
+   "statut": "confirme",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-collectible-card-sets-locations",
+    "https://www.gfinityesports.com/article/gta-6-all-collectible-cards-guide-sets-locations-100-rules"
+   ],
+   "note_fr": "À ramasser dans le monde ; vendable en prêteur sur gages (de 20 à 1 000 $), sans perdre la progression de collection. Dessin animé satirique d'un super-héros conservateur, variantes de couleur.",
+   "note_en": "To find in the world; sellable at pawn shops ($20 to $1,000) without losing collection progress. Satirical cartoon about a conservative superhero, color variants.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "cartes-18",
+   "couche": "cartes",
+   "x": null,
+   "y": null,
+   "region": null,
+   "fr": "Ed Comics Universe (36 cartes)",
+   "en": "Ed Comics Universe (36 cards)",
+   "statut": "confirme",
+   "sources": [
+    "https://powerpyx.com/gta-6-all-collectible-card-sets-locations",
+    "https://www.gfinityesports.com/article/gta-6-all-collectible-cards-guide-sets-locations-100-rules"
+   ],
+   "note_fr": "À ramasser dans le monde ; vendable en prêteur sur gages (de 20 à 1 000 $), sans perdre la progression de collection. 12 personnages de comics, 3 variantes de couleur chacun, qui comptent séparément.",
+   "note_en": "To find in the world; sellable at pawn shops ($20 to $1,000) without losing collection progress. 12 comic characters, 3 color variants each, counted separately.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-001",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "vice-city",
+   "fr": "Fleeca Field",
+   "en": "Fleeca Field",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Site emblématique. Rockridge : scannez le panneau « Let's Go Manatees » à l'entrée principale du stade, pas le stade lui-même.",
+   "note_en": "Landmark. Rockridge: scan the 'Let's Go Manatees' sign at the stadium's main entrance, not the stadium itself.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-002",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "vice-city",
+   "fr": "Gimme All Your Oil",
+   "en": "Gimme All Your Oil",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Sculpture. Sud du Decor District : statue de pistolet géant pointé sur une fresque au sol. Scannez la statue.",
+   "note_en": "Sculpture. Southern Decor District: giant red gun statue aimed at a ground mural. Scan the statue.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-003",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "vice-city",
+   "fr": "Catalan Blvd Garden",
+   "en": "Catalan Blvd Garden",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Sculpture. Parc du front de mer de Bayside : grande main tenant un petit oiseau.",
+   "note_en": "Sculpture. Bayside waterfront park: large hand sculpture holding a small bird.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-004",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "vice-city",
+   "fr": "FLAM Gummies",
+   "en": "FLAM Gummies",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Sculpture. Bayside : ours en gélatine géants dans l'eau, au large de Panos Plaza.",
+   "note_en": "Sculpture. Bayside: giant gummy bears standing in the water off Panos Plaza.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-005",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "vice-city",
+   "fr": "Sahara Arena",
+   "en": "Sahara Arena",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Site emblématique. Downtown : scannez la grande enseigne sur la façade de l'arène, côté front de mer.",
+   "note_en": "Landmark. Downtown: scan the big sign on the arena's front (waterfront side).",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-006",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "vice-city",
+   "fr": "Dock Ring",
+   "en": "Dock Ring",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Site emblématique. Est de Downtown : grande roue au bout d'une longue jetée. Avancez jusqu'à ce que toute la roue tienne à l'écran, puis scannez.",
+   "note_en": "Landmark. Eastern Downtown: Ferris wheel at the end of a long pier. Walk out until the whole wheel fits on screen, then scan.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-007",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "vice-city",
+   "fr": "IAA's Friends of Freedom",
+   "en": "IAA's Friends of Freedom",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Site emblématique. Centre de Downtown : scannez la dédicace sur le mur commémoratif incurvé d'un petit parc.",
+   "note_en": "Landmark. Central Downtown: scan the dedication on the curved memorial wall in a small park.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-008",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "vice-city",
+   "fr": "Downtown Periscope",
+   "en": "Downtown Periscope",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Site emblématique. Parc de Downtown, Mariner's Hwy et Catalan Blvd : scannez depuis le sol en visant la tour d'observation ; inutile de monter.",
+   "note_en": "Landmark. Downtown park, Mariner's Hwy and Catalan Blvd: scan from the ground, aiming at the lookout tower; no climbing needed.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-009",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "vice-city",
+   "fr": "Leonida Snow",
+   "en": "Leonida Snow",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Sculpture. Même petit parc que le Periscope (Mariner's Hwy x Catalan Blvd) : poutres noires croisées. Scannez-les.",
+   "note_en": "Sculpture. Same small park as the Periscope (Mariner's Hwy x Catalan Blvd): crossed black beams. Scan them.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-010",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "vice-city",
+   "fr": "Pixel Fountain",
+   "en": "Pixel Fountain",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Sculpture. Tequesta, angle de Catalan Blvd et South Vice Ave : fontaine faite de blocs.",
+   "note_en": "Sculpture. Tequesta, corner of Catalan Blvd and South Vice Ave: block-built fountain.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-011",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "vice-city",
+   "fr": "Colossus",
+   "en": "Colossus",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Sculpture. Peacock Bay, Marina Vista Circle : statue de bronze en forme de tas de rochers.",
+   "note_en": "Sculpture. Peacock Bay, Marina Vista Circle: bronze boulder-like statue.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-012",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "vice-city",
+   "fr": "Courtland Park Stadium",
+   "en": "Courtland Park Stadium",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Site emblématique. Catalan Key : scannez l'enseigne devant le stade.",
+   "note_en": "Landmark. Catalan Key: scan the sign out front of the stadium.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-013",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "vice-city",
+   "fr": "Mermaid Display",
+   "en": "Mermaid Display",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Curiosité. Docks de Catalan Key, zone de chargement de l'Oceanarium : bassin dans l'arrière-salle de l'entrepôt. Entrez pour scanner.",
+   "note_en": "Curiosity. Catalan Key docks, Oceanarium loading area: tank in the back room of the warehouse. Go inside to scan.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-014",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "vice-city",
+   "fr": "Aqua Stadium",
+   "en": "Aqua Stadium",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Site emblématique. Gloriana Key : long stade sur la rive de Catalan Bay, au sud de l'île.",
+   "note_en": "Landmark. Gloriana Key: long stadium on the Catalan Bay shore, south end of the island.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-015",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "vice-city",
+   "fr": "Big Entrance",
+   "en": "Big Entrance",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Curiosité. Dalton Island : grande sculpture ; scannez la plaque d'information à sa base.",
+   "note_en": "Curiosity. Dalton Island: large sculpture; scan the information plaque at its base.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-016",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "vice-city",
+   "fr": "Large Lure",
+   "en": "Large Lure",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Sculpture. Ocean Beach, parc à la pointe sud : leurre de pêche géant.",
+   "note_en": "Sculpture. Ocean Beach, park at the southern tip: giant fishing lure.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-017",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "vice-city",
+   "fr": "Promotional Sand Vehicles",
+   "en": "Promotional Sand Vehicles",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Curiosité. Ocean Beach, plage est : voitures en sable grandeur nature.",
+   "note_en": "Curiosity. Ocean Beach, eastern beach: life-size sand-sculpted cars.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-018",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "vice-city",
+   "fr": "Vice Museum of Art Sculpture",
+   "en": "Vice Museum of Art Sculpture",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Sculpture. Washington Beach, devant le Vice Museum of Art : pile de visages emoji.",
+   "note_en": "Sculpture. Washington Beach, outside the Vice Museum of Art: stack of emoji faces.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-019",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "vice-city",
+   "fr": "Princess Robot Bubblegum Statue",
+   "en": "Princess Robot Bubblegum Statue",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Sculpture. Washington Beach, devant le Y Hotel près du parking : trois statues.",
+   "note_en": "Sculpture. Washington Beach, outside the Y Hotel by its car park: three statues.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-020",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "vice-city",
+   "fr": "Neptune Rises",
+   "en": "Neptune Rises",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Sculpture. Sous le pont de Flamingo Parkway : sculpture de Neptune. Reculez jusqu'à la voir en entier.",
+   "note_en": "Sculpture. Under the Flamingo Parkway bridge: Neptune sculpture. Back up until it fits on screen.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-021",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "vice-city",
+   "fr": "Blanco Memorial",
+   "en": "Blanco Memorial",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Sculpture. Salton Memorial Island : haut monument au centre de l'île.",
+   "note_en": "Sculpture. Salton Memorial Island: tall monument in the middle of the island.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-022",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "leonida-keys",
+   "fr": "TriAngler Sculpture",
+   "en": "TriAngler Sculpture",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Sculpture. Corsair Key : sculpture d'espadon dans l'eau, au sud de l'île.",
+   "note_en": "Sculpture. Corsair Key: marlin sculpture standing in the water off the south end.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-023",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "leonida-keys",
+   "fr": "Grassrivers Visitor Center Statue",
+   "en": "Grassrivers Visitor Center Statue",
+   "statut": "a_confirmer",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Sculpture. Old Fort Road, entre ses deux chaussées, en face du centre d'accueil : statue d'animal. Localisation divergente : Shoeless Keys selon PowerPyx, Key Lento selon gta.wiki et Neon Lights.",
+   "note_en": "Sculpture. Old Fort Road, between its two halves, across from the visitor center: animal statue. Sources disagree on location: Shoeless Keys per PowerPyx, Key Lento per gta.wiki and Neon Lights.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-024",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "leonida-keys",
+   "fr": "Badger R&D Tower",
+   "en": "Badger R&D Tower",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Site emblématique. Key Lento, centre-ouest : haute tour de béton gris, à un bloc de la Christmas House.",
+   "note_en": "Landmark. Key Lento, west-central: tall grey concrete tower, a block from the Christmas House.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-025",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "leonida-keys",
+   "fr": "Christmas House",
+   "en": "Christmas House",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Curiosité. Centre de Key Lento : maison couverte de décorations de Noël.",
+   "note_en": "Curiosity. Central Key Lento: house covered in Christmas decorations.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-026",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "leonida-keys",
+   "fr": "Plunge Masters Deep Sea Chalet",
+   "en": "Plunge Masters Deep Sea Chalet",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Curiosité. Sud de Key Lento : scannez la fresque sur le mur du fond du centre de plongée Plunge-Masters.",
+   "note_en": "Curiosity. Southern Key Lento: scan the mural on the back wall of the Plunge-Masters dive centre.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-027",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "leonida-keys",
+   "fr": "The Wonder Whale",
+   "en": "The Wonder Whale",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Sculpture. Sud de Key Lento, Sunbelt Hwy et Lemon St : statue de baleine.",
+   "note_en": "Sculpture. Southern Key Lento, Sunbelt Hwy and Lemon St: whale statue.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-028",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "leonida-keys",
+   "fr": "Fatal Incursion Plaque",
+   "en": "Fatal Incursion Plaque",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Sculpture. Pointe sud de Key Lento, au bord de l'eau : figures métalliques près des plaques.",
+   "note_en": "Sculpture. Southern tip of Key Lento by the water: metal figures beside the plaques.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-029",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "leonida-keys",
+   "fr": "Abismo Key Carcass",
+   "en": "Abismo Key Carcass",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Curiosité. Rive sud d'Abismo Key : carcasse de créature échouée.",
+   "note_en": "Curiosity. South shore of Abismo Key: creature carcass washed ashore.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-030",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "leonida-keys",
+   "fr": "Thicc Herbie",
+   "en": "Thicc Herbie",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Site emblématique. Dirigeable au-dessus de Maroon Key : scannez-le depuis le parking le long de Sunbelt Hwy sur Abismo Key, pas de près.",
+   "note_en": "Landmark. Blimp over Maroon Key: scan it from the car park beside Sunbelt Hwy on Abismo Key, not up close.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-031",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "leonida-keys",
+   "fr": "Derelict Spy Vessel",
+   "en": "Derelict Spy Vessel",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Curiosité. Île sud-est des Permit Keys : bateau échoué sur la plage sud. Ouvrez la trappe du pont (pistolet gratuit dessous), puis scannez.",
+   "note_en": "Curiosity. Southeastern Permit Keys island: grounded boat on the southern beach. Open the deck hatch for a free pistol, then scan.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-032",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "leonida-keys",
+   "fr": "Fingerpost",
+   "en": "Fingerpost",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Curiosité. Milieu de la grande île centrale des Permit Keys : vieux poteau indicateur.",
+   "note_en": "Curiosity. Middle of the large central Permit Keys island: old signpost.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-033",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "leonida-keys",
+   "fr": "Beach Party Site",
+   "en": "Beach Party Site",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Curiosité. Permit Keys, île voisine de Fingerpost : plateforme en bois et rampe près d'un petit ponton.",
+   "note_en": "Curiosity. Permit Keys, island next to Fingerpost: wooden platform and ramp by a small dock.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-034",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "leonida-keys",
+   "fr": "Goose Key Carcass",
+   "en": "Goose Key Carcass",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Curiosité. Rive nord de Goose Key, près de la Mile Zero Air Station : carcasse de créature.",
+   "note_en": "Curiosity. North shore of Goose Key, by Mile Zero Air Station: creature carcass.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-035",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "leonida-keys",
+   "fr": "Riquezas Keys Radome",
+   "en": "Riquezas Keys Radome",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Site emblématique. Île la plus au sud des Riquezas Keys : dôme radar, côté sud.",
+   "note_en": "Landmark. Southernmost Riquezas Keys island: radar dome on the south side.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-036",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "leonida-keys",
+   "fr": "Desert Island Piano",
+   "en": "Desert Island Piano",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Curiosité. Minuscule île à l'extrême ouest des Shoeless Keys : piano isolé.",
+   "note_en": "Curiosity. Tiny island at the far western end of the Shoeless Keys: lone piano.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-037",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "grassrivers",
+   "fr": "Vibrant Pond",
+   "en": "Vibrant Pond",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Curiosité. Extrême sud de Gullet Marsh : scannez le panneau d'avertissement au bord du lac aux poissons morts.",
+   "note_en": "Curiosity. Southernmost Gullet Marsh: scan the advisory sign at the edge of the dead-fish lake.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-038",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "grassrivers",
+   "fr": "Dead Sharks",
+   "en": "Dead Sharks",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Curiosité. Longue île étroite de Wetman Bay : rangée de requins abandonnés sur la rive.",
+   "note_en": "Curiosity. Long thin island in Wetman Bay: row of dumped sharks on the shore.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-039",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "grassrivers",
+   "fr": "Wetman Bay Carcass",
+   "en": "Wetman Bay Carcass",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Curiosité. Rive sud d'une île centrale de Wetman Bay : carcasse de créature.",
+   "note_en": "Curiosity. Southern shore of a central Wetman Bay island: creature carcass.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-040",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "grassrivers",
+   "fr": "NoFlusher Homestead",
+   "en": "NoFlusher Homestead",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Curiosité. Île en forme de Y dans Wetman Bay : scannez le bâtiment principal.",
+   "note_en": "Curiosity. Y-shaped island in Wetman Bay: scan the main building.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-041",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "grassrivers",
+   "fr": "Unidentified Animal Pen (UAP)",
+   "en": "Unidentified Animal Pen (UAP)",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Curiosité. Kingston Road, Watson Bay : abri en forme d'OVNI dans le jardin d'une maison bleu clair.",
+   "note_en": "Curiosity. Kingston Road, Watson Bay: UFO-shaped shed in the back garden of a light blue house.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-042",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "grassrivers",
+   "fr": "Pelican Valley Observation Tower",
+   "en": "Pelican Valley Observation Tower",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Site emblématique. Près de Sweetbay Road, au nord du Paradise RV Park : tour en bois ; scannez à mi-hauteur de la passerelle.",
+   "note_en": "Landmark. Off Sweetbay Road, north of Paradise RV Park: wooden tower; scan from partway up the walkway.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-043",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "leonida-keys",
+   "fr": "Bobcat Key Experimental Home",
+   "en": "Bobcat Key Experimental Home",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Site emblématique. Au large de Bobcat Key : maison en béton à moitié immergée.",
+   "note_en": "Landmark. Off Bobcat Key: concrete house half-sunk in the water.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-044",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "vice-city",
+   "fr": "Vice City Sign",
+   "en": "Vice City Sign",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Site emblématique. Entre Three Toe Lake et l'aéroport (VCIA), ouest du comté de Vice-Dale : panneau géant.",
+   "note_en": "Landmark. Between Three Toe Lake and the airport (VCIA), West Vice-Dale County: giant sign.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-045",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": null,
+   "fr": "Buckskin Swamp Totem",
+   "en": "Buckskin Swamp Totem",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Sculpture. Buckskin Swamp : totem derrière une plaque sur un petit îlot.",
+   "note_en": "Sculpture. Buckskin Swamp: totem pole behind a plaque on a small island.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-046",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": null,
+   "fr": "Camp Moonflower",
+   "en": "Camp Moonflower",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Curiosité. Emerald Springs Drive : scannez le panneau du camp.",
+   "note_en": "Curiosity. Emerald Springs Drive: scan the camp sign.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-047",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": null,
+   "fr": "Deserted Home",
+   "en": "Deserted Home",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Curiosité. Sud-ouest d'Emerald Springs, bord du marais : maison abandonnée ensevelie sous les feuilles.",
+   "note_en": "Curiosity. Southwest Emerald Springs, swamp edge: abandoned house buried in leaves.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-048",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": null,
+   "fr": "Selkie Hole",
+   "en": "Selkie Hole",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Curiosité. Ouest d'Emerald Springs : gouffre inondé. Descendez l'escalier éclairé jusqu'au ponton et visez le faisceau de lumière qui tombe dans l'eau.",
+   "note_en": "Curiosity. Western Emerald Springs: flooded sinkhole. Take the lit stairs down to the viewing dock and aim at the beam of light falling into the water.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-049",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": null,
+   "fr": "Sky Ride",
+   "en": "Sky Ride",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Site emblématique. Parc d'attractions d'Emerald River : scannez le haut de l'attraction.",
+   "note_en": "Landmark. Emerald River amusement park: scan the top of the ride.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-050",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": null,
+   "fr": "Tucker's Citrus Farms Water Tower",
+   "en": "Tucker's Citrus Farms Water Tower",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Site emblématique. Nord d'Emerald Springs : scannez depuis le sol, sous le château d'eau.",
+   "note_en": "Landmark. Northern Emerald Springs: scan from the ground below the water tower.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-051",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "ambrosia",
+   "fr": "Anti Sugar Residence",
+   "en": "Anti Sugar Residence",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Curiosité. Bord ouest d'Ambrosia : maison isolée au milieu d'un chantier.",
+   "note_en": "Curiosity. Western edge of Ambrosia: lone house in a construction site.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-052",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "ambrosia",
+   "fr": "Spaceship House",
+   "en": "Spaceship House",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Curiosité. Ambrosia, angle de Maple Lane et Cedar Street : maison avec un module lunaire artisanal sur le toit.",
+   "note_en": "Curiosity. Ambrosia, corner of Maple Lane and Cedar Street: house with a homemade lander on its roof.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-053",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "ambrosia",
+   "fr": "Old Goliath",
+   "en": "Old Goliath",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Site emblématique. Nord-ouest d'Ambrosia, Magnolia Road et Sycamore Avenue : arbre géant.",
+   "note_en": "Landmark. Northwest Ambrosia, Magnolia Road and Sycamore Avenue: giant tree.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-054",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "ambrosia",
+   "fr": "Dino Golf",
+   "en": "Dino Golf",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Curiosité. Sud de Frogswater : panneau du Dino Adventure Golf abandonné.",
+   "note_en": "Curiosity. Southern Frogswater: sign of the abandoned Dino Adventure Golf.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-055",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "ambrosia",
+   "fr": "Thrillbilly Mascot",
+   "en": "Thrillbilly Mascot",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Sculpture. Ouest de Frogswater, près du circuit Thrillbilly : bonhomme fait de pneus.",
+   "note_en": "Sculpture. Western Frogswater, beside the Thrillbilly track: figure made of tyres.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-056",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": null,
+   "fr": "Howe Dairy Farm's Big Udder",
+   "en": "Howe Dairy Farm's Big Udder",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Site emblématique. Le long de la CR 62, nord-ouest d'Emerald Springs : silo à motif de vache.",
+   "note_en": "Landmark. Beside CR 62, northwest Emerald Springs: cow-print silo.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-057",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "port-gellhorn",
+   "fr": "Monument of Leonida",
+   "en": "Monument of Leonida",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Sculpture. Bord de falaise boisé au nord de Port Gellhorn : pilier.",
+   "note_en": "Sculpture. Wooded cliff edge north of Port Gellhorn: pillar.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-058",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "port-gellhorn",
+   "fr": "Gellhorn Fun Fair",
+   "en": "Gellhorn Fun Fair",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Site emblématique. Sud de Port Gellhorn : grande roue de la fête foraine abandonnée.",
+   "note_en": "Landmark. Southern Port Gellhorn: Ferris wheel of the abandoned fairground.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-059",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "port-gellhorn",
+   "fr": "Wild Hog Point Radar Base",
+   "en": "Wild Hog Point Radar Base",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Site emblématique. Wild Hog Point, près de l'aéroport : tour radar à dôme.",
+   "note_en": "Landmark. Wild Hog Point, near the airport: domed radar tower.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-060",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": null,
+   "fr": "Hovercraft Crash",
+   "en": "Hovercraft Crash",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Curiosité. Côté nord de l'île sud des Sandbars (golfe) : aéroglisseur écrasé. Accès en bateau.",
+   "note_en": "Curiosity. Northern side of the southern Sandbars island (Gulf): wrecked hovercraft. Reach it by boat.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-061",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": null,
+   "fr": "Belpoint Lighthouse",
+   "en": "Belpoint Lighthouse",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Site emblématique. Pointe sud de Belpoint : phare en acier.",
+   "note_en": "Landmark. Southern tip of Belpoint: steel lighthouse.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-062",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "leonida-keys",
+   "fr": "Halloween House",
+   "en": "Halloween House",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Curiosité. Centre de Capri : maison encore décorée pour Halloween.",
+   "note_en": "Curiosity. Central Capri: house still decorated for Halloween.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-063",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "leonida-keys",
+   "fr": "The Grand Turkey of Capri",
+   "en": "The Grand Turkey of Capri",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Sculpture. Parc du front de mer à l'est de Capri : statue de dinde.",
+   "note_en": "Sculpture. Eastern Capri waterfront park: turkey statue.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-064",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": null,
+   "fr": "Hoffman Observatory",
+   "en": "Hoffman Observatory",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Site emblématique. Ouest du nord du comté de Kelly, au bout d'un chemin de terre : observatoire abandonné.",
+   "note_en": "Landmark. Western North Kelly County, up a dirt road: abandoned observatory.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-065",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": null,
+   "fr": "Farmer Scrumpy's Apple Orchard",
+   "en": "Farmer Scrumpy's Apple Orchard",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Site emblématique. Manifest Canyon : grande grange sur une colline parmi les pommiers.",
+   "note_en": "Landmark. Manifest Canyon: large barn on a hill among apple trees.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-066",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": null,
+   "fr": "Monument of Leonidan Supremacy",
+   "en": "Monument of Leonidan Supremacy",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Sculpture. Ouest de Manifest Canyon près de la SR-73 : colonne surmontée d'un globe, entourée de statues de chevaux.",
+   "note_en": "Sculpture. Western Manifest Canyon near SR-73: globe-topped column ringed by horse statues.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-067",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "kalaga",
+   "fr": "Pet Cemetery",
+   "en": "Pet Cemetery",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Curiosité. Sud de Grayson, près de la SR-73 : petites pierres tombales d'animaux.",
+   "note_en": "Curiosity. Southern Grayson, near SR-73: small pet gravestones.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-068",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "kalaga",
+   "fr": "Fairy Lane",
+   "en": "Fairy Lane",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Curiosité. Sentier forestier entre deux arches, sud-ouest du comté de Lummox : petite maison de fée rouge.",
+   "note_en": "Curiosity. Forest path between two arches, southwest Lummox County: small red fairy house.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-069",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "kalaga",
+   "fr": "Grayson Assembly",
+   "en": "Grayson Assembly",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Site emblématique. Centre de Grayson : scannez l'entrée principale du bâtiment.",
+   "note_en": "Landmark. Downtown Grayson: scan the front entrance of the building.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-070",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "kalaga",
+   "fr": "C0-B8 Debris",
+   "en": "C0-B8 Debris",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Curiosité. Petite île des Featherstone Islands : débris de fusée à moitié enterrés dans un cratère.",
+   "note_en": "Curiosity. Small Featherstone Islands island: half-buried rocket wreckage in a crater.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-071",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "kalaga",
+   "fr": "C0-B8 Fairing",
+   "en": "C0-B8 Fairing",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Curiosité. Rive ouest de la grande île est des Featherstone Islands : coiffe de fusée enterrée dans un cratère.",
+   "note_en": "Curiosity. Western shore of the large eastern Featherstone island: buried rocket fairing in a crater.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-072",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "kalaga",
+   "fr": "Wreck of the Meerwunder",
+   "en": "Wreck of the Meerwunder",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Curiosité. Milieu des Featherstone Islands : cargo chaviré parmi conteneurs et grues.",
+   "note_en": "Curiosity. Middle of the Featherstone Islands: capsized cargo ship among containers and cranes.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-073",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "kalaga",
+   "fr": "Chariot to Valhalla",
+   "en": "Chariot to Valhalla",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Sculpture. Le long de Rockledge Road, sud-ouest du comté de Lummox : mémorial en forme de moto rouillée, à gauche de la route.",
+   "note_en": "Sculpture. Beside Rockledge Road, southwest Lummox County: rusted motorcycle memorial on the left side of the road.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-074",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "kalaga",
+   "fr": "Lovers Lookout",
+   "en": "Lovers Lookout",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Curiosité. Bord de falaise, sud-ouest du Mount Kalaga : arche en bois.",
+   "note_en": "Curiosity. Cliff edge, southwest Mount Kalaga: wooden arch.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-075",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "kalaga",
+   "fr": "Imperial Spanish Ruins",
+   "en": "Imperial Spanish Ruins",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Curiosité. Ouest du Mount Kalaga : tour en ruine. Placez-vous à l'intérieur de sa base et regardez vers le haut.",
+   "note_en": "Curiosity. Western Mount Kalaga: ruined tower. Stand inside its base and look up to scan.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-076",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "kalaga",
+   "fr": "Grayson Cairns",
+   "en": "Grayson Cairns",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Site emblématique. Sommet de colline du parc national du Mount Kalaga, à un carrefour : empilement de pierres.",
+   "note_en": "Landmark. Hilltop in Mount Kalaga National Park where roads meet: stacked rock pile.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-077",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "kalaga",
+   "fr": "Kalaga Lookout",
+   "en": "Kalaga Lookout",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Site emblématique. Mount Kalaga : rocher couvert de graffitis sur un replat parmi des ruines.",
+   "note_en": "Landmark. Mount Kalaga: graffiti-covered rock on a ledge among ruins.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-078",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "kalaga",
+   "fr": "Fossilized Prints",
+   "en": "Fossilized Prints",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Curiosité. Sud-ouest de Moreau, vallée sous un pont : empreintes fossilisées dans la roche.",
+   "note_en": "Curiosity. Southwest Moreau, valley under a bridge: fossilized footprints in the rock.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-079",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "kalaga",
+   "fr": "Lawton Co. Paper Mill",
+   "en": "Lawton Co. Paper Mill",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Site emblématique. Sud-ouest de Moreau, au bord de la rivière : papeterie en ruine.",
+   "note_en": "Landmark. Southwest Moreau, by the river: ruined mill.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-080",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "kalaga",
+   "fr": "C0-B8 Engine",
+   "en": "C0-B8 Engine",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Curiosité. Près de la mine d'or MacAlister (ouest de Moreau) : moteur de fusée enterré.",
+   "note_en": "Curiosity. Near the MacAlister Gold Mine (western Moreau): buried rocket engine.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-081",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "kalaga",
+   "fr": "Bonanza Giant",
+   "en": "Bonanza Giant",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Site emblématique. Colline boisée, sud de Bonanza : grand géant en bois.",
+   "note_en": "Landmark. Wooded hill, southern Bonanza: large wooden giant.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-082",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "kalaga",
+   "fr": "Outlaw's Cabin",
+   "en": "Outlaw's Cabin",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Site emblématique. Montagnes près de Rockledge Road, centre de Moreau : maison qui s'effondre lentement.",
+   "note_en": "Landmark. Mountains off Rockledge Road, central Moreau: slowly collapsing house.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-083",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "kalaga",
+   "fr": "Junkyard T-Rex",
+   "en": "Junkyard T-Rex",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Sculpture. Route secondaire près de Sassafrass Road : dinosaure fait d'enjoliveurs et de ferraille.",
+   "note_en": "Sculpture. Side road off Sassafrass Road: dinosaur made of hubcaps and scrap.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-084",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "kalaga",
+   "fr": "Tallaloko Amphitheater",
+   "en": "Tallaloko Amphitheater",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Site emblématique. Zone du lac Tallaloko : scannez le bâtiment à cloche au centre de l'amphithéâtre en ruine.",
+   "note_en": "Landmark. Lake Tallaloko area: scan the bell building at the center of the ruined amphitheater.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-085",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "kalaga",
+   "fr": "Intriguing Substance",
+   "en": "Intriguing Substance",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Curiosité. Sud de l'est du comté de Lummox : substance verte qui suinte sous l'escalier d'une entrée d'égout.",
+   "note_en": "Curiosity. Southern East Lummox County: green ooze seeping under the stairs to a sewer entrance.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-086",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "kalaga",
+   "fr": "Mother Rushwood",
+   "en": "Mother Rushwood",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-sculptures-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Sculpture. Nord-est de Millport, près du dépôt de fret de Tallaloko Lake Rd : statue en bois.",
+   "note_en": "Sculpture. Northeast Millport, beside the Tallaloko Lake Rd shipping yard: wooden statue.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-087",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": null,
+   "fr": "Unidentified Building",
+   "en": "Unidentified Building",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Site emblématique. Île la plus au sud de Little Hardin Island : scannez la porte d'un tunnel souterrain.",
+   "note_en": "Landmark. Southernmost Little Hardin Island: scan the door to an underground tunnel.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-088",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": null,
+   "fr": "St. Lucia Lighthouse",
+   "en": "St. Lucia Lighthouse",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Site emblématique. Nord de Little Hardin Island : panneau au pied du phare rayé.",
+   "note_en": "Landmark. Northern Little Hardin Island: sign at the base of the striped lighthouse.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-089",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": null,
+   "fr": "Belville Topiary",
+   "en": "Belville Topiary",
+   "statut": "confirme",
+   "sources": [
+    "https://www.neonlightsmedia.com/blog/gta-6-waink-locations",
+    "https://www.powerpyx.com/gta-6-all-curiosities-scan-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Curiosité. Sud de Belville, Harmony Drive : haie en forme de serpent dans le jardin d'une maison blanche.",
+   "note_en": "Curiosity. Southern Belville, Harmony Drive: snake-shaped hedge in the back garden of a white house.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-090",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "grassrivers",
+   "fr": "Panneau Peewees (Mariana County)",
+   "en": "Peewees Billboard (Mariana County)",
+   "statut": "confirme",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-peewees-billboard-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Panneau publicitaire. Frontière Grassrivers / nord du comté de Mariana, à l'est de Richardson Hunting Supplies : scannez la face ouest du panneau entre les voies de l'autoroute. Les 4 scannés : récompense chez Peewees à Belville.",
+   "note_en": "Billboard. Grassrivers / North Mariana County border, east of Richardson Hunting Supplies: scan the west side of the billboard between the highway lanes. Scan all 4 for a reward at Peewees in Belville.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-091",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "vice-city",
+   "fr": "Panneau Peewees (Vice-Dale)",
+   "en": "Peewees Billboard (Vice-Dale)",
+   "statut": "confirme",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-peewees-billboard-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Panneau publicitaire. Balsero, au nord-ouest de Ron Stop'n'Snack : scannez la face ouest du panneau au sud de la bretelle d'autoroute. Les 4 scannés : récompense chez Peewees à Belville.",
+   "note_en": "Billboard. Balsero, northwest of Ron Stop'n'Snack: scan the west side of the billboard south of the highway ramp. Scan all 4 for a reward at Peewees in Belville.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-092",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": null,
+   "fr": "Panneau Peewees (Leonard County)",
+   "en": "Peewees Billboard (Leonard County)",
+   "statut": "confirme",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-peewees-billboard-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Panneau publicitaire. Waning Sands, rive est du lac Leonida près du Mount Hailes Club : scannez la face nord du panneau, côté est de l'autoroute. Les 4 scannés : récompense chez Peewees à Belville.",
+   "note_en": "Billboard. Waning Sands, Lake Leonida's eastern shore near Mount Hailes Club: scan the north side of the billboard on the east side of the highway. Scan all 4 for a reward at Peewees in Belville.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-093",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "kalaga",
+   "fr": "Panneau Peewees (Lummox County)",
+   "en": "Peewees Billboard (Lummox County)",
+   "statut": "confirme",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-peewees-billboard-locations/",
+    "https://gta.wiki/w/WAiNK_Scans"
+   ],
+   "note_fr": "Panneau publicitaire. Parc national du Mount Kalaga, au sud-est de Grayson le long de l'autoroute : scannez la face nord du panneau, côté ouest de l'autoroute. Les 4 scannés : récompense chez Peewees à Belville.",
+   "note_en": "Billboard. Mount Kalaga National Park, southeast of Grayson along the highway: scan the north side of the billboard on the highway's west side. Scan all 4 for a reward at Peewees in Belville.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-094",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "vice-city",
+   "fr": "Marquage No Flusher n°1",
+   "en": "No Flusher Tag #1",
+   "statut": "a_confirmer",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+   ],
+   "note_fr": "Marquage au sol coloré (repérage de réseaux) dans le comté de Vice-Dale. Emplacement exact non décrit en texte par la source (captures seules) ; à préciser. Un lecteur signale qu'après le 10e, une quête annexe peut bloquer les suivants (non vérifié).",
+   "note_en": "Coloured ground utility marking in Vice-Dale County. Exact spot not described in text by the source (screenshots only); to be refined. A reader reports a side quest after the 10th may block the rest (unverified).",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-095",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "vice-city",
+   "fr": "Marquage No Flusher n°2",
+   "en": "No Flusher Tag #2",
+   "statut": "a_confirmer",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+   ],
+   "note_fr": "Marquage au sol coloré (repérage de réseaux) dans le comté de Vice-Dale. Emplacement exact non décrit en texte par la source (captures seules) ; à préciser. Un lecteur signale qu'après le 10e, une quête annexe peut bloquer les suivants (non vérifié).",
+   "note_en": "Coloured ground utility marking in Vice-Dale County. Exact spot not described in text by the source (screenshots only); to be refined. A reader reports a side quest after the 10th may block the rest (unverified).",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-096",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "vice-city",
+   "fr": "Marquage No Flusher n°3",
+   "en": "No Flusher Tag #3",
+   "statut": "a_confirmer",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+   ],
+   "note_fr": "Marquage au sol coloré (repérage de réseaux) dans le comté de Vice-Dale. Emplacement exact non décrit en texte par la source (captures seules) ; à préciser. Un lecteur signale qu'après le 10e, une quête annexe peut bloquer les suivants (non vérifié).",
+   "note_en": "Coloured ground utility marking in Vice-Dale County. Exact spot not described in text by the source (screenshots only); to be refined. A reader reports a side quest after the 10th may block the rest (unverified).",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-097",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "vice-city",
+   "fr": "Marquage No Flusher n°4",
+   "en": "No Flusher Tag #4",
+   "statut": "a_confirmer",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+   ],
+   "note_fr": "Marquage au sol coloré (repérage de réseaux) dans le comté de Vice-Dale. Emplacement exact non décrit en texte par la source (captures seules) ; à préciser. Un lecteur signale qu'après le 10e, une quête annexe peut bloquer les suivants (non vérifié).",
+   "note_en": "Coloured ground utility marking in Vice-Dale County. Exact spot not described in text by the source (screenshots only); to be refined. A reader reports a side quest after the 10th may block the rest (unverified).",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-098",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "vice-city",
+   "fr": "Marquage No Flusher n°5",
+   "en": "No Flusher Tag #5",
+   "statut": "a_confirmer",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+   ],
+   "note_fr": "Marquage au sol coloré (repérage de réseaux) dans le comté de Vice-Dale. Emplacement exact non décrit en texte par la source (captures seules) ; à préciser. Un lecteur signale qu'après le 10e, une quête annexe peut bloquer les suivants (non vérifié).",
+   "note_en": "Coloured ground utility marking in Vice-Dale County. Exact spot not described in text by the source (screenshots only); to be refined. A reader reports a side quest after the 10th may block the rest (unverified).",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-099",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "vice-city",
+   "fr": "Marquage No Flusher n°6",
+   "en": "No Flusher Tag #6",
+   "statut": "a_confirmer",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+   ],
+   "note_fr": "Marquage au sol coloré (repérage de réseaux) dans le comté de Vice-Dale. Emplacement exact non décrit en texte par la source (captures seules) ; à préciser. Un lecteur signale qu'après le 10e, une quête annexe peut bloquer les suivants (non vérifié).",
+   "note_en": "Coloured ground utility marking in Vice-Dale County. Exact spot not described in text by the source (screenshots only); to be refined. A reader reports a side quest after the 10th may block the rest (unverified).",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-100",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "vice-city",
+   "fr": "Marquage No Flusher n°7",
+   "en": "No Flusher Tag #7",
+   "statut": "a_confirmer",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+   ],
+   "note_fr": "Marquage au sol coloré (repérage de réseaux) dans le comté de Vice-Dale. Emplacement exact non décrit en texte par la source (captures seules) ; à préciser. Un lecteur signale qu'après le 10e, une quête annexe peut bloquer les suivants (non vérifié).",
+   "note_en": "Coloured ground utility marking in Vice-Dale County. Exact spot not described in text by the source (screenshots only); to be refined. A reader reports a side quest after the 10th may block the rest (unverified).",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-101",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "vice-city",
+   "fr": "Marquage No Flusher n°8",
+   "en": "No Flusher Tag #8",
+   "statut": "a_confirmer",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+   ],
+   "note_fr": "Marquage au sol coloré (repérage de réseaux) dans le comté de Vice-Dale. Emplacement exact non décrit en texte par la source (captures seules) ; à préciser. Un lecteur signale qu'après le 10e, une quête annexe peut bloquer les suivants (non vérifié).",
+   "note_en": "Coloured ground utility marking in Vice-Dale County. Exact spot not described in text by the source (screenshots only); to be refined. A reader reports a side quest after the 10th may block the rest (unverified).",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-102",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "vice-city",
+   "fr": "Marquage No Flusher n°9",
+   "en": "No Flusher Tag #9",
+   "statut": "a_confirmer",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+   ],
+   "note_fr": "Marquage au sol coloré (repérage de réseaux) dans le comté de Vice-Dale. Emplacement exact non décrit en texte par la source (captures seules) ; à préciser. Un lecteur signale qu'après le 10e, une quête annexe peut bloquer les suivants (non vérifié).",
+   "note_en": "Coloured ground utility marking in Vice-Dale County. Exact spot not described in text by the source (screenshots only); to be refined. A reader reports a side quest after the 10th may block the rest (unverified).",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-103",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "vice-city",
+   "fr": "Marquage No Flusher n°10",
+   "en": "No Flusher Tag #10",
+   "statut": "a_confirmer",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+   ],
+   "note_fr": "Marquage au sol coloré (repérage de réseaux) dans le comté de Vice-Dale. Emplacement exact non décrit en texte par la source (captures seules) ; à préciser. Un lecteur signale qu'après le 10e, une quête annexe peut bloquer les suivants (non vérifié).",
+   "note_en": "Coloured ground utility marking in Vice-Dale County. Exact spot not described in text by the source (screenshots only); to be refined. A reader reports a side quest after the 10th may block the rest (unverified).",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-104",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "vice-city",
+   "fr": "Marquage No Flusher n°11",
+   "en": "No Flusher Tag #11",
+   "statut": "a_confirmer",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+   ],
+   "note_fr": "Marquage au sol coloré (repérage de réseaux) dans le comté de Vice-Dale. Emplacement exact non décrit en texte par la source (captures seules) ; à préciser. Un lecteur signale qu'après le 10e, une quête annexe peut bloquer les suivants (non vérifié).",
+   "note_en": "Coloured ground utility marking in Vice-Dale County. Exact spot not described in text by the source (screenshots only); to be refined. A reader reports a side quest after the 10th may block the rest (unverified).",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-105",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "vice-city",
+   "fr": "Marquage No Flusher n°12",
+   "en": "No Flusher Tag #12",
+   "statut": "a_confirmer",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+   ],
+   "note_fr": "Marquage au sol coloré (repérage de réseaux) dans le comté de Vice-Dale. Emplacement exact non décrit en texte par la source (captures seules) ; à préciser. Un lecteur signale qu'après le 10e, une quête annexe peut bloquer les suivants (non vérifié).",
+   "note_en": "Coloured ground utility marking in Vice-Dale County. Exact spot not described in text by the source (screenshots only); to be refined. A reader reports a side quest after the 10th may block the rest (unverified).",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-106",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "vice-city",
+   "fr": "Marquage No Flusher n°13",
+   "en": "No Flusher Tag #13",
+   "statut": "a_confirmer",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+   ],
+   "note_fr": "Marquage au sol coloré (repérage de réseaux) dans le comté de Vice-Dale. Emplacement exact non décrit en texte par la source (captures seules) ; à préciser. Un lecteur signale qu'après le 10e, une quête annexe peut bloquer les suivants (non vérifié).",
+   "note_en": "Coloured ground utility marking in Vice-Dale County. Exact spot not described in text by the source (screenshots only); to be refined. A reader reports a side quest after the 10th may block the rest (unverified).",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-107",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "vice-city",
+   "fr": "Marquage No Flusher n°14",
+   "en": "No Flusher Tag #14",
+   "statut": "a_confirmer",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+   ],
+   "note_fr": "Marquage au sol coloré (repérage de réseaux) dans le comté de Vice-Dale. Emplacement exact non décrit en texte par la source (captures seules) ; à préciser. Un lecteur signale qu'après le 10e, une quête annexe peut bloquer les suivants (non vérifié).",
+   "note_en": "Coloured ground utility marking in Vice-Dale County. Exact spot not described in text by the source (screenshots only); to be refined. A reader reports a side quest after the 10th may block the rest (unverified).",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "wainK-108",
+   "couche": "wainK",
+   "x": null,
+   "y": null,
+   "region": "vice-city",
+   "fr": "Marquage No Flusher n°15",
+   "en": "No Flusher Tag #15",
+   "statut": "a_confirmer",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-no-flusher-tag-utility-markings-locations/"
+   ],
+   "note_fr": "Marquage au sol coloré (repérage de réseaux) dans le comté de Vice-Dale. Emplacement exact non décrit en texte par la source (captures seules) ; à préciser. Un lecteur signale qu'après le 10e, une quête annexe peut bloquer les suivants (non vérifié).",
+   "note_en": "Coloured ground utility marking in Vice-Dale County. Exact spot not described in text by the source (screenshots only); to be refined. A reader reports a side quest after the 10th may block the rest (unverified).",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "courses-01",
+   "couche": "courses",
+   "x": null,
+   "y": null,
+   "region": "vice-city",
+   "fr": "Hit 'N Run VC (9 courses de rue)",
+   "en": "Hit 'N Run VC (9 street races)",
+   "statut": "confirme",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-unique-race-locations/",
+    "https://gta.wiki/w/Unique_Races"
+   ],
+   "note_fr": "Circuits de rue à Vice City (Salton, La Perle, Ocean Beach, Gloriana Key). Débloqués après la mission optionnelle « Join a Street Race » (groupe de discussion Dre'Quan/Manual, chapitre 3).",
+   "note_en": "Street races around Vice City (Salton, La Perle, Ocean Beach, Gloriana Key). Unlocked by the optional mission \"Join a Street Race\" (Dre'Quan/Manual group chat, Chapter 3).",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "courses-02",
+   "couche": "courses",
+   "x": null,
+   "y": null,
+   "region": null,
+   "fr": "Animal Crackers (8 courses)",
+   "en": "Animal Crackers (8 races)",
+   "statut": "a_confirmer",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-unique-race-locations/",
+    "https://gta.wiki/w/Unique_Races"
+   ],
+   "note_fr": "Courses en pleine campagne autour de Grayson, Redshaw's, Ranchers et Big Pine (2 chacun). Condition de déblocage non précisée.",
+   "note_en": "Countryside races around Grayson, Redshaw's, Ranchers and Big Pine (2 each). Unlock condition not stated.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "courses-03",
+   "couche": "courses",
+   "x": null,
+   "y": null,
+   "region": "port-gellhorn",
+   "fr": "Gellhorn International Raceway (11 courses)",
+   "en": "Gellhorn International Raceway (11 races)",
+   "statut": "confirme",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-unique-race-locations/",
+    "https://gta.wiki/w/Unique_Races"
+   ],
+   "note_fr": "Circuit au sud de Port Gellhorn. Lancez « Gellhorn Raceway – Introduction », puis la série « Keep it PG » pour débloquer la suite.",
+   "note_en": "Track south of Port Gellhorn. Play \"Gellhorn Raceway - Introduction\", then the \"Keep it PG\" series to unlock the rest.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "courses-04",
+   "couche": "courses",
+   "x": null,
+   "y": null,
+   "region": null,
+   "fr": "Boone Speedway (2 courses d'élimination)",
+   "en": "Boone Speedway (2 elimination races)",
+   "statut": "a_confirmer",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-unique-race-locations/",
+    "https://gta.wiki/w/Unique_Races"
+   ],
+   "note_fr": "Circuit dans le coin sud-ouest de Hamlet. Déblocage non précisé.",
+   "note_en": "Track in the south-west corner of Hamlet. Unlock not stated.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "courses-05",
+   "couche": "courses",
+   "x": null,
+   "y": null,
+   "region": "ambrosia",
+   "fr": "Ambrosia Raceway (2 courses de démolition)",
+   "en": "Ambrosia Raceway (2 demolition races)",
+   "statut": "confirme",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-unique-race-locations/",
+    "https://gta.wiki/w/Unique_Races"
+   ],
+   "note_fr": "Circuit au nord d'Ambrosia, marqué sur la carte à l'approche.",
+   "note_en": "Track north of Ambrosia, marked on the map when you approach.",
+   "maj": "2026-12-23"
+  },
+  {
+   "id": "courses-06",
+   "couche": "courses",
+   "x": null,
+   "y": null,
+   "region": "ambrosia",
+   "fr": "Thrillbilly Mud Club (8 courses de terre/ovale)",
+   "en": "Thrillbilly Mud Club (8 dirt/oval races)",
+   "statut": "a_confirmer",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-unique-race-locations/",
+    "https://gta.wiki/w/Unique_Races"
+   ],
+   "note_fr": "Nord du comté de Kelly. Chapitre 2, via la quête optionnelle de Billy « Thrillbillies (Check Out the Mud Club) ». 6 courses de terre, 2 ovales.",
+   "note_en": "North Kelly County. Chapter 2, via Billy's optional questline \"Thrillbillies (Check Out the Mud Club)\". 6 dirt, 2 oval races.",
+   "maj": "2026-12-23"
   }
  ],
  "fond_officiel": "assets/img/carte/leonida-officielle.webp",
