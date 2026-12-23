@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-23T03:07:24+00:00",
+ "maj": "2026-12-23T03:27:39+00:00",
  "articles": [
   {
    "gn": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQalc2bGpOemFVeF81MmU0VGZkX3Nmb0dERzAza0dYMXdHU184VmpqdWpLcG5VNmNSdFFyaWJnMlJxQWxkcDdMa0F6QjRVT041RUEtX1NCc0daLTFvX1ZFazhvTEhKS05ySm1ZcGFUWllJNDlqZEcwbmRhVnhXRURMYjRlcEE1VVlOZFlvNGZwVmlPeEp6YUlGamc2dGx0X1BQN3FjWVkwejhvUEhJLVJxSmxvVHZ3TDE2a0tZYWFGb0E3WWE3MXN6NUJJVjJCUVRCSFhIRkxXUXNhWEZMYlM4QkQxWjNiNnNPRkhnd3FjTWVkYXJZY1FRVFF2a01yZ0lsLWc?oc=5",
@@ -35,7 +35,8 @@
    "img": "https://shattered.io/wp-content/uploads/2026/12/gta-6-online-crossplay-leak-12-co-op-configurations-tex2-denial-dec-23-img13.webp",
    "chapeau": "A GTA 6 Online leak claims PS5 and Xbox crossplay, Gold Bars and 12 co-op setups. Rockstar dataminer Tex2 calls it BS. Here is what holds up.",
    "txt": "Image: Rockstar Games A GTA 6 Online leak claiming PS5 and Xbox Series X|S crossplay spread across gaming sites on December 23, 2026, and one of the people best placed to judge it has already waved it off. Games.gg reported the alleged datamine , which also lists a friends-only crossplay setting, Gold Bars, 12 co-op mission configurations and subscription or monetization features. Rockstar Games has not officially detailed an online mode for Grand Theft Auto VI, so nothing in that list counts as confirmed.\nThe pushback came fast. Rockstar dataminer Tex2 called the leak “BS” and said, “There are no config files, no Shark Cards, and no gold bars.” That is an on-record denial from someone who digs through Rockstar files for a living, and it changes how the whole story should be read.\nWe touched this rumor on December 20 in our report on the GTA 6 crossplay datamine and its missing Rockstar confirmation . This piece goes further. It lays out each claim, weighs it against the denial, explains the Microsoft development-tool theory, and spells out the catch that makes crossplay harder than a single line in a file.\nGoogle · Preferred Sources Don't miss new tech stories on Google\nAdd Shattered once in the Google app and our stories show up in your news suggestions.\nThe core claim is simple. An alleged datamine says Grand Theft Auto VI will let PlayStation 5 and Xbox Series X|S players share the same online sessions. VICE ran the story under a headline that stressed the rumored and alleged nature of the material , and that framing is the right one. Nobody has verified where the files came from or whether they reflect anything Rockstar plans to ship.\nAround that headline claim sit four more. The leak reportedly points to a friends-only crossplay setting, which would let players keep console tribes separate if they prefer. It lists Gold Bars, a premium currency that would sit alongside the Shark Cards familiar from GTA Online. It describes 12 co-op mission configurations. And it hints at subscription or monetization features, a thread Notebookcheck highlighted in its own coverage .\nSeveral outlets picked the story up, including HotHardware, Around Prague, ScreenRant, Yahoo Tech, GameGPU and Gizbot. That spread explains the search spike. It does not add evidence. Many sites repeating one unverified post still leaves one unverified post.\nTex2 did not hedge. By the account of the coverage, the dataminer said the files in question contain no relevant configuration files, no Shark Cards and no Gold Bars. The quoted line is blunt: “There are no config files, no Shark Cards, and no gold bars.” Tex2 also labeled the whole leak “BS.”\nThat matters for two reasons. First, the denial targets the specific items that made the leak sound credible. A premium currency name and a count of co-op setups feel concrete, and concrete details persuade readers. If those items do not exist in the files, the persuasive layer falls away. Second, a public denial from a Rockstar-focused dataminer invites other file-diggers to check the claim, which raises the cost of being wrong.\nStill, a denial is not a confirmation of the opposite. Tex2 says the evidence is missing from the files examined. That does not prove Rockstar has no crossplay plans, since a studio can build features that never show up in a particular build. It proves only that this leak, as presented, fails the test its authors set for themselves.\nGizbot captured the mood well. Its write-up of the leak carried the framing that not everyone is convinced , which is about as measured as a headline gets while still chasing the click.\nThe most interesting part of the pushback is the alternative explanation. Coverage of Tex2’s reply says the strings people read as crossplay evidence, such as CrossNetworkFriend and MatchmakingService , belong to Microsoft’s Xbox Game Development Kit, or GDK. If that is right, the strings ship inside many Xbox titles because the toolkit includes them, whether or not the game uses them. The fact sheet for this story carries the same caution: the alleged crossplay references may be standard Microsoft development-tool components rather than evidence of a game feature, and that reading is itself unconfirmed.\nA datamine pulls strings, file names and flags out of a build or patch. It can reveal that an asset exists. It cannot say whether the studio will use that asset, whether a feature is switched on, or whether it survives to release. Reading intent into a file name is guessw",
-   "pub": "2026-12-23T02:49:35+00:00"
+   "pub": "2026-12-23T02:49:35+00:00",
+   "cyberleek": true
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeTRhUWZ4Z3A4YjkwbUk0QVh3eV9lWDZsdnlVM2VhRl9mYzNFbVlUUXJCMzI3bmpSOTNrY2c4RlJMdWV2M3FMZFlES2dYQUJoUmRQOHM2MEtCQlhQdDUxVW1vR21TZUFTY3dyeGZENDlZN3lUVnBtV0hlZHl5TzJ4S2dzUkl1bnRYQzFrelg2eWJoUEJfWWtvWk9fNnNodTZu?oc=5",
@@ -55,7 +56,7 @@
    "d": "2026-12-23T02:13:29+00:00",
    "lang": "en",
    "t": "Is Liberty City coming to GTA 6? Rockstar hasn't said, but players found a hidden district",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWElNc19wd0dvY3VCUWMzbnh4WXhrYUR4N09DUjA1TVp5RnVIZjR6dEdCQ2ZQM2FHTXRsOHhJRnFMeW5tT0lLWnpiYVhUWTE2OFhkc0FKZmJFS0IwRHRTTjlfaVZBaFN3ZWJYbjZTdWtZUERnenp1eXcyYjhCeExrUTlPWDdBaHA5elA2RFdSamdOOEtGX0lBeVFGaVZCWkpfcU02Mk03NkJ3cUd6R3lyY0h3UmdJemtMWmhmaWk4cEVzME0?oc=5",
@@ -63,7 +64,7 @@
    "d": "2026-12-23T01:29:38+00:00",
    "lang": "fr",
    "t": "Le portage amateur de GTA 6 VODKA a dépassé les 40 FPS en 4K avant d'être à nouveau interdit par Take-Two.",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "HTTP Error 429: Too Many Requests"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZT2JQOHVGVkZKUFVkNFUzREtyQzVzakRRam01STNSUzVEMVNuMmw2VDB4NVBjejBtUTZEbjE5ZnQyQW1yUXZmYW1nOE9RcHRGQ0JPdXY2Y1NHVlZCQlloUnM3R21Hd0ZBS3U1YTBYVElsd3g1VFZ2UUNEM3ZHQQ?oc=5",
@@ -71,7 +72,7 @@
    "d": "2026-12-23T01:28:24+00:00",
    "lang": "en",
    "t": "GTA 6 ghost cats and pet cemetery Easter egg guide",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRk9nOXAtbU13d3poa0hKWW9iRUdQZTNLY3RpZkRmYTM5SzgtdDZUM2o0Qk9TaTRsd1g3ZDJUdkFrZUJqM1FiNWNNOWJRb1gyejRvODA0SjhXTlJlMUQwaEMtM2s5dk0zb24taks3ZGFtYlZEVVphRUVhMUFFVmFHY3FVdU94V253WVNDdVFCMEJBNHNQVjJ3TEVTODBvc3pOelZQRy1xTjluMXlKSnJSY0VFTG9kbk9GVEE?oc=5",
@@ -79,7 +80,7 @@
    "d": "2026-12-23T01:06:58+00:00",
    "lang": "en",
    "t": "Is GTA 6 getting five new story chapters in January? Rockstar hasn't announced any expansion",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5LTFp4WjUzRzhETXB3bzQzUHpRdV9kcFR6Q19ibHlFWmliNzB3MjFMWl91aEZ3RWhNSGNpYUpmOUx5VUlsbGE5RGhwd0ZGVGNsMWgtbU9yQThJNS1CZlNuYktB?oc=5",
@@ -155,16 +156,28 @@
    "pub": "2026-12-23T00:00:15Z"
   },
   {
+   "gn": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbklydDJXamJfUkpTbjliOVJvUUZQNzR5alpXQy0wbnVSQkNic1BmZTNEZWtILWY4cDRnQ29TbUhUSW1ZWTV3YmhlSzRSdF9JSmtNTkVRcXlMQmlOVWhxclFCNnZFQmhyRmlITVMydHdnX1NhZ3dyTFRycW5LVEdaQWpsVkt3Ul9SN2MtajJPTWFncnU5cDY2QUgwb1hXZUZFS1RNRFJ6c0UxUmRKSlFtaVNSRnNIblg1R1V3ZnE1UFM2VjZV?oc=5",
+   "s": "Notebookcheck",
+   "d": "2026-12-22T23:41:00+00:00",
+   "lang": "en",
+   "t": "Take-Two DMCAs popular Vodka GTA 6 PC port and 2,441 GitHub repos in new takedown",
+   "erreur": "429 : passage suivant"
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNWlZdjN5YUJIeWtHQ1ZuQU1nLU5fWmE0Skp3ZHBtNUhPTmR5eW81R0licVVFSlUwY0xnTkpOQmkzV2xvZzBpWkZIMGxWakVnUUNIa0k5bjY5LW9yUXhZeU9EY0FvNExIbWpkSWdwNXZ4QlhlR1E3VjZqenN1WnZnQWJTbEM5cFJmR1ZCSGZZUVRCVVhpLXJQSndVUk9XdDFWVERVVVF2WTZfeUFSR2x3MTl3QVJjM2lVYl8wUWNfemNFTUdYWHF3a3hpQ05CV1FreUdsMUxR?oc=5",
+   "s": "Inven Global",
+   "d": "2026-12-22T23:08:16+00:00",
+   "lang": "en",
+   "t": "GTA 6's Lucia actress drops first look at Travis Scott's \"Burn This Shit Down\" video, out December 23",
+   "erreur": "429 : passage suivant"
+  },
+  {
    "gn": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVjlIdWlqZkFtRHp2TjhzR0dJLTMxNTZDSThFTWpUam9reURVRUY3TTcwVUlubW9sYmJYVEdGbHlGc0lFTm02UWR6QXVza0ZQT3QyV25YUzBfUWZKSWllTXNsNzRkb0ZlVnRmNWphWk9BT0plMGs2c2hBYlNLVk5RejFYbFh2cWsyX3A2aNIBkgFBVV95cUxPRGZuTUwwSDdaYVRTbXVnWGdyX2RTZjdvazRkQUtfN0Z5UHg3cWs0QWpvdGpzV1lmdkVFbHRaN1lYNGVja2VRaGxKM0pBLWhEY01XSm9IdktuZzFvUXJLM2Q5OVVabWhXa3RldzNKTGpGczFCaHZfMWJkT01qTURJMnV1ZjFKVU42NVFWeG5iNy1wQQ?oc=5",
    "s": "PlayStation LifeStyle",
    "d": "2026-12-22T22:47:54+00:00",
    "lang": "en",
-   "t": "GTA 6 Rumor Teases Major Expansion as Rockstar Plans More Content - PlayStation LifeStyle",
-   "u": "https://www.playstationlifestyle.net/2026/12/22/gta-6-major-expansion-rumor-rockstar",
-   "img": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/16.jpg?resize=1200,630",
-   "chapeau": "Rockstar Games may be planning to add more story chapters to Grand Theft Auto VI, if a new rumor is to be believed.",
-   "txt": "",
-   "pub": "2026-12-22T22:47:54+00:00"
+   "t": "GTA 6 Rumor Teases Major Expansion as Rockstar Plans More Content",
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcks2bUhLaEljaDBfTHNFU0ViMmJZcTkzUzNfaVRjSU5LdWg4cjJwbnE0QTNkeEFjdVlDcHF5Yzk1MXNQS1pZaEpIVU9ad29jem5xRUJrSllfT3dKMm03OUJraklNMkpUbnB4cTV5NG1Cb0RBVTQ3OHRBTHJleDNxUm0xS1hDallVQU44NEZXVVBHb0FSYjZOT0IxbVVfMGM?oc=5",
@@ -172,7 +185,7 @@
    "d": "2026-12-22T22:44:20+00:00",
    "lang": "fr",
    "t": "Le directeur général d'IO Interactive pense que le report de GTA 6 a été bénéfique pour 007 First Light",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMGxkbG9ZZXF0THdsbnM2cHFHQ2VlSXB0WmlqYzgtUy00S0tNWTdHdW1Lb2JoaUl4RVdVdVhFWk9mS2ZhS2lZaWcwTTNUN243OFJmcnBZWmNWcEUyRVR1b1FPSnVuVm15VW83SllheDA3dEgwR0VKT3ZKNk5DZ2dmbUNyNXcxWndtam5QOGR2aTBNckpjZ3pPN1k4d0otTzI4MHA3WXB3SmtwbzBCZ21SX0dvUQ?oc=5",
@@ -187,26 +200,6 @@
    "pub": "2026-12-22T22:44:04.751+00:00"
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBjSWlCMURuZkpESnpQd2Q1ZG1yV0VmY0xfeElEQ2ZvUHFjak9MbE5YV3RWWFBfbVlmR2ZBZHZlYXlGMWRRWWkyZkVzUG15VHR0UWxTU0NkempGVHQ5a1FVenpTUlNuVDlyVFFYdUVsZDRZRFlMU3A1enhWNXFOUQ?oc=5",
-   "s": "Polygon.com",
-   "d": "2026-12-22T22:30:28+00:00",
-   "lang": "en",
-   "t": "Where to find the ghost cats and the pet cemetery Easter egg in GTA 6",
-   "u": "https://www.polygon.com/gta-6-ghost-cat-pet-sematery-cemetary-easter-egg/",
-   "img": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-ghost-cat-pet-sematery-easter-egg.jpg?w=1600&h=900&fit=crop",
-   "chapeau": "It's not a bug. It's a ghost!",
-   "txt": "You might've encountered one of Grand Theft Auto 6 's ghost cats while out and about exploring Grayson and wondered what the heck it was you just witnessed. There's a lot of weird stuff happening in Grayson, but nothing that suggests a cat that vanishes in a puff of green smoke is tied to anything in particular. It is, though, as it's the start of one of GTA 6 's more well-hidden Easter eggs, a nod to Stephen King's novel Pet Sematary . Following the cats will lead you to, well, a pet cemetery .\nOnce you're at the pet cemetery itself, you can scan it with WAiNK to register it in your oddities collection, but there's no large rewards for doing this creepy bit, outside from a tattoo magazine and some cash.\nBelow, we'll show you where to find the ghost cats for the pet cemetery Easter egg in GTA 6 and explain what to do if the cats just aren't showing up. Bear in mind that the quest involves some graphic depictions of animal cruelty.\nThere are at least three spots around Grayson where you might run into a cat apparition and a fourth that, in our experience, seems to be bugged. They are:\nGraphic: Josh Broadwell/Polygon | Source image: Rockstar Games via Polygon When you find a ghost cat, follow it until it vanishes in a puff of smoke. It makes an eerie yowling sound when it vanishes, and after you hear that, you're good to go do something else. Time of day doesn't matter here. The cat spirits will appear at any point during the day.\nWe also heard one near the green house with strange scribbles scrawled all over it, but never saw it. Despite the match between those scribbles and the real estate office that's central to the ghost cat mystery, this extra apparition seems to have been a bug. The game didn't count it toward the total.\nYou need to find two apparitions for the mystery to progress , but the game isn't forthcoming about how this works. In our experience, you won't find another apparition on the same day. Instead, you need to either return home and sleep or visit the pet cemetery, or possibly both, for the next cat to appear. The pet cemetery is south of Grayson above a railroad tunnel, next to some burned-out trees.\nGraphic: Josh Broadwell/Polygon | Source images: Rockstar Games via Polygon The way it happened for us was that the first cat appeared, then we returned home and slept. Then the bugged apparition happened and, despite two more days passing, no other cats appeared. We slept one more time, then visited the cemetery, and then the final apparition appeared. That probably isn't the intended way for the side quest to progress, but if you find yourself getting stuck, those methods should see you right.\nAnyway, after you find the second apparition, head to the real estate office in central Grayson, the unit in the office strip with all the disconcerting scribblings out front. The cat is sitting in front of it, and he won't run off this time. If you don't want to see some pretty icky scenes involving dead animals, you may want to skip this Easter egg or at least have someone else do this part for you.\nGraphic: Josh Broadwell/Polygon | Source images: Rockstar Games via Polygon Inside is a notepad detailing the local real estate agent's problems gentrifying Grayson, some cash , and a magazine you can scan to unlock the zombie deer tattoo for Jason . Leave the office. The cat runs on ahead, and you should follow him. He'll take you up the hill to the pet cemetery and vanish. If you're having trouble keeping up, activate focus mode and press Triangle on PlayStation 5 or Y on your Xbox controller to track the cat. You'll see a wisp of smoke indicating the path he took.\nReturn to the cemetery after 8:30 p.m ., and you'll see all the candles are lit except one. Light it to finish this quest.\nIf you're just getting started in GTA 6 , we have plenty of guides to help you live the high life in Leonida. Check out our GTA 6 beginner guide to get a grasp of the basics and our tips for what to do first , recommendations for the best ways to make money fast , and an explainer for how to keep stolen weapons and cars to make the most of your free time.\nOur selection of GTA 6 guides includes help for things like how to steal the Phoenix in \"Unwanted Attention\" and whether you should defuse Mandy , too. There's a set of explainers for GTA 6 's more open-ended side activities, like how to rob the Exotic Animal Front and where to find tree effigies for the Skunk Ape mission , and we've got all the GTA 6 cheat codes . You'll have t",
-   "pub": "2026-12-22T22:30:28Z"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMmxfTlY1V0xCYlNaalBMUzRoOVctQlRkZVdRa1pBVFVXdUpieGd2MkFLVmxuM2Z5YmpHcmNJTVp0Ri1wMmVZZ0JPOWdSYnZJSF80MmI3VFVqbmR0VC1XcXJCN1MtMTNoMGg3azhSd1otWnQ4YnVDRlpwU1lvZENTc0pZS2lFeGthRC14TDNXd3FSSHh2YmxFbTZ5Z1Yzc3RHd09RX2dEMF95WUc2TS1VZHJ5a1FQaC1NUGk0MkVwSFREM3Rr?oc=5",
-   "s": "Forbes",
-   "d": "2026-12-22T22:09:54+00:00",
-   "lang": "en",
-   "t": "Rockstar Explains the Reason There Is No GTA 6 Postgame",
-   "erreur": "HTTP Error 403: Forbidden"
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVU1XbnFMcTVlOEhpOU1zSkl2NllkbFRjTFFQczhvX0FtaWRCcl96MTloaGZEa05BUHBWNEluZHk2RDlIamJJR3lDYUJmalZ1cjRib254SkVvSGFxX09NMFFBZUlJV2RHbjBWbUgyOUM4NzIwLWFUQ0ZjbkR3MlltS0NZcXdTWGFwMGFqcG9DUXJJWUlFbkFqSlZFVnlpNG8?oc=5",
    "s": "DL GAMING",
    "d": "2026-12-22T22:05:00+00:00",
@@ -217,14 +210,6 @@
    "chapeau": "...",
    "txt": "= 768 px (123web 14/12/2026) --> GTA 6 : Manni L. Perez est la star du prochain clip de Travis Scott 22-12-2026 23:05 DL GAMING\nLa communauté Grand Theft Auto VI a eu droit à une belle surprise ce mardi 22 décembre 2026 : Travis Scott a partagé un premier teaser vidéo annonçant la sortie, dès demain mercredi 23 décembre 2026 , du clip officiel de son titre « BURN THIS SHIT DOWN » , mettant en vedette Manni L. Perez , l'actrice qui incarne Lucia dans le futur jeu de Rockstar Games.\nVoir cette publication sur Instagram Une publication partagée par Manni L. Perez (@mannilperez)\nDévoilé ce soir via un premier teaser vidéo d'une minute dix partagé sur les réseaux sociaux, ce clip réunit deux figures majeures de la scène musicale et vidéoludique :\nTravis Scott dévoilera demain, mercredi 23 décembre 2026 , le clip vidéo officiel de « BURN THIS SHIT DOWN » réalisé par Gabriel Moses avec Manni L. Perez , l'actrice de Lucia dans GTA 6 , dont un premier teaser est déjà en ligne ce soir.\nÀ lire aussi : Jump Festa 2027 : toutes les annonces du Jour 1 en direct\nÀ lire aussi : Jump Festa 2027 : toutes les annonces du Jour 2 en direct\nÀ lire aussi : One Piece débarque chez Quick avec 7 surprises exclusives dans les Magic Box et Fun Box",
    "pub": ""
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeXJDbDUxckVjQ2N3UlV4QnVXTGxxeV9FTHJ4N1VEcUVhNDk5TFJ1Nk8xemxVbU5CVXIxaEJVSGo1RWtfVHlRaTJQejNGeFN3OWpqVDFoRUZjT2UtU2d0VXFJQzM2cXczWURZZEd2MUFoY0paLXhrYWthOTZvaVF0dHJzU3JjWDY0c0dyYkhvYWZ6X0FBclBPT3dOcVVQeWRaWklySkVmbG55TndfNFE?oc=5",
-   "s": "JeuxVideo.com",
-   "d": "2026-12-22T22:01:56+00:00",
-   "lang": "fr",
-   "t": "Les enfants de maternelle jouent à GTA 6 : le directeur compte sévir",
-   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOMFFqUHJua0s1Y2N5OEQzM1FoTktmRUZrRlZXNXRQTE9iczBORXJxTEp2bThBdm9EVkc5Z0xtOGVKYnpXWHplQlI3aVpqX3dIWkFIZVNZU2g0dnZjeVVsX01MaktuZjZwcVZMQV8tZlFlc1VBU0ZiTmpKZlpFZnV6ajRrUGhKa0daNUJWbWR1SG1SR2ZQTEJXdEJQblJKTk5FbjhCTnRmN0xEbmxVRElnT0VyYmtYVEpscFMxMWR4eURuQTUySk5nYWl2eVlyTks4XzFfbWk2TW1vaDR4cDZiSDNzVnlKU19nbFVrWG1yVWZJbnlZUmtNdQ?oc=5",
@@ -244,7 +229,7 @@
    "d": "2026-12-22T20:39:58+00:00",
    "lang": "fr",
    "t": "GTA 6 a donné un nouvel élan à toute l’industrie du jeu vidéo, selon le créateur de BioShock",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSnIybTBHaHREMG1yNVg3bm5KZXgzSjQ1ZDlQa3h6OWNRQTd2S2xCQVJYazZEQ0JlNHlSOVpWYXVUWG5YUDRubkUtT25FWDRwSV9CYUpCczU0MjF3eF9hb2R3dFdld3plVFJvUFVOSTludWJMYkROaVBoLUNRTWZpanI5ZkptUFhOVDR2ZXZ4UTRRbERfenNDbHpOYm5Rdw?oc=5",
@@ -252,7 +237,15 @@
    "d": "2026-12-22T20:25:29+00:00",
    "lang": "fr",
    "t": "Un moddeur a ajouté le fils de Jason et Lucia à GTA 6 en tant que troisième personnage.",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYXVoSEl5TkluUWhzNUVJRXpESVo1TDY5TzhCc0t2ZzFnb2NmR1B2Qy1JZnMwRThGRnB6OUR1TkxwTS1SWUhUdk1tS2E0Ti0xM0RHaUxZNE5uVXJJR24zT3JPMGY0TG04clN5NFhCOVBVQmx1a0g5OXh5dGF6VWhESGlZdURmM0ZKbEcxakpzMjBxN1FSVHNFMVJvMVN5LWJHbWZiTjFBaGplNlY5MU1lZy1BUllUdWVabGFjelJpMFNvdVlkb1BIQmxFdkJyVGdiNW9PUk9wOGxHbTA3cl8w?oc=5",
+   "s": "JeuxVideo.com",
+   "d": "2026-12-22T20:24:40+00:00",
+   "lang": "fr",
+   "t": "GTA 6 : 1 mois après sa sortie record, seuls 11 % des joueurs ont fini l'histoire, et voici ce qui les bloque",
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOa0tSdldMeFRCUjZtOTNzeDhRQUVtOHBORzB3bHd6Ym5tSTFpVkRLQnJCZk9LVmlfTmphcXRwNUFVNWZXdHBDWWgyc1VNQmhhOGdtNnVibVFWVE01NEtpOGN3ZTNXTkxzRW84dW0tdW5HVnNFbElqeWFJX2tHb1luTWZFVEd6YnJ5S2tuV3MtRHRReEtpVmttMWpOZVpiaE1YREZLcnRuRldSVFVyT0Q0SUNoeG5lNHRibDFKZUJyby1mbHo0RjBhOG9Ec1lhUFpQNjF2amlNeGlaMFc5TWdldg?oc=5",
@@ -260,19 +253,15 @@
    "d": "2026-12-22T20:20:08+00:00",
    "lang": "fr",
    "t": "La mise à jour stable VODKA v0.9.0 pour GTA 6 sur PC a réduit la variance du taux d'images de 91 % et a fixé le seuil de VRAM à 8 Go.",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWExXZ0VDbThJeTdVeHJFU1NORDRMM0JlNklFTlB1WTRQeW1vYnhEMllJNGI2cHVucnNpRGtKY0Jnd3N4NmxuT1RtZGQtWTE5ek9HeTY4LWxoTFY5b3QzYWZUa1o5cHpMd2FZb01pOHFkRDNEbS1lMDhSSHdUa2tPdDVQSkdQVHE4Z1o4V2RhdzVZY1k3eVZyVkEwM1VWSDF1SHRyVHVTSzl2b2Y4cUE1aHE5SXlPV1g2amQxeHFJdjdzZjdmUFVBZmlUVEZOa0RfcDY2bTkwVVk?oc=5",
    "s": "Courrier international",
    "d": "2026-12-22T19:43:13+00:00",
    "lang": "fr",
-   "t": "Client Challenge",
-   "u": "https://www.courrierinternational.com/article/top-2026-les-cinq-meilleurs-jeux-video-d-action-et-de-rpg-de-l-annee-en-dehors-de-gta-vi_294297",
-   "img": "",
-   "chapeau": "",
-   "txt": "",
-   "pub": ""
+   "t": "Top 2026. Les cinq meilleurs jeux vidéo d’action et de RPG de l’année, en dehors de “GTA VI”",
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaFExMUV0eTNDM1kwNkFjc1piNXZJWlR3VTJRZk44THBVbHZPTEw2UzBxRTFOOVl6WlRfMGNZYWI0VUltSXpHSUtieS1FdkF4RmJoLUpRVjNWSm80U2l0cUFkZERFLS1aYzVUYjlmSUIweEd1Y3JiMkV1V0RWWEZPYW5kSzhuWFZCWHpOM09WT3RaRUpoYy1GNmNscjJOU3M?oc=5",
@@ -292,7 +281,7 @@
    "d": "2026-12-22T19:35:39+00:00",
    "lang": "fr",
    "t": "Des joueurs ont comparé les performances de GTA 6 sur différentes cartes graphiques. Radeon RX 7800 XT и Radeon RX 9070 XT",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvRGdhNWVEYkotOUp0ekVNbXNreV93Y3dkdEdBQjZDRmVoZzl2S1YwX1pPSVZSUjNxUjhRMGl1NmtxQTBhMEF0S0xGdWlBVVhmc1RlZzBROTVhSTVIdnJrTVlNdFNFVWdkQXJV?oc=5",
@@ -300,11 +289,7 @@
    "d": "2026-12-22T19:14:00+00:00",
    "lang": "fr",
    "t": "En Floride, un fan de GTA VI tente de voler un pick-up et finit tasé par la police",
-   "u": "https://fr.motor1.com/news/819709/rodeo-gta-vi-floride-loi/",
-   "img": "",
-   "chapeau": "",
-   "txt": "",
-   "pub": ""
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWHNfMHUtODdldDBJYjlUR3FSRjZielJKQWZ5S3E5SGFnYWgzaVpEcDhEMmZOa3psaUpoOF9ybjViTkRFVzY5bkxDekc3UXJBeHBraWg1c29pXzlZVlFmeEZ3cmVqVktUUEJnRmVEYU5QczdvUUJEUWxGNjJpRXlSNkFCN2tLNk5JNUE?oc=5",
@@ -350,7 +335,7 @@
    "d": "2026-12-22T17:35:00+00:00",
    "lang": "en",
    "t": "GTA 6 Online Leak Sparks PS5 And Xbox Crossplay Hype But There's A Catch",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -424,7 +409,7 @@
    "d": "2026-12-21T19:24:11+00:00",
    "lang": "en",
    "t": "GTA 6: Online Multiplayer Leaks Officially Debunked",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -576,7 +561,7 @@
    "d": "2026-12-21T07:15:00+00:00",
    "lang": "en",
    "t": "GTA 6 Online Leak: Cross-play, co-op missions, and premium currency explained",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -624,7 +609,7 @@
    "d": "2026-12-20T20:24:31+00:00",
    "lang": "fr",
    "t": "Une nouvelle fuite révèle des détails sur GTA 6 Online: cross-play, Gold Bars, gameplay et plus encore",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -750,7 +735,7 @@
    "d": "2026-12-10T08:00:00+00:00",
    "lang": "en",
    "t": "Grand Theft Torrent: First Days of the GTA 6 Leak",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -759,7 +744,7 @@
    "d": "2026-12-10T08:00:00+00:00",
    "lang": "en",
    "t": "GTA VI Release Sparks a New Wave of Malware",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -807,7 +792,7 @@
    "d": "2026-11-25T08:00:00+00:00",
    "lang": "fr",
    "t": "GTA 6 sur PC : la version pirate baisse les voiles",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   }
  ]
