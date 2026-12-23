@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-23T10:12:29+01:00",
+  "updated_at": "2026-12-23T12:12:23+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -10844,6 +10844,11 @@
       "at": "2026-12-23T10:12:29+01:00",
       "label": "Passage complet (étapes 1 à 7), Claude Haiku",
       "summary": "0 sujet ajouté. data/x_alertes.json toujours vide (posts : [], maj 05/12/2026 16:02 UTC) : aucune matière X à qualifier, relevé horaire interrompu depuis plus de 2 semaines. data/presse.json (70 articles, jusqu'au 23/12 08:48) : articles de presse sans publication sociale d'origine vérifiable avec métriques, donc rien retenu. Aucun doublon, aucun post X ni message à un tiers."
+    },
+    {
+      "at": "2026-12-23T12:12:23+01:00",
+      "label": "Passage complet (étapes 1 à 7), Claude Haiku",
+      "summary": "0 sujet ajouté. data/x_alertes.json toujours vide (posts : [], maj 05/12/2026 16:02 UTC) : aucune matière X à qualifier. data/presse.json (70 articles) : aucune publication sociale d'origine (x.com, TikTok, Instagram, YouTube) citée, donc rien retenu. Aucun doublon, aucun post X ni message à un tiers."
     }
   ],
   "coverage": {
