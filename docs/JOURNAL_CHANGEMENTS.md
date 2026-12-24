@@ -73,4 +73,4 @@
 - tools/traduire.py : 21 noms de plus figés.
 - Noms propres, rattrapage : 1 690 textes traduits avant l'ajout des noms figés (916 étapes de soluce, 694 textes de la Bible, quelques textes de trophées, triches et coffres) avaient un nom déformé ou transcrit (« Key Lento », Donnie, Kingfishers, Hamlet…). Retirés puis retraduits avec la protection : les noms restent en caractères latins, comme partout sur le site.
 - Même défaut pour la ponctuation chinoise et japonaise (« Shirley 、 Jason ») : nettoyer() retire aussi l'espace avant 、 。 ， ！ ？ ； ） ： ; corrigé dans 425 textes i18n, 73 champs d'articles.json et 4 154 pages d'articles en ja, zh et tw (21 537 espaces).
-  Puis les espaces entre une ponctuation CJK et le nom figé suivant (« 、 Jason ») : 371 textes i18n, 149 champs, 4 103 pages.
+  Puis les espaces entre une ponctuation CJK et le nom figé suivant (« 、 Jason ») : 1 235 textes i18n, 285 champs d'articles.json, 4 250 pages (le premier essai ratait les noms suivis d'un caractère japonais).
