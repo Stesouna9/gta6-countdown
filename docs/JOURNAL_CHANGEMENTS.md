@@ -74,3 +74,6 @@
 - Noms propres, rattrapage : 1 690 textes traduits avant l'ajout des noms figés (916 étapes de soluce, 694 textes de la Bible, quelques textes de trophées, triches et coffres) avaient un nom déformé ou transcrit (« Key Lento », Donnie, Kingfishers, Hamlet…). Retirés puis retraduits avec la protection : les noms restent en caractères latins, comme partout sur le site.
 - Même défaut pour la ponctuation chinoise et japonaise (« Shirley 、 Jason ») : nettoyer() retire aussi l'espace avant 、 。 ， ！ ？ ； ） ： ; corrigé dans 425 textes i18n, 73 champs d'articles.json et 4 154 pages d'articles en ja, zh et tw (21 537 espaces).
   Puis les espaces entre une ponctuation CJK et le nom figé suivant (« 、 Jason ») : 1 235 textes i18n, 285 champs d'articles.json, 4 250 pages (le premier essai ratait les noms suivis d'un caractère japonais).
+
+## 24/12/2026 (vague 18 : Bible 106 → 114 fiches)
+- Véhicules (4) : motos, tout-terrain et variantes All-Terrain, voitures classiques et muscle cars, vélos. Armes (4) : armes de mêlée, fusils de précision, armes de poing, lanceurs et grenades. Modèles, prix et lieux vérifiés sur deux sources ; relecture de style (plus de références aux listes sources). 30 noms de modèles figés pour la traduction.
