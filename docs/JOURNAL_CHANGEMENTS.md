@@ -18,3 +18,11 @@
 - Les 41 corrections de faits faites en français le 23/12 (décomptes de jours, préchargement du 10/11, sources mal attribuées…) sont reportées dans les 16 traductions : 594 pages <langue>/journal/<id>.html corrigées (656 passages), plus l'article Vintage Vice City dans data/articles.json. 14 traductions étaient déjà justes ; 48 passages introuvables ou hors du paragraphe visé, laissés tels quels.
 - Méthode : paragraphe aligné sur le français, passage exact rendu par un agent, remplacé seulement dans ce paragraphe et dans les reprises de la même phrase (description, données structurées), jamais ailleurs dans la page.
 - Les 22 incohérences non corrigées en français (vérification externe nécessaire) ne sont pas reportées.
+
+## 24/12/2026 (vague 5 : Bible 46 → 81 fiches)
+- 35 fiches ajoutées, rédigées puis vérifiées source par source (spoilers retirés : trahisons, morts, fin), puis relues pour le style :
+  - personnages (18) : Andrea, Giorgio Gallo, Valentina, Gustavo Herrera, Andrés de León, Aldo Méndez, Yasmani Cabrera, Abe Gonzalez, Vicki, Yago, Karim, Nate Bozer, Kyle McKittrick, Donnie, Shirley, Billy (Thrillbilly Mud Club), Wyman, Pilot Pete ;
+  - lieux (7) : Ocean Beach, Hamlet, Key Lento, Stockyard, aéroport VCIA, La Perle, Little Cuba ;
+  - jeu (10) : trophées, animaux/chasse/pêche, santé et compétences, mises à jour, état de GTA Online, boutiques de vêtements, coiffeurs et tatoueurs, Pay'n'Spray et tuning, restaurants et supérettes, banques/BuckMe/distributeurs.
+- Images : aucune fiche de personnage n'utilise le portrait d'un autre personnage ; décor Rockstar ou image d'un article lié.
+- bb_md (description de la page Bible) élargie aux quartiers, commerces et trophées.
