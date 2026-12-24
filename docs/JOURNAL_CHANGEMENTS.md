@@ -26,3 +26,7 @@
   - jeu (10) : trophées, animaux/chasse/pêche, santé et compétences, mises à jour, état de GTA Online, boutiques de vêtements, coiffeurs et tatoueurs, Pay'n'Spray et tuning, restaurants et supérettes, banques/BuckMe/distributeurs.
 - Images : aucune fiche de personnage n'utilise le portrait d'un autre personnage ; décor Rockstar ou image d'un article lié.
 - bb_md (description de la page Bible) élargie aux quartiers, commerces et trophées.
+
+## 24/12/2026 (vague 6 : journal ancien)
+- Maillage : les 15 articles de 2022 n'avaient aucun lien interne. Chacun reçoit un « À lire aussi » (format jr-aussi) vers l'article le plus proche par le sujet ou par la date (ex. fuite de septembre 2022 → intrusion confirmée → arrestation → procès de 2023), dans les 17 langues (255 pages), titre repris du h1 de la page cible.
+- Incohérences en suspens : les 22 cas laissés le 23/12 faute de vérification externe sont tranchés avec une source lue (Dexerto, GamesRadar, Variety, TechPowerUp, Irish News, Beebom, Poynter…). 17 corrigés en français (préchargement avancé au 10/11 déjà connu au 5-8/11, GTA Online non annoncé, Ultimate en numérique seulement, Charlie Kinloch au masculin, Emberville avant la sortie, deux états de recherche, 74 % PS5…), puis reportés dans les 16 traductions (222 passages, 207 pages ; tournures corrigées à la main en en/pt/id/vi pour Selfridges). 5 gardés tels quels car justes à la date de l'article (Poynter 17 millions, poster à 0,99 $, patch de sortie, enquête Kotaku du 10/12, « plus de 170 espèces »).
