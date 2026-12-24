@@ -1,12 +1,16 @@
 {
- "maj": "2026-11-21",
+ "maj": "2026-12-24",
  "sources": [
   "https://www.vice.com/en/article/all-gta-6-safe-codes-illegal-operations/",
   "https://space4games.com/en/games-en/gta-6-safe-codes-combinations-locations/",
   "https://www.sportskeeda.com/esports/all-safe-locker-codes-gta-6",
   "https://culturedvultures.com/gta-6-all-door-codes-and-safe-combinations/",
   "https://www.videogameschronicle.com/guide/how-to-open-the-gta-6-kingpin-bowling-alley-safe/",
-  "https://beebom.com/gta-6-safe-codes/"
+  "https://beebom.com/gta-6-safe-codes/",
+  "https://www.keengamer.com/articles/guides/gta-6-all-safe-codes-and-locations/",
+  "https://www.gtaboom.com/gta-6-safe-door-garage-codes-43af",
+  "https://www.gtaboss.gg/gta-6/guides/gta-6-safe-codes",
+  "https://finalboss.io/grand-theft-auto-vi-safe-codes-locations-and-chapter-unlocks"
  ],
  "groupes": [
   {
@@ -286,6 +290,156 @@
    "ref": [
     "La Perle"
    ]
+  },
+  {
+   "g": "ops",
+   "lieu": "Thirsty Wolf Biker Hideout",
+   "qui": "Final Chapter",
+   "zone": "Est d'Ambrosia, près de Belville",
+   "ch": 5,
+   "code": "1982",
+   "fr": "Coffre du repaire Final Chapter ; année sur le drapeau noir près de la sortie arrière.",
+   "en": "Final Chapter clubhouse safe; year on the black gang flag by the back exit."
+  },
+  {
+   "g": "ops",
+   "lieu": "Watson Bay Safehouse",
+   "qui": "",
+   "zone": "Watson Bay",
+   "ch": null,
+   "code": "1819",
+   "fr": "Coffre de cuisine ; e-mail sur l'ordinateur de la cuisine.",
+   "en": "Kitchen safe; email on the kitchen computer."
+  },
+  {
+   "g": "ops",
+   "lieu": "Leonida Carrier Warehouse",
+   "qui": "",
+   "zone": "Balsero, Vice City",
+   "ch": 3,
+   "code": "9256",
+   "fr": "Coffre du bureau du fond ; e-mail sur l'ordinateur entre la salle du coffre et le garage.",
+   "en": "Back office safe; email on the computer between the safe room and garage."
+  },
+  {
+   "g": "ops",
+   "lieu": "Black Eagle Warehouse (coffre)",
+   "qui": "",
+   "zone": "Balsero, Vice City",
+   "ch": null,
+   "code": "031462",
+   "fr": "Coffre du bureau ; garder le premier zéro. Porte du bureau : 789987.",
+   "en": "Office safe; keep the leading zero. Office door: 789987."
+  },
+  {
+   "g": "ops",
+   "lieu": "Black Eagle Warehouse (porte du bureau)",
+   "qui": "",
+   "zone": "Balsero, Vice City",
+   "ch": null,
+   "code": "789987",
+   "fr": "Porte du bureau ; deux nombres sur la cible du stand.",
+   "en": "Office door; two numbers on the gun shop target."
+  },
+  {
+   "g": "libre",
+   "lieu": "Marbelle Hotel",
+   "qui": "",
+   "zone": "Crosstown, Vice City",
+   "ch": 1,
+   "code": "955214",
+   "fr": "Coffre du rez-de-chaussée ; vieille note sur le toit.",
+   "en": "Ground-floor safe; old note on the roof."
+  },
+  {
+   "g": "libre",
+   "lieu": "Laverie abandonnée",
+   "qui": "",
+   "zone": "Nord-ouest de Belville (Leonard County)",
+   "ch": null,
+   "code": "62412",
+   "fr": "Coffre mural sous la carte à collectionner ; entrer par le toit.",
+   "en": "Wall safe under the collectible card; enter via the roof."
+  },
+  {
+   "g": "libre",
+   "lieu": "Maison abandonnée",
+   "qui": "",
+   "zone": "Emerald Springs",
+   "ch": null,
+   "code": "23554",
+   "fr": "Coffre accessible par l'ouverture du toit.",
+   "en": "Safe reached through the roof opening."
+  },
+  {
+   "g": "mis",
+   "lieu": "Garage Vamos '74 (Grayson)",
+   "qui": "",
+   "zone": "Grayson",
+   "ch": 2,
+   "code": "2727",
+   "fr": "Porte du garage ; indice dans la maison/caravane voisine.",
+   "en": "Garage door; clue in the neighbouring house/trailer."
+  },
+  {
+   "g": "mis",
+   "lieu": "Garage de Raul (First Impressions)",
+   "qui": "",
+   "zone": "Waxman Island",
+   "ch": 3,
+   "code": "2404",
+   "fr": "Rideau du garage ; message de Raul.",
+   "en": "Garage shutter; Raul's message."
+  },
+  {
+   "g": "libre",
+   "lieu": "Labo Kitty Litter (garage)",
+   "qui": "",
+   "zone": "Balsero, Vice City",
+   "ch": 3,
+   "code": "1999",
+   "fr": "Garage ; panneau publicitaire à proximité.",
+   "en": "Garage; nearby billboard clue."
+  },
+  {
+   "g": "mis",
+   "lieu": "Garage de Vanessa (Del Rio Boulevard)",
+   "qui": "",
+   "zone": "La Perle, Vice City",
+   "ch": 3,
+   "code": "92665",
+   "fr": "Garage ; message de l'inconnu sur WhatUp.",
+   "en": "Garage; message from Unknown on WhatUp."
+  },
+  {
+   "g": "mis",
+   "lieu": "Garage de la maison de fête",
+   "qui": "",
+   "zone": "Key Lento",
+   "ch": null,
+   "code": "092319",
+   "fr": "Date de la photo encadrée à l'étage, mois d'abord.",
+   "en": "Date on the framed photo upstairs, month first."
+  },
+  {
+   "g": "libre",
+   "lieu": "Garage de Red Apple Orchard",
+   "qui": "",
+   "zone": "Manifest Canyon",
+   "ch": null,
+   "code": "360782",
+   "fr": "Couverture du magazine dans l'arrière-salle.",
+   "en": "Magazine cover in the back room."
+  },
+  {
+   "g": "ops",
+   "lieu": "Palmis Liquor / Cigar Import Front",
+   "qui": "",
+   "zone": "Vice City",
+   "ch": null,
+   "code": "1426",
+   "fr": "Porte de l'arrière-boutique.",
+   "en": "Back-room door."
   }
  ]
 }

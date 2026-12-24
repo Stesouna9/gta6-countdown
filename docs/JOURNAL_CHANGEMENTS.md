@@ -63,3 +63,7 @@
 ## 24/12/2026 (vague 14 : guide des trophées)
 - Les 55 trophées ont maintenant une astuce (comment et quand l'obtenir), confirmée par deux guides (PowerPyx, Push Square), affichée sous la description officielle dans les 17 langues (clés tpa_*, champ astuce_fr/astuce_en de data/trophees.json, rendu dans tools/soluce.py, style .tp-ast). Les trophées d'histoire restent sobres et floutés comme avant pour les spoilers.
 - Positive Mental Attitude n'est plus marqué « manquable » : les deux guides n'en signalent aucun.
+
+## 24/12/2026 (vague 15 : coffres et récompenses)
+- Codes des coffres : les 20 codes publiés confirmés par 3 à 5 guides (KeenGamer, GTABoom, GTABoss, FinalBoss, TheTab). 15 codes ajoutés (35 au total) après contre-vérification par un second agent : repaire du Final Chapter (1982), entrepôts Black Eagle et Leonida Carrier, hôtel Marbelle, planque de Watson Bay, garages de missions (Vamos '74, Raul, Vanessa, maison de fête)… Écartés : 5 codes qui révèlent l'intrigue de fin (bunker du président, site noir IAA, hangar d'une mission tardive), 2 codes qui varient selon la partie, 1 code à source unique. Le chapitre ne s'affiche plus quand il est inconnu ; consigne « tapez tous les chiffres » (codes de 4 à 6 chiffres).
+- Récompenses : 41 missions de plus ont leur récompense, confirmée par deux sources (121 sur 151) ; vouvoiement rétabli dans 3 d'entre elles.
