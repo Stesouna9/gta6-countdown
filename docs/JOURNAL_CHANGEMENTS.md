@@ -59,3 +59,7 @@
 
 ## 24/12/2026 (vague 13 : soluces partielles)
 - Les 26 missions dont la soluce était « partielle » (11) ou « à confirmer » (21) ont été reprises sur deux sources lues chacune (PowerPyx + VGC, Push Square, TheClick, MagicGameWorld, eGamers…) : toutes confirmées et complètes, 23 pas-à-pas allongés (de 1-4 à 3-7 étapes : récompenses, déclencheurs, étapes finales). Retraduites en 15 langues (131 étapes par langue).
+
+## 24/12/2026 (vague 14 : guide des trophées)
+- Les 55 trophées ont maintenant une astuce (comment et quand l'obtenir), confirmée par deux guides (PowerPyx, Push Square), affichée sous la description officielle dans les 17 langues (clés tpa_*, champ astuce_fr/astuce_en de data/trophees.json, rendu dans tools/soluce.py, style .tp-ast). Les trophées d'histoire restent sobres et floutés comme avant pour les spoilers.
+- Positive Mental Attitude n'est plus marqué « manquable » : les deux guides n'en signalent aucun.

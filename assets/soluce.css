@@ -457,3 +457,4 @@ body:has(.cx-map) .sl-tete+.sl-sec{padding-top:6px!important}
 .cx-pop-it{margin-top:6px}
 .cx-rac{display:flex;flex-wrap:wrap;gap:6px 14px}
 .cx-rac kbd{padding:1px 6px;border-radius:5px;border:1px solid #4a3f5c;background:#1b1426;color:#ffd23f;font:700 11px system-ui}
+.tp .tp-ast{font-size:.92rem;opacity:.85;line-height:1.5;margin-top:4px}.tp .tp-ast b{color:#ffd23f}

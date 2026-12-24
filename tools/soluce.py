@@ -242,8 +242,12 @@ def main():
         lien = f'<div class="lien"><a href="carte.html#c={t["couche"]}" data-i18n="sl_sur_carte">Sur la carte</a></div>' if t.get("couche") else ""
         rg = f'<img class="tp-ic" src="assets/img/soluce/ic/rang-{t["grade"]}.svg" alt="" width="40" height="40" loading="lazy">' if os.path.exists(f'assets/img/soluce/ic/rang-{t["grade"]}.svg') else ""
         mq = '<span class="sl-badge ko" data-i18n="sl_manquable">manquable</span>' if t.get("manquable") else ""
+        ast = ""
+        if t.get("astuce_fr"):  # 24/12/2026 : astuce sourcée (deux guides concordants)
+            ka = "tpa_" + k(t["id"]); FR[ka], EN[ka] = t["astuce_fr"], t.get("astuce_en") or t["astuce_fr"]
+            ast = f'<p class="tp-ast"><b data-i18n="sl_w_astuce">Astuce</b> : <span data-i18n="{ka}">{tx(t["astuce_fr"])}</span></p>'
         lis.append(f'<li class="tp{" spoil" if t["spoiler"] else ""}" data-id="{t["id"]}" data-cat="{t["cat"]}" data-grade="{t["grade"]}"{" data-manq=1" if t.get("manquable") else ""}{" data-max=%s" % t["max"] if t.get("max") else ""}>'
-                   f'<input type="checkbox" aria-label="{e(t["nom"])}">{rg}<div class="tp-corps"><h3>{e(t["nom"])}</h3><p class="tp-meta"><span class="gr gr-{t["grade"]}" data-i18n="sl_g_{t["grade"]}">{UI["sl_g_" + t["grade"]][0]}</span>{mq}</p><p class="tp-desc" data-i18n="{kd}">{tx(t["fr"])}</p>{cpt}{lien}</div>'
+                   f'<input type="checkbox" aria-label="{e(t["nom"])}">{rg}<div class="tp-corps"><h3>{e(t["nom"])}</h3><p class="tp-meta"><span class="gr gr-{t["grade"]}" data-i18n="sl_g_{t["grade"]}">{UI["sl_g_" + t["grade"]][0]}</span>{mq}</p><p class="tp-desc" data-i18n="{kd}">{tx(t["fr"])}</p>{ast}{cpt}{lien}</div>'
                    + ('<button type="button" class="tp-rev" data-i18n="sl_rev">Spoiler : touchez pour révéler</button>' if t["spoiler"] else "") + '</li>')
     filtres = '<button type="button" data-filtre="tout" aria-pressed="true" data-i18n="sl_tous">Tous</button>' + "".join(
         f'<button type="button" data-filtre="{c}" aria-pressed="false" data-i18n="sl_cat_{c}">{UI["sl_cat_" + c][0]}</button>' for c in cats if c != "histoire") + '<span class="sl-sep"></span>' + "".join(

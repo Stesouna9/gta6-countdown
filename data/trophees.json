@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-18",
+ "maj": "2026-12-24",
  "source": "https://psnprofiles.com/trophies/43531-grand-theft-auto-vi",
  "source2": "https://www.trueachievements.com (liste Xbox, mêmes noms)",
  "total": 55,
@@ -21,7 +21,9 @@
    "fr": "Débloquer tous les autres trophées : vous êtes une légende de Leonida.",
    "max": null,
    "couche": null,
-   "spoiler": false
+   "spoiler": false,
+   "astuce_fr": "Se débloque automatiquement une fois tous les autres trophées obtenus, tous solo (aucun trophée en ligne). Visez-le en dernier, après le 100 % en exploration libre.",
+   "astuce_en": "Unlocks automatically once every other trophy is earned, all of them single-player (no online trophies). Aim for it last, after the 100% in free roam."
   },
   {
    "id": "just-like-paradise",
@@ -32,7 +34,9 @@
    "fr": "Terminer la mission Gone Fishing.",
    "max": null,
    "couche": null,
-   "spoiler": true
+   "spoiler": true,
+   "astuce_fr": "Se débloque en terminant la mission Gone Fishing, au tout début de l'histoire.",
+   "astuce_en": "Unlocks by completing the mission Gone Fishing, at the very start of the story."
   },
   {
    "id": "paradise-lost",
@@ -43,7 +47,9 @@
    "fr": "Terminer le chapitre 1.",
    "max": null,
    "couche": null,
-   "spoiler": true
+   "spoiler": true,
+   "astuce_fr": "Se débloque en terminant le chapitre 1, juste après la mission « What's in the Bag? ».",
+   "astuce_en": "Unlocks when you finish Chapter 1, right after the mission \"What's in the Bag?\"."
   },
   {
    "id": "t-s-ass-drug-money",
@@ -54,7 +60,9 @@
    "fr": "Terminer le chapitre 2.",
    "max": null,
    "couche": null,
-   "spoiler": true
+   "spoiler": true,
+   "astuce_fr": "Se débloque en terminant le chapitre 2 (dernière mission du chapitre).",
+   "astuce_en": "Unlocks by finishing Chapter 2 (the chapter's last mission)."
   },
   {
    "id": "vice-city-baby",
@@ -65,7 +73,9 @@
    "fr": "Terminer le chapitre 3.",
    "max": null,
    "couche": null,
-   "spoiler": true
+   "spoiler": true,
+   "astuce_fr": "Se débloque en terminant le chapitre 3 de l'histoire.",
+   "astuce_en": "Unlocks by completing Chapter 3 of the story."
   },
   {
    "id": "top-of-the-world-ma",
@@ -76,7 +86,9 @@
    "fr": "Terminer le chapitre 4.",
    "max": null,
    "couche": null,
-   "spoiler": true
+   "spoiler": true,
+   "astuce_fr": "Se débloque en terminant le chapitre 4, après la dernière mission « Starting From Zero ».",
+   "astuce_en": "Unlocks when you finish Chapter 4, after the final mission \"Starting From Zero\"."
   },
   {
    "id": "you-gotta-know-when-to-get-off",
@@ -87,7 +99,9 @@
    "fr": "Terminer la dernière mission.",
    "max": null,
    "couche": null,
-   "spoiler": true
+   "spoiler": true,
+   "astuce_fr": "Se débloque en terminant la dernière mission de l'histoire, ce qui ouvre ensuite l'exploration libre.",
+   "astuce_en": "Unlocks by finishing the final story mission, which then opens up free roam."
   },
   {
    "id": "trust",
@@ -98,7 +112,9 @@
    "fr": "Terminer la mission Breakfast Run.",
    "max": null,
    "couche": null,
-   "spoiler": true
+   "spoiler": true,
+   "astuce_fr": "Se débloque en terminant la mission Breakfast Run.",
+   "astuce_en": "Unlocks by completing the mission Breakfast Run."
   },
   {
    "id": "break-the-bank",
@@ -109,7 +125,9 @@
    "fr": "Terminer la mission The Cartel Heist.",
    "max": null,
    "couche": null,
-   "spoiler": true
+   "spoiler": true,
+   "astuce_fr": "Se débloque en terminant la mission « The Cartel Heist ».",
+   "astuce_en": "Unlocks when you complete the mission \"The Cartel Heist\"."
   },
   {
    "id": "family-matters",
@@ -120,7 +138,9 @@
    "fr": "Terminer la mission Child's Play.",
    "max": null,
    "couche": null,
-   "spoiler": true
+   "spoiler": true,
+   "astuce_fr": "Se débloque en terminant la mission Child's Play, automatiquement.",
+   "astuce_en": "Unlocks automatically by completing the mission Child's Play."
   },
   {
    "id": "dwnfall",
@@ -131,7 +151,9 @@
    "fr": "Terminer la mission Headliners.",
    "max": null,
    "couche": null,
-   "spoiler": true
+   "spoiler": true,
+   "astuce_fr": "Se débloque en terminant la mission Headliners.",
+   "astuce_en": "Unlocks by completing the mission Headliners."
   },
   {
    "id": "hi-jacked",
@@ -142,7 +164,9 @@
    "fr": "Terminer la mission VCIA Takedown.",
    "max": null,
    "couche": null,
-   "spoiler": true
+   "spoiler": true,
+   "astuce_fr": "Se débloque en terminant la mission « VCIA Takedown ».",
+   "astuce_en": "Unlocks when you complete the mission \"VCIA Takedown\"."
   },
   {
    "id": "snow-storm",
@@ -153,7 +177,9 @@
    "fr": "Terminer la mission Operation Savage Glory.",
    "max": null,
    "couche": null,
-   "spoiler": true
+   "spoiler": true,
+   "astuce_fr": "Se débloque en terminant la mission Operation Savage Glory, automatiquement.",
+   "astuce_en": "Unlocks automatically by completing the mission Operation Savage Glory."
   },
   {
    "id": "a-long-road",
@@ -164,7 +190,9 @@
    "fr": "Atteindre 100 % de complétion.",
    "max": null,
    "couche": null,
-   "spoiler": false
+   "spoiler": false,
+   "astuce_fr": "Terminez l'histoire, puis suivez la liste de complétion à 100 % dans Progression > Stats. Comptez environ 200 heures pour le platine ; visez notamment 200 véhicules de base scannés, 100 animaux étudiés, 300 cascades et 70 défis sur 80.",
+   "astuce_en": "Finish the story, then follow the 100% Completion checklist under Progress > Stats. Expect around 200 hours for the Platinum; key targets include 200 base vehicles scanned, 100 animals studied, 300 stunts and 70 of 80 challenges."
   },
   {
    "id": "cunning-stunts",
@@ -175,7 +203,9 @@
    "fr": "Réussir 250 cascades.",
    "max": 250,
    "couche": "cascades",
-   "spoiler": false
+   "spoiler": false,
+   "astuce_fr": "Il suffit de 250 cascades sur les 397 existantes, tous types confondus (sauts, passages sous les ponts, vols sous couvert...). Votre progression se suit dans le menu Progression, section Activités.",
+   "astuce_en": "Any 250 of the 397 stunts count, whatever the type. Track your progress in the Progress menu, Activities section."
   },
   {
    "id": "master-of-none",
@@ -186,7 +216,9 @@
    "fr": "Essayer une fois chaque type d'activité.",
    "max": 9,
    "couche": "activites",
-   "spoiler": false
+   "spoiler": false,
+   "astuce_fr": "Essayez 9 types d'activités : pêche, chasse, golf, stand de tir, billard, basket, jeux d'arcade/vidéo, course et cascades. Il vient naturellement en jouant ; suivez-le dans Progression > Activités.",
+   "astuce_en": "Try 9 activity types: fishing, hunting, golf, shooting range, pool, basketball, arcade/video games, racing and stunts. It comes naturally while playing; track it under Progress > Activities."
   },
   {
    "id": "the-shootist",
@@ -197,7 +229,9 @@
    "fr": "Obtenir la médaille d'or à toutes les épreuves de stand de tir.",
    "max": 42,
    "couche": "tir",
-   "spoiler": false
+   "spoiler": false,
+   "astuce_fr": "Il faut les 42 médailles d'or des stands de tir (épreuves réparties sur plusieurs stands). Elles comptent aussi pour le 100 %, autant les faire en une fois.",
+   "astuce_en": "You need all 42 gold medals across the shooting ranges. They also count toward 100% completion, so clear them in one go."
   },
   {
    "id": "top-fun",
@@ -208,7 +242,9 @@
    "fr": "Gagner une course de drones Top Fun à chaque emplacement.",
    "max": 14,
    "couche": "drones",
-   "spoiler": false
+   "spoiler": false,
+   "astuce_fr": "Gagnez une course de drones Top Fun dans chacun des 14 lieux ; plusieurs victoires au même endroit ne comptent pas. Certains lieux demandent des frais d'entrée.",
+   "astuce_en": "Win one Top Fun drone race at each of the 14 locations; repeat wins at the same spot don't count. Some locations charge an entry fee."
   },
   {
    "id": "earn-cash-not-kudos",
@@ -219,7 +255,9 @@
    "fr": "Gagner 20 courses différentes.",
    "max": 20,
    "couche": "courses",
-   "spoiler": false
+   "spoiler": false,
+   "astuce_fr": "Gagnez 20 courses différentes : gagner plusieurs fois la même course ne compte pas. Suivez le compteur dans Progression > Activités > Courses.",
+   "astuce_en": "Win 20 different races; winning the same race repeatedly does not count. Track your count under Progress > Activities > Racing."
   },
   {
    "id": "baited-my-tackle",
@@ -230,7 +268,9 @@
    "fr": "Battre Cal dans un défi de pêche.",
    "max": null,
    "couche": null,
-   "spoiler": false
+   "spoiler": false,
+   "astuce_fr": "Acceptez le défi de pêche proposé par Cal (marqueur de pêche sur la carte) et battez-le. Ce défi arrive tôt dans l'histoire.",
+   "astuce_en": "Accept Cal's fishing challenge (fishing marker on the map) and beat him. It becomes available early in the story."
   },
   {
    "id": "stick-fiddler",
@@ -241,7 +281,9 @@
    "fr": "Finir un jeu d'arcade.",
    "max": null,
    "couche": null,
-   "spoiler": false
+   "spoiler": false,
+   "astuce_fr": "Finissez tous les niveaux d'un seul jeu d'arcade. Trois jeux se lancent sur la console de Jason, le quatrième (Bang for Your Buck) dans les bornes d'arcade du monde.",
+   "astuce_en": "Finish all the levels of any single arcade game. Three games run on Jason's console at home; the fourth (Bang for Your Buck) is on arcade cabinets around the world."
   },
   {
    "id": "road-to-rehabilitation",
@@ -252,7 +294,9 @@
    "fr": "Terminer la dernière mission pour Andy.",
    "max": null,
    "couche": null,
-   "spoiler": false
+   "spoiler": false,
+   "astuce_fr": "Terminez les 5 missions d'Andy ; la dernière, Puff Puff Pass, débloque le trophée. Les missions d'Andy se débloquent à partir du chapitre 3.",
+   "astuce_en": "Complete Andy's 5 missions; the last one, Puff Puff Pass, unlocks the trophy. Andy's missions open from Chapter 3 onward."
   },
   {
    "id": "this-was-no-boat-accident",
@@ -263,7 +307,9 @@
    "fr": "Terminer la dernière mission pour Kenton.",
    "max": null,
    "couche": null,
-   "spoiler": false
+   "spoiler": false,
+   "astuce_fr": "Faites la série de quêtes de Kenton jusqu'à sa mission finale, Maritime Dispute.",
+   "astuce_en": "Work through Kenton's questline up to his final mission, Maritime Dispute."
   },
   {
    "id": "the-lone-rider",
@@ -274,7 +320,9 @@
    "fr": "Terminer la dernière mission pour Billy.",
    "max": null,
    "couche": null,
-   "spoiler": false
+   "spoiler": false,
+   "astuce_fr": "Se débloque en terminant la dernière mission de Billy, « Hometown Heroes ».",
+   "astuce_en": "Unlocks when you complete Billy's final mission, \"Hometown Heroes\"."
   },
   {
    "id": "strangers-freaks",
@@ -285,7 +333,9 @@
    "fr": "Terminer 8 séries de missions d'inconnus dans tout l'État de Leonida.",
    "max": 8,
    "couche": null,
-   "spoiler": false
+   "spoiler": false,
+   "astuce_fr": "Terminez 8 séries de missions d'inconnus ; c'est faisable à tout moment après l'histoire. Certaines séries de personnages principaux ne comptent pas, vérifiez dans le menu de progression.",
+   "astuce_en": "Complete 8 stranger mission strands; doable any time after the story. Some main-character quest lines do not count, so check the progress menu."
   },
   {
    "id": "supply-demand",
@@ -296,7 +346,9 @@
    "fr": "Terminer la dernière mission pour Randy.",
    "max": null,
    "couche": null,
-   "spoiler": false
+   "spoiler": false,
+   "astuce_fr": "Faites la série de quêtes de Randy jusqu'à sa mission finale, Delivery Day, en trouvant les voitures de sa liste de souhaits.",
+   "astuce_en": "Work through Randy's questline up to his final mission, Delivery Day, by finding the cars on his Wish List."
   },
   {
    "id": "spin-on-this",
@@ -307,7 +359,9 @@
    "fr": "Terminer la dernière mission pour Tyrone.",
    "max": null,
    "couche": null,
-   "spoiler": false
+   "spoiler": false,
+   "astuce_fr": "Se débloque en terminant la dernière mission de la quête annexe de Tyrone.",
+   "astuce_en": "Unlocks when you complete the final mission of Tyrone's side questline."
   },
   {
    "id": "positive-mental-attitude",
@@ -319,7 +373,8 @@
    "max": 18,
    "couche": "meditation",
    "spoiler": false,
-   "manquable": true
+   "astuce_fr": "Faites les 18 méditations de Leonida et attendez la fin de l'animation zen, sans quoi la méditation ne compte pas. Suivez-les dans Progression > Collections > Exploration > Méditations.",
+   "astuce_en": "Complete all 18 meditations across Leonida and wait for the final zen animation, or the meditation will not count. Track them under Progress > Collections > Exploration > Meditations."
   },
   {
    "id": "fair-game",
@@ -330,7 +385,9 @@
    "fr": "Chasser un animal unique pour Bret.",
    "max": null,
    "couche": null,
-   "spoiler": false
+   "spoiler": false,
+   "astuce_fr": "Chassez un animal unique dans le cadre des quêtes de chasse de Bret. Un animal Snapmatic unique compte aussi.",
+   "astuce_en": "Hunt a unique animal as part of Bret's hunting quests. A unique Snapmatic animal also counts."
   },
   {
    "id": "dont-touch-my-deck",
@@ -341,7 +398,9 @@
    "fr": "Compléter 3 collections de cartes à collectionner.",
    "max": 3,
    "couche": "cartes",
-   "spoiler": false
+   "spoiler": false,
+   "astuce_fr": "Complétez 3 des 18 séries de cartes à collectionner. Les cartes vendues comptent toujours.",
+   "astuce_en": "Complete 3 of the 18 Collectible Card sets. Cards you have sold still count."
   },
   {
    "id": "you-wainker",
@@ -352,7 +411,9 @@
    "fr": "Utiliser WAiNK à 100 endroits.",
    "max": 100,
    "couche": "wainK",
-   "spoiler": false
+   "spoiler": false,
+   "astuce_fr": "Scannez 100 lieux avec WAiNK (monuments, curiosités, sculptures, panneaux, tags No Flusher) ; n'importe lesquels comptent. Suivez le compteur dans Progression > Collections.",
+   "astuce_en": "Scan 100 locations with WAiNK (landmarks, curiosities, sculptures, billboards, No Flusher tags); any 100 count. Track your count under Progress > Collections."
   },
   {
    "id": "one-last-thing",
@@ -363,7 +424,9 @@
    "fr": "Réussir 50 défis.",
    "max": 50,
    "couche": null,
-   "spoiler": false
+   "spoiler": false,
+   "astuce_fr": "Terminez 50 défis sur les 80 du jeu (Progression > Défis). Beaucoup se font naturellement en jouant vers le 100 %.",
+   "astuce_en": "Complete 50 of the game's 80 challenges (Progress > Challenges). Many complete naturally while playing toward 100%."
   },
   {
    "id": "hot-together",
@@ -374,7 +437,9 @@
    "fr": "Semer un niveau de recherche de 4 étoiles avec son partenaire.",
    "max": null,
    "couche": null,
-   "spoiler": false
+   "spoiler": false,
+   "astuce_fr": "Perdez un niveau de recherche 4 étoiles avec votre partenaire à vos côtés, en échappant à la zone de chaleur.",
+   "astuce_en": "Lose a 4-star Wanted Level with your partner alongside you by escaping the heat zone."
   },
   {
    "id": "retail-therapy",
@@ -385,7 +450,9 @@
    "fr": "Braquer 3 magasins d'affilée avec son partenaire sans perdre son niveau de recherche.",
    "max": 3,
    "couche": null,
-   "spoiler": false
+   "spoiler": false,
+   "astuce_fr": "Il faut un partenaire : braquez 3 magasins d'affilée sans que la poursuite policière ne s'arrête.",
+   "astuce_en": "You need a partner: rob 3 shops in a row without the police chase ending."
   },
   {
    "id": "whip-it-good",
@@ -396,7 +463,9 @@
    "fr": "Découvrir 100 véhicules.",
    "max": 100,
    "couche": null,
-   "spoiler": false
+   "spoiler": false,
+   "astuce_fr": "Découvrez 100 véhicules en les scannant avec l'application WAiNK ou en y montant. Cela vient naturellement au fil du jeu.",
+   "astuce_en": "Discover 100 vehicles by scanning them with the WAiNK app or getting into them. It comes naturally as you play."
   },
   {
    "id": "gunslinger",
@@ -407,7 +476,9 @@
    "fr": "Éliminer 5 ennemis en une seule utilisation du Combat Focus.",
    "max": null,
    "couche": null,
-   "spoiler": false
+   "spoiler": false,
+   "astuce_fr": "Éliminez 5 ennemis en une seule activation de la Concentration au combat.",
+   "astuce_en": "Take down 5 enemies in a single activation of Combat Focus."
   },
   {
    "id": "catch-me-if-you-can",
@@ -418,7 +489,9 @@
    "fr": "Faire un départ imprévu à l'aéroport VCIA.",
    "max": null,
    "couche": null,
-   "spoiler": false
+   "spoiler": false,
+   "astuce_fr": "À l'aéroport international de Vice City (VCIA), embarquez dans un avion de ligne et décollez en vol. Laissez vos armes avant le contrôle de sécurité si vous passez par une passerelle.",
+   "astuce_en": "At Vice City International Airport (VCIA), board a passenger plane and take off. Drop your weapons before security if you go through a jet bridge."
   },
   {
    "id": "challenging-tank",
@@ -429,7 +502,9 @@
    "fr": "Il fait chaud dans ces Rhino (description énigmatique).",
    "max": null,
    "couche": null,
-   "spoiler": false
+   "spoiler": false,
+   "astuce_fr": "Volez un char d'assaut et servez-vous-en au combat. Sauvegardez avant, car la police sera sur vos talons.",
+   "astuce_en": "Steal a tank and use it in combat. Save first, as the police will come after you."
   },
   {
    "id": "sneakthief",
@@ -440,7 +515,9 @@
    "fr": "Braquer une bijouterie sans être repéré.",
    "max": null,
    "couche": "bijouteries",
-   "spoiler": false
+   "spoiler": false,
+   "astuce_fr": "Braquez une bijouterie sans être détecté, du début à la sortie.",
+   "astuce_en": "Rob a jewelry store without being detected, from start to exit."
   },
   {
    "id": "maximum-withdrawal",
@@ -451,7 +528,9 @@
    "fr": "Braquer 5 coffres de banque et s'enfuir.",
    "max": 5,
    "couche": "banques",
-   "spoiler": false
+   "spoiler": false,
+   "astuce_fr": "Braquez 5 coffres de banque et échappez-vous à chaque fois. Un coffre compte seulement si vous vous en sortez.",
+   "astuce_en": "Rob 5 bank vaults and escape each time. A vault only counts if you get away."
   },
   {
    "id": "a-classic-blitz-play",
@@ -462,7 +541,9 @@
    "fr": "Braquer un fourgon blindé et s'enfuir.",
    "max": null,
    "couche": null,
-   "spoiler": false
+   "spoiler": false,
+   "astuce_fr": "Braquez un fourgon blindé et échappez-vous à la police.",
+   "astuce_en": "Rob an armored truck and escape the police."
   },
   {
    "id": "the-goodtime-state",
@@ -473,7 +554,9 @@
    "fr": "Explorer tout Leonida (52 zones).",
    "max": 52,
    "couche": "zones",
-   "spoiler": false
+   "spoiler": false,
+   "astuce_fr": "Révélez toute la carte de Leonida en dissipant le brouillard ; voler en avion est le moyen le plus rapide.",
+   "astuce_en": "Reveal the entire Leonida map by clearing the fog; flying a plane is the fastest way."
   },
   {
    "id": "pest-control",
@@ -484,7 +567,9 @@
    "fr": "Braquer une activité illégale de chaque gang (9).",
    "max": 9,
    "couche": null,
-   "spoiler": false
+   "spoiler": false,
+   "astuce_fr": "Braquez une opération illégale (Gang Operation) de chaque gang. Suivez les gangs déjà faits dans le menu de progression.",
+   "astuce_en": "Rob one Illegal (Gang) Operation from each gang. Track which gangs you have already done in the progress menu."
   },
   {
    "id": "in-the-beginning",
@@ -495,7 +580,9 @@
    "fr": "Savourer un cocktail avec vue sur Ocean Beach.",
    "max": null,
    "couche": null,
-   "spoiler": false
+   "spoiler": false,
+   "astuce_fr": "Prenez un cocktail au bar de la terrasse sur le toit de l'Ocean View, à Ocean Beach, et savourez-le face à la plage.",
+   "astuce_en": "Order a cocktail at the Ocean View rooftop bar in Ocean Beach and enjoy it overlooking the beach."
   },
   {
    "id": "capital-offense",
@@ -506,7 +593,9 @@
    "fr": "Sortir d'une concession automobile en traversant la vitrine, à l'ancienne.",
    "max": null,
    "couche": null,
-   "spoiler": false
+   "spoiler": false,
+   "astuce_fr": "Après avoir obtenu le cloneur de clés au chapitre 3, volez la Banshee bleue du concessionnaire du sud de Vice City et sortez en traversant la vitrine. Le trophée tombe une fois éloigné.",
+   "astuce_en": "After getting the key cloner in Chapter 3, steal the blue Banshee from the showroom in southern Vice City and drive out through the window. The trophy pops once you get away."
   },
   {
    "id": "lets-go-bowling",
@@ -517,7 +606,9 @@
    "fr": "Aller au bout au bowling de Kolt & Associates.",
    "max": null,
    "couche": null,
-   "spoiler": false
+   "spoiler": false,
+   "astuce_fr": "Au Kingpin Bowling de Port Gellhorn, volez les 3 objets de valeur (une montre, un fusil à pompe et le contenu d'un coffre) puis échappez-vous ; le trophée tombe à la fuite.",
+   "astuce_en": "At Kingpin Bowling in Port Gellhorn, steal all 3 valuables (a watch, a shotgun and a safe's contents), then escape; the trophy pops once you get away."
   },
   {
    "id": "personal-best",
@@ -528,7 +619,9 @@
    "fr": "Un partenariat qui plaît au grand public (description énigmatique).",
    "max": null,
    "couche": null,
-   "spoiler": false
+   "spoiler": false,
+   "astuce_fr": "Amenez la force de Jason et de Lucia au maximum. Le plus simple est de s'entraîner avec votre partenaire (appelez-le avant) dans une salle de sport.",
+   "astuce_en": "Max out both Jason's and Lucia's Strength. The easiest way is to work out with your partner (call them first) at a gym."
   },
   {
    "id": "actions-speak-louder",
@@ -539,7 +632,9 @@
    "fr": "Faire ses choix, pour le meilleur ou pour le pire (500 selon le guide PowerPyx).",
    "max": 500,
    "couche": null,
-   "spoiler": false
+   "spoiler": false,
+   "astuce_fr": "Effectuez 500 actions qui comptent pour votre profil criminel ; cela vient naturellement en jouant. Le suivi est visible dans la liste des trophées.",
+   "astuce_en": "Perform 500 actions that count toward your Criminal Profile; it comes naturally through play. Progress is shown in the trophy list."
   },
   {
    "id": "bad-luck-i-guess",
@@ -550,7 +645,9 @@
    "fr": "La deuxième fois sera la bonne (description énigmatique).",
    "max": null,
    "couche": null,
-   "spoiler": false
+   "spoiler": false,
+   "astuce_fr": "Avec Lucia, retournez braquer le magasin Payday Loans du prologue (Little Cuba) une fois le chapitre 3 atteint, puis échappez-vous à la police.",
+   "astuce_en": "As Lucia, go back and rob the Payday Loans store from the prologue (Little Cuba) once you reach Chapter 3, then escape the police."
   },
   {
    "id": "the-truth-is-out-there",
@@ -561,7 +658,9 @@
    "fr": "Mais qu'est-ce qui vient de se passer ? (description énigmatique)",
    "max": null,
    "couche": null,
-   "spoiler": false
+   "spoiler": false,
+   "astuce_fr": "Rendez-vous de nuit dans le comté de Kelly, trouvez la voiture abandonnée et suivez la piste dans les bois jusqu'à la fin de la rencontre.",
+   "astuce_en": "Head to Kelly County at night, find the abandoned car and follow the trail into the woods through to the end of the encounter."
   },
   {
    "id": "ten-pin",
@@ -572,7 +671,9 @@
    "fr": "Renverser des quilles d'un coup en mêlée depuis un véhicule.",
    "max": null,
    "couche": null,
-   "spoiler": false
+   "spoiler": false,
+   "astuce_fr": "À moto, donnez un coup de pied (Carré) à 10 piétons en moins de 60 secondes, dans un endroit fréquenté comme Ocean Beach.",
+   "astuce_en": "On a motorcycle, kick (Square) 10 pedestrians within 60 seconds in a busy area such as Ocean Beach."
   },
   {
    "id": "dime-on-the-dollar",
@@ -583,7 +684,9 @@
    "fr": "Gagner 250 000 $ en blanchissant des billets marqués via ses contacts.",
    "max": null,
    "couche": null,
-   "spoiler": false
+   "spoiler": false,
+   "astuce_fr": "Revendez à un receleur des billets marqués volés pour atteindre 250 000 $. Les coffres de banque sont la source la plus rapide.",
+   "astuce_en": "Sell stolen Marked Bills to a fence to reach $250,000. Bank vaults are the fastest source."
   },
   {
    "id": "treat-yo-self",
@@ -594,7 +697,9 @@
    "fr": "Dépenser 100 000 $ dans les magasins.",
    "max": null,
    "couche": null,
-   "spoiler": false
+   "spoiler": false,
+   "astuce_fr": "Dépensez 100 000 $ au total dans les boutiques. Cumulatif, donc cela vient avec le temps.",
+   "astuce_en": "Spend $100,000 in total across shops. It is cumulative, so it comes with time."
   },
   {
    "id": "little-boxes",
@@ -605,7 +710,9 @@
    "fr": "Acheter tous les garages (8).",
    "max": 8,
    "couche": "garages",
-   "spoiler": false
+   "spoiler": false,
+   "astuce_fr": "Achetez les 8 garages en vente via l'application immobilière Vice City du téléphone ; les garages d'histoire ne comptent pas.",
+   "astuce_en": "Buy all 8 purchasable garages through the Vice City Real Estate phone app; story garages don't count."
   },
   {
    "id": "on-the-spot",
@@ -616,7 +723,10 @@
    "fr": "Enregistrer 10 véhicules sur l'appli Scooter Bros.",
    "max": 10,
    "couche": null,
-   "spoiler": false
+   "spoiler": false,
+   "astuce_fr": "Enregistrez 10 véhicules différents dans l'application Scooter Bros. Prévoyez assez de places de garage : chaque garage acheté via l'appli Vice City Real Estate en ajoute une (8 garages, environ 160 000 $ en tout).",
+   "astuce_en": "Register 10 different vehicles in the Scooter Bros app. Make sure you have enough garage spots: each garage bought through the Vice City Real Estate app adds one (8 garages, about $160,000 total)."
   }
- ]
+ ],
+ "source3": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/ et https://www.pushsquare.com/guides/gta-6-trophy-guide-and-roadmap (astuces)"
 }
