@@ -88,3 +88,7 @@
 
 ## 24/12/2026 (vague 21 : Bible 116 → 119 fiches)
 - Comtés de Leonida (Vice-Dale, Mariana, Kelly, Leonard, Lummox), Easter eggs et secrets (sans quêtes de fin de partie), Distribution et doubleurs. Vérifiées sur deux sources ; phrases d'hésitation d'avant la sortie retirées ; l'article sur une carte issue d'une fuite n'est ni lié ni utilisé comme image.
+
+## 24/12/2026 (vague 22)
+- Bible 119 → 120 : « Épargne familiale et relation de Jason et Lucia » (Family Savings, objectifs d'épargne, argent liquide perdu à la mort, relation et profil criminel séparés), sans rien décrire des fins. 10 détails à source unique retirés par le vérificateur.
+- Fiche « revenus passifs » abandonnée : deux guides concordent, le jeu n'en propose quasiment pas (aucune entreprise à acheter).
