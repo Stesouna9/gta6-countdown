@@ -1,13 +1,21 @@
 {
- "maj": "2026-12-24T09:38:56+00:00",
+ "maj": "2026-12-24T09:59:32+00:00",
  "articles": [
   {
    "gn": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HYTFlUWJmdEphVExpeTVjNEpVU2RVUktRY3ZqaFpKdVJMaFk2R3pCQlRQY0JzRVdCNklQYjRISWNhamEwRGRaSlFQX3NNWUVLdnYzZDNVTGtPQy1mRWc?oc=5",
    "s": "Dexerto.fr",
-   "d": "2026-12-24T09:30:19+00:00",
+   "d": "2026-12-24T09:40:22+00:00",
    "lang": "fr",
    "t": "Les 10 mods GTA 6 qu’on rêve de voir à la sortie sur PC",
    "erreur": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdE1Ua2tOQ1dNX2NHbEpnV0RLYzJkSkY4VFNHaUlRQXNqYS1mcEs3TUZuUC0wdnRyWk5mTkpOLUZHeGJTeWtEengyT0ptalZSSTZKbERJN0xXTlhRd1dUaEo2SzU0eUZ5M3ctNElIdS1LZDc4STFBWDQ1RG0zVEhibVlRMzhaODdDd1o2NUUtT1FmUklzN2x6dTJwbDEzUm8xRnQ3Y2lkaUZSLWY2OGc?oc=5",
+   "s": "World Is Small",
+   "d": "2026-12-24T09:31:16+00:00",
+   "lang": "fr",
+   "t": "The Witcher 4 : CD Projekt Red admire GTA 6, mais ne cherchera pas à l’imiter",
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOXzBFcFAzRGNBVVVSZUk0NUZGUUxiLTZxTWExLW1PWnVtUkI4eTJUNHpxSjFBcC1IRFBpLXZXOXFTcnA5dzluMDBjRXFkQklNZS1LR2wtTEZJQ19LRnRZZDB5anViejY3aVJRX2pMc3ZLWkF6Vk1FSEdwcWFTZFZUTV9DU0xlQnl5ZHhTVDZQRlo1cFdZTDZMcVFzRG9ZMUdt?oc=5",
@@ -86,6 +94,14 @@
    "pub": "2026-12-24T08:36:48+00:00"
   },
   {
+   "gn": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPXzd5QjgyZUEtMXVUUjRfandvc2JtMWhTejNWMEF5aGI2ZHpyWUFZT29Zc2JHbVRmS1cwRWlZSURwbzRqd19zSGVSM2U0bkpCendBSUwtMjBhR3ZSajhRMTNncF95dGNUMUdSRkQ0b29mbnFfZVUyNGZxZmtZWEltT3otQWthUXZxU0t0VGVOV19sM0ZWTi01MlpGM25RSTJiSU44WmlEUzhXOGNlSkpLMmdLaUVDVjFoS0pldDE1WU8zaE85Mlc2OF9YQjZzdnlDRGkwWjdFTVE3cllyUm5BRUFZVTROVnJKSDJ2VUJtanJJdU52a3EwSVlmWTZuZ0V0VDRaU3NXUmhodndNZGpSV2o0R3ZxaGo4RlhNN1I1WnF5UEtkRmRudWdESUxHV1k4dk1lYUdQaFUtWTQ?oc=5",
+   "s": "Notebookcheck.fr",
+   "d": "2026-12-24T08:33:00+00:00",
+   "lang": "fr",
+   "t": "La couche de compatibilité non officielle Vodka pour GTA VI sur PC se dote d’un lanceur en version 0.9.2 avec des profils de mods, au lendemain de son retrait par Take-Two",
+   "erreur": "429 : passage suivant"
+  },
+  {
    "gn": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMzZxMU9uQThWTlF1NzhkSmxseWVKbk9ZOG9fWTBUbTNSOGI3aVB3SVFJd2Z2TjVmcFp2aFp1UUZ0c0l3ZVRCV09QYklnUE9aVnczci0wbjljbEZVODhSRlZSTWZkNlNzcHBuajNaR29KSkxJbjJhOHBjM3RsLUc3WDRULVk3bDd6NnJpZTlVbGpoSFlaRXFlSUgzczhuenMxTmVBZ3JRN2tDOTBsdnJxb190QzZyajFaZURiNU94OHF2bGVtQldn?oc=5",
    "s": "GameGPU",
    "d": "2026-12-24T08:28:57+00:00",
@@ -118,18 +134,6 @@
    "pub": "2026-12-24T08:15:00.000Z"
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQOXdaUHRnMUhNb2RfQ0h6Z2tmZ3JfT1pmSkRkbl8tSG14LWdJV0dXNV94NTRmeHBXcHRqX25yMlhTc1d0QkY1cFlVbWN3bjB1RER1OHV6Ym5WeDJKWnBkcXcySGN1SFZOOGFWbVlJZVpsN1JTdzc3em9EOWZVNGZNTHFRWE1meUFPTktqQWxOLUtrbGp2ZjMzTTh2anVEMDNtcXA3b2dfWTFFOTlpb1VmaDRoOE1PYWxvNHRUYUFkSkFOTG9wZ09jUHFDdXVlYUhiOFl3U0FYWS04dGV6RVlfTkhsRmcyMkRTMTRSbEF6anBsRDlSSlZWTEtn?oc=5",
-   "s": "ici.fr",
-   "d": "2026-12-24T07:57:59+00:00",
-   "lang": "fr",
-   "t": "VIDÉO - \"Une belle surprise\" : ICI offre une console à Jacqueline, la mamie de Serris passionnée par GTA VI - ICI",
-   "u": "https://www.ici.fr/ile-de-france/seine-et-marne-77/serris/video-une-belle-surprise-ici-offre-une-console-a-jacqueline-la-mamie-de-serris-passionnee-par-gta-vi-6944951",
-   "img": "https://www.ici.fr/pikapi/images/69ec2edf-9140-42dd-9686-3e1b671555d0/1200x630?webp=false",
-   "chapeau": "Un mois après la sortie de Grand Theft Auto VI et la découverte de Jacqueline, pensionnaire d",
-   "txt": "Jacqueline, entourée de ses cadeaux et du personnel de la résidence seniors Domitys Saria à Serris © Radio France - Stéphane Maggiolini Stéphane Maggiolini Publié le jeudi 24 décembre 2026 à 8h57\nUn mois après la sortie de Grand Theft Auto VI et la découverte de Jacqueline, pensionnaire d'une résidence pour seniors à Serris (Seine-et-Marne) et fan du jeu vidéo, ICI Paris Île-de-France a enfilé son costume de Père Noël en lui offrant une console sous le sapin ce mercredi.\n\" C'est une belle surprise \" et c'est surtout une belle histoire de Noël. Votre radio ICI Paris Île-de-France s'est invitée peu après 16h ce mercredi 23 décembre au sein de la résidence pour seniors de Serris, en Seine-et-Marne, où vit Jacqueline, cette grand-mère passionnée par Grand Theft Auto VI et devenue un phénomène mondial depuis la sortie du jeu.\nAu pied du sapin installé dans un espace partagé avec tous les résidents, l'octogénaire découvre un cadeau à l'emballage doré et une lettre estampillée Radio France : \" Jacqueline, votre appel sur l'antenne d'ICI a été entendu. Grâce à votre radio locale, Microsoft vous offre (...) une console pour jouer quand vous le souhaitez à GTA 6 \", lit la principale intéressée en répondant à haute voix : \" Je le souhaite tout de suite \".\nAussitôt la lettre lue et sans se soucier de l'attelle qu'elle porte au poignet, Jacqueline arrache avec énergie le papier cadeau. \" Vous avez la console avec le jeu installé dessus, trois manettes supplémentaires et un casque pour discuter avec les autres joueurs quand le jeu sera en ligne \", explique Karine, animatrice au sein de la résidence. \" Je suis émue (...) À mon âge le Père Noël existe encore \", lui répond celle qui n'a jamais perdu son âme d'enfant.\nSous le regard des autres pensionnaires, Jacqueline se voit déjà partager son cadeau avec eux, elle qui demandait il y a une dizaine de jours sur l'antenne d'ICI une console pour profiter pleinement de GTA VI et faire le plus d'adeptes possible au sein de la résidence . Jusqu'à ce beau cadeau, le seul moyen d'y jouer était de compter sur un employé qui prêtait ponctuellement sa console pour faire découvrir le jeu.\nAmusée par le phénomène qu'elle est devenue sur les réseaux sociaux grâce à sa découverte du jeu, Jacqueline assure garder les pieds sur terre et être touchée par les nombreux messages de tendresse qu'elle reçoit depuis un mois . Ce sont ses petits-enfants qui s'en font l'écho. Avec cette console, \" je pense que là, ils vont avoir un amour particulier pour leur mamie \", s'amuse celle qui assure avoir désormais \" ce qu'il faut pour me distraire, pour m'évader \".\nVOTRE AVIS - En vue de l’élection présidentielle de 2027, ICI lance un grand cycle de consultations et propose tous les mois un questionnaire thématique afin de connaître les attentes des citoyens pour le ou la futur(e) président(e) de la République.\nRévélée par une vidéo d'ICI devenue virale, Jacqueline, 82 ans, qui joue à GTA VI dans sa résidence séniors de Seine-et-Marne, était l'invitée du 13h de nos régions ce lundi. Elle raconte comment le jeu a transformé son quotidien et l'accompagne dans son deuil.\nVIDÉO - \"J'ai pêché deux paquets de drogue !\" : les pensionnaires de cette résidence seniors découvrent le jeu vidéo GTA Serris\nRavis de se mettre dans la peau d'un gangster, les pensionnaires d'une résidence pour seniors de Serris (Seine-et-Marne) ont testé ce vendredi le jeu vidéo phénomène GTA VI, devenu le produit culturel le plus rentable après sa sortie jeudi. ICI Paris Île-de-France les a accompagnés.\nAutour de chez vous Passer la section \"Cette usine c'est notre vie, celle de mon père, de mon frère\" à la Rochette, la commune se mobilise pour cartonboard La Rochette",
-   "pub": "2026-12-24T08:57:59+01:00"
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYXczeVM1dG4wYjU0NEJodjg3dzlEX3FBNGFzSjB4VlhlZTBDQVVyZzlrMHNhUHBiRmdTSU5NY1BLd0Q0b1pBZEIxalhXWXV1WEYwTkhyZHJUeTFrWWxEQjdWOHBrSDJqOVVzY2RaYW1JWXBGMXJXdWthaE9XdzR3anRDNWZJdTAyUWItWGtwbU9SLUdxSkRSV0RWYUhqT1Ywdk14SlR0YnNXR1U?oc=5",
    "s": "Notebookcheck",
    "d": "2026-12-24T07:53:00+00:00",
@@ -140,14 +144,6 @@
    "chapeau": "YouTuber Morph has rebuilt a Clearblue digital pregnancy test as a colour display for GTA 6. An Xbox Series X runs the game, while custom software called MicroStream and an ESP32-S3 microcontroller deliver the picture to a 160 x 80 pixel screen .",
    "txt": "GTA 6 on a pregnancy test is now playable after YouTuber Morph turned a Clearblue digital test into a miniature gaming display. The experiment sends live footage from an Xbox Series X to a small color panel fitted in place of the factory readout.\nThe game itself runs entirely on the console. A capture card feeds its video to a computer running MicroStream, a program Morph wrote for the project. The software scales each frame down, compresses it and passes it over Wi-Fi to an ESP32-S3 microcontroller that drives the screen. Input comes from a regular Xbox controller.\nMorph kept the plastic casing of the test but removed its built-in display to make room for the new panel, which measures 160 x 80 pixels. Programming, hardware changes, and troubleshooting took two days in total.\nEarly attempts refreshed the image roughly once every two seconds. Morph then changed the graphics library and began compressing frames ahead of transmission, which pushed the stream past 12fps. That remains less than half of the 30 FPS the game targets on Xbox Series X .\nA 4K TV has about 8.3 million pixels, so the replacement screen shows 99.85 percent fewer. The loss of detail left on-screen text illegible and affected basic play. Morph mistook a rubbish bin for a person and, during a car theft, could not tell whether the vehicle was on the road.\nMorph described the build as “quite possibly the least practical gaming setup I’ve ever created.”\nThe project follows a similar experiment from 2020, when programmer Foone Turing played Doom on a pregnancy test. Turing also replaced the display and microcontroller , using a monochrome panel with a resolution of 128 x 32. Morph’s version has about three times as many pixels and adds color.\nRockstar Games released GTA 6 on November 19 for PS5 and Xbox Series X|S, and has not announced a PC version. Fans have since produced unofficial PC builds, including a Linux port reported to exceed 30fps. Parent company Take-Two Interactive has filed copyright takedown requests against several of the projects.",
    "pub": ""
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOSUs5cHkxdEIzUkFYbW1IdkFZOTY4SElYSHNtYXJlOS1RZmw5dGN6a3JCQk1kSzVaZDJzX3RfQU9KTnF5TjBxYXdkbWxWTkJoU1hMeVMwTWRQakZiWHdRcnpreEJ2dnNrd2ZhTmlvZ0Vxa2ZDRmdvb1Yyc2VMdEhvNVpKYTlwYnVZZ1R1ZnNkQ2pVbGRWMzJfLU1jeUE3WVpJTW8tV2lBazBpdG1iaG5kdFR6dnNPR0hpSWFEUGpSU05KTS01LU40dHZyWmVueEJaM2RrYkJyOG45WlpzQ3RlemUwc2taQzhMMzRJY2liN1pzd1B0QTlJc3loay05cVJi?oc=5",
-   "s": "JeuxVideo.com",
-   "d": "2026-12-24T07:40:10+00:00",
-   "lang": "fr",
-   "t": "« Ma progression sur GTA 6 disparue en 60 secondes » : l'erreur fatale de Chris, jeune youtuber, que vous ne devez surtout pas commettre",
-   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQUcteDlabmVyWkU3Z2R1WmJEWE9RaDhMRThHeXJCRHdRRXJ6MU5tLV9zVWxTblJsQWJOanAyaDJlR1JTNE5SU3Q0VkI5TndFYng3QUhkNUx3cElrUDN0STc0T2ZwdlVGM1VLRGFMejhUZ0JoSkV6ekZsbTNqMGJHeFZ3NkY3R0U?oc=5",
@@ -192,18 +188,6 @@
    "chapeau": "\"Grand Theft Auto 6\" is so well-written that it contains a number of memorable quotes that get to the heart of the game's themes and characters.",
    "txt": "Rockstar Games Keep up with SVG: Add to favorites The internet is full of stories about the unbelievable achievement that is \"Grand Theft Auto 6.\" The best cars, characters, and missions in \"GTA 6\" have all received their share of attention. However, none of that would work if it wasn't for the game's writing.\nThe beating heart of \"GTA 6\" is its story, which allows all those technical and design achievements around it to truly shine. Jason Duval and Lucia Caminos are on a trip across Leonida that puts them up against many different antagonists and has them interact with countless people — and constantly communicate with each other, of course. Over the course of the game, you hear so many lines of dialogue that it will be tough to remember even a fraction of it by the time the credits roll.\nStill, \"GTA 6\" has plenty of quotes that are so outstanding that they're worth immortalizing. Let's highlight five of the finest quotes from the game, and analyze a little bit of what they say about the big themes of \"GTA 6\" and the nature of its characters.\nRockstar Games The quote: \"Yeah, I got in some trouble in the Army. Didn't leave on the best of terms. They don't give loans, or anything, to people like me.\"\nThis is a key quote from Jason Duval that delivers his backstory and social status in three simple sentences. Much is made about Jason's military veteran status and his impoverished situation in the early chapters of the game, but no one puts it better than the man himself.\nGameplay wise, the quote ties into the Chapter 1 mission \"Buck Me,\" where Jason and Lucia head to the Key Lento Fleeca bank in order to open an account for her. However, it transpires that neither of them have a decent enough credit score to get one. Instead, they have to make do with Fleeca's BuckMe app, which is deliberately painted to be the worst and most hostile banking app in history.\nAs the bank manager notes that Jason might be eligible for a veteran loan, Jason delivers this gem of a quote. Easily the most revealing line in what is already one of the most humiliating in-game moments for the two protagonists, this quote succinctly establishes Jason's entire deal: While he's a capable ex-military man, he's wholly unfit for normal life, and has very few opportunities beyond criminal activity.\nRockstar Games The quote: \"The only thing that matters is who you know and what you got.\"\nLucia Caminos is the best character in \"GTA 6,\" and ready for the criminal life from the very beginning of the game. The two protagonists meet during the prologue when they try to steal the same car, and despite Jason's attempts to keep Lucia out of the game, she grows so weary of his determination to protect her that she actually leaves him — and ultimately ends up in prison after a payday loan robbery goes wrong. Chapter 1 largely deals with the fallout of these events, as Lucia lingers in prison and Jason slums it out in Key Lento.\nWhen Lucia gets out, she's quick to steer the couple toward more ambitious things, and this particular line — which she delivers to Jason shortly before they meet Mattia and Kat at the Rusty Anchor — is the trump card that she uses to explain to Jason how important it is to interact with people like this. The part above is so integral to Lucia's personality and motivations that Rockstar Games singled it out as her Big Quote in its \"GTA 6\" marketing, but the full line is actually even more cynical: \"Everything is corrupt and rotten, and the only thing that matters is who you know and what you got.\"\nLucia's life philosophy may sound cynical, but since she lives in the GTA universe, it's also extremely correct. This is not a world that's kind to the small and the impoverished, and Lucia Caminos might just recognize its dog-eat-dog nature better than most other GTA protagonists.\nRockstar Games The quote: \"Look, you think everything always goes as planned, huh? No, mami, no. There will always be some kind of bulls***. A professional adapts. Are you a professional, Lucia?\"\nBank robber Raul Bautista is an ace in the hole, make no mistake. The slick heist expert is an unpredictable and dangerous guy who's arguably far closer to a traditional GTA protagonist than either of the actual ones in \"GTA 6.\" When he enters the fray in Chapter 3, he immediately establishes himself as a chaotic force of nature who nevertheless always has a plan — and, more importantly, is able to improvise plans on the fly.\nRaul may not always come across as a pro, but appea",
    "pub": "2026-12-24T06:00:10+00:00"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWS1CMEFqZl9XUGtCaGwyYU9QMUpuQnBkeVJTNW84U1VBSWFLejVLdUNXUTBpZkNWMTF4S09lTktSTGZfcnZOLXNJLWhaeE5yeGRCUVB6Ql9YMUtzRFcwYlFydXFadXZPSHE0NmZEc1FRT0RrcjIzQ1VDVFI5SDZlZzRUSlZSdWtKNmsxb2lFVWJFVVBtSVJKaThrbmtnT0dDUVZYRWcwdzFYRWhkbjQ5MWtBekhpajBnZkp1Y3FrTktERFJUaFhPVQ?oc=5",
-   "s": "Notebookcheck",
-   "d": "2026-12-24T05:21:57+00:00",
-   "lang": "en",
-   "t": "SixM GTA 6 multiplayer mod to release before GTA Online, with FiveM-like role-playing",
-   "u": "https://www.notebookcheck.net/SixM-GTA-6-multiplayer-mod-to-release-before-GTA-Online-with-FiveM-like-role-playing.1487509.0.html",
-   "img": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/GTA6MultiplayerModSixM.jpg",
-   "chapeau": "GTA 6 PC ports are gaining more advantages like support for multiplayer mods. The beta SixM builds on FiveM, with role-playing gameplay defined by custom scripts. Releasing on December 24th, its authors aim to elude a Take-Two cease-and-desist before the official GTA 6 Online launches.",
-   "txt": "Many Rockstar fans are now looking forward to the rumored next GTA Online . Unofficial GTA 6 PC projects are already experimenting with multiplayer mods . Heavily influenced by FiveM , SixM lets players host custom role-playing experiences and script missions. Its creators announced a beta test will begin on December 24th .\nTesters need one of many GTA 6 PC ports, which Take-Two continues to pursue with DMCA takedowns . However, servers run independently of the game and can be installed on Windows or Linux machines or a VPS. Hosts are able to design unique role-playing activities with Lua scripts.\nGamers connect to existing servers via a launcher after registering a SixM account. Character creation allows players to stand out among up to 512 participants.\nThe developers believe mods will lead to multiplayer gameplay similar to NoPixel . Buildings scattered across the Leonida map could house businesses. Jobs are another requested feature, where users become police officers or paramedics. Ultimately, the freedom available is what promises to keep fans engaged.\nWhile exciting, SixM faces obstacles. Take-Two and Rockstar are unlikely to approve of an unauthorized alternative to GTA 6 Online . If it grows as popular as hoped, that will increase the chances of DMCA requests or cease-and-desist letters.\nDespite the threat, Take-Two has failed to shut down the thriving PC port community. SixM servers benefit from compatibility with various projects optimizing performance for Nvidia and AMD GPUs.\nA recent Kotaku report hinted that summer 2027 was the target release date for the GTA Online sequel. That’s longer than fans who have already completed the single-player story had anticipated. When it finally surfaces, its map may offer many of the same multiplayer perks as the new mod.\nIn August 2023, Rockstar acquired Cfx.re, the makers of FiveM. GTA 5 loyalists can now start NoPixel V through the studio’s proprietary launcher. As a result, there is speculation that GTA 6 Online will embrace role-playing options like jobs and business ownership.",
-   "pub": ""
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSHFaSEl1ZklPSER3S3cteC1YVHRaWjZNZF9MYU51d3owNUdQblBhSUM4T2QtQ1d6YTlULUNYVnltWFRhQ1FBbnpJS1VabHdqOEdKM0pZYTlpOC01RVoxS0hzMThwNW9FdllTLUhfcHVwRWlVUng3ZUJ4VXlDTE45aWxYRlNmWXNUcG9yQk1WaTZHWnhFUUNTMHZhUXpMWndU?oc=5",
@@ -263,6 +247,14 @@
    "d": "2026-12-24T02:43:07+00:00",
    "lang": "en",
    "t": "GTA 6 Headliners: Best VIP Guests to Pick at Club VYB",
+   "erreur": "429 : passage suivant"
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYlpaTUVJMUkyOUhyeE1sUVFrVW1QRjdyM0dzMzEtWkwxOUZnV090cmhTWUFBeUt6UUEybHc2Z21veWk1YzFJNWxKREVNbWY2NjZ4UGdNa2tlUWo5dGpqQUNsc3JVMU9WTFVnNEFCTThUeDEtdEdPSnQ2eDgxZDZicnFYeDRtUTIxLWJPemtnMXFXOFI4RUxmWFBDM096S2tVRmdvOUZRNnZwMEVBdll0c3VGWTlvaXdIM3RYODZONFg?oc=5",
+   "s": "Windows Forum",
+   "d": "2026-12-24T02:38:31+00:00",
+   "lang": "en",
+   "t": "GTA 6 Won’t Install on PS5 or Xbox Series X|S? Fix Downloads, Storage and License Errors",
    "erreur": "429 : passage suivant"
   },
   {
