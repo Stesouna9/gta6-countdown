@@ -50,3 +50,6 @@
 ## 24/12/2026 (vague 10 : typographie des traductions)
 - Défaut corrigé à la source : la traduction automatique laissait une espace entre un nom figé et la ponctuation qui suit (« GTA 6 , », « Vice City . »). tools/traduire.py, nettoyer() : l'espace est retirée avant , . ; ! ? ) (les deux-points « GTA 6 : » restent, c'est le style maison des titres).
 - Corrigé partout dans les 15 langues traduites : 4 676 textes d'interface, Bible et soluce (tools/i18n), 830 champs de data/articles.json, 13 515 pages d'articles (61 817 espaces retirées). Le français et l'anglais, écrits par la rédaction, ne sont pas touchés.
+
+## 24/12/2026 (vague 11 : codes de triche)
+- Les 61 codes comparés à PowerPyx et à 5 listes indépendantes (VGC, KeenGamer, The Loadout, GTABoom, OfZen) : 56 confirmés par au moins 2 sources. Corrigés : deux codes cassés par une coquille (« RIGH » dans Raise Wanted Level, « ODWN » dans Maibatsu Sanchez : la flèche ne s'affichait pas), espaces de 4 codes, déblocage du MTL Pumper (découverte dans le menu Progression, au lieu de « inconnu »). Code du Hauners Rhino Tank passé « à confirmer » (PowerPyx et GTABoom divergent). VGC et KeenGamer ajoutés aux sources de la page.

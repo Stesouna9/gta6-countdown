@@ -5668,7 +5668,7 @@
    "nom": "Raise Wanted Level",
    "en": "Raises your wanted level across the map",
    "deblocage_en": "Lose a 3-star wanted level 50 times.",
-   "code": "LEFT > DOWN > RIGHT > DOWN > UP > RIGH > UP",
+   "code": "LEFT > DOWN > RIGHT > DOWN > UP > RIGHT > UP",
    "statut": "confirme",
    "code_statut": "confirme",
    "fr": "Augmente votre niveau recherché sur la carte",
@@ -5991,12 +5991,12 @@
    "cat": "Spawn Vehicle",
    "nom": "MTL Pumper",
    "en": "Spawns an MTL Pumper",
-   "deblocage_en": "Unknown",
+   "deblocage_en": "Discover the MTL Pumper in the Progress menu.",
    "code": "LEFT > UP > RIGHT > DOWN > LEFT > RIGHT > RIGHT > UP",
    "statut": "confirme",
    "code_statut": "confirme",
    "fr": "Génère un Pumper MTL",
-   "deblocage_fr": "Inconnu"
+   "deblocage_fr": "Découvrez le MTL Pumper dans le menu Progression."
   },
   {
    "id": "vapid-stanier-g2-taxi",
@@ -6066,7 +6066,7 @@
    "deblocage_en": "Complete all survival challenges.",
    "code": "LEFT > UP > RIGHT > DOWN > LEFT > UP > UP > UP",
    "statut": "confirme",
-   "code_statut": "confirme",
+   "code_statut": "a_confirmer",
    "fr": "Fait apparaître un tank Hauners Rhino",
    "deblocage_fr": "Terminez tous les défis de survie."
   },
@@ -6076,7 +6076,7 @@
    "nom": "Maibatsu Sanchez",
    "en": "Spawns a Maibatsu Sanchez",
    "deblocage_en": "Complete 5 criminal challenges.",
-   "code": "LEFT > UP > RIGHT > ODWN > LEFT > LEFT > RIGHT > UP",
+   "code": "LEFT > UP > RIGHT > DOWN > LEFT > LEFT > RIGHT > UP",
    "statut": "confirme",
    "code_statut": "confirme",
    "fr": "Fait apparaître un Maibatsu Sanchez",
@@ -6256,7 +6256,7 @@
    "nom": "Dark Mirror",
    "en": "Flips the world upside down and turns it black",
    "deblocage_en": "Make $500,000 selling vehicles",
-   "code": "DOWN > DOWN > UP > RIGHT > RIGHT> UP > LEFT > LEFT > RIGHT > LEFT",
+   "code": "DOWN > DOWN > UP > RIGHT > RIGHT > UP > LEFT > LEFT > RIGHT > LEFT",
    "statut": "confirme",
    "code_statut": "confirme",
    "fr": "Renverse le monde et le rend noir",
@@ -6292,7 +6292,7 @@
    "nom": "Bubblegum",
    "en": "Turns the world purple and yellow with sparkling highlights",
    "deblocage_en": "Find all 24 collectible cards for the Vice City Flamingos",
-   "code": "DOWN > DOWN > UP > RIGHT > RIGHT> UP > LEFT > LEFT > DOWN > DOWN",
+   "code": "DOWN > DOWN > UP > RIGHT > RIGHT > UP > LEFT > LEFT > DOWN > DOWN",
    "statut": "confirme",
    "code_statut": "confirme",
    "fr": "Rend le monde violet et jaune avec des reflets étincelants",
@@ -6340,7 +6340,7 @@
    "nom": "Pixel Art",
    "en": "Applies a pixelated filter",
    "deblocage_en": "Make $250,000 selling collectibles",
-   "code": "DOWN > DOWN > UP > RIGHT > RIGHT> UP > LEFT > LEFT > LEFT > DOWN",
+   "code": "DOWN > DOWN > UP > RIGHT > RIGHT > UP > LEFT > LEFT > LEFT > DOWN",
    "statut": "confirme",
    "code_statut": "confirme",
    "fr": "Applique un filtre pixellisé",
@@ -6352,7 +6352,7 @@
    "nom": "Hellscape",
    "en": "Turns the world red and orange with a heat haze",
    "deblocage_en": "Steal 100 cop vehicles",
-   "code": "DOWN > DOWN > UP > RIGHT > RIGHT> UP > LEFT > LEFT > LEFT > LEFT",
+   "code": "DOWN > DOWN > UP > RIGHT > RIGHT > UP > LEFT > LEFT > LEFT > LEFT",
    "statut": "confirme",
    "code_statut": "confirme",
    "fr": "Rend le monde rouge et orange avec une brume de chaleur",
@@ -6361,6 +6361,8 @@
  ],
  "triches_sources": [
   "https://www.powerpyx.com/gta-6-all-cheats/",
-  "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes"
+  "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+  "https://www.keengamer.com/articles/guides/gta-6-all-cheat-codes-for-ps5-and-xbox-and-how-to-unlock-them/",
+  "https://www.videogameschronicle.com/guide/gta-6-cheats-how-to-unlock/"
  ]
 }
