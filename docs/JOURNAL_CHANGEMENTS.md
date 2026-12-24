@@ -92,3 +92,7 @@
 ## 24/12/2026 (vague 22)
 - Bible 119 → 120 : « Épargne familiale et relation de Jason et Lucia » (Family Savings, objectifs d'épargne, argent liquide perdu à la mort, relation et profil criminel séparés), sans rien décrire des fins. 10 détails à source unique retirés par le vérificateur.
 - Fiche « revenus passifs » abandonnée : deux guides concordent, le jeu n'en propose quasiment pas (aucune entreprise à acheter).
+
+## 24/12/2026 (vague 23)
+- Soluce, seconde passe avec d'autres guides : 19 récompenses et 16 astuces de plus (récompenses 140/151, astuces 135/151). Écartées : une astuce de la dernière mission qui dévoilait la fin, et une astuce sur le choix de tuer ou d'épargner Felipe (par prudence).
+- Bible 120 → 124 : Kat Rosselli, Burim, Benedict Halifax, Felipe.
