@@ -1,7 +1,7 @@
 {
  "game": "gta6",
  "title": "GTA VI",
- "maj": "2026-12-23",
+ "maj": "2026-12-24",
  "note": "Fiches GTA 6 (schéma data/soluce/schema.json). Rempli par la routine gtavifrance-solutions : uniquement des infos vérifiées (2 sources ou officiel). Missions d'histoire = spoiler (masquées par défaut sur missions.html). Noms de missions : liste officielle des trophées PSN. Chapitres : au moins 4 + mission finale (trophées).",
  "chapitres_connus": 4,
  "etrangers_total": 8,
@@ -919,14 +919,14 @@
        "Parlez à vos codétenues dans la cellule de Hamlet Correctional, puis suivez le gardien jusqu'au bureau de la conseillère.",
        "Le flash-back vous place dans le braquage d'un prêteur sur gages : menacez le caissier et prenez l'argent.",
        "Une personne tente de vous retenir : réussissez la séquence d'appui rapide pour vous dégager.",
-       "Fuyez la police : la fuite est scriptée, impossible d'y échapper, la scène se coupe seule.",
+       "Fuyez la police par les toits et à travers l'atelier d'un mécanicien : vous ne pouvez pas la semer pour de bon, mais si vous lui échappez un moment, l'objectif du café apparaît ; vous faire attraper termine aussi la séquence.",
        "Reprenez le contrôle pour rejoindre le café ; l'arrestation est inévitable."
       ],
       "en": [
        "Talk to your cellmates in Hamlet Correctional, then follow the guard to the counselor's office.",
        "The flashback drops you into a payday loan store robbery: threaten the teller and take the cash.",
        "A bystander grabs you: pass the quick-time event to break free.",
-       "Run from the police: the chase is scripted and cannot be escaped, it ends on its own.",
+       "Run from the police over the rooftops and through a mechanic's yard: you cannot lose them for good, but if you evade them for a while the coffee shop objective appears; getting caught also ends the sequence.",
        "Take control again and head to the coffee shop; the arrest is unavoidable."
       ],
       "af": "Inutile de chercher une sortie pendant la poursuite, elle est écrite d'avance.",
@@ -937,7 +937,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/missions/gta-6/prologue",
-       "https://www.powerpyx.com/gta-6-prologue-walkthrough/"
+       "https://www.powerpyx.com/gta-6-prologue-walkthrough/",
+       "https://www.theclick.gg/gta-6-prologue-walkthrough/"
       ]
      }
     }
@@ -975,7 +976,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/gone-fishing",
-       "https://www.powerpyx.com/gta-6-gone-fishing-walkthrough/"
+       "https://www.powerpyx.com/gta-6-gone-fishing-walkthrough/",
+       "https://www.videogameschronicle.com/guide/gta-6-gone-fishing-mission-walkthrough/"
       ]
      }
     },
@@ -1008,7 +1010,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/gear-up",
-       "https://www.powerpyx.com/gta-6-gear-up-pick-up-another-gun-walkthrough/"
+       "https://www.powerpyx.com/gta-6-gear-up-pick-up-another-gun-walkthrough/",
+       "https://gamingpromax.com/gta-6-gear-up-walkthrough/"
       ]
      }
     },
@@ -1039,7 +1042,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/lab-fees",
-       "https://www.powerpyx.com/gta-6-lab-fees-collect-brians-rent-walkthrough/"
+       "https://www.powerpyx.com/gta-6-lab-fees-collect-brians-rent-walkthrough/",
+       "https://www.videogameschronicle.com/guide/gta-6-lab-fees-mission-walkthrough/"
       ]
      }
     },
@@ -1068,7 +1072,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/just-a-scratch",
-       "https://www.powerpyx.com/gta-6-just-a-scratch-fix-your-car-walkthrough/"
+       "https://www.powerpyx.com/gta-6-just-a-scratch-fix-your-car-walkthrough/",
+       "https://www.videogameschronicle.com/guide/gta-6-just-a-scratch-mission-walkthrough/"
       ]
      }
     },
@@ -1101,7 +1106,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/unwanted-attention",
-       "https://www.powerpyx.com/gta-6-unwanted-attention-go-see-cal-walkthrough/"
+       "https://www.powerpyx.com/gta-6-unwanted-attention-go-see-cal-walkthrough/",
+       "https://game8.co/games/GTA-6/archives/638594"
       ]
      }
     },
@@ -1134,7 +1140,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/pipework",
-       "https://www.powerpyx.com/gta-6-pipework-collect-mandys-rent-walkthrough/"
+       "https://www.powerpyx.com/gta-6-pipework-collect-mandys-rent-walkthrough/",
+       "https://www.videogameschronicle.com/guide/gta-6-pipework-mission-walkthrough/"
       ]
      }
     },
@@ -1165,7 +1172,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/get-shirleys-rum",
-       "https://www.powerpyx.com/gta-6-get-shirleys-rum-walkthrough/"
+       "https://www.powerpyx.com/gta-6-get-shirleys-rum-walkthrough/",
+       "https://www.pushsquare.com/guides/gta-6-get-shirleys-rum-walkthrough"
       ]
      }
     },
@@ -1177,13 +1185,13 @@
      "statut": "confirme",
      "w": {
       "fr": [
-       "Environ un jour après le rhum, Shirley vous rappelle : acceptez de voler le scooter de sa voisine Peggy.",
+       "Environ un jour après le rhum, Shirley discute avec sa voisine Peggy, puis vous rappelle : acceptez de voler le scooter de Peggy.",
        "Le scooter est garé dans l'allée de Peggy, derrière chez Shirley, de l'autre côté de l'eau : traversez à la nage ou par la route.",
        "Peggy voit très mal et ne vous reconnaît pas : mentez ou ignorez-la et partez.",
        "Ramenez le scooter chez Shirley et garez-le dans sa véranda."
       ],
       "en": [
-       "About a day after the rum, Shirley calls again: agree to steal her neighbor Peggy's scooter.",
+       "About a day after the rum, Shirley is seen talking with her neighbor Peggy, then calls you again: agree to steal Peggy's scooter.",
        "The scooter sits in Peggy's driveway behind Shirley's house across the water: swim or take the road.",
        "Peggy's eyesight is bad and she won't recognize you: lie or just ignore her and drive off.",
        "Bring the scooter to Shirley's and park it on her porch."
@@ -1196,7 +1204,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/steal-the-scooter",
-       "https://www.powerpyx.com/gta-6-steal-the-scooter-walkthrough/"
+       "https://www.powerpyx.com/gta-6-steal-the-scooter-walkthrough/",
+       "https://www.pushsquare.com/guides/gta-6-steal-the-scooter-walkthrough"
       ]
      }
     },
@@ -1227,7 +1236,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/hey-arnold",
-       "https://www.powerpyx.com/gta-6-hey-arnold-meet-brian-walkthrough/"
+       "https://www.powerpyx.com/gta-6-hey-arnold-meet-brian-walkthrough/",
+       "https://www.videogameschronicle.com/guide/gta-6-hey-arnold-walkthrough/"
       ]
      }
     },
@@ -1260,7 +1270,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/island-dreams",
-       "https://www.powerpyx.com/gta-6-island-dreams-work-for-kenton-walkthrough/"
+       "https://www.powerpyx.com/gta-6-island-dreams-work-for-kenton-walkthrough/",
+       "https://www.videogameschronicle.com/guide/gta-6-island-dreams-walkthrough/"
       ]
      }
     },
@@ -1274,14 +1285,14 @@
       "fr": [
        "Peu après Hey Arnold!, Cal vous écrit : entrez chez Jason, prenez une bière et asseyez-vous sur le canapé.",
        "Aidez Cal à déplacer la télé, la table basse, le canapé et le fauteuil ; pour la table basse, que vous disiez oui ou non, elle finit à la place voulue.",
-       "Essayez le premier jeu, Tenebrae Lux : suivez le chemin jusqu'au phare, la partie s'arrête d'elle-même.",
+       "Essayez le premier jeu, Tenebrae Lux : explorez le rivage en direction du phare ; le petit puzzle de plateau est facultatif et, au bout d'un moment, Jason demande à changer de jeu.",
        "Essayez Street Trash III, un jeu de tir en vue de dessus : on ne peut pas gagner, mourez ou jouez jusqu'à la fin du chrono.",
        "Le lendemain, la prison appelle : Lucia est libérée."
       ],
       "en": [
        "Soon after Hey Arnold!, Cal texts you: go into Jason's house, grab a beer and sit on the couch.",
        "Help Cal move the TV, coffee table, couch and chair; for the coffee table, it ends up where you wanted either way.",
-       "Play the first game, Tenebrae Lux: follow the path to the lighthouse, it ends on its own.",
+       "Play the first game, Tenebrae Lux: explore the shoreline toward the lighthouse; the small board puzzle is optional and after a while Jason asks to play something else.",
        "Play Street Trash III, a top-down shooter: you can't win, die or play until the timer ends.",
        "Next morning the prison calls: Lucia is being released."
       ],
@@ -1293,7 +1304,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/feng-shui",
-       "https://www.powerpyx.com/gta-6-feng-shui-meet-cal-walkthrough/"
+       "https://www.powerpyx.com/gta-6-feng-shui-meet-cal-walkthrough/",
+       "https://www.videogameschronicle.com/guide/gta-6-feng-shui-mission-walkthrough/"
       ]
      }
     },
@@ -1324,7 +1336,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/pick-up-groceries",
-       "https://www.powerpyx.com/gta-6-pick-up-groceries-walkthrough/"
+       "https://www.powerpyx.com/gta-6-pick-up-groceries-walkthrough/",
+       "https://egamers.io/how-to-finish-pick-up-groceries-in-gta-6-any-3-items-will-do/"
       ]
      }
     },
@@ -1353,7 +1366,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/buy-flowers",
-       "https://www.powerpyx.com/gta-6-buy-flowers-walkthrough/"
+       "https://www.powerpyx.com/gta-6-buy-flowers-walkthrough/",
+       "https://www.gtaboom.com/gta-6-buy-flowers-walkthrough-aa0a"
       ]
      }
     },
@@ -1382,7 +1396,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/buy-lucia-a-necklace",
-       "https://www.powerpyx.com/gta-6-buy-lucia-a-necklace-walkthrough/"
+       "https://www.powerpyx.com/gta-6-buy-lucia-a-necklace-walkthrough/",
+       "https://nerdschalk.com/gta-6-lucia-necklace-sirens-chest/"
       ]
      }
     },
@@ -1411,7 +1426,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/get-the-chop",
-       "https://www.powerpyx.com/gta-6-get-the-chop-walkthrough/"
+       "https://www.powerpyx.com/gta-6-get-the-chop-walkthrough/",
+       "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-get-the-chop-mission-barnacle-beauties-haircut/"
       ]
      }
     },
@@ -1440,7 +1456,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/get-lucias-clothes",
-       "https://www.powerpyx.com/gta-6-get-lucias-clothes-walkthrough/"
+       "https://www.powerpyx.com/gta-6-get-lucias-clothes-walkthrough/",
+       "https://clutchbase.app/gta6/guides/gta-6-get-lucias-clothes"
       ]
      }
     },
@@ -1475,7 +1492,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/coming-home",
-       "https://www.powerpyx.com/gta-6-coming-home-lucias-release-walkthrough/"
+       "https://www.powerpyx.com/gta-6-coming-home-lucias-release-walkthrough/",
+       "https://www.videogameschronicle.com/guide/gta-6-coming-home-mission-walkthrough/"
       ]
      }
     },
@@ -1490,13 +1508,13 @@
        "Le lendemain de Coming Home, Donnie signale un colis dans les marais au sud-ouest de Hamlet : allez dans la zone de recherche et interrogez le pêcheur sur le ponton.",
        "Examinez le colis ouvert : le gang a emporté le contenu dans une cabane en aval.",
        "Prenez le bateau garé à côté, éliminez les trois Kingfishers qui gardent la cabane et récupérez la cocaïne.",
-       "Apportez-la à la caravane de Donnie, à Key Lento (icône verte de receleur), et déposez le sac dans le conteneur."
+       "Éliminez les Kingfishers qui vous attaquent en aéroglisseur, puis rejoignez la caravane de Donnie à Key Lento (icône verte de receleur) et déposez le sac dans la cache à l'arrière de la caravane."
       ],
       "en": [
        "The morning after Coming Home, Donnie flags a package in the swamps south-west of Hamlet: go to the search area and ask the fisherman on the dock.",
        "Examine the opened package: the gang took the contents to a shack downriver.",
        "Take the boat parked next to it, kill the three Kingfishers guarding the shack and grab the cocaine.",
-       "Bring it to Donnie's trailer in Key Lento (green fence icon) and drop the bag in the container."
+       "Take out the Kingfishers attacking you on airboats, then bring the bag to Donnie's trailer in Key Lento (green fence icon) and drop it in the stash at the back of the trailer."
       ],
       "af": "",
       "ae": "",
@@ -1506,7 +1524,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/clean-up-after-donnie",
-       "https://www.powerpyx.com/gta-6-clean-up-after-donnie-donnies-drop-walkthrough/"
+       "https://www.powerpyx.com/gta-6-clean-up-after-donnie-donnies-drop-walkthrough/",
+       "https://beebom.com/gta-6-clean-up-after-donnie-mission/"
       ]
      }
     },
@@ -1537,7 +1556,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/buck-me",
-       "https://www.powerpyx.com/gta-6-buck-me-set-up-bank-account-walkthrough/"
+       "https://www.powerpyx.com/gta-6-buck-me-set-up-bank-account-walkthrough/",
+       "https://www.videogameschronicle.com/guide/gta-6-buck-me-mission-walkthrough/"
       ]
      }
     },
@@ -1570,7 +1590,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/down-to-earth",
-       "https://www.powerpyx.com/gta-6-down-to-earth-walkthrough/"
+       "https://www.powerpyx.com/gta-6-down-to-earth-walkthrough/",
+       "https://www.videogameschronicle.com/guide/gta-6-down-to-earth-mission-walkthrough/"
       ]
      }
     },
@@ -1599,7 +1620,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/deposit-cash-into-buckme",
-       "https://www.powerpyx.com/gta-6-deposit-cash-into-buckme-walkthrough/"
+       "https://www.powerpyx.com/gta-6-deposit-cash-into-buckme-walkthrough/",
+       "https://grandleonida.com/missions/deposit-cash-into-buckme/"
       ]
      }
     },
@@ -1630,7 +1652,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/save-for-the-future",
-       "https://www.powerpyx.com/gta-6-save-for-the-future-walkthrough/"
+       "https://www.powerpyx.com/gta-6-save-for-the-future-walkthrough/",
+       "https://beebom.com/gta-6-save-for-the-future-mission/"
       ]
      }
     },
@@ -1663,7 +1686,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/find-the-lost-drugs",
-       "https://www.powerpyx.com/gta-6-find-the-lost-drugs-walkthrough/"
+       "https://www.powerpyx.com/gta-6-find-the-lost-drugs-walkthrough/",
+       "https://gamingpromax.com/gta-6-find-the-lost-drugs-walkthrough/"
       ]
      }
     },
@@ -1679,14 +1703,14 @@
        "Prenez le hors-bord derrière le bar jusqu'au yacht au large de Vice City, puis faites la course de jet-skis contre Mattia (gagner ou perdre ne change rien).",
        "Sur le yacht, jouez Lucia et tirez les trois bouteilles de champagne en l'air (ralenti conseillé).",
        "Trouvez Mattia dans la salle du milieu du pont le plus bas, puis suivez-le en voiture de sport jusqu'au Huxley Motel (réinitialiser la voiture la répare).",
-       "Au Nine1Nine, parlez à Mattia à sa table, dansez avec Jason, puis retrouvez-le dans l'appartement d'hôtel : la fête s'enfuit par la fenêtre."
+       "Au Nine1Nine, parlez à Mattia à sa table, dansez avec Jason, puis retrouvez-le au bout d'un couloir dans l'appartement : la fête s'enfuit par le balcon."
       ],
       "en": [
        "After Down to Earth, go to the Rusty Anchor and order a drink from the back bartender: Burim removes Lucia's ankle monitor.",
        "Take the speedboat behind the bar to the yacht off Vice City, then race Mattia on jet skis (winning or losing doesn't matter).",
        "On the yacht, play Lucia and shoot the three champagne bottles in the air (slow motion helps).",
        "Find Mattia in the room in the middle of the lowest deck, then follow him by sports car to Huxley Motel (resetting the car repairs it).",
-       "At the Nine1Nine, talk to Mattia at his table, dance with Jason, then find him in the hotel apartment as the group escapes."
+       "At the Nine1Nine, talk to Mattia at his table, dance with Jason, then find him at the end of a hallway in the apartment as the group escapes over the balcony."
       ],
       "af": "Prendre Lucia sur le jet-ski améliore leur relation.",
       "ae": "Letting Lucia ride with Jason on the jet ski improves their relationship.",
@@ -1696,7 +1720,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/day-release",
-       "https://www.powerpyx.com/gta-6-day-release-meet-mattia-kat-walkthrough/"
+       "https://www.powerpyx.com/gta-6-day-release-meet-mattia-kat-walkthrough/",
+       "https://www.videogameschronicle.com/guide/gta-6-day-release-mission-walkthrough/"
       ]
      }
     },
@@ -1727,7 +1752,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/clock-out",
-       "https://www.powerpyx.com/gta-6-clock-out-walkthrough/"
+       "https://www.powerpyx.com/gta-6-clock-out-walkthrough/",
+       "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-clock-out-mission-how-to-pick-up-lucia-by-4pm/"
       ]
      }
     },
@@ -1760,7 +1786,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/clear-skies",
-       "https://www.powerpyx.com/gta-6-clear-skies-join-donnie-on-a-job-walkthrough/"
+       "https://www.powerpyx.com/gta-6-clear-skies-join-donnie-on-a-job-walkthrough/",
+       "https://www.alucare.fr/en/gta-6-soluce-mission-clear-skies/"
       ]
      }
     },
@@ -1791,7 +1818,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/building-a-life",
-       "https://www.powerpyx.com/gta-6-building-a-life-walkthrough/"
+       "https://www.powerpyx.com/gta-6-building-a-life-walkthrough/",
+       "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-building-a-life-mission-walkthrough/"
       ]
      }
     },
@@ -1824,7 +1852,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/swamped",
-       "https://www.powerpyx.com/gta-6-swamped-walkthrough/"
+       "https://www.powerpyx.com/gta-6-swamped-walkthrough/",
+       "https://www.videogameschronicle.com/guide/gta-6-swamped-mission-walkthrough/"
       ]
      }
     },
@@ -1857,7 +1886,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/don-gone",
-       "https://www.powerpyx.com/gta-6-don-gone-head-to-donnies-trailer-walkthrough/"
+       "https://www.powerpyx.com/gta-6-don-gone-head-to-donnies-trailer-walkthrough/",
+       "https://game8.co/games/GTA-6/archives/638755"
       ]
      }
     },
@@ -1888,7 +1918,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/donnies-lost-drugs",
-       "https://www.powerpyx.com/gta-6-donnies-lost-drugs-walkthrough/"
+       "https://www.powerpyx.com/gta-6-donnies-lost-drugs-walkthrough/",
+       "https://beebom.com/gta-6-donnies-lost-drugs-side-mission/"
       ]
      }
     },
@@ -1921,7 +1952,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/recalibration",
-       "https://www.powerpyx.com/gta-6-recalibration-talk-to-lucia-walkthrough/"
+       "https://www.powerpyx.com/gta-6-recalibration-talk-to-lucia-walkthrough/",
+       "https://www.videogameschronicle.com/guide/gta-6-recalibration-mission-walkthrough/"
       ]
      }
     },
@@ -1956,7 +1988,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/tourist-trap",
-       "https://www.powerpyx.com/gta-6-tourist-trap-take-up-mattias-offer-walkthrough/"
+       "https://www.powerpyx.com/gta-6-tourist-trap-take-up-mattias-offer-walkthrough/",
+       "https://www.videogameschronicle.com/guide/gta-6-tourist-trap-mission-walkthrough/"
       ]
      }
     },
@@ -1987,7 +2020,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/home-sweet-home",
-       "https://www.powerpyx.com/gta-6-home-sweet-home-walkthrough/"
+       "https://www.powerpyx.com/gta-6-home-sweet-home-walkthrough/",
+       "https://www.theclick.gg/gta-6-home-sweet-home-walkthrough/"
       ]
      }
     },
@@ -2020,7 +2054,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/discharge-time",
-       "https://www.powerpyx.com/gta-6-discharge-time-walkthrough/"
+       "https://www.powerpyx.com/gta-6-discharge-time-walkthrough/",
+       "https://www.videogameschronicle.com/guide/gta-6-discharge-time-mission-walkthrough/"
       ]
      }
     }
@@ -2054,7 +2089,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/whats-in-the-bag",
-       "https://www.powerpyx.com/gta-6-whats-in-the-bag-walkthrough/"
+       "https://www.powerpyx.com/gta-6-whats-in-the-bag-walkthrough/",
+       "https://allthings.how/gta-6-whats-in-the-bag-walkthrough/"
       ]
      }
     },
@@ -2085,7 +2121,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/take-care-of-jason",
-       "https://www.powerpyx.com/gta-6-take-care-of-jason-walkthrough/"
+       "https://www.powerpyx.com/gta-6-take-care-of-jason-walkthrough/",
+       "https://egamers.io/gta-6-take-care-of-jason-guide-how-the-starlet-motel-check-ins-work/"
       ]
      }
     },
@@ -2116,7 +2153,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/overnight-charges",
-       "https://www.powerpyx.com/gta-6-overnight-charges-see-linda-the-manager-walkthrough/"
+       "https://www.powerpyx.com/gta-6-overnight-charges-see-linda-the-manager-walkthrough/",
+       "https://gta.guide/gta-6/missions/overnight-charges"
       ]
      }
     },
@@ -2145,7 +2183,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/just-moved-in",
-       "https://www.powerpyx.com/gta-6-just-moved-in-walkthrough/"
+       "https://www.powerpyx.com/gta-6-just-moved-in-walkthrough/",
+       "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-just-moved-in"
       ]
      }
     },
@@ -2180,7 +2219,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/girls-trip",
-       "https://www.powerpyx.com/gta-6-girls-trip-find-painkillers-walkthrough/"
+       "https://www.powerpyx.com/gta-6-girls-trip-find-painkillers-walkthrough/",
+       "https://www.videogameschronicle.com/guide/gta-6-girls-trip-mission-walkthrough/"
       ]
      }
     },
@@ -2209,7 +2249,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/pick-up-a-gun",
-       "https://www.powerpyx.com/gta-6-pick-up-a-gun-walkthrough/"
+       "https://www.powerpyx.com/gta-6-pick-up-a-gun-walkthrough/",
+       "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-pick-up-a-gun-mission/"
       ]
      }
     },
@@ -2242,7 +2283,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/moses",
-       "https://www.powerpyx.com/gta-6-moses-take-a-vehicle-to-moses-walkthrough/"
+       "https://www.powerpyx.com/gta-6-moses-take-a-vehicle-to-moses-walkthrough/",
+       "https://allthings.how/gta-6-moses-walkthrough/"
       ]
      }
     },
@@ -2271,7 +2313,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/new-look",
-       "https://www.powerpyx.com/gta-6-new-look-walkthrough/"
+       "https://www.powerpyx.com/gta-6-new-look-walkthrough/",
+       "https://www.theclick.gg/gta-6-new-look-walkthrough/"
       ]
      }
     },
@@ -2300,7 +2343,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/how-do-i-look",
-       "https://www.powerpyx.com/gta-6-how-do-i-look-walkthrough/"
+       "https://www.powerpyx.com/gta-6-how-do-i-look-walkthrough/",
+       "https://www.theclick.gg/gta-6-how-do-i-look-walkthrough/"
       ]
      }
     },
@@ -2329,7 +2373,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/painkiller-supplier",
-       "https://www.powerpyx.com/gta-6-painkiller-supplier-walkthrough/"
+       "https://www.powerpyx.com/gta-6-painkiller-supplier-walkthrough/",
+       "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-painkiller-supplier-dunk-will-be-in-touch-explained/"
       ]
      }
     },
@@ -2361,7 +2406,8 @@
       "sources": [
        "https://www.gtabase.com/gta-6/missions/ambulance-chaser",
        "https://www.powerpyx.com/gta-6-ambulance-chaser-move-the-ambulance-walkthrough/",
-       "https://www.ign.com/wikis/gta-6/Ambulance_Chaser_Walkthrough"
+       "https://www.ign.com/wikis/gta-6/Ambulance_Chaser_Walkthrough",
+       "https://game8.co/games/GTA-6/archives/639110"
       ]
      }
     },
@@ -2394,7 +2440,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.powerpyx.com/gta-6-check-out-mckittrick-farm-walkthrough/",
-       "https://www.ign.com/wikis/gta-6/McKittrick_Farm_Walkthrough"
+       "https://www.ign.com/wikis/gta-6/McKittrick_Farm_Walkthrough",
+       "https://holdtoreset.com/gta-6-check-out-mckittrick-farm-guide/"
       ]
      }
     },
@@ -2423,7 +2470,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/behind-on-payments",
-       "https://www.powerpyx.com/gta-6-behind-on-payments-walkthrough/"
+       "https://www.powerpyx.com/gta-6-behind-on-payments-walkthrough/",
+       "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-behind-on-payments-mission-how-to-pay-linda/"
       ]
      }
     },
@@ -2458,7 +2506,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/slam-dunk",
-       "https://www.powerpyx.com/gta-6-slam-dunk-walkthrough/"
+       "https://www.powerpyx.com/gta-6-slam-dunk-walkthrough/",
+       "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-slam-dunk"
       ]
      }
     },
@@ -2491,7 +2540,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.powerpyx.com/gta-6-collect-chemicals-for-kyle-walkthrough/",
-       "https://www.ign.com/wikis/gta-6/McKittrick_Farm_Walkthrough"
+       "https://www.ign.com/wikis/gta-6/McKittrick_Farm_Walkthrough",
+       "https://gta6.wiki.fextralife.com/Collect_Chemicals_for_Kyle"
       ]
      }
     },
@@ -2520,7 +2570,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/daily-driver",
-       "https://www.powerpyx.com/gta-6-daily-driver-steal-the-crawler-for-moses-walkthrough/"
+       "https://www.powerpyx.com/gta-6-daily-driver-steal-the-crawler-for-moses-walkthrough/",
+       "https://gta6notebook.com/walkthrough/daily-driver/"
       ]
      }
     },
@@ -2551,7 +2602,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/breakfast-run",
-       "https://www.powerpyx.com/gta-6-breakfast-run-check-on-jason-walkthrough/"
+       "https://www.powerpyx.com/gta-6-breakfast-run-check-on-jason-walkthrough/",
+       "https://heistatlas.com/en/database/missions/breakfast-run/"
       ]
      }
     },
@@ -2582,7 +2634,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/coffee-break",
-       "https://www.powerpyx.com/gta-6-coffee-break-walkthrough/"
+       "https://www.powerpyx.com/gta-6-coffee-break-walkthrough/",
+       "https://www.videogameschronicle.com/guide/gta-6-coffee-break-walkthrough"
       ]
      }
     },
@@ -2596,13 +2649,13 @@
       "fr": [
        "Après l'annonce de Wyman, allez au Thrillbilly Mud Club et achetez des vêtements pour Jason et Lucia à la boutique de souvenirs.",
        "Billy et sa bande (Ricky, Brittney, Wyman) vous invitent à courir : louez une moto chez Roostere's Rentals, Manchez ou Sanchez (plus chère, plus rapide).",
-       "Rendez-vous au départ et courez contre 13 pilotes : il suffit de ne pas finir dernier pour impressionner Billy.",
+       "Rendez-vous au départ et courez contre 13 pilotes : inutile de gagner, il suffit de finir devant au moins un membre de l'équipe de Billy pour l'impressionner.",
        "Évitez les voitures pour ne pas être éjecté."
       ],
       "en": [
        "After Wyman's tip, go to the Thrillbilly Mud Club and buy outfits for Jason and Lucia at the souvenir shop.",
        "Billy and his crew (Ricky, Brittney, Wyman) invite you to race: rent a bike at Roostere's Rentals, a Manchez or a Sanchez (pricier, faster).",
-       "Go to the start and race 13 other riders: just avoid finishing last to impress Billy.",
+       "Go to the start and race 13 riders: you don't need to win, just finish ahead of at least one member of Billy's crew to impress him.",
        "Avoid hitting cars so you aren't thrown off."
       ],
       "af": "Le Sanchez coûte plus cher mais une meilleure place rembourse la location.",
@@ -2613,7 +2666,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/thrillbillies",
-       "https://www.powerpyx.com/gta-6-thrillbillies-check-out-the-mud-club-walkthrough/"
+       "https://www.powerpyx.com/gta-6-thrillbillies-check-out-the-mud-club-walkthrough/",
+       "https://game8.co/games/GTA-6/archives/639094"
       ]
      }
     },
@@ -2644,7 +2698,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/twist-wrist-smash-grab",
-       "https://www.powerpyx.com/gta-6-twist-wrist-smash-grab-join-billy-on-a-job-walkthrough/"
+       "https://www.powerpyx.com/gta-6-twist-wrist-smash-grab-join-billy-on-a-job-walkthrough/",
+       "https://www.videogameschronicle.com/guide/gta-6-twist-wrist-smash-grab-walkthrough/"
       ]
      }
     },
@@ -2677,7 +2732,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/hit-avery-pawn",
-       "https://www.powerpyx.com/gta-6-hit-avery-pawn-walkthrough/"
+       "https://www.powerpyx.com/gta-6-hit-avery-pawn-walkthrough/",
+       "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-hit-avery-pawn-walkthrough/"
       ]
      }
     },
@@ -2708,7 +2764,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/hit-kingpin-bowling",
-       "https://www.powerpyx.com/gta-6-hit-kingpin-bowling-walkthrough/"
+       "https://www.powerpyx.com/gta-6-hit-kingpin-bowling-walkthrough/",
+       "https://gta6notebook.com/walkthrough/hit-kingpin-bowling/"
       ]
      }
     },
@@ -2737,7 +2794,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/impounded-vehicle",
-       "https://www.powerpyx.com/gta-6-impounded-vehicle-walkthrough/"
+       "https://www.powerpyx.com/gta-6-impounded-vehicle-walkthrough/",
+       "https://gta.guide/gta-6/missions/impounded-vehicle"
       ]
      }
     },
@@ -2749,12 +2807,12 @@
      "statut": "confirme",
      "w": {
       "fr": [
-       "Objectif de fond à la fin du chapitre 2 : réunir au moins 15 000 $, condition pour lancer Checking Out.",
+       "Objectif de fond à la fin du chapitre 2 : avoir au moins 15 000 $ sur votre compte BuckMe (déposez l'argent liquide au distributeur), condition pour lancer Checking Out.",
        "Le plus simple : faire les autres jobs marqués (Thrillbillies, Twist Wrist Smash Grab, Hit Avery Pawn, Hit Kingpin Bowling, Impounded Vehicle, Veteran Hunted, Afternoon Delight).",
        "Un moment après avoir atteint 15 000 $ et fini les missions principales, la chambre du motel est marquée."
       ],
       "en": [
-       "Background objective at the end of Chapter 2: get at least $15,000, required to trigger Checking Out.",
+       "Background objective at the end of Chapter 2: have at least $15,000 in your BuckMe account (deposit cash at an ATM), required to trigger Checking Out.",
        "Easiest route: do the other marked jobs (Thrillbillies, Twist Wrist Smash Grab, Hit Avery Pawn, Hit Kingpin Bowling, Impounded Vehicle, Veteran Hunted, Afternoon Delight).",
        "A while after reaching $15,000 and clearing the main missions, your motel room gets marked."
       ],
@@ -2766,7 +2824,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/prepare-for-vice-city",
-       "https://www.powerpyx.com/gta-6-prepare-for-vice-city-walkthrough/"
+       "https://www.powerpyx.com/gta-6-prepare-for-vice-city-walkthrough/",
+       "https://www.keengamer.com/articles/guides/gta-6-prepare-for-vice-city-walkthrough-how-to-get-15000-and-start-checking-out/"
       ]
      }
     },
@@ -2798,7 +2857,8 @@
       "r": "$500 de Bret via BuckMe, fusil Killtelligence SM-69",
       "statut": "partiel",
       "sources": [
-       "https://www.powerpyx.com/gta-6-veteran-hunted-meet-bret-walkthrough/"
+       "https://www.powerpyx.com/gta-6-veteran-hunted-meet-bret-walkthrough/",
+       "https://www.pushsquare.com/guides/gta-6-veteran-hunted-bret-walkthrough"
       ]
      }
     },
@@ -2833,7 +2893,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/afternoon-delight",
-       "https://www.powerpyx.com/gta-6-afternoon-delight-rob-vickis-boss-walkthrough/"
+       "https://www.powerpyx.com/gta-6-afternoon-delight-rob-vickis-boss-walkthrough/",
+       "https://www.videogameschronicle.com/guide/gta-6-afternoon-delight-walkthrough/"
       ]
      }
     },
@@ -2866,7 +2927,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/checking-out",
-       "https://www.powerpyx.com/gta-6-checking-out-move-to-vice-city-walkthrough/"
+       "https://www.powerpyx.com/gta-6-checking-out-move-to-vice-city-walkthrough/",
+       "https://game8.co/games/GTA-6/archives/639072"
       ]
      }
     }
@@ -2902,7 +2964,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/welcome-to-vice-city",
-       "https://www.powerpyx.com/gta-6-welcome-to-vice-city-walkthrough/"
+       "https://www.powerpyx.com/gta-6-welcome-to-vice-city-walkthrough/",
+       "https://www.videogameschronicle.com/guide/gta-6-welcome-to-vice-city-mission-walkthrough/"
       ]
      }
     },
@@ -2935,7 +2998,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/dealers-choice",
-       "https://www.powerpyx.com/gta-6-dealers-choice-go-see-drequan-walkthrough/"
+       "https://www.powerpyx.com/gta-6-dealers-choice-go-see-drequan-walkthrough/",
+       "https://gamesfuze.com/gta-6-wiki/missions/dealers-choice/"
       ]
      }
     },
@@ -2966,7 +3030,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/dubious-provenance",
-       "https://www.powerpyx.com/gta-6-dubious-provenance-visit-the-antique-store-walkthrough/"
+       "https://www.powerpyx.com/gta-6-dubious-provenance-visit-the-antique-store-walkthrough/",
+       "https://www.videogameschronicle.com/guide/gta-6-dubious-provenance-walkthrough-should-you-trust-halifax/"
       ]
      }
     },
@@ -2999,7 +3064,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/mami-knows-best",
-       "https://www.powerpyx.com/gta-6-mami-knows-best-catch-up-with-mia-walkthrough/"
+       "https://www.powerpyx.com/gta-6-mami-knows-best-catch-up-with-mia-walkthrough/",
+       "https://www.videogameschronicle.com/guide/gta-6-mami-knows-best-mission-walkthrough/"
       ]
      }
     },
@@ -3021,11 +3087,12 @@
        "Recover an impounded vehicle through the Scooter Bros app (roughly $700-$900 in retrieval and delivery fees).",
        "Or register another vehicle at a Pay 'n' Spray (you must be under the registered-vehicle limit; buy a garage if needed).",
        "Only one vehicle is required to complete the mission."
+      ],
+      "sources": [
+       "https://www.powerpyx.com/gta-6-get-your-wheels-walkthrough/",
+       "https://gta.guide/gta-6/missions/get-your-wheels"
       ]
-     },
-     "src": [
-      "https://www.powerpyx.com/gta-6-get-your-wheels-walkthrough/"
-     ]
+     }
     },
     {
      "t": "Join a Street Race",
@@ -3053,7 +3120,8 @@
       "r": "3 000 $ pour la 1re place (varie selon le classement)",
       "statut": "partiel",
       "sources": [
-       "https://www.powerpyx.com/gta-6-join-a-street-race-walkthrough/"
+       "https://www.powerpyx.com/gta-6-join-a-street-race-walkthrough/",
+       "https://www.theclick.gg/gta-6-join-a-street-race-walkthrough/"
       ]
      }
     },
@@ -3068,14 +3136,14 @@
        "Allez à l'appartement de Charles, à Rockridge.",
        "Corrompez le voisin (20 $ en poche) ou forcez la porte ; un ticket de la boutique Aline's dans la chambre donne l'adresse.",
        "Rendez-vous au camp, au nord-ouest de La Perle, et ouvrez la porte du rez-de-chaussée.",
-       "Poursuivez Charles dans l'escalier et par-dessus le mur du dernier niveau.",
+       "Suivez Charles dans l'escalier en assommant au corps à corps ceux qui vous attaquent (inutile de tirer). Au dernier niveau, approchez-le : il passe par-dessus le mur et tombe ; redescendez par l'escalier fouiller son corps.",
        "Redescendez fouiller son corps pour prendre le sac de litière."
       ],
       "en": [
        "Go to Charles' apartment in Rockridge.",
        "Bribe the neighbour ($20 on hand) or break in; a receipt from Aline's Thrift Store in the bedroom gives the address.",
        "Go to the camp on La Perle's northwest edge and break open the ground-floor door.",
-       "Chase Charles up the stairs and over the wall on the top level.",
+       "Follow Charles up the stairs, knocking out anyone who attacks you in melee (no need to shoot). On the top level, approach him: he goes over the wall and falls; take the stairs back down to search his body.",
        "Go back down and search his body for the bag of Kitty Litter."
       ],
       "af": "Assommez les vagabonds au corps à corps plutôt que de tirer.",
@@ -3086,7 +3154,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/here-kitty-kitty",
-       "https://www.powerpyx.com/gta-6-here-kitty-kitty-speak-with-tyrone-walkthrough/"
+       "https://www.powerpyx.com/gta-6-here-kitty-kitty-speak-with-tyrone-walkthrough/",
+       "https://www.videogameschronicle.com/guide/gta-6-here-kitty-kitty-mission-walkthrough/"
       ]
      }
     },
@@ -3106,11 +3175,12 @@
        "Wait for Lorena's call after \"Mami Knows Best\"; the mission shows in the map's story list.",
        "Open the BuckMe app on Lucia's phone.",
        "Send $5,000 to Lorena from your checking account."
+      ],
+      "sources": [
+       "https://www.powerpyx.com/gta-6-send-money-to-lorena-walkthrough/",
+       "https://www.gtaboom.com/gta-6-send-money-to-lorena-walkthrough-67c9"
       ]
-     },
-     "src": [
-      "https://www.powerpyx.com/gta-6-send-money-to-lorena-walkthrough/"
-     ]
+     }
     },
     {
      "t": "Encrypted Hard Drive",
@@ -3130,11 +3200,12 @@
        "Cal calls to say Brian is slow to answer because he is retired.",
        "Play other main missions in the meantime.",
        "About one in-game day later, Brian calls: \"Meet the Heders\" starts and the mission completes on its own."
+      ],
+      "sources": [
+       "https://www.powerpyx.com/gta-6-encrypted-hard-drive-walkthrough/",
+       "https://www.magicgameworld.com/gta-6-encrypted-hard-drive-walkthrough-how-to-get-brians-call/"
       ]
-     },
-     "src": [
-      "https://www.powerpyx.com/gta-6-encrypted-hard-drive-walkthrough/"
-     ]
+     }
     },
     {
      "t": "Boobie Time",
@@ -3163,7 +3234,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/boobie-time",
-       "https://www.powerpyx.com/gta-6-boobie-time-talk-to-boobie-walkthrough/"
+       "https://www.powerpyx.com/gta-6-boobie-time-talk-to-boobie-walkthrough/",
+       "https://www.videogameschronicle.com/guide/gta-6-boobie-time-walkthrough/"
       ]
      }
     },
@@ -3193,7 +3265,8 @@
       "r": "5 000 $ (fin 2)",
       "statut": "partiel",
       "sources": [
-       "https://www.powerpyx.com/gta-6-buddy-check-on-kyle-walkthrough/"
+       "https://www.powerpyx.com/gta-6-buddy-check-on-kyle-walkthrough/",
+       "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-buddy-mission-walkthrough-check-on-kyle-endings/"
       ]
      }
     },
@@ -3224,7 +3297,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/meet-the-heders",
-       "https://www.powerpyx.com/gta-6-meet-the-heders-walkthrough/"
+       "https://www.powerpyx.com/gta-6-meet-the-heders-walkthrough/",
+       "https://gtaboss.gg/gta-6/guides/gta-6-mission-meet-the-heders"
       ]
      }
     },
@@ -3255,7 +3329,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/yasmanis-jewelry-jobs",
-       "https://www.powerpyx.com/gta-6-yasmanis-jewelry-jobs-walkthrough/"
+       "https://www.powerpyx.com/gta-6-yasmanis-jewelry-jobs-walkthrough/",
+       "https://www.keengamer.com/articles/guides/gta-6-yasmanis-jewelry-jobs-all-3-safe-codes-and-snap-gun-walkthrough/"
       ]
      }
     },
@@ -3285,7 +3360,8 @@
       "r": "500 $",
       "statut": "partiel",
       "sources": [
-       "https://www.powerpyx.com/gta-6-bumper-to-bumper-mentor-yago-walkthrough/"
+       "https://www.powerpyx.com/gta-6-bumper-to-bumper-mentor-yago-walkthrough/",
+       "https://www.theclick.gg/gta-6-bumper-to-bumper-walkthrough/"
       ]
      }
     },
@@ -3316,7 +3392,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/car-service",
-       "https://www.powerpyx.com/gta-6-car-service-steal-the-car-for-raul-walkthrough/"
+       "https://www.powerpyx.com/gta-6-car-service-steal-the-car-for-raul-walkthrough/",
+       "https://www.videogameschronicle.com/guide/gta-6-car-service-walkthrough/"
       ]
      }
     },
@@ -3336,11 +3413,12 @@
        "A few in-game days after \"Send Money to Lorena\", Lorena texts you pictures of Tommy.",
        "The mission appears in the map's story list.",
        "Open BuckMe and send Lorena another $5,000: the mission completes instantly."
+      ],
+      "sources": [
+       "https://www.powerpyx.com/gta-6-send-more-money-to-lorena-walkthrough/",
+       "https://gta.guide/gta-6/missions/send-more-money-to-lorena"
       ]
-     },
-     "src": [
-      "https://www.powerpyx.com/gta-6-send-more-money-to-lorena-walkthrough/"
-     ]
+     }
     },
     {
      "t": "Top Billing",
@@ -3371,7 +3449,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/top-billing",
-       "https://www.powerpyx.com/gta-6-top-billing-watch-the-real-dimez-walkthrough/"
+       "https://www.powerpyx.com/gta-6-top-billing-watch-the-real-dimez-walkthrough/",
+       "https://www.videogameschronicle.com/guide/gta-6-top-billing-walkthrough/"
       ]
      }
     },
@@ -3402,7 +3481,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/first-impressions",
-       "https://www.powerpyx.com/gta-6-first-impressions-meeting-with-raul-walkthrough/"
+       "https://www.powerpyx.com/gta-6-first-impressions-meeting-with-raul-walkthrough/",
+       "https://videogameschronicle.com/guide/gta-6-first-impressions-walkthrough"
       ]
      }
     },
@@ -3433,7 +3513,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/crosstown-traffic",
-       "https://www.powerpyx.com/gta-6-crosstown-traffic-meet-raul-walkthrough/"
+       "https://www.powerpyx.com/gta-6-crosstown-traffic-meet-raul-walkthrough/",
+       "https://www.videogameschronicle.com/guide/gta-6-crosstown-traffic-walkthrough/"
       ]
      }
     },
@@ -3464,7 +3545,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/credit-check",
-       "https://www.powerpyx.com/gta-6-credit-check-meet-rauls-crew-walkthrough/"
+       "https://www.powerpyx.com/gta-6-credit-check-meet-rauls-crew-walkthrough/",
+       "https://allthings.how/gta-6-credit-check-walkthrough/"
       ]
      }
     },
@@ -3495,7 +3577,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/steal-the-zorrusso-for-randy",
-       "https://www.powerpyx.com/gta-6-clonin-keys-makin-gs-steal-the-zorrusso-for-randy-walkthrough/"
+       "https://www.powerpyx.com/gta-6-clonin-keys-makin-gs-steal-the-zorrusso-for-randy-walkthrough/",
+       "https://www.theclick.gg/gta-6-clonin-keys-makin-gs-walkthrough/"
       ]
      }
     },
@@ -3526,7 +3609,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/ride-or-die",
-       "https://www.powerpyx.com/gta-6-ride-or-die-meet-drequan-walkthrough/"
+       "https://www.powerpyx.com/gta-6-ride-or-die-meet-drequan-walkthrough/",
+       "https://www.videogameschronicle.com/guide/gta-6-ride-or-die-walkthrough-where-to-find-the-dwnply-sneakers-and-get-them-for-free/"
       ]
      }
     },
@@ -3548,11 +3632,12 @@
        "Wait for Raul to call or message you (up to about one in-game day); there is no map marker.",
        "Do other missions or sleep to pass the time.",
        "The mission completes when Raul calls and \"Sinfrontera National Bank (Scope Out the Bank)\" is assigned."
+      ],
+      "sources": [
+       "https://www.powerpyx.com/gta-6-rauls-next-job-walkthrough/",
+       "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-rauls-next-job-how-to-finish/"
       ]
-     },
-     "src": [
-      "https://www.powerpyx.com/gta-6-rauls-next-job-walkthrough/"
-     ]
+     }
     },
     {
      "t": "Race Against Yago",
@@ -3579,7 +3664,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.powerpyx.com/gta-6-race-against-yago-walkthrough/",
-       "https://www.gtabase.com/gta-6/missions/race-against-yago"
+       "https://www.gtabase.com/gta-6/missions/race-against-yago",
+       "https://game8.co/games/GTA-6/archives/639623"
       ]
      }
     },
@@ -3608,7 +3694,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.powerpyx.com/gta-6-sinfrontera-national-bank-scope-out-the-bank-walkthrough/",
-       "https://www.gtabase.com/gta-6/missions/sinfrontera-national-bank"
+       "https://www.gtabase.com/gta-6/missions/sinfrontera-national-bank",
+       "https://www.videogameschronicle.com/guide/gta-6-sinfrontera-national-bank-walkthrough/"
       ]
      }
     },
@@ -3639,7 +3726,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.powerpyx.com/gta-6-security-expert-walkthrough/",
-       "https://www.gtabase.com/gta-6/missions/security-expert"
+       "https://www.gtabase.com/gta-6/missions/security-expert",
+       "https://www.videogameschronicle.com/guide/gta-6-security-expert-mission-walkthrough/"
       ]
      }
     },
@@ -3670,7 +3758,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/caught-slipping",
-       "https://www.powerpyx.com/gta-6-caught-slipping-walkthrough/"
+       "https://www.powerpyx.com/gta-6-caught-slipping-walkthrough/",
+       "https://www.gtaboom.com/gta-6-caught-slipping-walkthrough-dbc4"
       ]
      }
     },
@@ -3690,11 +3779,12 @@
        "The mission appears after \"Security Expert\", with no map marker.",
        "Complete the heist prep missions: Sinfrontera National Bank, Security Expert, Company Property, Safe Word, The Missing Link and Hidden Charges.",
        "Then start the chapter's final mission, \"The Cartel Heist\": Heist Planning completes automatically."
+      ],
+      "sources": [
+       "https://www.powerpyx.com/gta-6-heist-planning-walkthrough/",
+       "https://gta6central.fr/en/guides/gta-6-soluce-heist-planning"
       ]
-     },
-     "src": [
-      "https://www.powerpyx.com/gta-6-heist-planning-walkthrough/"
-     ]
+     }
     },
     {
      "t": "Company Property",
@@ -3723,7 +3813,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/company-property",
-       "https://www.powerpyx.com/gta-6-company-property-walkthrough/"
+       "https://www.powerpyx.com/gta-6-company-property-walkthrough/",
+       "https://www.videogameschronicle.com/guide/gta-6-company-property-walkthrough-how-to-save-the-weapons-cargo/"
       ]
      }
     },
@@ -3754,7 +3845,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/safe-word",
-       "https://www.powerpyx.com/gta-6-safe-word-steal-the-practice-safe-walkthrough/"
+       "https://www.powerpyx.com/gta-6-safe-word-steal-the-practice-safe-walkthrough/",
+       "https://outputlag.com/guides/gta-6-safe-word-mission/"
       ]
      }
     },
@@ -3766,13 +3858,13 @@
      "statut": "confirme",
      "w": {
       "fr": [
-       "Retrouvez Andrea à Watson Bay (Lucia), entrez dans la chambre et assommez Monty.",
+       "Rendez-vous au Sloppy Molly's, à Watson Bay (Lucia seule), suivez Andrea dans l'entrepôt du combat de coqs jusqu'à l'arrière-salle, prenez les photos demandées par Monty, puis assommez-le au corps à corps.",
        "Frayez-vous un chemin dehors et conduisez jusqu'à Vice City (vous passez en Jason en route).",
        "Interrogez Monty dans la cour.",
        "Décidez de son sort : le poser au sol ou le jeter à l'alligator."
       ],
       "en": [
-       "Meet Andrea in Watson Bay (as Lucia), enter the room and knock Monty out.",
+       "Go to Sloppy Molly's in Watson Bay (Lucia only), follow Andrea into the cockfight warehouse to the back room, take the photos Monty asks for, then knock him out in melee.",
        "Fight your way out and drive to Vice City (you switch to Jason on the way).",
        "Interrogate Monty in the yard.",
        "Decide his fate: set him on land or drop him to the alligator."
@@ -3785,7 +3877,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/the-missing-link",
-       "https://www.powerpyx.com/gta-6-the-missing-link-meet-andrea-walkthrough/"
+       "https://www.powerpyx.com/gta-6-the-missing-link-meet-andrea-walkthrough/",
+       "https://www.videogameschronicle.com/guide/gta-6-the-missing-link-walkthrough/"
       ]
      }
     },
@@ -3815,7 +3908,8 @@
       "r": "12 000 $",
       "statut": "partiel",
       "sources": [
-       "https://www.powerpyx.com/gta-6-mall-rats-walkthrough/"
+       "https://www.powerpyx.com/gta-6-mall-rats-walkthrough/",
+       "https://game8.co/games/GTA-6/archives/639817"
       ]
      }
     },
@@ -3843,7 +3937,8 @@
       "r": "Voiture de Yago",
       "statut": "partiel",
       "sources": [
-       "https://www.powerpyx.com/gta-6-brother-to-brother-back-up-yago-walkthrough/"
+       "https://www.powerpyx.com/gta-6-brother-to-brother-back-up-yago-walkthrough/",
+       "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-brother-to-brother"
       ]
      }
     },
@@ -3872,7 +3967,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/cooties",
-       "https://www.powerpyx.com/gta-6-cooties-shoot-the-music-video-walkthrough/"
+       "https://www.powerpyx.com/gta-6-cooties-shoot-the-music-video-walkthrough/",
+       "https://videogameschronicle.com/guide/gta-6-cooties-mission-walkthrough"
       ]
      }
     },
@@ -3886,12 +3982,12 @@
       "fr": [
        "Retrouvez Karim à la salle de planification de Stockyard, puis allez au garage d'une ruelle du centre-ville.",
        "Posez des charges sur les antennes-relais est, sud puis ouest.",
-       "Fuyez la police."
+       "Quittez les toits et sortez de la zone de recherche de la police ; la mission se termine quand la police cesse de vous chercher."
       ],
       "en": [
        "Meet Karim at the Stockyard planning room, then go to a downtown alley garage.",
        "Plant charges on the east, south then west cell towers.",
-       "Escape the police."
+       "Leave the rooftops and get outside the police search area; the mission ends once the police stop searching for you."
       ],
       "af": "Posez d'abord l'antenne est. Se répartir entre Jason et Lucia accélère tout ; chaque charge ajoute du temps au braquage final.",
       "ae": "Plant the east tower first. Splitting tasks between Jason and Lucia speeds things up; each charge adds time to the final heist.",
@@ -3901,7 +3997,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/hidden-charges",
-       "https://www.powerpyx.com/gta-6-hidden-charges-walkthrough/"
+       "https://www.powerpyx.com/gta-6-hidden-charges-walkthrough/",
+       "https://www.gtaboom.com/gta-6-hidden-charges-walkthrough-2965"
       ]
      }
     },
@@ -3932,7 +4029,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/bricked-up",
-       "https://www.powerpyx.com/gta-6-bricked-up-return-to-the-apartment-walkthrough/"
+       "https://www.powerpyx.com/gta-6-bricked-up-return-to-the-apartment-walkthrough/",
+       "https://www.gtaboom.com/gta-6-bricked-up-walkthrough-bb73"
       ]
      }
     },
@@ -3963,7 +4061,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/south-leonida-real-estate",
-       "https://www.powerpyx.com/gta-6-south-leonida-real-estate-meet-mia-walkthrough/"
+       "https://www.powerpyx.com/gta-6-south-leonida-real-estate-meet-mia-walkthrough/",
+       "https://www.theclick.gg/gta-6-south-leonida-real-estate-walkthrough/"
       ]
      }
     },
@@ -3994,7 +4093,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/the-cartel-heist",
-       "https://www.powerpyx.com/gta-6-the-cartel-heist-walkthrough/"
+       "https://www.powerpyx.com/gta-6-the-cartel-heist-walkthrough/",
+       "https://www.videogameschronicle.com/guide/gta-6-the-cartel-heist-walkthrough-save-nicole-perfect-ending/"
       ]
      }
     }
@@ -4030,7 +4130,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/ocean-beach",
-       "https://www.powerpyx.com/gta-6-ocean-beach-walkthrough/"
+       "https://www.powerpyx.com/gta-6-ocean-beach-walkthrough/",
+       "https://www.videogameschronicle.com/guide/gta-6-ocean-beach-walkthrough/"
       ]
      }
     },
@@ -4061,7 +4162,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/another-life",
-       "https://www.powerpyx.com/gta-6-another-life-walkthrough/"
+       "https://www.powerpyx.com/gta-6-another-life-walkthrough/",
+       "https://game8.co/games/GTA-6/archives/640755"
       ]
      }
     },
@@ -4092,7 +4194,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/pool-day",
-       "https://www.powerpyx.com/gta-6-pool-day-walkthrough/"
+       "https://www.powerpyx.com/gta-6-pool-day-walkthrough/",
+       "https://www.magicgameworld.com/gta-6-pool-day-walkthrough-start-on-the-balcony-and-find-lucias-drink/"
       ]
      }
     },
@@ -4121,7 +4224,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/company-cars",
-       "https://www.powerpyx.com/gta-6-company-cars-speak-to-the-concierge-walkthrough/"
+       "https://www.powerpyx.com/gta-6-company-cars-speak-to-the-concierge-walkthrough/",
+       "https://www.videogameschronicle.com/guide/gta-6-company-cars-walkthrough-how-to-get-free-cars-for-jason-and-lucia/"
       ]
      }
     },
@@ -4150,7 +4254,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/lawyer-up",
-       "https://www.powerpyx.com/gta-6-lawyer-up-meet-abe-gonzalez-walkthrough/"
+       "https://www.powerpyx.com/gta-6-lawyer-up-meet-abe-gonzalez-walkthrough/",
+       "https://www.videogameschronicle.com/guide/gta-6-lawyer-up-mission-walkthrough/"
       ]
      }
     },
@@ -4184,11 +4289,12 @@
        "Search his bag, read his messages in WhatUp on his phone, then let Nate out.",
        "Leave the gym, then tail the bodybuilders by car at night, staying far enough back that the arrow stays white.",
        "Follow them to the Grand Majestic Aparthotel, into the elevator, then ride to the top and head out to the roof to finish."
+      ],
+      "sources": [
+       "https://www.powerpyx.com/gta-6-heavy-lifting-bring-raul-the-hard-drive-walkthrough/",
+       "https://www.videogameschronicle.com/guide/gta-6-heavy-lifting-walkthrough/"
       ]
-     },
-     "src": [
-      "https://www.powerpyx.com/gta-6-heavy-lifting-bring-raul-the-hard-drive-walkthrough/"
-     ]
+     }
     },
     {
      "t": "It's A Date!",
@@ -4208,11 +4314,12 @@
        "Go to the Courtyard Bar.",
        "Buy a drink.",
        "Leave the bar and walk back to the street: the mission completes. It only improves the couple's relationship."
+      ],
+      "sources": [
+       "https://www.powerpyx.com/gta-6-its-a-date-walkthrough/",
+       "https://gta.guide/gta-6/missions/its-a-date"
       ]
-     },
-     "src": [
-      "https://www.powerpyx.com/gta-6-its-a-date-walkthrough/"
-     ]
+     }
     },
     {
      "t": "Party Hard",
@@ -4241,7 +4348,8 @@
       "statut": "confirme",
       "sources": [
        "https://www.gtabase.com/gta-6/missions/party-hard",
-       "https://www.powerpyx.com/gta-6-party-hard-work-personal-security-walkthrough/"
+       "https://www.powerpyx.com/gta-6-party-hard-work-personal-security-walkthrough/",
+       "https://www.gtaboom.com/gta-6-party-hard-walkthrough-87ad"
       ]
      }
     },
@@ -4253,19 +4361,20 @@
      "statut": "a_confirmer",
      "w": {
       "fr": [
-       "Après « Party Hard », vous recevez un SMS du cabinet d'avocats d'Abe (Lureatia Law Group).",
+       "Après « Party Hard », vous recevez un SMS du cabinet d'avocats d'Abe (Lucretia Law Group).",
        "Ouvrez l'application BuckMe.",
        "Envoyez 75 000 $ au cabinet : la mission se termine aussitôt. Elle est obligatoire."
       ],
       "en": [
-       "After \"Party Hard\", you get a text from Abe's law firm (Lureatia Law Group).",
+       "After \"Party Hard\", you get a text from Abe's law firm (Lucretia Law Group).",
        "Open the BuckMe app.",
        "Send $75,000 to the law firm: the mission completes instantly. It is mandatory."
+      ],
+      "sources": [
+       "https://www.powerpyx.com/gta-6-pay-abes-fee-walkthrough/",
+       "https://www.magicgameworld.com/gta-6-pay-abes-fee-guide/"
       ]
-     },
-     "src": [
-      "https://www.powerpyx.com/gta-6-pay-abes-fee-walkthrough/"
-     ]
+     }
     },
     {
      "t": "Photo/Shoot",
@@ -4292,7 +4401,8 @@
       "statut": "partiel",
       "sources": [
        "https://www.powerpyx.com/gta-6-photoshoot-shoot-a-promo-walkthrough/",
-       "https://www.gtabase.com/gta-6/missions/photo-shoot"
+       "https://www.gtabase.com/gta-6/missions/photo-shoot",
+       "https://game8.co/games/GTA-6/archives/641064"
       ]
      }
     },
@@ -4321,7 +4431,8 @@
       "statut": "partiel",
       "sources": [
        "https://www.powerpyx.com/gta-6-bad-driver-find-felipe-walkthrough/",
-       "https://www.gtabase.com/gta-6/missions/bad-driver"
+       "https://www.gtabase.com/gta-6/missions/bad-driver",
+       "https://www.magicgameworld.com/?p=151502"
       ]
      }
     },
@@ -4351,7 +4462,8 @@
       "r": "Aucune",
       "statut": "partiel",
       "sources": [
-       "https://www.powerpyx.com/gta-6-attend-eddie-acostas-party-walkthrough/"
+       "https://www.powerpyx.com/gta-6-attend-eddie-acostas-party-walkthrough/",
+       "https://thedroidguy.com/gta-6-eddie-acostas-party-mission-1294322"
       ]
      }
     },
@@ -4371,11 +4483,12 @@
        "A few in-game days after \"Photo/Shoot\", Dre'Quan contacts you and marks a spot on the map in La Perle.",
        "Go to the alley behind the Pay'n'Spray in La Perle.",
        "Collect Dre'Quan's gift: the KD's SFB 1000 race bike, which you can keep or sell."
+      ],
+      "sources": [
+       "https://www.powerpyx.com/gta-6-drequans-gift-walkthrough/",
+       "https://www.theclick.gg/gta-6-drequans-gift/"
       ]
-     },
-     "src": [
-      "https://www.powerpyx.com/gta-6-drequans-gift-walkthrough/"
-     ]
+     }
     },
     {
      "t": "Making Gainz",
@@ -4402,7 +4515,8 @@
       "statut": "partiel",
       "sources": [
        "https://www.powerpyx.com/gta-6-making-gainz-walkthrough/",
-       "https://www.gtabase.com/gta-6/missions/making-gainz"
+       "https://www.gtabase.com/gta-6/missions/making-gainz",
+       "https://gta6central.fr/en/guides/gta-6-soluce-making-gainz"
       ]
      }
     },
@@ -4428,11 +4542,12 @@
        "Work out at the marked equipment: near Raina, then near Nate and Francisco, then at the deadlift setup on the stage where Kordell is.",
        "Kordell comes to talk to Lucia: answer however you like, then speak to the other crew members.",
        "Leave the gym once you have spoken to everyone."
+      ],
+      "sources": [
+       "https://www.powerpyx.com/gta-6-blood-sweat-and-gear-work-out-walkthrough/",
+       "https://www.theclick.gg/gta-6-blood-sweat-and-gear-walkthrough/"
       ]
-     },
-     "src": [
-      "https://www.powerpyx.com/gta-6-blood-sweat-and-gear-work-out-walkthrough/"
-     ]
+     }
     },
     {
      "t": "Too Much Baggage",
@@ -4458,11 +4573,12 @@
        "Excuse yourself from Omar, leave the loading bay, go south along the wall and enter the last double doors on the left.",
        "Enter the security office (blue door on the right), then the restroom right next to it.",
        "Plant the device behind the toilet, step out and tell Omar you want the job."
+      ],
+      "sources": [
+       "https://www.powerpyx.com/gta-6-too-much-baggage-scope-out-the-airport-walkthrough/",
+       "https://www.videogameschronicle.com/guide/gta-6-too-much-baggage-mission-walkthrough/"
       ]
-     },
-     "src": [
-      "https://www.powerpyx.com/gta-6-too-much-baggage-scope-out-the-airport-walkthrough/"
-     ]
+     }
     },
     {
      "t": "Watch It",
@@ -4472,27 +4588,28 @@
      "statut": "confirme",
      "w": {
       "fr": [
-       "Retrouvez Dre'Quan dans le magasin indiqué, montez à l'étage et attendez qu'il ait fini avec le vendeur.",
+       "Retrouvez Dre'Quan à la bijouterie indiquée, montez à l'étage et regardez le bijoutier confirmer que sa montre est fausse, puis suivez Dre'Quan dehors.",
        "Suivez-le dehors et montez dans votre voiture, puis conduisez vers le sud jusqu'au parking Cruda.",
-       "Montez à l'étage supérieur et garez-vous près de la voiture marquée, chez le concessionnaire Crowex.",
+       "Montez au dernier étage du parking et garez-vous près de la voiture marquée, où Dre'Quan retrouve le revendeur Crowex.",
        "Aidez Dre'Quan à se battre contre les hommes de la voiture, puis éliminez ceux qui arrivent en voiture et par les escaliers.",
        "Remontez dans votre voiture et partez avant l'arrivée de la police.",
        "Allez chez Nola, au sud d'Ocean Beach : choisissez l'une des deux tenues des mannequins, Dre'Quan paie.",
        "Conduisez vers le nord jusqu'à l'hôtel Doight d'Or, suivez Dre'Quan à travers l'hôtel et jusqu'à l'arrière : la mission se termine quand il a fini de parler au propriétaire."
       ],
       "en": [
-       "Meet Dre'Quan in the marked store, go upstairs and wait for him to finish with the clerk.",
+       "Meet Dre'Quan at the marked jewelry store, go upstairs and watch the jeweler confirm his watch is fake, then follow Dre'Quan outside.",
        "Follow him outside and get in your car, then drive south to the Cruda parking lot.",
-       "Go to the top floor and park near the marked car at the Crowex dealer.",
+       "Go to the top floor of the parking garage and park near the marked car, where Dre'Quan meets the Crowex dealer.",
        "Help Dre'Quan fight the men in the car, then take out the enemies arriving by car and from the stairs.",
        "Get back in your car and leave before the police arrive.",
        "Go to Nola, near the south end of Ocean Beach: pick one of the two outfits on the mannequins and Dre'Quan pays.",
        "Drive north to the Doight d'Or hotel and follow Dre'Quan through the hotel and out the back: the mission ends once he finishes talking to the proprietor."
+      ],
+      "sources": [
+       "https://www.powerpyx.com/gta-6-watch-it-walkthrough/",
+       "https://www.videogameschronicle.com/guide/gta-6-watch-it-mission-walkthrough/"
       ]
-     },
-     "src": [
-      "https://www.powerpyx.com/gta-6-watch-it-walkthrough/"
-     ]
+     }
     },
     {
      "t": "Amateur Hour",
@@ -4520,11 +4637,12 @@
        "Chase the Coochie Camper and shoot its tires to stop it; Francisco shoots too.",
        "Wait for Judd to step out and for Francisco to get his money back.",
        "Drive Francisco back behind Ajax Gym and park his car in his spot to finish (reward: $1,000)."
+      ],
+      "sources": [
+       "https://www.powerpyx.com/gta-6-amateur-hour-walkthrough/",
+       "https://game8.co/games/GTA-6/archives/641426"
       ]
-     },
-     "src": [
-      "https://www.powerpyx.com/gta-6-amateur-hour-walkthrough/"
-     ]
+     }
     },
     {
      "t": "Call Nate",
@@ -4542,11 +4660,12 @@
        "First finish \"Amateur Hour\" and play as Lucia (the mission is not available as Jason): Nate texts her shortly after, and the mission appears in the map's story list, with no marker.",
        "Call Nate from the phone, or select the mission on the map and press the action button.",
        "Nate marks \"Cash Injections\" on the map: the mission is complete."
+      ],
+      "sources": [
+       "https://www.powerpyx.com/gta-6-call-nate-walkthrough/",
+       "https://www.videogameschronicle.com/guide/gta-6-cash-injections-mission-walkthrough/"
       ]
-     },
-     "src": [
-      "https://www.powerpyx.com/gta-6-call-nate-walkthrough/"
-     ]
+     }
     },
     {
      "t": "Cash Injections",
@@ -4572,11 +4691,12 @@
        "Chase Nate's car (you can't shoot the driver).",
        "In the motel alley, defeat the enemies who jump out, then retrieve Nate's car from the parking area.",
        "Get in, leave the area and lose the cops if spotted, then drive to the market shop in northern Vice Beach to finish."
+      ],
+      "sources": [
+       "https://www.powerpyx.com/gta-6-cash-injections-hang-out-with-nate-walkthrough/",
+       "https://www.videogameschronicle.com/guide/gta-6-cash-injections-mission-walkthrough/"
       ]
-     },
-     "src": [
-      "https://www.powerpyx.com/gta-6-cash-injections-hang-out-with-nate-walkthrough/"
-     ]
+     }
     },
     {
      "t": "Dirty Work",
@@ -4602,11 +4722,12 @@
        "Regroup with Lucia in the alley by driving around the building (Jason).",
        "The next day, at the gym, go upstairs and outside to the pool (Lucia).",
        "Talk to Nate, who is sitting in one of the chairs."
+      ],
+      "sources": [
+       "https://www.powerpyx.com/gta-6-dirty-work-deal-with-raina-walkthrough/",
+       "https://www.videogameschronicle.com/guide/gta-6-dirty-work-walkthrough/"
       ]
-     },
-     "src": [
-      "https://www.powerpyx.com/gta-6-dirty-work-deal-with-raina-walkthrough/"
-     ]
+     }
     },
     {
      "t": "Nate Will Be in Touch",
@@ -4622,11 +4743,12 @@
       "en": [
        "This is a waiting mission with no marker: first finish all of Jason's remaining missions, including Child's Play.",
        "Then play as Lucia and wait for Nate's call, which starts Power Play."
+      ],
+      "sources": [
+       "https://www.powerpyx.com/gta-6-nate-will-be-in-touch-walkthrough/",
+       "https://www.magicgameworld.com/gta-6-nate-will-be-in-touch-walkthrough-how-to-unlock-power-play/"
       ]
-     },
-     "src": [
-      "https://www.powerpyx.com/gta-6-nate-will-be-in-touch-walkthrough/"
-     ]
+     }
     },
     {
      "t": "Adventures in Babysitting",
@@ -4656,11 +4778,12 @@
        "Return to Andrés at the bar in the southeast corner and protect him to the car; use an LMG against pursuing vehicles.",
        "Follow Paulo through the building, help Andrés across the train tracks, take the elevator up to the rooftop helipad and push Andrés into the helicopter.",
        "Defend Andrés from the helicopter: target enemy tail rotors, then use the rocket launcher on the enemy choppers."
+      ],
+      "sources": [
+       "https://www.powerpyx.com/gta-6-adventures-in-babysitting-work-security-for-andres-walkthrough/",
+       "https://www.videogameschronicle.com/guide/gta-6-adventures-in-babysitting-walkthrough/"
       ]
-     },
-     "src": [
-      "https://www.powerpyx.com/gta-6-adventures-in-babysitting-work-security-for-andres-walkthrough/"
-     ]
+     }
     },
     {
      "t": "Rafa's Kidnapping",
@@ -4680,11 +4803,12 @@
        "Finish Jason's other available main missions (Watch It and Fresh Evidence are Dre'Quan's).",
        "Shortly after, lawyer Abe Gonzalez calls you: he wants you to get Rafa back.",
        "When the call ends, Child's Play is marked on the map."
+      ],
+      "sources": [
+       "https://www.powerpyx.com/gta-6-rafas-kidnapping-walkthrough/",
+       "https://www.magicgameworld.com/gta-6-rafas-kidnapping-walkthrough-get-abes-call-and-unlock-childs-play/"
       ]
-     },
-     "src": [
-      "https://www.powerpyx.com/gta-6-rafas-kidnapping-walkthrough/"
-     ]
+     }
     },
     {
      "t": "Fresh Evidence",
@@ -4716,11 +4840,12 @@
        "Play Rock Paper Scissors with Dre'Quan to see who opens the door; if you lose, take the item with the microphone-hand symbol, insert it in the hole in the wall, then open the door.",
        "Browse the files while the evidence copies.",
        "Fight back to the elevator, escape by speedboat from the dock, then lose the cops."
+      ],
+      "sources": [
+       "https://www.powerpyx.com/gta-6-fresh-evidence-walkthrough/",
+       "https://www.videogameschronicle.com/guide/gta-6-fresh-evidence-walkthrough-how-to-complete-the-puzzle/"
       ]
-     },
-     "src": [
-      "https://www.powerpyx.com/gta-6-fresh-evidence-walkthrough/"
-     ]
+     }
     },
     {
      "t": "Child's Play",
@@ -4737,7 +4862,7 @@
        "Repassez sur Lucia, portez Rafa sur la passerelle au nord, puis descendez l'échelle jusqu'au sol.",
        "Confiez Rafa à Gustavo à la porte, puis pourchassez-le en voiture et passez sur Lucia pour tirer sur les ennemis.",
        "Après le retournement de la voiture, repoussez les ennemis et défendez Andrés, puis prenez une moto proche (Lucia à l'arrière, qui tire) pour poursuivre les véhicules et affronter l'hélicoptère.",
-       "Libérez Rafa du SUV sur les voies ferrées, puis suivez Gustavo jusqu'à l'autoroute."
+       "Libérez Rafa du SUV sur les voies ferrées, puis rattrapez Gustavo vers l'autoroute : que vous tiriez ou non, Andrés finit par s'occuper de lui."
       ],
       "en": [
        "Go to the quarry south of VCIA; keep driving past the entrance checkpoint and Lucia gets out of the car.",
@@ -4747,12 +4872,13 @@
        "Switch to Lucia, carry Rafa along the north walkway, then down the ladder to ground level.",
        "Hand Rafa to Gustavo at the door, then chase Gustavo by car, switching to Lucia to shoot enemies.",
        "After the car flips, fight off the enemies and defend Andrés, then take a nearby bike (Lucia on the back, shooting) to chase the vehicles and deal with the helicopter.",
-       "Free Rafa from the SUV on the train tracks, then follow Gustavo to the highway."
+       "Free Rafa from the SUV on the train tracks, then chase Gustavo toward the highway: whether or not you shoot, Andrés ends up dealing with him."
+      ],
+      "sources": [
+       "https://www.powerpyx.com/gta-6-childs-play-rescue-rafa-from-kidnappers-walkthrough/",
+       "https://game8.co/games/GTA-6/archives/639736"
       ]
-     },
-     "src": [
-      "https://www.powerpyx.com/gta-6-childs-play-rescue-rafa-from-kidnappers-walkthrough/"
-     ]
+     }
     },
     {
      "t": "This is a Free Call From...",
@@ -4774,11 +4900,12 @@
        "Follow her inside; you can loot the kitchen and bedroom (about $1,500). When Shayna pulls a gun, you can let her shoot or talk her down.",
        "When the gang members enter, talk them down or shoot them.",
        "Split the bag of drugs with Shayna (your half is worth about $5,000) and leave the area quickly before the police arrive."
+      ],
+      "sources": [
+       "https://www.powerpyx.com/gta-6-this-is-a-free-call-from-pick-up-shayna-walkthrough/",
+       "https://www.videogameschronicle.com/guide/gta-6-this-is-a-free-call-from-walkthrough-how-to-pick-up-shayna"
       ]
-     },
-     "src": [
-      "https://www.powerpyx.com/gta-6-this-is-a-free-call-from-pick-up-shayna-walkthrough/"
-     ]
+     }
     },
     {
      "t": "Power Play",
@@ -4810,11 +4937,12 @@
        "Follow Kordell under the highway, into the construction site on the left, climb the floors and jump to the highway from the building's corner.",
        "Steal the small car facing down the road at the end of the area; avoid the cars facing you, since that road is blocked.",
        "Lose the cops: take the first right on the highway to avoid the roadblock, then keep following the highway to escape."
+      ],
+      "sources": [
+       "https://www.powerpyx.com/gta-6-power-play-help-kordells-crew-walkthrough/",
+       "https://www.videogameschronicle.com/guide/gta-6-power-play-walkthrough-how-to-get-the-40000/"
       ]
-     },
-     "src": [
-      "https://www.powerpyx.com/gta-6-power-play-help-kordells-crew-walkthrough/"
-     ]
+     }
     },
     {
      "t": "Close Surveillance",
@@ -4844,11 +4972,12 @@
        "Switch cameras to follow Nate and Cisco as they interrogate Omar.",
        "Fly the drone out of the apartment before they find it, then land it on the green-marked van (Professional bonus).",
        "Get in the car with Lucia and drop her off in the alley near Ajax gym."
+      ],
+      "sources": [
+       "https://www.powerpyx.com/gta-6-close-surveillance-spy-on-the-bodybuilders-walkthrough/",
+       "https://outputlag.com/guides/gta-6-close-surveillance-mission/"
       ]
-     },
-     "src": [
-      "https://www.powerpyx.com/gta-6-close-surveillance-spy-on-the-bodybuilders-walkthrough/"
-     ]
+     }
     },
     {
      "t": "Delivery Method",
@@ -4863,7 +4992,7 @@
        "Quand elle part, passez derrière son bureau et branchez la clé sur l'ordinateur ; retirez-la à la fin du piratage.",
        "Déclenchez l'alarme incendie derrière l'accueil pour faire évacuer le bâtiment.",
        "Montez au deuxième étage, au département de sécurité de l'aéroport, et branchez vite la clé sur l'ordinateur du bureau au fond à gauche ; retirez-la après le piratage.",
-       "Quittez l'aéroport à moto en passant le point de rassemblement, de l'autre côté du parking ; devant l'ordinateur de la base de données, dépêchez-vous, sinon quelqu'un revient et vous êtes signalé pour intrusion."
+       "Ne traînez pas devant l'ordinateur de la base de données : sinon quelqu'un revient et vous êtes signalé pour intrusion. Quittez ensuite l'aéroport à moto en franchissant la barrière de sécurité, de l'autre côté du parking, pendant que le personnel évacué attend au point de rassemblement."
       ],
       "en": [
        "Ride the bike south from the planning room to the airport security gate.",
@@ -4871,12 +5000,13 @@
        "When she leaves, go behind her desk and plug the drive into the computer; remove it when the hack finishes.",
        "Pull the fire alarm behind the reception desk to evacuate the building.",
        "Go upstairs to the Airport Security Department and quickly plug the drive into the computer in the back-left office; remove it after the hack.",
-       "Ride out of the airport past the muster point across the parking lot; at the database computer, hurry or someone returns and you are reported for trespassing."
+       "Don't linger at the database computer, or someone returns and you are reported for trespassing. Then ride out of the airport through the security barrier across the parking lot while the evacuated staff wait at the muster point."
+      ],
+      "sources": [
+       "https://www.powerpyx.com/gta-6-delivery-method-help-andrea-walkthrough/",
+       "https://www.videogameschronicle.com/guide/gta-6-delivery-method-walkthrough/"
       ]
-     },
-     "src": [
-      "https://www.powerpyx.com/gta-6-delivery-method-help-andrea-walkthrough/"
-     ]
+     }
     },
     {
      "t": "Team Building",
@@ -4898,11 +5028,12 @@
        "Win the cage fight: beat the first fighter, then the second, and finish the rest with Kordell's help when a third enters.",
        "After Arlo leaves, get back in Kordell's car and drive to Riverbank Waterside Bar.",
        "Follow Kordell into the bar area for the closing scene."
+      ],
+      "sources": [
+       "https://www.powerpyx.com/gta-6-team-building-meet-kordell-walkthrough/",
+       "https://outputlag.com/guides/gta-6-team-building-mission/"
       ]
-     },
-     "src": [
-      "https://www.powerpyx.com/gta-6-team-building-meet-kordell-walkthrough/"
-     ]
+     }
     },
     {
      "t": "Fully Catered",
@@ -4924,11 +5055,12 @@
        "Drop down to the left of the middle truck, where no workers are, and steal it quickly with the Slim Jim.",
        "Drive out of the airport and deliver the truck to the marked drop-off in Rockridge.",
        "Back in the planning room with Raul, pick up the fake cash from the pile and load it into the bags; repeat until done."
+      ],
+      "sources": [
+       "https://www.powerpyx.com/gta-6-fully-catered-steal-a-catering-truck-walkthrough/",
+       "https://www.videogameschronicle.com/guide/gta-6-fully-catered-walkthrough/"
       ]
-     },
-     "src": [
-      "https://www.powerpyx.com/gta-6-fully-catered-steal-a-catering-truck-walkthrough/"
-     ]
+     }
     },
     {
      "t": "Heist Plans in Place",
@@ -4946,11 +5078,12 @@
        "This is a waiting mission with no marker: it starts with a message from Raul the morning after Fully Catered.",
        "Finish the Dre'Quan questline: Watch It and Fresh Evidence (Jason only), then Headliners.",
        "Play as Lucia and wait for Nate's call, which comes the morning after Headliners and leads into VCIA Takedown."
+      ],
+      "sources": [
+       "https://www.powerpyx.com/gta-6-heist-plans-in-place-walkthrough/",
+       "https://www.magicgameworld.com/?p=151720"
       ]
-     },
-     "src": [
-      "https://www.powerpyx.com/gta-6-heist-plans-in-place-walkthrough/"
-     ]
+     }
     },
     {
      "t": "Headliners",
@@ -4980,11 +5113,12 @@
        "Upstairs, fight the large opponent with a knife from the bar counter (Jason).",
        "In the green room, melee DWNPLY to take his gun and knock him out (Lucia).",
        "Watch the Dimez perform on the dance floor, then tell Dre'Quan whether to stay or leave."
+      ],
+      "sources": [
+       "https://www.powerpyx.com/gta-6-headliners-help-with-the-launch-party-walkthrough/",
+       "https://game8.co/games/GTA-6/archives/639793"
       ]
-     },
-     "src": [
-      "https://www.powerpyx.com/gta-6-headliners-help-with-the-launch-party-walkthrough/"
-     ]
+     }
     },
     {
      "t": "VCIA Takedown",
@@ -5016,11 +5150,12 @@
        "Chase the airplane in a truck and drive close to the landing gear so Lucia can climb in (Jason).",
        "Fight Raina (Lucia), then chase the truck and shoot Cisco when he throws items (Jason); investigate the truck after it crashes.",
        "Find Raul in the plane (Lucia), defend Andrea against NOOSE agents, then get in the van when Andrea calls out (Jason)."
+      ],
+      "sources": [
+       "https://www.powerpyx.com/gta-6-vcia-takedown-walkthrough/",
+       "https://www.videogameschronicle.com/guide/gta-6-vcia-takedown-walkthrough/"
       ]
-     },
-     "src": [
-      "https://www.powerpyx.com/gta-6-vcia-takedown-walkthrough/"
-     ]
+     }
     },
     {
      "t": "Tie Up Loose Ends",
@@ -5034,11 +5169,12 @@
       ],
       "en": [
        "This is a waiting mission with no marker, available after VCIA Takedown: do other activities while you wait for Valentina's message about the hard drive."
+      ],
+      "sources": [
+       "https://www.powerpyx.com/gta-6-tie-up-loose-ends-walkthrough/",
+       "https://www.magicgameworld.com/?p=151670"
       ]
-     },
-     "src": [
-      "https://www.powerpyx.com/gta-6-tie-up-loose-ends-walkthrough/"
-     ]
+     }
     },
     {
      "t": "That's Where The Money Is...",
@@ -5067,7 +5203,8 @@
       "statut": "partiel",
       "sources": [
        "https://www.powerpyx.com/gta-6-thats-where-the-money-is-wait-at-the-cafe-walkthrough/",
-       "https://www.gtabase.com/gta-6/missions/thats-where-the-money-is"
+       "https://www.gtabase.com/gta-6/missions/thats-where-the-money-is",
+       "https://www.theclick.gg/gta-6-thats-where-the-money-is-walkthrough/"
       ]
      }
     },
@@ -5083,11 +5220,12 @@
       ],
       "en": [
        "After VCIA Takedown, call Valentina back from Jason's or Lucia's phone, or select the objective on the map to call her automatically; this makes Sunset appear sooner."
+      ],
+      "sources": [
+       "https://www.powerpyx.com/gta-6-call-valentina-back-walkthrough/",
+       "https://gta.guide/gta-6/missions/call-valentina-back"
       ]
-     },
-     "src": [
-      "https://www.powerpyx.com/gta-6-call-valentina-back-walkthrough/"
-     ]
+     }
     },
     {
      "t": "Sunset",
@@ -5097,23 +5235,24 @@
      "statut": "confirme",
      "w": {
       "fr": [
-       "Rendez-vous au port de plaisance, au sud de Vice Beach, puis marchez sur le ponton jusqu'à la péniche de Raul et entrez.",
+       "Rendez-vous au port de plaisance d'Ocean Beach, puis marchez sur le ponton jusqu'à la péniche de Raul, au bout du ponton, et entrez.",
        "Cherchez Raul à l'intérieur : deuxième porte à gauche, puis la petite salle de bains.",
        "Fuyez avec Jason : traversez la police jusqu'au bout du ponton et abattez l'hélicoptère qui apparaît.",
        "Montez vite dans le bateau.",
-       "Défendez le bateau contre les ennemis en bateau et en hélicoptère ; les munitions sont limitées et vous changez de personnage quand celles du fusil d'assaut sont épuisées. Quittez la zone pour terminer."
+       "Défendez le bateau contre les ennemis en bateau et en hélicoptère ; les munitions sont limitées et vous changez de personnage quand celles du fusil d'assaut sont épuisées. Lancez ensuite le bateau sans équipage comme leurre et sautez sur les barges quand le jeu le demande pour terminer."
       ],
       "en": [
-       "Go to the marina on the south side of Vice Beach, then walk down the dock to Raul's houseboat and enter.",
+       "Go to the Ocean Beach marina, then walk down the dock to Raul's houseboat at the far end of the pier and enter.",
        "Look for Raul inside: second door on the left, then the small bathroom.",
        "Escape with Jason: fight through the police to the end of the dock and take out the helicopter that appears.",
        "Get in the boat quickly.",
-       "Defend the boat against enemies on boats and helicopters; ammo is limited and you switch characters when assault rifle ammo runs out. Get out of the area to finish."
+       "Defend the boat against enemies on boats and helicopters; ammo is limited and you switch characters when assault rifle ammo runs out. Then send the empty boat off as a decoy and jump onto the barges when prompted to finish."
+      ],
+      "sources": [
+       "https://www.powerpyx.com/gta-6-sunset-stop-by-the-front-desk-walkthrough/",
+       "https://www.videogameschronicle.com/guide/gta-6-sunset-walkthrough-psa-for-gta-6-chapter-4-point-of-no-return/"
       ]
-     },
-     "src": [
-      "https://www.powerpyx.com/gta-6-sunset-stop-by-the-front-desk-walkthrough/"
-     ]
+     }
     },
     {
      "t": "Starting From Zero",
@@ -5124,7 +5263,7 @@
      "w": {
       "fr": [
        "Allez à l'Aqua Stadium en voiture (la police fouille la ville) et retrouvez Andrea dans les gradins, côté sud-ouest.",
-       "Volez une voiture au sud du stade, près du stockage de bateaux, et rendez-vous à Big House Storage Inc., à Crosstown, pour récupérer le disque dur.",
+       "Volez une voiture au sud du stade, près du stockage de bateaux, et rendez-vous à Big House Storage Inc., à Crosstown, pour récupérer la statue.",
        "Prenez l'ascenseur (Lucia), puis suivez l'hôtesse jusqu'à la table.",
        "Prenez l'ascenseur vers la terrasse, puis passez sur Jason pour monter sur le toit.",
        "Suivez Giorgio dans son penthouse.",
@@ -5132,16 +5271,17 @@
       ],
       "en": [
        "Drive to Aqua Stadium (police are searching the city) and find Andrea in the stands, toward the southwest end.",
-       "Steal a car south of the stadium near the boat storage and go to Big House Storage Inc. in Crosstown to get the hard drive.",
+       "Steal a car south of the stadium near the boat storage and go to Big House Storage Inc. in Crosstown to get the statue.",
        "Take the elevator (Lucia), then follow the hostess to the table.",
        "Take the elevator to the terrace, then switch to Jason and go up to the rooftop.",
        "Follow Giorgio around his penthouse.",
        "Follow Giorgio, then Dardan to the bedroom; Jason and Lucia go to bed and the mission ends."
+      ],
+      "sources": [
+       "https://www.powerpyx.com/gta-6-starting-from-zero-walkthrough/",
+       "https://www.theclick.gg/gta-6-starting-from-zero-walkthrough/"
       ]
-     },
-     "src": [
-      "https://www.powerpyx.com/gta-6-starting-from-zero-walkthrough/"
-     ]
+     }
     }
    ]
   },
@@ -5178,12 +5318,13 @@
        "Climb the hangar ladders and enter through the roof hatch (the Professional bonus requires reaching it undetected).",
        "As Lucia, open the hangar doors at the console, then quickly defeat the soldiers who enter.",
        "Board the helicopter, defend it, then destroy both jets with the rocket launcher: aim, wait for the marker to turn red, fire."
+      ],
+      "sources": [
+       "https://www.powerpyx.com/gta-6-bird-in-the-hand-walkthrough/",
+       "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+       "https://www.videogameschronicle.com/guide/gta-6-bird-in-the-hand-walkthrough/"
       ]
-     },
-     "src": [
-      "https://www.powerpyx.com/gta-6-bird-in-the-hand-walkthrough/",
-      "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
-     ]
+     }
     },
     {
      "t": "Taking Liberties",
@@ -5203,12 +5344,13 @@
        "Go to the marked room near the gym: Giorgio is in the spa.",
        "When he leaves, follow him to his office.",
        "A cutscene plays in the office and the mission ends."
+      ],
+      "sources": [
+       "https://www.powerpyx.com/gta-6-taking-liberties-walkthrough/",
+       "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+       "https://game8.co/games/GTA-6/archives/640785"
       ]
-     },
-     "src": [
-      "https://www.powerpyx.com/gta-6-taking-liberties-walkthrough/",
-      "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
-     ]
+     }
     },
     {
      "t": "Doggie Bag",
@@ -5234,12 +5376,13 @@
        "Outside, head southeast knocking out guards, then take the stairs down: Rocco is near the pool area.",
        "When Rocco comes close, focus him and feed him the drugged biscuit, then pick him up once he falls asleep.",
        "Reach the far southeast end of the ship and board the helicopter to escape."
+      ],
+      "sources": [
+       "https://www.powerpyx.com/gta-6-doggie-bag-meet-vinny-walkthrough/",
+       "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+       "https://www.videogameschronicle.com/guide/gta-6-doggie-bag-walkthrough/"
       ]
-     },
-     "src": [
-      "https://www.powerpyx.com/gta-6-doggie-bag-meet-vinny-walkthrough/",
-      "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
-     ]
+     }
     },
     {
      "t": "VC Baby",
@@ -5263,12 +5406,13 @@
        "Return to Mattia at the car elevator, go down to the garage and pick one of Giorgio's cars.",
        "Drive Mattia to the hospital in the northeast in just under 4 minutes; arriving in time earns a bonus above Professional.",
        "Follow Mattia inside: the mission ends."
+      ],
+      "sources": [
+       "https://www.powerpyx.com/gta-6-vc-baby-talk-to-mattia-walkthrough/",
+       "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+       "https://www.videogameschronicle.com/guide/gta-6-vc-baby-walkthrough/"
       ]
-     },
-     "src": [
-      "https://www.powerpyx.com/gta-6-vc-baby-talk-to-mattia-walkthrough/",
-      "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
-     ]
+     }
     },
     {
      "t": "Operation Savage Glory",
@@ -5300,12 +5444,13 @@
        "Sneak into the Coast Guard offices, clear the garage guards and open the shutter.",
        "Fly over the base in the helicopter to cover Lucia as she defends the cargo, then attach the hook to it.",
        "During the flight over the city, use the unlimited grenade launcher and move to the right side of the net when Kevin warns of the tower, then the train."
+      ],
+      "sources": [
+       "https://www.powerpyx.com/gta-6-operation-savage-glory-walkthrough/",
+       "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+       "https://www.videogameschronicle.com/guide/gta-6-operation-savage-glory-walkthrough/"
       ]
-     },
-     "src": [
-      "https://www.powerpyx.com/gta-6-operation-savage-glory-walkthrough/",
-      "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
-     ]
+     }
     },
     {
      "t": "Honest Abe",
@@ -5323,12 +5468,13 @@
        "Leave the penthouse: the mission starts automatically.",
        "Travel to Abe's office in Downtown.",
        "Watch the scene with Abe; when you leave the office, open-world access is restored."
+      ],
+      "sources": [
+       "https://www.powerpyx.com/gta-6-honest-abe-negotiate-a-deal-with-abe-walkthrough/",
+       "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+       "https://allthings.how/gta-6-honest-abe-walkthrough/"
       ]
-     },
-     "src": [
-      "https://www.powerpyx.com/gta-6-honest-abe-negotiate-a-deal-with-abe-walkthrough/",
-      "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
-     ]
+     }
     },
     {
      "t": "Unfinished Business",
@@ -5339,21 +5485,22 @@
      "w": {
       "fr": [
        "Après Honest Abe, profitez du monde ouvert : c'est la dernière occasion avant la fin de l'histoire.",
-       "Déposez tout votre argent en liquide sur l'épargne familiale : ce que vous avez sur vous est perdu au début de la fin.",
+       "Payez d'abord les 150 000 $ par BuckMe, puis déposez tout le reste de votre argent sur l'épargne familiale : ce qui reste sur le compte est perdu au début de la fin.",
        "Envoyez 150 000 $ par BuckMe au cabinet d'Abe (voir Pay Abe's Fee).",
        "Retournez ensuite au bureau d'Abe pour lancer Protective Custody."
       ],
       "en": [
        "After Honest Abe, free-roam: this is your last chance before the story's ending.",
-       "Move all your cash into Family Savings: money on hand is lost when the ending starts.",
+       "First pay the $150,000 through BuckMe, then move all your remaining money into Family Savings: money left in your account is lost when the ending starts.",
        "Send $150,000 via BuckMe to Abe's law firm (see Pay Abe's Fee).",
        "Then return to Abe's office to start Protective Custody."
+      ],
+      "sources": [
+       "https://www.powerpyx.com/gta-6-unfinished-business-walkthrough/",
+       "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+       "https://gta.guide/gta-6/missions/unfinished-business"
       ]
-     },
-     "src": [
-      "https://www.powerpyx.com/gta-6-unfinished-business-walkthrough/",
-      "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
-     ]
+     }
     },
     {
      "t": "Pay Abe's Fee",
@@ -5371,12 +5518,13 @@
        "Finish Honest Abe: the mission then appears in the story list on the map, without a marker.",
        "Send $150,000 to Lucretia Law Group via BuckMe.",
        "If you are short on cash, robbing a large bank vault is the fastest way."
+      ],
+      "sources": [
+       "https://www.powerpyx.com/gta-6-pay-abes-fee-walkthrough-chapter-5/",
+       "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+       "https://gta6bugs.com/missions/pay-abes-fee-chapter-5"
       ]
-     },
-     "src": [
-      "https://www.powerpyx.com/gta-6-pay-abes-fee-walkthrough-chapter-5/",
-      "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
-     ]
+     }
     },
     {
      "t": "Protective Custody",
@@ -5404,12 +5552,13 @@
        "Escape the precinct with Fitzroy: barricade the door with a locker, go upstairs, reach the east exit, then the armory.",
        "Defend the precinct with the long guns, clear a path to the warehouse and hold its door against the NOOSE assault.",
        "As Lucia, cross Hamlet to the warehouse and take out the marked enemies; beat Méndez's task force using cover."
+      ],
+      "sources": [
+       "https://www.powerpyx.com/gta-6-protective-custody-walkthrough/",
+       "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+       "https://www.keengamer.com/articles/guides/gta-6-protective-custody-walkthrough/"
       ]
-     },
-     "src": [
-      "https://www.powerpyx.com/gta-6-protective-custody-walkthrough/",
-      "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
-     ]
+     }
     },
     {
      "t": "The End of the Road",
@@ -5437,12 +5586,13 @@
        "Go down the elevator shaft to the garage, defeat the enemies and free Lucia from the rubble.",
        "Escape the garage by car, dodge the helicopter, then shoot its two gunners.",
        "Take the construction-site elevator, then drive to Cal's house and on to Fleming Key, where the final choice is made."
+      ],
+      "sources": [
+       "https://www.powerpyx.com/gta-6-the-end-of-the-road-walkthrough/",
+       "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+       "https://game8.co/games/GTA-6/archives/640367"
       ]
-     },
-     "src": [
-      "https://www.powerpyx.com/gta-6-the-end-of-the-road-walkthrough/",
-      "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
-     ]
+     }
     },
     {
      "t": "Endings",
@@ -5460,12 +5610,13 @@
        "In Protective Custody, you can shoot Méndez or take his deal: this choice steers the ending.",
        "Further choices follow in the final scenes; the ending also depends on your criminal profile, the state of Jason and Lucia's relationship and the $2 million in Family Savings.",
        "After the story, the game resets before the final two missions so you can pursue other endings."
+      ],
+      "sources": [
+       "https://www.powerpyx.com/gta-6-all-endings-guide/",
+       "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+       "https://www.keengamer.com/articles/guides/gta-6-endings-guide-all-endings-and-how-to-get-the-best-one/"
       ]
-     },
-     "src": [
-      "https://www.powerpyx.com/gta-6-all-endings-guide/",
-      "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
-     ]
+     }
     }
    ]
   }
