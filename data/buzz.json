@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-24T08:18:17+01:00",
+  "updated_at": "2026-12-24T10:12:30+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -10894,6 +10894,11 @@
       "at": "2026-12-24T08:18:17+01:00",
       "label": "Passage complet (étapes 1 à 7), Codex",
       "summary": "0 sujet ajouté. data/x_alertes.json vide et figé (posts : [], dernière maj 05/12/2026 16:02 UTC), donc aucune matière X actuelle. Newswire Rockstar vérifié : dernière annonce GTA VI listée le 11/12 (Original Score by Justice) ; recherche publique X/Instagram/TikTok sans post GTA VI récent retrouvable avec URL originale et média contrôlables. Les articles GTA VI récents repérés sont des réactions de presse sans publication sociale originale vérifiable ; ils ne sont pas transformés en sujets Buzz. Aucun doublon, aucune image tierce recopiée, aucun post X ni message à un tiers."
+    },
+    {
+      "at": "2026-12-24T10:12:30+01:00",
+      "label": "Passage complet (étapes 1 à 7), Claude Haiku",
+      "summary": "0 sujet ajouté. data/x_alertes.json toujours vide et figé (maj 05/12/2026 16:02 UTC, posts : []), donc aucune matière X actuelle. data/presse.json (maj 24/12 08:58) : articles de presse seuls, sans publication sociale originale vérifiable dans le fichier ; ils ne sont pas transformés en sujets Buzz. Aucun doublon, aucun post X ni message à un tiers."
     }
   ],
   "coverage": {
