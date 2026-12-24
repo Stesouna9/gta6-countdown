@@ -71,3 +71,4 @@
 ## 24/12/2026 (vague 16 : Bible 97 → 106 fiches)
 - 9 personnages : Mattia Tauro, Petra et César Navarro, Lorena Caminos, et les figures des séries annexes Kenton Rees, Bret Vogel, Tyrone Russo, Andy Cellerica, Dr Merle. Rédigées, vérifiées par source, puis relues (noms de guides retirés, fait révélateur de fin de partie retiré de la fiche de Mattia). Images : jamais le portrait d'un autre personnage, ni une image déjà prise par une autre fiche (le contrôle de doublons compare maintenant les noms de fichiers).
 - tools/traduire.py : 21 noms de plus figés.
+- Noms propres, rattrapage : 1 690 textes traduits avant l'ajout des noms figés (916 étapes de soluce, 694 textes de la Bible, quelques textes de trophées, triches et coffres) avaient un nom déformé ou transcrit (« Key Lento », Donnie, Kingfishers, Hamlet…). Retirés puis retraduits avec la protection : les noms restent en caractères latins, comme partout sur le site.
