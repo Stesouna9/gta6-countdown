@@ -46,3 +46,7 @@
 ## 24/12/2026 (vague 9 : Bible 85 → 97 fiches)
 - Lieux (6) : Waxman Island, Watson Bay, Vespucci Island, Crosstown, Rockridge, Salton. Jeu (6) : météo, tempêtes et ouragans ; transports et voyage rapide ; sports et loisirs ; vie nocturne et clubs ; mode photo et Snapmatic ; sauvegarde et rejouabilité des missions. Rédigées puis vérifiées par source ; une étymologie tirée d'un wiki et un exemple de prix retirés.
 - tools/traduire.py : 24 noms de lieux de plus figés (Vespucci Island, Wildland Zoo, Leonida Bay, Crosstown…), 301 clés retraduites.
+
+## 24/12/2026 (vague 10 : typographie des traductions)
+- Défaut corrigé à la source : la traduction automatique laissait une espace entre un nom figé et la ponctuation qui suit (« GTA 6 , », « Vice City . »). tools/traduire.py, nettoyer() : l'espace est retirée avant , . ; ! ? ) (les deux-points « GTA 6 : » restent, c'est le style maison des titres).
+- Corrigé partout dans les 15 langues traduites : 4 676 textes d'interface, Bible et soluce (tools/i18n), 830 champs de data/articles.json, 13 515 pages d'articles (61 817 espaces retirées). Le français et l'anglais, écrits par la rédaction, ne sont pas touchés.

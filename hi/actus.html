@@ -58,7 +58,7 @@
     <script>document.addEventListener("DOMContentLoaded",function(){chargeYoutube(document.getElementById("yt-jour"),9);});</script>
   </div></section>
   <section class="actus-nuit" style="padding-top:0"><div class="wrap">
-    <div class="rubrique rv"><span class="num">R*</span><h2 data-i18n="rs_t">Rockstar Games , आधिकारिक</h2><p data-i18n="rs_i">GTA VI के बारे में नवीनतम Newswire पोस्ट की हर 30 मिनट में जाँच की जाती है।</p></div>
+    <div class="rubrique rv"><span class="num">R*</span><h2 data-i18n="rs_t">Rockstar Games, आधिकारिक</h2><p data-i18n="rs_i">GTA VI के बारे में नवीनतम Newswire पोस्ट की हर 30 मिनट में जाँच की जाती है।</p></div>
     <div class="journal" id="rockstar"></div>
     <script>document.addEventListener("DOMContentLoaded",function(){donnees("data/rockstar.json").then(function(lst){var e=function(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});};var L=(window.LANG||"fr")==="fr"?"fr":"en";document.getElementById("rockstar").innerHTML=lst.map(function(x){return '<a class="art rv vu" href="'+e(x.u)+'" target="_blank" rel="noopener"><b>'+e(x[L]||x.en)+'</b><small>rockstargames.com'+(x.d?" · "+e(x.d):"")+'</small></a>';}).join("");});});</script>
     <div class="rubrique rv" style="margin-top:56px"><span class="num">+</span><h2 data-i18n="commu_t">समुदाय क्या कहता है</h2><p data-i18n="commu_i">आज के आर/ GTA 6 थ्रेड्स, हर 30 मिनट में ताज़ा होते हैं।</p></div>

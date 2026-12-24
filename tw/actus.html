@@ -58,7 +58,7 @@
     <script>document.addEventListener("DOMContentLoaded",function(){chargeYoutube(document.getElementById("yt-jour"),9);});</script>
   </div></section>
   <section class="actus-nuit" style="padding-top:0"><div class="wrap">
-    <div class="rubrique rv"><span class="num">R*</span><h2 data-i18n="rs_t">Rockstar Games , 官方</h2><p data-i18n="rs_i">有關GTA VI最新Newswire帖子每 30 分鐘查看一次。</p></div>
+    <div class="rubrique rv"><span class="num">R*</span><h2 data-i18n="rs_t">Rockstar Games, 官方</h2><p data-i18n="rs_i">有關GTA VI最新Newswire帖子每 30 分鐘查看一次。</p></div>
     <div class="journal" id="rockstar"></div>
     <script>document.addEventListener("DOMContentLoaded",function(){donnees("data/rockstar.json").then(function(lst){var e=function(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});};var L=(window.LANG||"fr")==="fr"?"fr":"en";document.getElementById("rockstar").innerHTML=lst.map(function(x){return '<a class="art rv vu" href="'+e(x.u)+'" target="_blank" rel="noopener"><b>'+e(x[L]||x.en)+'</b><small>rockstargames.com'+(x.d?" · "+e(x.d):"")+'</small></a>';}).join("");});});</script>
     <div class="rubrique rv" style="margin-top:56px"><span class="num">+</span><h2 data-i18n="commu_t">社區怎麼說</h2><p data-i18n="commu_i">今天的r/ GTA 6個線程，每30分鐘刷新一次。</p></div>

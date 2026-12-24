@@ -18,6 +18,7 @@ def proteger(h):
     return "".join(p if p.startswith("<") else RX_NOMS.sub(lambda m: NT % m.group(0), p) for p in re.split(r"(<[^>]+>)", h))
 
 def nettoyer(h):
+    h = re.sub(r'(</span>) +([,.;!?)])', r"\1\2", h)  # 24/12 : pas d'espace avant la ponctuation après un nom figé
     h = re.sub(r'<span class="notranslate">(.*?)</span>', r"\1", h, flags=re.S)
     h = re.sub(r' style=";?text-align:right;direction:rtl"', "", h)
     return re.sub(r"</a> ([.,;:)])", r"</a>\1", h)
