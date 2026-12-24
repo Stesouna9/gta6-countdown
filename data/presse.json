@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-24T20:13:41+00:00",
+ "maj": "2026-12-24T20:33:58+00:00",
  "articles": [
   {
    "gn": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOazlDYzBhVTRhNWs0NTJ4MnpMSHFXNGkwbVEySnZXazJhNVJKdy1ScEItTkRBbmJ1LWx2eVdrUnBTeS1XUHZvZ2dzQVVuS2FhYWdIV0VYNXFlS181QnM0RDF1d3FNZnFydExBLXZaUEVkMEhsamVCVHhoU01JdEhvZ3E3Z0V5Z3VtZVV0VkJGTDVtRGtYa2xobGZZODFkcS03VFZlbmhTanNpZUpuU3c?oc=5",
@@ -31,7 +31,7 @@
    "d": "2026-12-24T19:12:46+00:00",
    "lang": "en",
    "t": "GTA 6 Fastest Cars: Top Speed and Street Rating Rankings",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBSSHJFUlh6RWg1TE5EcnNwSEdSNWFvUGw0QjJrMU9zYzVOdHBGLXZmSGMzdE9kTlZFWHdXRE5MVHhZWWw2WXUzTzhmOTZJcktHZzhSTllEc0Q?oc=5",
@@ -51,7 +51,7 @@
    "d": "2026-12-24T19:10:09+00:00",
    "lang": "fr",
    "t": "À 67 ans, le mythique créateur de Fable Peter Molyneux est sous le choc face à GTA 6 : « on ne voit ça qu'une fois par génération",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "HTTP Error 429: Too Many Requests"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTE4yaHJtX2E2bklQcGRqUUpUa3A0V2Rra0NDNUhWRmVaWUx0THdqc05sTWVoM3VxeXAyNm51eDJoZHkwN2I4SVNzaHVNemZBbnRiREN0emo2YlFnRnl1NGZYNm9veU1mR3NrWEVvNWZXZEdYNlhvQW43VlRUYnFKMHEwRXEzVUtKUlgtb2E0eFRNb3dqNDVQZDFJYS03a2IxbFQ5X3kzeVVBODNiaExlVERuWDRfMmZ4eDROcEdTWnJVcG5tbTRvcXhFNF9lcVl1YVkzTVA4Zm41Y2c3alU0WUJiTQ?oc=5",
@@ -131,7 +131,7 @@
    "d": "2026-12-24T17:50:00+00:00",
    "lang": "en",
    "t": "Just for fun: GTA 6 streamed from an Xbox to a pregnancy test display at 12 fps",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQM0JZaHVGWVRoVHhBWGNKTGpXQndOc0RFZmlIZGJ4bS1SRWdPeUtaX29pNlhMbTZKMmpMR1c3c21QYkpVT1p2cmNhZ1FOOG1tUGpVWmtQTktMUld2dVhPOWxIaFM4eVdEcWo5ZG5MTmJzeENwb1ZUaDg2WlNJOGR1WWluZGM5RVIyNjhFYmhCWkVPNzg5NkZZNHA5aS1UMl80aFRTbjM1QzFIemlDSkZDUjFnUUZNcUxaclMybWptZXFZaUJWWlkxbHRRN1ZOX0pYWlhz?oc=5",
@@ -139,7 +139,7 @@
    "d": "2026-12-24T17:45:12+00:00",
    "lang": "fr",
    "t": "GTA 6 devrait recevoir 5 nouveaux chapitres gratuits en janvier : notre enquête tranche le débat",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVjlRdkhaLURrcEhHV3otVUdTUVYzVkV2Xzk5Nk01Z0NYcU10R0FDaDlMRFlrbDJ6Wm91VXpaUWFYMUEyMHZYdlJ3RDg5ZU9zdlV5VjZxelQ3WW9SWFdvS3FXUFlFeWFuLTc1QkgyZHRWVmQ2cHpLWU92bUlIQ3NwdGJJNGhCekZiZnBnaFQyNTU1VnNrWGc?oc=5",
@@ -147,7 +147,7 @@
    "d": "2026-12-24T17:37:44+00:00",
    "lang": "en",
    "t": "GTA 6 Christmas House Location and Everything to Do There",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBXd0xib19QRy1tYWdMWVVPRzBRYVBKODc0TXQzal9meGtEUmJFaFdWTzEtcVIwbS1SYUlBU1J5aXZpS0J5NTFWYXBNRVlidjFINDJWdk5STm1vTTlOcFJyaUVBY1JrV3RnWjJFOHdpdl9lRHU5M1M1dlRXa1g?oc=5",
@@ -198,14 +198,6 @@
    "pub": "2026-12-24T17:00:00Z"
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOSUs5cHkxdEIzUkFYbW1IdkFZOTY4SElYSHNtYXJlOS1RZmw5dGN6a3JCQk1kSzVaZDJzX3RfQU9KTnF5TjBxYXdkbWxWTkJoU1hMeVMwTWRQakZiWHdRcnpreEJ2dnNrd2ZhTmlvZ0Vxa2ZDRmdvb1Yyc2VMdEhvNVpKYTlwYnVZZ1R1ZnNkQ2pVbGRWMzJfLU1jeUE3WVpJTW8tV2lBazBpdG1iaG5kdFR6dnNPR0hpSWFEUGpSU05KTS01LU40dHZyWmVueEJaM2RrYkJyOG45WlpzQ3RlemUwc2taQzhMMzRJY2liN1pzd1B0QTlJc3loay05cVJi?oc=5",
-   "s": "JeuxVideo.com",
-   "d": "2026-12-24T16:42:11+00:00",
-   "lang": "fr",
-   "t": "« Ma progression sur GTA 6 disparue en 60 secondes » : l'erreur fatale de Chris, jeune youtuber, que vous ne devez surtout pas commettre",
-   "erreur": "HTTP Error 403: Forbidden"
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1UazBQelpEVFBGNW50LWEwU1VwZVdSY2x5YXZvOXBhU0lLam16S3ZWWlZSUHU4M1Y5X0I3aU1sWThRdnZhY2xDamFrWTJvRWVPR3Y4NUhrbldsbjRHUUhBSGVRUDR4NGllYWFZajEzTFd4WTJt?oc=5",
    "s": "VICE",
    "d": "2026-12-24T16:11:43+00:00",
@@ -235,11 +227,7 @@
    "d": "2026-12-24T15:42:03+00:00",
    "lang": "en",
    "t": "GTA 6's Police Searches May Not Be as Realistic as They Seem",
-   "u": "https://www.imdb.com/news/ni66166548/?ref_",
-   "img": "",
-   "chapeau": "",
-   "txt": "",
-   "pub": ""
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5jdU11Z0dEelRhb3RzZzBEbzBiUUtIV01QeF9lc2UwLWtPbU5FQmt4SjdHTEh4TzN3MDRlQ3lLNDBSWVVxc21RbDRQam1iV2p6cXNhMUJwVnM1UHFBc1ZMdzRrUXhLa2Z1b1cwN09pS0NXVDhRek9TdTNCSUjSAYIBQVVfeXFMT29mRGN5Y0YtVHBCcmF0eFpMd0t0azh6bG9IdE9JTXRGMTgyTW5SU1ItdjBadExmZWZOZjJhb0dvZ1ZDYWFUQVVkTU1NMWFhWGUwVENNa3h4Z205dHNJUWlDaEhBWVlsVmI2SkQyZFlRWDBUVUtwUExaZGYwdE4taHFBZw?oc=5",
@@ -307,7 +295,15 @@
    "d": "2026-12-24T14:32:13+00:00",
    "lang": "fr",
    "t": "Game Informer et Polygon ont nommé GTA 6 le meilleur jeu de 2026",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUlRsWXlQZDdMYXNyNFpuU1M0N0lxMEZRNHZ1YWpHNi1zckNTMGppV21hZlRDWXhVVHFMdl9xSHY5cUg3NDNYTVM3U0R2WmdhcDg4VXpUbF9SNGFHLWJrM2kwSVhId2VPcEZaRXo0b0VES213cVdyUTNGYjhVajFtMzEzRVIyb25DNHNtTFBtWTA4OW43anNFTDltYTFqTFhBeUw0Z3VZaG1FNXNDVzlpQWgtQWNyOUliVGEwdXZhMnBQN2tZVWdqeHZ3MDFJa1Z2YlpxNUF5bw?oc=5",
+   "s": "Frandroid",
+   "d": "2026-12-24T14:30:07+00:00",
+   "lang": "fr",
+   "t": "GTA 6 sur un test de grossesse : le montage malin et absurde d’un bidouilleur en 48h",
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWEhUYTBGaEJRYzY1RE84UHpYSzBuUEgxRUVzcko5NTk4emtPaFI2c09Xakp1czkzUWR1ZURuNy1mWm5LWFhaaUwxcmRyY1ZPT1RlOWJoX0xrcWVWUGY1OGl2WlBIbXoxMEozOXhwSFlmTTNIejdxODA3SXprOUJhenNFQjZzakFPNG1semdUdXVielp4Z0NDVDBGVUtBRzd6UVBkQUlVTzIxY1ZsbUpMQ3VBNGUzUzA4THJtUGN3RjFwNk5N?oc=5",
@@ -404,11 +400,7 @@
    "d": "2026-12-23T13:01:11+00:00",
    "lang": "en",
    "t": "GTA 6 Leaked Story Expansion Sounds Too Good To Be True",
-   "u": "https://www.imdb.com/news/ni66165264/?ref_",
-   "img": "",
-   "chapeau": "",
-   "txt": "",
-   "pub": "",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -482,7 +474,7 @@
    "d": "2026-12-23T02:13:29+00:00",
    "lang": "en",
    "t": "Is Liberty City coming to GTA 6? Rockstar hasn't said, but players found a hidden district",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -530,7 +522,7 @@
    "d": "2026-12-22T17:35:00+00:00",
    "lang": "en",
    "t": "GTA 6 Online Leak Sparks PS5 And Xbox Crossplay Hype But There's A Catch",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -630,7 +622,7 @@
    "d": "2026-12-21T16:07:00+00:00",
    "lang": "fr",
    "t": "Une importante fuite concernant GTA 6 Online s'est avérée fausse.",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -704,7 +696,7 @@
    "d": "2026-12-20T20:24:31+00:00",
    "lang": "fr",
    "t": "Une nouvelle fuite révèle des détails sur GTA 6 Online: cross-play, Gold Bars, gameplay et plus encore",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -778,7 +770,7 @@
    "d": "2026-12-10T08:00:00+00:00",
    "lang": "en",
    "t": "Grand Theft Torrent: First Days of the GTA 6 Leak",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -787,7 +779,7 @@
    "d": "2026-12-10T08:00:00+00:00",
    "lang": "en",
    "t": "GTA VI Release Sparks a New Wave of Malware",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -821,12 +813,8 @@
    "s": "CoinGlass",
    "d": "2026-11-26T00:31:15+00:00",
    "lang": "fr",
-   "t": "Cours des futures CyberLeek | Perpétuel CYBERLEEK : cours, OI et financement | CoinGlass",
-   "u": "https://www.coinglass.com/fr/currencies/CYBERLEEK",
-   "img": "https://cdn.coinglasscdn.com/static/og/coin.png?v=1",
-   "chapeau": "1 CyberLeek vaut $0.0006490 aujourd'hui, +2.53% sur 24 h, capitalisation $469.57 k, ATH $0.03143. Avec graphique CYBERLEEK en temps réel, bougies et convertisseur de devises.",
-   "txt": "",
-   "pub": "",
+   "t": "Cours des futures CyberLeek | Perpétuel CYBERLEEK : cours, OI et financement",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   }
  ]
