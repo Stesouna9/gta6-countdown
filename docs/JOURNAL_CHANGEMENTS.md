@@ -38,3 +38,7 @@
   - nom de mission « That's Where The Money Is… », quartier Balsero, Laird 350 (seul fusil de précision vendu hors magasins étendus), 100 % = 300 cascades sur 397 (250 pour le trophée), 42 médailles d'or de tir, trophée de pêche dès le premier défi, méditation du chapitre 1 non requise, Tourist Trap au chapitre 1, Andrés de León « lié à » Megamundo.
 - Fiche Donnie réécrite : il apparaît dans cinq missions du chapitre 1 (Gone Fishing, Clean Up After Donnie, Clear Skies, Don Gone, Donnie's Lost Drugs) ; l'avion de Clear Skies est piloté par Pilot Pete.
 - Noms propres : la traduction automatique déformait des noms des nouvelles fiches (« Key Lento » → « Lento clave », « Hamlet » → « Aldea », « Kingfishers » → « martines pescadores », « Pilot Pete » → « piloto Pete »…). tools/traduire.py : 41 noms ajoutés à NOMS, et la protection ne vise plus que des mots entiers, noms les plus longs d'abord (« San Andreas » n'est plus coupé par « Andrea »). Sert aussi à la traduction des articles (routine de Solange) : le comportement ne change que par ces protections en plus. 1097 clés retraduites ; il reste 2 noms déformés en chinois traditionnel.
+
+## 24/12/2026 (vague 8)
+- Relecture des 9 articles parus depuis la relecture du 23/12 au soir : aucune faute ni incohérence relevée.
+- Bible 81 → 85 fiches : gangs et factions de Leonida (8 gangs + criminels indépendants), opérations de gangs (40 repaires à braquer, trophée Pest Control), Kingfishers, Final Chapter MC. Vérifiées par source, sans spoilers.
