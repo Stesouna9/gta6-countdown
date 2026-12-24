@@ -80,3 +80,4 @@
 
 ## 24/12/2026 (vague 19 : fiches guide)
 - Bible 114 → 116 : « Manquables par chapitre » (5 points de non-retour, ce qu'il faut finir à chaque chapitre, sauvegardes manuelles) et « Feuille de route du 100 % et du platine ». Vérifiées sur deux sources ; alignées sur la correction du matin (la méditation du balcon du chapitre 1 n'est requise pour aucun trophée).
+- guide.html : ligne « Guides pratiques » (Débuter, Manquables par chapitre, Feuille de route 100 %, Argent, Garages, Trophées), titres traduits via les clés de la Bible.
