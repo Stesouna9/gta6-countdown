@@ -13,3 +13,8 @@
 - Correctif : les 46 missions rédigées le 23/12 avaient leurs liens dans un champ "src" que la page ne lit pas (ligne « Sources : » vide). Liens déplacés dans w.sources, champ "src" supprimé.
 - Seconde source : chaque mission (151/151) a maintenant une page de soluce d'un autre site que PowerPyx et GTABase (VGC, Game8, TheClick, games.gg, gta.guide, GTABoom, KeenGamer…), ajoutée à w.sources. 88 concordent, 63 concordent en partie.
 - Arbitrage : les 28 écarts ont été tranchés avec une 3e source. 19 étapes corrigées (fusion ou correction confirmée par au moins 2 sources), 9 gardées telles quelles ; les 19 étapes sont retraduites dans les 15 autres langues (clés mw_* retirées puis traduire_i18n.py).
+
+## 24/12/2026 matin (vague 4 : traductions du journal)
+- Les 41 corrections de faits faites en français le 23/12 (décomptes de jours, préchargement du 10/11, sources mal attribuées…) sont reportées dans les 16 traductions : 594 pages <langue>/journal/<id>.html corrigées (656 passages), plus l'article Vintage Vice City dans data/articles.json. 14 traductions étaient déjà justes ; 48 passages introuvables ou hors du paragraphe visé, laissés tels quels.
+- Méthode : paragraphe aligné sur le français, passage exact rendu par un agent, remplacé seulement dans ce paragraphe et dans les reprises de la même phrase (description, données structurées), jamais ailleurs dans la page.
+- Les 22 incohérences non corrigées en français (vérification externe nécessaire) ne sont pas reportées.
