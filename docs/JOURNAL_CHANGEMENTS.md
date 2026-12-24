@@ -42,3 +42,7 @@
 ## 24/12/2026 (vague 8)
 - Relecture des 9 articles parus depuis la relecture du 23/12 au soir : aucune faute ni incohérence relevée.
 - Bible 81 → 85 fiches : gangs et factions de Leonida (8 gangs + criminels indépendants), opérations de gangs (40 repaires à braquer, trophée Pest Control), Kingfishers, Final Chapter MC. Vérifiées par source, sans spoilers.
+
+## 24/12/2026 (vague 9 : Bible 85 → 97 fiches)
+- Lieux (6) : Waxman Island, Watson Bay, Vespucci Island, Crosstown, Rockridge, Salton. Jeu (6) : météo, tempêtes et ouragans ; transports et voyage rapide ; sports et loisirs ; vie nocturne et clubs ; mode photo et Snapmatic ; sauvegarde et rejouabilité des missions. Rédigées puis vérifiées par source ; une étymologie tirée d'un wiki et un exemple de prix retirés.
+- tools/traduire.py : 24 noms de lieux de plus figés (Vespucci Island, Wildland Zoo, Leonida Bay, Crosstown…), 301 clés retraduites.
