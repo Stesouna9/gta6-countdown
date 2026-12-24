@@ -56,3 +56,6 @@
 
 ## 24/12/2026 (vague 12 : page guide)
 - guide.html (point d'entrée de la soluce, 17 langues) mis à jour après la sortie : tuiles Codes des coffres et Bible ajoutées ; tuile Missions « 151 missions pas à pas, deux sources par mission » ; chaque région et chaque personnage renvoie à sa fiche de la Bible ; nouvelles lignes « Quartiers et lieux » (13 fiches) et « Autres personnages » (18 fiches) ; chronologie : préchargement numérique au 10 novembre (12 pour les boîtes), au lieu du 12.
+
+## 24/12/2026 (vague 13 : soluces partielles)
+- Les 26 missions dont la soluce était « partielle » (11) ou « à confirmer » (21) ont été reprises sur deux sources lues chacune (PowerPyx + VGC, Push Square, TheClick, MagicGameWorld, eGamers…) : toutes confirmées et complètes, 23 pas-à-pas allongés (de 1-4 à 3-7 étapes : récompenses, déclencheurs, étapes finales). Retraduites en 15 langues (131 étapes par langue).

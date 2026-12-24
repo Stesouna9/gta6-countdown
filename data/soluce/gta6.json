@@ -1314,19 +1314,21 @@
      "opt": true,
      "perso": "",
      "manquable": false,
-     "statut": "a_confirmer",
+     "statut": "confirme",
      "w": {
       "fr": [
-       "Allez à l'épicerie marquée de Key Lento.",
-       "Prenez n'importe quels trois produits signalés par des marqueurs roses (points roses sur la minicarte) : on paie en les prenant, pas besoin de passer en caisse.",
-       "Mettez les courses dans le coffre de la voiture et ramenez-les chez Jason.",
-       "Sortez les sacs et portez-les à l'intérieur."
+       "Allez à l'épicerie marquée de Key Lento et entrez.",
+       "Prenez n'importe quels trois produits signalés par des marqueurs roses (points roses sur la minicarte) : l'argent est débité dès la prise, inutile de passer en caisse.",
+       "Mettez les courses dans le coffre de la voiture et fermez-le.",
+       "Ramenez-les chez Jason.",
+       "Sortez les sacs du coffre et portez-les à l'intérieur : une cinématique montre Jason les ranger, ce qui termine la mission."
       ],
       "en": [
-       "Go to the marked grocery store in Key Lento.",
-       "Take any three products with pink markers (pink dots on the minimap): you pay when you pick them up, no register needed.",
-       "Put the groceries in the car trunk and drive back to Jason's house.",
-       "Take the bags out and carry them inside."
+       "Go to the marked grocery store in Key Lento and enter.",
+       "Take any three products with pink markers (pink dots on the minimap): money is taken as soon as you pick them up, no register needed.",
+       "Put the groceries in the car trunk and close it.",
+       "Drive back to Jason's house.",
+       "Take the bags out of the trunk and carry them inside: a cutscene shows Jason putting everything away, which completes the mission."
       ],
       "af": "",
       "ae": "",
@@ -2099,11 +2101,11 @@
      "opt": false,
      "perso": "",
      "manquable": false,
-     "statut": "a_confirmer",
+     "statut": "confirme",
      "w": {
       "fr": [
        "Pas de marqueur : la mission est dans Carte > Histoire et dure tout le chapitre 2 ; impossible de la finir tout de suite.",
-       "Retournez voir Jason à la chambre du Starlet Motel en fin de journée : l'icône du motel devient rose quand c'est nécessaire.",
+       "Retournez voir Jason à la chambre du Starlet Motel à la fin de chaque journée : l'icône du motel devient rose quand c'est nécessaire.",
        "De temps en temps, une scène montre Lucia le soigner, ce qui améliore leur relation.",
        "La mission se termine seule après Breakfast Run."
       ],
@@ -2416,21 +2418,23 @@
      "opt": true,
      "perso": "",
      "manquable": false,
-     "statut": "a_confirmer",
+     "statut": "confirme",
      "w": {
       "fr": [
-       "Lisez le flyer à côté de la porte de la réception du Starlet Motel (sans voir Linda) : un marqueur apparaît pour McKittrick Farm, à environ un mille à l'est.",
-       "Kyle atterrit avec son avion épandeur : parlez-lui et acceptez le travail, il a le bras blessé.",
-       "Décollez en poussant droit sur la piste, équipez « Spray Chemicals » dans la roue d'armes.",
-       "Survolez le point rose de la minicarte (Kyle roule dans son champ) et épandez dessus, trois fois.",
-       "Atterrissez sur la piste d'herbe, garez l'avion et parlez à Kyle : il devient un contact et vous paie 400 $ ; il rappellera pour la suite."
+       "Lisez le flyer de Kyle sur la porte du Starlet Motel, dans le comté de Kelly : un marqueur apparaît pour McKittrick Farm.",
+       "Rejoignez la ferme et parlez à Kyle quand son avion arrive : acceptez le travail.",
+       "Montez dans l'avion épandeur et décollez : Kyle a le bras blessé et vous demande de piloter.",
+       "Équipez « Spray Chemicals » dans la roue d'armes et maintenez la touche de tir pour épandre : faites trois passages au-dessus des champs roses, jusqu'à ce que Kyle dise que c'est bon.",
+       "Atterrissez sur la piste et garez l'avion : un crash ne fait pas échouer la mission.",
+       "Parlez à Kyle : il vous paie 400 $ via BuckMe et vous confiera plus tard la mission « Collect Chemicals for Kyle »."
       ],
       "en": [
-       "Read the flyer next to the Starlet Motel reception door (without seeing Linda): a marker appears for McKittrick Farm, about a mile east.",
-       "Kyle lands his crop duster: talk to him and accept the job, his arm is hurt.",
-       "Take off by going straight down the strip, equip Spray Chemicals on the weapon wheel.",
-       "Fly over the pink dot on the minimap (Kyle drives in his field) and dust it, three times.",
-       "Land on the grass strip, park and talk to Kyle: he becomes a contact and pays $400; he calls again later."
+       "Read Kyle's flyer on the Starlet Motel door in Kelly County: a marker appears for McKittrick Farm.",
+       "Go to the farm and talk to Kyle when his plane arrives: accept the job.",
+       "Board the crop duster and take off: Kyle's arm is hurt and he asks you to fly.",
+       "Equip Spray Chemicals on the weapon wheel and hold the fire button to spray: make three passes over the pink fields until Kyle says you are done.",
+       "Land on the strip and park the plane: crashing does not fail the mission.",
+       "Talk to Kyle: he pays you $400 through BuckMe and later gives you the follow-up mission Collect Chemicals for Kyle."
       ],
       "af": "Atterrissez en faisant un grand cercle et en coupant la poussée. Récompense à débloquer : un véhicule remarquable (selon IGN).",
       "ae": "Make a wide circle and cut the power to land smoothly.",
@@ -2516,21 +2520,23 @@
      "opt": true,
      "perso": "",
      "manquable": false,
-     "statut": "a_confirmer",
+     "statut": "confirme",
      "w": {
       "fr": [
-       "Environ un jour de jeu après McKittrick Farm, Kyle envoie un texto qui marque le repaire des Final Chapter (labo de meth Farm Fix) dans le comté de Leonard, au nord de Belville.",
-       "Au portail, dites au garde que vous venez pour les produits ; allez à la camionnette blanche au fond de la zone.",
-       "Les Final Chapter réclament 5 000 $ : refuser et tirer vous fait voler la camionnette, au prix d'une poursuite et de 2 étoiles.",
-       "Option sans violence : négocier, « payer plus tard », puis offrir l'avion de Kyle en garantie pour l'obtenir gratuitement ; payer 3 000 $ marche aussi.",
-       "Garez la camionnette dans la grange de Kyle (quelques miles à l'ouest) : il avale les produits et vous paie."
+       "Environ un jour de jeu après la première mission de Kyle, il vous envoie un texto et le marqueur apparaît dans le comté de Leonard, au repaire des Final Chapter.",
+       "Au portail, parlez au garde (ou à la femme postée à l'entrée) : il vous laisse entrer. Allez jusqu'à la camionnette blanche au fond de la zone.",
+       "Les Final Chapter réclament 5 000 $ pour les produits. Vous pouvez payer, négocier le prix jusqu'à 3 000 $, ou refuser et les tuer pour voler la camionnette ; marchander trop fort les fait tirer.",
+       "Si vous volez la camionnette, les Final Chapter vous poursuivent et vous avez 2 étoiles. Roulez sur les routes principales, éliminez les motards qui s'approchent et rompez leur ligne de vue ; si le portail se referme, passez à pied.",
+       "Garez la camionnette dans la grange de Kyle, à McKittrick Farm.",
+       "Kyle révèle que les produits servent à faire pousser des fraises mutantes géantes et vous en offre une ; l'accepter ou non ne change rien à la mission."
       ],
       "en": [
-       "About one in-game day after McKittrick Farm, Kyle texts a marker for the Final Chapter hideout (Farm Fix meth lab) in Leonard County, north of Belville.",
-       "At the gate, tell the guard you're there for the chemicals; head to the white van at the back.",
-       "The Final Chapter want $5,000: refusing and shooting steals the van, at the cost of a chase and 2 stars.",
-       "Non-violent route: Negotiate, Pay Later, then offer Kyle's plane as collateral to get it free; paying $3,000 also works.",
-       "Park the van in Kyle's barn (a few miles west): he swallows the chemicals and pays you."
+       "About one in-game day after Kyle's first mission, he texts you and the marker appears in Leonard County, at the Final Chapter hideout.",
+       "At the gate, talk to the guard (or the woman posted at the entrance): they let you in. Head to the white van at the back of the area.",
+       "The Final Chapter want $5,000 for the chemicals. You can pay, negotiate down to $3,000, or refuse and kill them to steal the van; haggling too hard makes them open fire.",
+       "If you steal the van, the Final Chapter chase you and you get 2 stars. Stay on the main roads, deal with bikers who pull alongside and break line of sight; if the gate closes, go through on foot.",
+       "Park the van in Kyle's barn at McKittrick Farm.",
+       "Kyle reveals the chemicals are for growing giant mutated strawberries and offers you one; accepting or declining makes no difference to the mission."
       ],
       "af": "Payer 5 000 $ est une perte : volez-la ou négociez. Vous pouvez manger une fraise mutante à la ferme.",
       "ae": "Paying $5,000 is a waste: steal it or negotiate. You can eat a mutated strawberry at the farm.",
@@ -2834,28 +2840,30 @@
      "opt": true,
      "perso": "jason",
      "manquable": false,
-     "statut": "a_confirmer",
+     "statut": "confirme",
      "w": {
       "fr": [
-       "Après Coffee Break, pendant que vous cherchez les 15 000 $, Bret Vogel envoie un texto à Jason : la mission est marquée tout au nord, dans le comté de Lummox.",
-       "Jouez Jason et allez-y seul (impossible de la lancer avec Lucia).",
-       "Montez dans le camion de Bret : il vous donne le fusil de chasse unique Killtelligence SM-69, la mission sert de tutoriel de chasse.",
-       "Suivez la piste du cerf (ligne blanche, jaune à l'approche), étudiez-le aux jumelles ou à la lunette, puis abattez-le au fusil.",
-       "Chargez la carcasse dans le camion de Bret, retournez à la cabane et déposez-la dans la zone de traitement."
+       "Jouez Jason (seul, sans Lucia) et répondez au texto de Bret Vogel : la mission est marquée tout au nord, dans le comté de Lummox.",
+       "Rejoignez Bret à la cabane et montez dans son camion : la mission sert de tutoriel de chasse et vous recevez le fusil Killtelligence SM-69.",
+       "Descendez et suivez la piste du cerf en affichant la ligne d'odeur avec L3 + R3 (blanche, elle devient jaune à l'approche de l'animal).",
+       "Étudiez le cerf aux jumelles ou à la lunette, puis abattez-le au fusil d'une balle dans le cœur ou la tête pour garder la carcasse en bon état.",
+       "Ramassez la carcasse et chargez-la à l'arrière du camion de Bret.",
+       "Retournez à la cabane et déposez la carcasse dans la zone de traitement : la mission se termine et vous touchez 500 $ ainsi que le fusil Killtelligence SM-69."
       ],
       "en": [
-       "After Coffee Break, while you chase the $15,000, Bret Vogel texts Jason: the mission is marked far north in Lummox County.",
-       "Play as Jason and go alone (you can't start it with Lucia).",
-       "Get in Bret's truck: he gives you the unique hunting rifle Killtelligence SM-69; the mission is a hunting tutorial.",
-       "Follow the deer tracks (white scent line, turning yellow near it), study it with binoculars or a scope, then shoot it with the rifle.",
-       "Load the carcass into Bret's truck, drive back to the cabin and drop it in the processing area."
+       "Play as Jason (alone, without Lucia) and answer Bret Vogel's text: the mission is marked far north in Lummox County.",
+       "Meet Bret at the cabin and get in his truck: the mission is a hunting tutorial and you receive the Killtelligence SM-69 rifle.",
+       "Get out and follow the deer tracks by showing the scent line with L3 + R3 (white, turning yellow as you near the animal).",
+       "Study the deer with binoculars or a scope, then shoot it with the rifle, a single shot to the heart or head keeping the carcass in good condition.",
+       "Pick up the carcass and load it into the back of Bret's truck.",
+       "Drive back to the cabin and drop the carcass in the processing area: the mission ends and you get $500 and the Killtelligence SM-69 rifle."
       ],
       "af": "Un tir au cœur ou à la tête en un coup garde la carcasse en parfait état ; plusieurs tirs dégradent la qualité. Étudier 100 animaux sur 255 compte pour le 100 %.",
       "ae": "One shot to the heart or head keeps the carcass pristine; multiple shots lower quality. Studying 100 of 255 animals counts toward 100%.",
       "cf": "",
       "ce": "",
       "r": "$500 de Bret via BuckMe, fusil Killtelligence SM-69",
-      "statut": "partiel",
+      "statut": "confirme",
       "sources": [
        "https://www.powerpyx.com/gta-6-veteran-hunted-meet-bret-walkthrough/",
        "https://www.pushsquare.com/guides/gta-6-veteran-hunted-bret-walkthrough"
@@ -3099,26 +3107,28 @@
      "opt": true,
      "perso": "",
      "manquable": false,
-     "statut": "a_confirmer",
+     "statut": "confirme",
      "w": {
       "fr": [
-       "Attendez le SMS de Manuel, quelques minutes après Dealer's Choice.",
-       "Rendez-vous à Salton, à Vice City.",
-       "Louez l'une des trois voitures proposées (600 à 900 $).",
-       "Terminez la course ; Yago vous parle ensuite."
+       "Terminez Dealer's Choice : peu après, Manuel vous envoie un SMS et vous ajoute à un groupe de discussion ; la mission apparaît sur la carte.",
+       "Rendez-vous à Salton, à Vice City, et suivez le marqueur jusqu'à la ligne de départ où Yago vous attend.",
+       "Louez l'une des trois voitures proposées (600 à 900 $) ; la plus chère a les meilleures statistiques.",
+       "Terminez la course en suivant les points de contrôle : la première place rapporte 3 000 $, les autres moins.",
+       "Parlez à Yago après la course pour terminer la mission ; il vous donnera ensuite trois quêtes : Bumper to Bumper, Race Against Yago et Brother to Brother."
       ],
       "en": [
-       "Wait for Manuel's text a few minutes after Dealer's Choice.",
-       "Go to Salton in Vice City.",
-       "Rent one of the three offered cars ($600 to $900).",
-       "Finish the race; Yago talks to you afterward."
+       "Complete Dealer's Choice: shortly after, Manuel texts you and adds you to a group chat; the mission appears on the map.",
+       "Go to Salton in Vice City and follow the marker to the starting line where Yago waits.",
+       "Rent one of the three offered cars ($600 to $900); the most expensive has the best stats.",
+       "Finish the race following the checkpoints: first place pays $3,000, lower places pay less.",
+       "Talk to Yago after the race to complete the mission; he then offers three follow-up quests: Bumper to Bumper, Race Against Yago and Brother to Brother."
       ],
       "af": "La voiture la plus chère a les meilleures stats et facilite la victoire.",
       "ae": "The priciest car has the best stats and makes winning easier.",
       "cf": "",
       "ce": "",
       "r": "3 000 $ pour la 1re place (varie selon le classement)",
-      "statut": "partiel",
+      "statut": "confirme",
       "sources": [
        "https://www.powerpyx.com/gta-6-join-a-street-race-walkthrough/",
        "https://www.theclick.gg/gta-6-join-a-street-race-walkthrough/"
@@ -3187,24 +3197,27 @@
      "opt": false,
      "perso": "Jason",
      "manquable": false,
-     "statut": "a_confirmer",
+     "statut": "confirme",
      "w": {
       "fr": [
-       "Retournez à l'appartement de Bayside après les premières missions du chapitre 3 : Cal tente de pirater le disque dur chiffré, sans succès.",
-       "Cal vous appelle : Brian tarde à répondre, car il est à la retraite.",
-       "Jouez d'autres missions principales en attendant.",
-       "Environ un jour en jeu plus tard, Brian appelle : « Meet the Heders » démarre et la mission se termine seule."
+       "Retournez à l'appartement de Bayside au début du chapitre 3 : Cal tente de pirater le disque dur chiffré, sans succès.",
+       "Dans la section Histoire de la carte, l'objectif indique d'attendre l'appel de Brian.",
+       "Continuez à jouer les missions principales : environ un jour en jeu doit s'écouler.",
+       "Cal vous appelle pour expliquer le retard de Brian ; l'objectif ne change pas.",
+       "Répondez à l'appel de Brian : la mission se termine seule et « Meet the Heders » démarre."
       ],
       "en": [
-       "Return to the Bayside apartment after the early Chapter 3 missions: Cal tries to hack the encrypted drive but fails.",
-       "Cal calls to say Brian is slow to answer because he is retired.",
-       "Play other main missions in the meantime.",
-       "About one in-game day later, Brian calls: \"Meet the Heders\" starts and the mission completes on its own."
+       "Return to the Bayside apartment early in Chapter 3: Cal tries to hack the encrypted hard drive but fails.",
+       "In the map's Story section, the objective says to wait for a call from Brian.",
+       "Keep playing main missions: about one in-game day has to pass.",
+       "Cal calls to explain Brian's delay; the objective stays the same.",
+       "Answer Brian's call: the mission completes on its own and Meet the Heders starts."
       ],
       "sources": [
        "https://www.powerpyx.com/gta-6-encrypted-hard-drive-walkthrough/",
        "https://www.magicgameworld.com/gta-6-encrypted-hard-drive-walkthrough-how-to-get-brians-call/"
-      ]
+      ],
+      "statut": "confirme"
      }
     },
     {
@@ -3244,26 +3257,30 @@
      "opt": true,
      "perso": "",
      "manquable": false,
-     "statut": "a_confirmer",
+     "statut": "confirme",
      "w": {
       "fr": [
-       "Kyle vous écrit après « Collect Chemicals for Kyle », parfois longtemps après ; allez à la ferme McKittrick.",
-       "Cherchez Kyle, puis choisissez une fin.",
-       "Fin 1 : cachez-vous et laissez Kyle muté tuer les policiers, sans parler au chef ; parlez ensuite à Kyle (le câlin coûte de la santé).",
-       "Fin 2 : dites « Kyle's Friend » puis « I'm fine », suivez l'agent Mutandis, enfilez la combinaison et tuez vite Kyle dans la grange."
+       "Terminez d'abord « Collect Chemicals for Kyle » et attendez le texto de Kyle, qui peut arriver bien plus tard.",
+       "Allez à la ferme McKittrick (comté de Kelly), bouclée par la police et les agents Mutandis, puis cherchez Kyle : vos choix déterminent la fin.",
+       "Fin 1 (sans récompense) : cachez-vous près de la ferme, ne parlez pas au chef de la police et ne tirez pas sur Kyle. Attendez qu'il sorte de la grange et tue les policiers.",
+       "Après la fin 1, parlez à Kyle près de la grange : le câlin coûte de la santé, vous pouvez le refuser. Il s'éloigne d'un bond et la mission se termine.",
+       "Fin 2 (5 000 $) : dites aux policiers que vous êtes « Kyle's Friend » et que vous allez bien, puis suivez l'agent Mutandis et enfilez la combinaison de protection.",
+       "Entrez dans la grange : Kyle mutant s'échappe et attaque la police. Tuez-le vite pour sauver les agents ; l'agent Mutandis vous envoie 5 000 $ via BuckMe."
       ],
       "en": [
-       "Kyle texts you after Collect Chemicals for Kyle, sometimes after a long delay; go to McKittrick Farm.",
-       "Search for Kyle, then pick an ending.",
-       "Ending 1: hide and let mutated Kyle kill the police, don't talk to the chief; then talk to Kyle (the hug costs health).",
-       "Ending 2: say 'Kyle's Friend' then 'I'm fine', follow the Mutandis agent, wear the hazmat suit and kill Kyle fast in the barn."
+       "First finish Collect Chemicals for Kyle and wait for Kyle's text, which can arrive much later.",
+       "Go to McKittrick Farm (Kelly County), locked down by police and Mutandis agents, then search for Kyle: your choices decide the ending.",
+       "Ending 1 (no reward): hide near the farm, don't talk to the police chief and don't shoot Kyle. Wait for him to break out of the barn and kill the officers.",
+       "After ending 1, talk to Kyle by the barn: the hug costs some health, you can decline. He jumps away and the mission ends.",
+       "Ending 2 ($5,000): tell the police you're 'Kyle's Friend' and that you're fine, then follow the Mutandis agent and put on the hazmat suit.",
+       "Enter the barn: mutated Kyle breaks out and attacks the police. Kill him quickly to save the officers; the Mutandis agent sends you $5,000 through BuckMe."
       ],
       "af": "Ne tentez pas de ramasser le cadavre de Kyle : cela vous tue.",
       "ae": "Do not try to pick up Kyle's corpse: it kills you.",
       "cf": "Fin 1 : aucune récompense, Kyle disparaît. Fin 2 : 5 000 $.",
       "ce": "Ending 1: no reward, Kyle disappears. Ending 2: $5,000.",
       "r": "5 000 $ (fin 2)",
-      "statut": "partiel",
+      "statut": "confirme",
       "sources": [
        "https://www.powerpyx.com/gta-6-buddy-check-on-kyle-walkthrough/",
        "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-buddy-mission-walkthrough-check-on-kyle-endings/"
@@ -3339,26 +3356,32 @@
      "opt": true,
      "perso": "jason",
      "manquable": false,
-     "statut": "a_confirmer",
+     "statut": "confirme",
      "w": {
       "fr": [
-       "Mission en Jason, à Little Cuba, qui n'apparaît qu'après plusieurs jours en jeu : dormez à l'appartement si l'icône est verrouillée.",
-       "Allez à l'atelier : choisissez « Custom Street Racing Build » (Pro Builds) puis Nitrous Boost (Performance) ; Yago paie.",
-       "Rejoignez l'équipe, suivez Yago et finissez la course.",
-       "Semez la police, puis rejoignez le point de rendez-vous."
+       "En Jason, la mission apparaît à Little Cuba (Vice City) quelques jours en jeu après « Join a Street Race » : si l'icône est verrouillée, dormez à l'appartement et réessayez.",
+       "Yago vous montre sa voiture et vous demande de la préparer : conduisez-la à l'atelier de modification voisin.",
+       "À l'atelier, choisissez « Custom Street Racing Build » (Pro Builds) puis Nitrous Boost (Performance) ; Yago paie, puis quittez l'atelier.",
+       "Rejoignez l'équipe de course, au même endroit que la première course avec Yago, et suivez Yago à pied pendant qu'il parle aux autres pilotes.",
+       "Disputez la course avec la voiture modifiée et terminez-la : il n'y a pas de prix en argent.",
+       "La police vous poursuit à l'arrivée : semez-la en sortant de la zone de recherche.",
+       "Rejoignez le point de rendez-vous au nord de Vice City : Yago vous félicite d'avoir semé la police et repart. La mission rapporte 500 $, et « Race Against Yago » apparaît quelques jours plus tard."
       ],
       "en": [
-       "Jason mission in Little Cuba, which only appears after several in-game days: sleep at your apartment if the icon is locked.",
-       "Go to the mod shop: pick Custom Street Racing Build (Pro Builds) then Nitrous Boost (Performance); Yago pays.",
-       "Join the crew, follow Yago and finish the race.",
-       "Lose the cops, then drive to the meetup."
+       "As Jason, the mission appears in Little Cuba (Vice City) a few in-game days after \"Join a Street Race\": if the icon is locked, sleep at your apartment and try again.",
+       "Yago shows you his car and asks you to get it race-ready: drive it to the nearby mod shop.",
+       "At the shop, pick Custom Street Racing Build (Pro Builds) then Nitrous Boost (Performance); Yago pays, then leave the shop.",
+       "Drive to the race crew, the same place as your first race with Yago, and follow Yago on foot while he talks with the other racers.",
+       "Run the race with the modified car and finish it: there is no cash prize.",
+       "The police chase you after the finish: lose them by getting out of the search area.",
+       "Drive to the meetup in northern Vice City: Yago congratulates you for losing the cops and leaves. The mission pays $500, and \"Race Against Yago\" appears a few days later."
       ],
       "af": "La police vous poursuit après la course : sortez du rayon de recherche.",
       "ae": "Police chase you after the race: escape the search radius.",
       "cf": "",
       "ce": "",
       "r": "500 $",
-      "statut": "partiel",
+      "statut": "confirme",
       "sources": [
        "https://www.powerpyx.com/gta-6-bumper-to-bumper-mentor-yago-walkthrough/",
        "https://www.theclick.gg/gta-6-bumper-to-bumper-walkthrough/"
@@ -3619,24 +3642,25 @@
      "opt": false,
      "perso": "",
      "manquable": false,
-     "statut": "a_confirmer",
+     "statut": "confirme",
      "w": {
       "fr": [
        "Terminez d'abord « Credit Check (Meet Raul's Crew) ».",
-       "Attendez que Raul appelle ou écrive (jusqu'à environ une journée en jeu) ; il n'y a pas de marqueur.",
-       "Faites d'autres missions ou dormez pour faire passer le temps.",
-       "La mission se termine quand Raul appelle et que « Sinfrontera National Bank (Scope Out the Bank) » est assignée."
+       "Attendez que Raul appelle ou écrive (jusqu'à environ une journée en jeu) ; il n'y a pas de marqueur ni de combat.",
+       "Faites d'autres missions ou dormez pour faire passer le temps ; Lucia ou Jason peuvent recevoir l'appel.",
+       "La mission se termine seule quand Raul appelle, et « Sinfrontera National Bank (Scope Out the Bank) » est alors assignée."
       ],
       "en": [
        "First complete \"Credit Check (Meet Raul's Crew)\".",
-       "Wait for Raul to call or message you (up to about one in-game day); there is no map marker.",
-       "Do other missions or sleep to pass the time.",
-       "The mission completes when Raul calls and \"Sinfrontera National Bank (Scope Out the Bank)\" is assigned."
+       "Wait for Raul to call or message you (up to about one in-game day); there is no marker and no fighting.",
+       "Do other missions or sleep to pass the time; either Lucia or Jason can take the call.",
+       "The mission completes on its own when Raul calls, and \"Sinfrontera National Bank (Scope Out the Bank)\" is then assigned."
       ],
       "sources": [
        "https://www.powerpyx.com/gta-6-rauls-next-job-walkthrough/",
        "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-rauls-next-job-how-to-finish/"
-      ]
+      ],
+      "statut": "confirme"
      }
     },
     {
@@ -3887,29 +3911,32 @@
      "opt": true,
      "perso": "",
      "manquable": false,
-     "statut": "a_confirmer",
+     "statut": "confirme",
      "w": {
       "fr": [
-       "Retrouvez Billy derrière le Malibu, à Ocean Beach (appel tardif, après ses quêtes précédentes).",
-       "Suivez-le à moto, puis braquez la bijouterie du centre commercial : vitrines et coffre du fond.",
-       "Fuyez la police en suivant Billy.",
-       "Montez avec la moto dans la camionnette."
+       "Rejoignez Billy à Ocean Beach (marqueur derrière le Malibu), seul : la mission ne se lance pas avec un partenaire, et elle arrive après ses missions précédentes.",
+       "Suivez la bande de Billy à moto à travers le parking puis le centre commercial, jusqu'à la bijouterie.",
+       "Garez la moto et entrez : brisez les vitrines puis videz le coffre du fond.",
+       "Fuyez la police en moto en restant près de Billy et en évitant de tomber, jusqu'à la fin de la recherche.",
+       "Montez avec la moto dans l'arrière de la camionnette : la scène finale termine la mission et vous rapporte 12 000 $."
       ],
       "en": [
-       "Meet Billy behind the Malibu in Ocean Beach (late call, after his earlier quests).",
-       "Follow him by dirt bike, then rob the mall jewelry store: cases and back safe.",
-       "Escape the cops by following Billy.",
-       "Drive your bike into the van."
+       "Meet Billy in Ocean Beach (marker behind the Malibu), solo only: the mission cannot be started with a partner, and it comes after his earlier missions.",
+       "Follow Billy's crew by dirt bike through the parking garage and the mall to the jewelry store.",
+       "Park the bike and go in: smash the display cases then empty the safe in the back.",
+       "Escape the cops on your bike, staying close to Billy and avoiding crashes, until the wanted level clears.",
+       "Ride your bike into the back of the van: the closing scene ends the mission and pays $12,000."
       ],
       "af": "Venez bien armé, restez près de Billy et évitez les accidents. Mission en solo seulement.",
       "ae": "Come well armed, stay close to Billy and avoid crashing. Solo only.",
       "cf": "Faire sauter le coffre à l'explosif, ou attendre que Billy obtienne le code en menaçant le personnel.",
       "ce": "Blow the safe with explosives, or wait for Billy to get the code by threatening staff.",
       "r": "12 000 $",
-      "statut": "partiel",
+      "statut": "confirme",
       "sources": [
        "https://www.powerpyx.com/gta-6-mall-rats-walkthrough/",
-       "https://game8.co/games/GTA-6/archives/639817"
+       "https://game8.co/games/GTA-6/archives/639817",
+       "https://www.gtaboom.com/gta-6-mall-rats-walkthrough-billy-0f91"
       ]
      }
     },
@@ -3918,24 +3945,30 @@
      "opt": true,
      "perso": "",
      "manquable": false,
-     "statut": "a_confirmer",
+     "statut": "confirme",
      "w": {
       "fr": [
-       "En Jason seulement : après un message tardif de Yago, passez par l'arrière du restaurant El Rincon Notorio à Little Cuba.",
-       "Allez au deal à l'ouest de Vice City, garez-vous près de la voiture de course et suivez Yago et Manuel.",
-       "Prenez le sac, repoussez les ennemis jusqu'à la voiture et suivez Yago jusqu'à sa voiture accidentée."
+       "Jason seulement : terminez les missions de Yago (Join a Street Race, Bumper to Bumper, Race Against Yago), attendez son message, puis frappez à la porte arrière du restaurant El Rincon Notorio à Little Cuba.",
+       "Conduisez jusqu'au deal, dans l'ouest de Vice City, et garez-vous à l'emplacement près de la voiture de course.",
+       "Suivez Manuel (et Yago) jusqu'au responsable des Guardia Brothers : Yago le tue et le gang ouvre le feu.",
+       "Prenez le sac, puis retournez à la voiture en repoussant les ennemis et en restant près de Yago.",
+       "Suivez Yago, qui a pris l'autre voiture, avec la police aux trousses, jusqu'à ce que sa voiture se retourne.",
+       "Allez à l'épave : Yago avoue être un flic infiltré. Choisissez de le sauver ou de le laisser ; il meurt dans les deux cas (le laisser ajoute la marque « Ruthless » à votre profil criminel)."
       ],
       "en": [
-       "Jason only: after a late message from Yago, go via the back of El Rincon Notorio restaurant in Little Cuba.",
-       "Go to the deal in west Vice City, park beside the race car and follow Yago and Manuel.",
-       "Take the bag, fight back to the car and follow Yago to his crashed car."
+       "Jason only: finish Yago's missions (Join a Street Race, Bumper to Bumper, Race Against Yago), wait for his message, then knock on the back door of El Rincon Notorio restaurant in Little Cuba.",
+       "Drive to the deal in west Vice City and park in the spot next to the race car.",
+       "Follow Manuel (and Yago) to the Guardia Brothers' boss: Yago shoots him and the gang opens fire.",
+       "Pick up the bag, then fight back to the car, staying close to Yago.",
+       "Follow Yago, who took the other car, with the police behind you, until his car crashes and flips.",
+       "Go to the wreck: Yago admits he is an undercover cop. Choose to save or leave him; he dies either way (leaving him adds a 'Ruthless' mark to your Criminal Profile)."
       ],
       "af": "Ramassez les armes des ennemis pendant la fusillade pour la progression Armes.",
       "ae": "Loot enemy weapons in the firefight for Weapons progress.",
       "cf": "Sauver Yago ou le laisser : il meurt dans tous les cas.",
       "ce": "Save or leave Yago: he dies either way.",
       "r": "Voiture de Yago",
-      "statut": "partiel",
+      "statut": "confirme",
       "sources": [
        "https://www.powerpyx.com/gta-6-brother-to-brother-back-up-yago-walkthrough/",
        "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-brother-to-brother"
@@ -4358,22 +4391,23 @@
      "opt": false,
      "perso": "",
      "manquable": false,
-     "statut": "a_confirmer",
+     "statut": "confirme",
      "w": {
       "fr": [
-       "Après « Party Hard », vous recevez un SMS du cabinet d'avocats d'Abe (Lucretia Law Group).",
-       "Ouvrez l'application BuckMe.",
-       "Envoyez 75 000 $ au cabinet : la mission se termine aussitôt. Elle est obligatoire."
+       "Juste après « Party Hard », vous recevez un SMS du cabinet d'avocats d'Abe (Lucretia Law Group) vous demandant de payer 75 000 $.",
+       "La mission n'a pas de marqueur sur la carte : ouvrez la carte, onglet histoire, pour la voir dans la liste des missions.",
+       "Ouvrez l'application BuckMe et envoyez 75 000 $ au cabinet : la mission se termine aussitôt. Elle est obligatoire et ne rapporte rien."
       ],
       "en": [
-       "After \"Party Hard\", you get a text from Abe's law firm (Lucretia Law Group).",
-       "Open the BuckMe app.",
-       "Send $75,000 to the law firm: the mission completes instantly. It is mandatory."
+       "Right after \"Party Hard\", you get a text from Abe's law firm (Lucretia Law Group) asking you to pay $75,000.",
+       "The mission has no map marker: open the map, story tab, to see it in the mission list.",
+       "Open the BuckMe app and send $75,000 to the law firm: the mission completes instantly. It is mandatory and gives no reward."
       ],
       "sources": [
        "https://www.powerpyx.com/gta-6-pay-abes-fee-walkthrough/",
        "https://www.magicgameworld.com/gta-6-pay-abes-fee-guide/"
-      ]
+      ],
+      "statut": "confirme"
      }
     },
     {
@@ -4384,25 +4418,32 @@
      "statut": "confirme",
      "w": {
       "fr": [
-       "Photographiez les Dimez depuis l'hélicoptère (Lucia).",
-       "Poursuivez la voiture de Dre'Quan : Jason pilote l'hélicoptère, Lucia suit à moto.",
-       "Sauvez Dre'Quan en vous battant jusqu'au bout de la ruelle."
+       "À Tequesta, retrouvez Dre'Quan dans le hall de l'immeuble, puis montez avec lui en ascenseur jusqu'au toit.",
+       "Quand l'hélicoptère décolle, photographiez les Dimez avec l'appareil du téléphone de Lucia à chaque pose.",
+       "Dre'Quan est enlevé par Cash City : Jason pilote l'hélicoptère et poursuit sa voiture jusqu'à ce qu'elle entre dans un bâtiment.",
+       "Lucia prend le relais à moto et suit la voiture au sol ; vous ne pouvez pas tirer dessus. Après le deuxième saut, d'autres véhicules se joignent à la poursuite : tirez dessus s'ils attaquent.",
+       "Dans la ruelle sous l'autoroute, battez-vous contre les membres du gang : des renforts arrivent en voiture par la droite et par les portes de garage à gauche.",
+       "Éliminez tous les ennemis et atteignez la voiture au bout de la ruelle pour sauver Dre'Quan et finir la mission."
       ],
       "en": [
-       "Photograph the Dimez from the helicopter (Lucia).",
-       "Chase Dre'Quan's car: Jason flies the helicopter while Lucia rides a bike.",
-       "Rescue Dre'Quan by fighting through to the end of the alley."
+       "In Tequesta, meet Dre'Quan in the building lobby, then ride the elevator with him to the rooftop.",
+       "When the helicopter takes off, photograph the Dimez with Lucia's phone camera each time they pose.",
+       "Dre'Quan is kidnapped by Cash City: Jason flies the helicopter and chases his car until it drives into a building.",
+       "Lucia takes over on a motorcycle and follows the car on the ground; you can't shoot it. After the second jump, more vehicles join the chase: shoot them if they attack.",
+       "In the alley under the highway, fight the gang members: reinforcements arrive by car from the right and through garage doors on the left.",
+       "Defeat all enemies and reach the car at the end of the alley to rescue Dre'Quan and finish the mission."
       ],
       "af": "Maintenez la direction droite pour passer à Lucia quand la voiture entre dans un bâtiment. Ripostez aux voitures qui rejoignent la poursuite.",
       "ae": "Hold right to switch to Lucia when the car enters a building. Shoot back at cars joining the chase.",
       "cf": "",
       "ce": "",
       "r": "6 000 $ + deux variantes de W-10 (Roxy et Bae-Luxe)",
-      "statut": "partiel",
+      "statut": "confirme",
       "sources": [
        "https://www.powerpyx.com/gta-6-photoshoot-shoot-a-promo-walkthrough/",
        "https://www.gtabase.com/gta-6/missions/photo-shoot",
-       "https://game8.co/games/GTA-6/archives/641064"
+       "https://game8.co/games/GTA-6/archives/641064",
+       "https://www.videogameschronicle.com/guide/gta-6-photo-shoot-walkthrough"
       ]
      }
     },
@@ -4414,21 +4455,25 @@
      "statut": "confirme",
      "w": {
       "fr": [
-       "Mission optionnelle : retrouvez Felipe au bar marqué à Millport.",
-       "Poursuivez-le ; tirez dans le dos ou les jambes pour le ralentir, puis frappez-le au corps à corps.",
-       "Décidez de son sort."
+       "Terminez « Party Hard » et attendez le message d'Andrea ; la mission disparaît une fois « Power Play » terminée.",
+       "Allez au bar marqué à Millport (comté de Lummox) et avancez vers le fond : Felipe sort des toilettes.",
+       "Poursuivez-le quand il s'enfuit par l'arrière du bar vers les bois.",
+       "Tirez-lui dans le dos ou les jambes pour le ralentir, puis frappez-le au corps à corps jusqu'à ce qu'il cède.",
+       "Utilisez la visée (Focus) sur lui pour l'interroger, puis choisissez son sort : le tuer vous vaut 20 000 $ d'Andrea ; l'épargner lance plus tard la mission optionnelle « Collect Felipe's Gift » (son véhicule)."
       ],
       "en": [
-       "Optional mission: find Felipe at the marked bar in Millport.",
-       "Chase him; shoot his back or legs to slow him, then melee him.",
-       "Decide his fate."
+       "Finish Party Hard and wait for Andrea's message; the mission disappears once Power Play is completed.",
+       "Go to the marked bar in Millport (Lummox County) and walk toward the back: Felipe comes out of the bathroom.",
+       "Chase him as he runs out the back of the bar toward the woods.",
+       "Shoot him in the back or legs to slow him, then melee him until he gives up.",
+       "Use Focus on him to question him, then choose his fate: killing him earns $20,000 from Andrea; sparing him later starts the optional mission Collect Felipe's Gift (his vehicle)."
       ],
       "af": "",
       "ae": "",
       "cf": "L'abattre rapporte 20 000 $ (Andrea). L'épargner débloque la mission optionnelle « Collect Felipe's Gift » (récupérer son véhicule).",
       "ce": "Killing him pays $20,000 (Andrea). Sparing him unlocks the optional 'Collect Felipe's Gift' mission (collect his vehicle).",
       "r": "20 000 $ si Felipe est tué",
-      "statut": "partiel",
+      "statut": "confirme",
       "sources": [
        "https://www.powerpyx.com/gta-6-bad-driver-find-felipe-walkthrough/",
        "https://www.gtabase.com/gta-6/missions/bad-driver",
@@ -4444,23 +4489,27 @@
      "statut": "confirme",
      "w": {
       "fr": [
-       "Après Pool Day, attendez le message d'invitation (quelques jours) et allez à Heathcliff Heights, en solo.",
-       "Parlez à Eddie ; décidez de payer ou non.",
-       "Fuyez par les toits : roulez sur les panneaux solaires comme rampe puis prenez l'ascenseur de l'autre toit.",
-       "Retrouvez Eddie à l'ascenseur."
+       "Terminez Pool Day : Eddie vous aborde au bar de l'hôtel pendant la mission.",
+       "Quelques jours plus tard, Eddie vous envoie un texto d'invitation à sa fête à Heathcliff Heights. Allez-y seul, sans partenaire (Lucia ou Jason).",
+       "Entrez dans le hall : vous appelez Eddie automatiquement. Rejoignez-le à l'ascenseur ; il vante son projet crypto en montant.",
+       "Sur le toit, Eddie vous enferme dehors et exige 50 000 $. Vous pouvez payer (vous recevez un NFT sans valeur) ou refuser.",
+       "Si vous refusez, prenez la moto, roulez à pleine vitesse sur les panneaux solaires pour sauter sur l'autre toit, puis prenez l'ascenseur de ce toit.",
+       "Vous pouvez ensuite retrouver Eddie dans le hall. La quête n'offre aucune récompense."
       ],
       "en": [
-       "After Pool Day, wait for the invite text (a few days) and go to Heathcliff Heights, solo.",
-       "Talk to Eddie; decide whether to pay.",
-       "Escape over the rooftops: ride over the solar panels as a ramp then take the other roof's elevator.",
-       "Meet Eddie at the elevator."
+       "Finish Pool Day: Eddie approaches you at the hotel bar during the mission.",
+       "A few days later, Eddie texts you an invitation to his party at Heathcliff Heights. Go alone, without your partner (Lucia or Jason).",
+       "Enter the lobby: you automatically call Eddie. Meet him at the elevator; he pitches his crypto project on the way up.",
+       "On the roof, Eddie locks you out and demands $50,000. You can pay (you get a worthless NFT) or refuse.",
+       "If you refuse, take the bike, ride at full speed over the solar panels to jump to the next roof, then take that roof's elevator.",
+       "You can then find Eddie in the lobby. The quest gives no reward."
       ],
       "af": "Eddie ne compte pas pour le trophée Strangers & Freaks.",
       "ae": "Eddie doesn't count toward the Strangers & Freaks trophy.",
       "cf": "Payer 50 000 $ donne une image NFT sans valeur. Refuser ou lui tirer dessus garde votre argent mais il vous enferme derrière une porte pare-balles.",
       "ce": "Paying $50,000 gets you a worthless NFT image. Refusing or shooting him keeps your money but he locks you behind a bulletproof door.",
       "r": "Aucune",
-      "statut": "partiel",
+      "statut": "confirme",
       "sources": [
        "https://www.powerpyx.com/gta-6-attend-eddie-acostas-party-walkthrough/",
        "https://thedroidguy.com/gta-6-eddie-acostas-party-mission-1294322"
@@ -4472,22 +4521,23 @@
      "opt": true,
      "perso": "",
      "manquable": false,
-     "statut": "a_confirmer",
+     "statut": "confirme",
      "w": {
       "fr": [
-       "Quelques jours en jeu après « Photo/Shoot », Dre'Quan vous contacte et marque un lieu sur la carte, à La Perle.",
-       "Rendez-vous dans la ruelle derrière le Pay'n'Spray de La Perle.",
-       "Récupérez le cadeau de Dre'Quan : la moto de course KD's SFB 1000, que vous pouvez garder ou vendre."
+       "Terminez « Photo/Shoot », puis attendez quelques jours en jeu : Dre'Quan vous contacte et marque un lieu sur la carte (Lucia ou Jason peut la lancer).",
+       "Rendez-vous à La Perle, au Pay'n'Spray : le cadeau est dans la cour ou la ruelle à l'arrière.",
+       "Récupérez le cadeau de Dre'Quan, la moto de course KD's SFB 1000, que vous pouvez garder ou vendre."
       ],
       "en": [
-       "A few in-game days after \"Photo/Shoot\", Dre'Quan contacts you and marks a spot on the map in La Perle.",
-       "Go to the alley behind the Pay'n'Spray in La Perle.",
-       "Collect Dre'Quan's gift: the KD's SFB 1000 race bike, which you can keep or sell."
+       "Finish \"Photo/Shoot\", then wait a few in-game days: Dre'Quan contacts you and marks a spot on the map (either Lucia or Jason can start it).",
+       "Go to La Perle, to the Pay'n'Spray: the gift is in the yard or alley at the back.",
+       "Collect Dre'Quan's gift, the KD's SFB 1000 race bike, which you can keep or sell."
       ],
       "sources": [
        "https://www.powerpyx.com/gta-6-drequans-gift-walkthrough/",
        "https://www.theclick.gg/gta-6-drequans-gift/"
-      ]
+      ],
+      "statut": "confirme"
      }
     },
     {
@@ -4498,21 +4548,29 @@
      "statut": "confirme",
      "w": {
       "fr": [
-       "Allez à la salle de planification avec Lucia seule, quelques jours en jeu après Heavy Lifting.",
-       "Retrouvez Nate à l'Ajax Gym, attirez son attention et enchaînez développé couché, squat, soulevé de terre et vélo.",
-       "Sortez de la salle, rejoignez Jason, puis entrez dans la salle de planification par l'interphone."
+       "Allez à la salle de planification avec Lucia seule, puis suivez la scène jusqu'à l'Ajax Gym.",
+       "Trouvez Nate dans la zone d'entraînement principale, près des bancs, et parlez-lui jusqu'à ce qu'il remarque Lucia : la mission n'avance pas avant.",
+       "Faites le développé couché au banc derrière lequel se tient Nate, puis suivez-le au rack de squat, puis dehors à la zone de soulevé de terre.",
+       "Quand Nate part avec Kordell, utilisez le vélo d'appartement libre de l'autre côté de la piscine.",
+       "Continuez à vous entraîner pendant le montage. Nate propose des stéroïdes à Lucia : refuser est le choix par défaut, accepter change son physique.",
+       "Après la visite de Trauma Floor, sortez de la salle et retrouvez Jason au nord du bâtiment.",
+       "Conduisez Jason à la salle de planification, entrez par l'interphone et regardez les scènes pour terminer la mission."
       ],
       "en": [
-       "Go to the planning room as Lucia alone, a couple of in-game days after Heavy Lifting.",
-       "Find Nate at Ajax Gym, get his attention and do bench press, squat, deadlift and exercise bike.",
-       "Leave the gym, meet Jason outside, then enter the planning room via the intercom."
+       "Go to the planning room as Lucia alone, then follow the scene to Ajax Gym.",
+       "Find Nate in the main workout area near the benches and talk to him until he notices Lucia: the mission won't advance before.",
+       "Use the bench press where Nate is standing, then follow him to the squat rack, then outside to the deadlift area.",
+       "When Nate leaves with Kordell, use the free exercise bike across the pool.",
+       "Keep working out during the montage. Nate offers Lucia steroids: declining is the default, accepting changes her physique.",
+       "After the Trauma Floor tour, leave the gym and meet Jason north of the building.",
+       "Drive Jason to the planning room, enter via the intercom and watch the scenes to finish the mission."
       ],
       "af": "Ensuite, Jason et Lucia ne peuvent plus se montrer ensemble en public jusqu'à VCIA Takedown ; ils ne se retrouvent que dans la chambre du Y Hotel.",
       "ae": "Afterward, Jason and Lucia can't be seen together in public until VCIA Takedown; they can only hang out in the Y Hotel room.",
       "cf": "Nate propose des stéroïdes à Lucia : refuser est le choix par défaut ; accepter change son physique pour le reste du jeu.",
       "ce": "Nate offers Lucia steroids: declining is the default; accepting changes her physique for the rest of the game.",
       "r": "",
-      "statut": "partiel",
+      "statut": "confirme",
       "sources": [
        "https://www.powerpyx.com/gta-6-making-gainz-walkthrough/",
        "https://www.gtabase.com/gta-6/missions/making-gainz",
@@ -4649,22 +4707,23 @@
      "opt": false,
      "perso": "Lucia",
      "manquable": false,
-     "statut": "a_confirmer",
+     "statut": "confirme",
      "w": {
       "fr": [
-       "Terminez d'abord « Amateur Hour » et jouez Lucia (la mission n'est pas disponible avec Jason) : Nate lui envoie un SMS peu après, et la mission apparaît dans la liste d'histoire de la carte, sans marqueur.",
-       "Appelez Nate depuis le téléphone, ou sélectionnez la mission sur la carte et appuyez sur la touche d'action.",
-       "Nate marque « Cash Injections » sur la carte : la mission est terminée."
+       "Jouez Lucia : Nate lui envoie un SMS lui demandant de le contacter, et la mission apparaît dans la liste d'histoire de la carte, sans marqueur.",
+       "Appelez Nate depuis le téléphone, ou sélectionnez la mission sur la carte pour l'appeler directement ; vous pouvez aussi attendre environ un jour en jeu qu'il appelle.",
+       "Juste après l'appel, Nate marque « Cash Injections » (Hang Out With Nate) sur la carte : la mission est terminée."
       ],
       "en": [
-       "First finish \"Amateur Hour\" and play as Lucia (the mission is not available as Jason): Nate texts her shortly after, and the mission appears in the map's story list, with no marker.",
-       "Call Nate from the phone, or select the mission on the map and press the action button.",
-       "Nate marks \"Cash Injections\" on the map: the mission is complete."
+       "Play as Lucia: Nate texts her asking to get in touch, and the mission appears in the map's story list, with no marker.",
+       "Call Nate from the phone, or select the mission on the map to call him directly; you can also wait about one in-game day for him to call.",
+       "Right after the call, Nate marks Cash Injections (Hang Out With Nate) on the map: the mission is complete."
       ],
       "sources": [
        "https://www.powerpyx.com/gta-6-call-nate-walkthrough/",
        "https://www.videogameschronicle.com/guide/gta-6-cash-injections-mission-walkthrough/"
-      ]
+      ],
+      "statut": "confirme"
      }
     },
     {
@@ -4734,20 +4793,25 @@
      "opt": false,
      "perso": "Lucia",
      "manquable": false,
-     "statut": "a_confirmer",
+     "statut": "confirme",
      "w": {
       "fr": [
-       "Mission d'attente, sans marqueur : terminez d'abord toutes les missions restantes de Jason, dont Child's Play.",
-       "Jouez ensuite Lucia et attendez l'appel de Nate, qui lance Power Play."
+       "Cette mission apparaît dans la liste dès que vous avez terminé « Dirty Work » avec Lucia ; c'est une mission d'attente, sans marqueur ni récompense.",
+       "Terminez d'abord les missions de Jason du chapitre 4 : Too Much Baggage, Watch It, Adventures in Babysitting, Rafa's Kidnapping, Fresh Evidence puis Child's Play (le sauvetage de Rafa).",
+       "Revenez en monde libre, passez à Lucia et laissez le temps passer : Nate l'appelle (l'appel peut tarder).",
+       "L'appel de Nate termine la mission et lance la mission principale « Power Play (Help Kordell's Crew) »."
       ],
       "en": [
-       "This is a waiting mission with no marker: first finish all of Jason's remaining missions, including Child's Play.",
-       "Then play as Lucia and wait for Nate's call, which starts Power Play."
+       "This mission appears in your list once you finish Dirty Work as Lucia; it is a waiting mission with no marker and no reward.",
+       "First finish Jason's Chapter 4 missions: Too Much Baggage, Watch It, Adventures in Babysitting, Rafa's Kidnapping, Fresh Evidence, then Child's Play (the Rafa rescue).",
+       "Return to free roam, switch to Lucia and let time pass: Nate calls you (the call can take a while).",
+       "Nate's call completes the mission and starts the main mission Power Play (Help Kordell's Crew)."
       ],
       "sources": [
        "https://www.powerpyx.com/gta-6-nate-will-be-in-touch-walkthrough/",
        "https://www.magicgameworld.com/gta-6-nate-will-be-in-touch-walkthrough-how-to-unlock-power-play/"
-      ]
+      ],
+      "statut": "confirme"
      }
     },
     {
@@ -4790,24 +4854,25 @@
      "opt": false,
      "perso": "Jason",
      "manquable": false,
-     "statut": "a_confirmer",
+     "statut": "confirme",
      "w": {
       "fr": [
-       "Mission d'attente, sans marqueur : jouez Jason après Adventures in Babysitting.",
-       "Terminez les autres missions principales disponibles de Jason (Watch It et Fresh Evidence font partie de celles de Dre'Quan).",
-       "Peu après, l'avocat Abe Gonzalez vous appelle : il veut que vous récupériez Rafa.",
-       "À la fin de l'appel, Child's Play apparaît sur la carte."
+       "Mission d'attente, sans marqueur : elle apparaît dans la liste des missions de l'histoire une fois « Adventures in Babysitting » terminée ; jouez Jason.",
+       "Terminez les autres missions principales disponibles de Jason (Watch It et Fresh Evidence, de Dre'Quan, peuvent rester).",
+       "Une fois tout fait, l'avocat Abe Gonzalez vous appelle : Rafa a été enlevé et il vous demande de le récupérer.",
+       "À la fin de l'appel, la mission se termine sans récompense et Child's Play (« Rescue Rafa from Kidnappers ») est marquée sur la carte."
       ],
       "en": [
-       "This is a waiting mission with no marker: play as Jason after Adventures in Babysitting.",
-       "Finish Jason's other available main missions (Watch It and Fresh Evidence are Dre'Quan's).",
-       "Shortly after, lawyer Abe Gonzalez calls you: he wants you to get Rafa back.",
-       "When the call ends, Child's Play is marked on the map."
+       "This is a waiting mission with no marker: it shows in the story mission list once \"Adventures in Babysitting\" is done; play as Jason.",
+       "Finish Jason's other available main missions (Dre'Quan's Watch It and Fresh Evidence may remain).",
+       "Once all are done, lawyer Abe Gonzalez calls you: Rafa was kidnapped and he asks you to get him back.",
+       "When the call ends, the mission completes with no reward and Child's Play (\"Rescue Rafa from Kidnappers\") is marked on the map."
       ],
       "sources": [
        "https://www.powerpyx.com/gta-6-rafas-kidnapping-walkthrough/",
        "https://www.magicgameworld.com/gta-6-rafas-kidnapping-walkthrough-get-abes-call-and-unlock-childs-play/"
-      ]
+      ],
+      "statut": "confirme"
      }
     },
     {
@@ -4885,26 +4950,29 @@
      "opt": true,
      "perso": "Lucia",
      "manquable": true,
-     "statut": "a_confirmer",
+     "statut": "confirme",
      "w": {
       "fr": [
-       "Mission optionnelle et limitée dans le temps : l'appel arrive quand Lucia passe à Hamlet.",
+       "Mission optionnelle et limitée dans le temps, à ne pas rater : quand Lucia passe à Hamlet ou près de Hamlet, Shayna appelle pour demander qu'on vienne la chercher.",
        "Allez chercher Shayna à la prison, puis conduisez-la chez son petit ami Raph, à Southside.",
-       "Suivez-la à l'intérieur ; vous pouvez fouiller la cuisine et la chambre (environ 1 500 $). Quand Shayna sort une arme, vous pouvez la laisser tirer ou la calmer.",
-       "Quand les membres du gang entrent, calmez-les ou tirez sur eux.",
+       "Suivez-la à l'intérieur ; vous pouvez fouiller la cuisine et la chambre (environ 1 500 $).",
+       "Shayna sort une arme contre Raph : vous pouvez la laisser tirer ou la calmer (conseillé).",
+       "Trois membres du gang entrent : calmez-les pour qu'ils partent en laissant environ 1 200 $ de drogue, ou tirez sur eux tous.",
        "Partagez le sac de drogue avec Shayna (votre moitié vaut environ 5 000 $) et quittez vite la zone avant la police."
       ],
       "en": [
-       "Optional, time-limited mission: the call comes when Lucia drives through or near Hamlet.",
+       "Optional, time-limited, missable mission: when Lucia drives through or near Hamlet, Shayna calls asking for a pickup.",
        "Pick up Shayna at the prison, then drive her to her boyfriend Raph's house in Southside.",
-       "Follow her inside; you can loot the kitchen and bedroom (about $1,500). When Shayna pulls a gun, you can let her shoot or talk her down.",
-       "When the gang members enter, talk them down or shoot them.",
+       "Follow her inside; you can loot the kitchen and bedroom (about $1,500).",
+       "Shayna pulls a gun on Raph: you can let her shoot or talk her down (recommended).",
+       "Three gang members enter: talk them down so they leave about $1,200 of drugs behind, or shoot all of them.",
        "Split the bag of drugs with Shayna (your half is worth about $5,000) and leave the area quickly before the police arrive."
       ],
       "sources": [
        "https://www.powerpyx.com/gta-6-this-is-a-free-call-from-pick-up-shayna-walkthrough/",
        "https://www.videogameschronicle.com/guide/gta-6-this-is-a-free-call-from-walkthrough-how-to-pick-up-shayna"
-      ]
+      ],
+      "statut": "confirme"
      }
     },
     {
@@ -5067,22 +5135,27 @@
      "opt": false,
      "perso": "Lucia",
      "manquable": false,
-     "statut": "a_confirmer",
+     "statut": "confirme",
      "w": {
       "fr": [
-       "Mission d'attente, sans marqueur : elle commence par un message de Raul le matin suivant Fully Catered.",
-       "Terminez la série de Dre'Quan : Watch It et Fresh Evidence (Jason uniquement), puis Headliners.",
-       "Jouez Lucia et attendez l'appel de Nate, le matin après Headliners : il enchaîne sur VCIA Takedown."
+       "Mission d'attente, sans marqueur : Raul envoie un message le matin suivant « Fully Catered ». Sur la carte, elle s'appelle « Heist Planning » puis devient « Heist Plans in Place ».",
+       "Jouez les autres missions du chapitre 4 en attendant.",
+       "Avec Jason, terminez la série de Dre'Quan : « Watch It » puis « Fresh Evidence ».",
+       "Terminez « Headliners » (la soirée de lancement), puis revenez en jeu libre.",
+       "Jouez Lucia et attendez l'appel de Nate, le matin suivant « Headliners » : il met fin à la mission et lance « VCIA Takedown » (Start the Airport Heist)."
       ],
       "en": [
-       "This is a waiting mission with no marker: it starts with a message from Raul the morning after Fully Catered.",
-       "Finish the Dre'Quan questline: Watch It and Fresh Evidence (Jason only), then Headliners.",
-       "Play as Lucia and wait for Nate's call, which comes the morning after Headliners and leads into VCIA Takedown."
+       "Waiting mission with no marker: Raul sends a message the morning after Fully Catered. On the map it is called Heist Planning, then becomes Heist Plans in Place.",
+       "Play the other Chapter 4 missions in the meantime.",
+       "As Jason, finish the Dre'Quan questline: Watch It then Fresh Evidence.",
+       "Finish Headliners (the launch party), then return to free roam.",
+       "Play as Lucia and wait for Nate's call, the morning after Headliners: it ends the mission and starts VCIA Takedown (Start the Airport Heist)."
       ],
       "sources": [
        "https://www.powerpyx.com/gta-6-heist-plans-in-place-walkthrough/",
        "https://www.magicgameworld.com/?p=151720"
-      ]
+      ],
+      "statut": "confirme"
      }
     },
     {
@@ -5184,23 +5257,29 @@
      "statut": "confirme",
      "w": {
       "fr": [
-       "Après VCIA Takedown, rendez-vous au Cafe Orquidea d'Ocean Beach (Yasmani donne le tuyau).",
-       "Suivez le fourgon blindé, puis le garde.",
-       "Braquez la chambre forte (portez un déguisement ; passez les sacs à votre partenaire pour porter plus).",
-       "Semez la police : le braquage déclenche d'office quatre étoiles et la banque n'a pas de sortie arrière."
+       "Terminez VCIA Takedown (et les jobs de banque de Yasmani) et attendez son contact : l'objectif « Wait at the Cafe » apparaît. Lucia ou Jason peut la jouer.",
+       "Allez au Cafe Orquidea d'Ocean Beach, installez-vous à la fenêtre et attendez que le fourgon blindé passe.",
+       "Suivez le fourgon en véhicule, à distance pour ne pas être repéré. Quand il s'arrête devant la banque, garez-vous et suivez le garde à pied.",
+       "Dans la banque, mettez un déguisement et sortez l'arme. Posez des explosifs sur la porte du fond de la salle, puis éliminez les gardes de la chambre forte.",
+       "Prenez les billets marqués ; chacun porte deux sacs, passez-en à votre partenaire si besoin.",
+       "Le braquage déclenche 4 étoiles et il n'y a pas de sortie arrière : sortez par la porte d'entrée, rompez la vue de la police, changez de véhicule et de tenue (chapeau et lunettes), puis attendez la fin des recherches.",
+       "Rapportez l'argent marqué à Yasmani pour l'échanger. Cela débloque ses tuyaux de fourgons blindés, qui permettent de refaire des braquages."
       ],
       "en": [
-       "After VCIA Takedown, go to Cafe Orquidea in Ocean Beach (Yasmani gives the tip).",
-       "Tail the security van, then the guard.",
-       "Rob the vault (wear a disguise; hand bags to your partner to carry more).",
-       "Lose the police: the robbery triggers an automatic four stars and the bank has no back exit."
+       "Finish VCIA Takedown (and Yasmani's bank jobs) and wait for his contact: the 'Wait at the Cafe' objective appears. Lucia or Jason can play it.",
+       "Go to Cafe Orquidea in Ocean Beach, sit at the window and wait for the armoured van to pass.",
+       "Follow the van in a vehicle, at a distance so you aren't noticed. When it stops outside the bank, park and follow the guard on foot.",
+       "Inside the bank, put on a disguise and draw your gun. Plant explosives on the back doorway of the room, then take out the vault guards.",
+       "Take the marked bills; each character carries two bags, hand some to your partner if needed.",
+       "The robbery triggers 4 stars and there is no back exit: leave through the front door, break police line of sight, swap vehicles and outfit (hat and glasses), then wait for the search to end.",
+       "Take the marked money to Yasmani to exchange it. This unlocks his security-van tips, which let you repeat bank robberies."
       ],
       "af": "Changez de véhicule après avoir semé la police et troquez le déguisement contre chapeau et lunettes. Barrages fréquents sur l'autoroute.",
       "ae": "Swap vehicles after losing the police and trade the disguise for a hat and glasses. Highway roadblocks are frequent.",
       "cf": "",
       "ce": "",
       "r": "Environ 80 000 $ si vous prenez tous les billets marqués",
-      "statut": "partiel",
+      "statut": "confirme",
       "sources": [
        "https://www.powerpyx.com/gta-6-thats-where-the-money-is-wait-at-the-cafe-walkthrough/",
        "https://www.gtabase.com/gta-6/missions/thats-where-the-money-is",
@@ -5213,18 +5292,23 @@
      "opt": false,
      "perso": "",
      "manquable": false,
-     "statut": "a_confirmer",
+     "statut": "confirme",
      "w": {
       "fr": [
-       "Après VCIA Takedown, appelez Valentina depuis le téléphone de Jason ou de Lucia, ou sélectionnez l'objectif sur la carte pour l'appeler automatiquement ; cela fait apparaître Sunset plus tôt."
+       "Terminez « VCIA Takedown » : l'objectif « Call Valentina Back » apparaît, Valentina voulant accélérer la vente du disque dur si vous la rappelez.",
+       "Appelez Valentina depuis le téléphone de Jason ou de Lucia, ou sélectionnez l'objectif sur la carte pour l'appeler automatiquement ; vous pouvez le faire à tout moment.",
+       "La mission se termine à la fin de l'appel, sans récompense : appeler la fait apparaître Sunset plus tôt."
       ],
       "en": [
-       "After VCIA Takedown, call Valentina back from Jason's or Lucia's phone, or select the objective on the map to call her automatically; this makes Sunset appear sooner."
+       "Finish \"VCIA Takedown\": the \"Call Valentina Back\" objective appears, Valentina wanting to speed up the sale of the hard drive if you call her back.",
+       "Call Valentina from Jason's or Lucia's phone, or select the objective on the map to call her automatically; you can do it at any time.",
+       "The mission ends when the call finishes, with no reward: calling her makes Sunset appear sooner."
       ],
       "sources": [
        "https://www.powerpyx.com/gta-6-call-valentina-back-walkthrough/",
        "https://gta.guide/gta-6/missions/call-valentina-back"
-      ]
+      ],
+      "statut": "confirme"
      }
     },
     {
@@ -5507,23 +5591,24 @@
      "opt": false,
      "perso": "",
      "manquable": false,
-     "statut": "a_confirmer",
+     "statut": "confirme",
      "w": {
       "fr": [
-       "Terminez Honest Abe : la mission apparaît alors dans la liste de l'histoire sur la carte, sans marqueur.",
-       "Envoyez 150 000 $ au cabinet Lucretia Law Group via BuckMe.",
-       "Si vous manquez d'argent, braquer une grande chambre forte de banque est la méthode la plus rapide."
+       "Terminez Honest Abe : la mission apparaît alors dans la liste de l'histoire sur la carte, sans marqueur (ne la confondez pas avec les 75 000 $ du chapitre 4).",
+       "Réunissez 150 000 $ : l'argent mis de côté dans BuckMe compte, et si vous manquez d'argent, braquer une grande chambre forte de banque est la méthode la plus rapide.",
+       "Ouvrez BuckMe et envoyez 150 000 $ au cabinet Lucretia Law Group ; l'envoi termine la mission."
       ],
       "en": [
-       "Finish Honest Abe: the mission then appears in the story list on the map, without a marker.",
-       "Send $150,000 to Lucretia Law Group via BuckMe.",
-       "If you are short on cash, robbing a large bank vault is the fastest way."
+       "Finish Honest Abe: the mission then appears in the story list on the map, without a marker (don't confuse it with the $75,000 fee from Chapter 4).",
+       "Gather $150,000: cash banked in BuckMe counts, and if you're short, robbing a large bank vault is the fastest way.",
+       "Open BuckMe and send $150,000 to Lucretia Law Group; sending the money completes the mission."
       ],
       "sources": [
        "https://www.powerpyx.com/gta-6-pay-abes-fee-walkthrough-chapter-5/",
        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
        "https://gta6bugs.com/missions/pay-abes-fee-chapter-5"
-      ]
+      ],
+      "statut": "confirme"
      }
     },
     {
