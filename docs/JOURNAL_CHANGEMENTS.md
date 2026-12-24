@@ -53,3 +53,6 @@
 
 ## 24/12/2026 (vague 11 : codes de triche)
 - Les 61 codes comparés à PowerPyx et à 5 listes indépendantes (VGC, KeenGamer, The Loadout, GTABoom, OfZen) : 56 confirmés par au moins 2 sources. Corrigés : deux codes cassés par une coquille (« RIGH » dans Raise Wanted Level, « ODWN » dans Maibatsu Sanchez : la flèche ne s'affichait pas), espaces de 4 codes, déblocage du MTL Pumper (découverte dans le menu Progression, au lieu de « inconnu »). Code du Hauners Rhino Tank passé « à confirmer » (PowerPyx et GTABoom divergent). VGC et KeenGamer ajoutés aux sources de la page.
+
+## 24/12/2026 (vague 12 : page guide)
+- guide.html (point d'entrée de la soluce, 17 langues) mis à jour après la sortie : tuiles Codes des coffres et Bible ajoutées ; tuile Missions « 151 missions pas à pas, deux sources par mission » ; chaque région et chaque personnage renvoie à sa fiche de la Bible ; nouvelles lignes « Quartiers et lieux » (13 fiches) et « Autres personnages » (18 fiches) ; chronologie : préchargement numérique au 10 novembre (12 pour les boîtes), au lieu du 12.
