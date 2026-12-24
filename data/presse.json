@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-24T02:22:25+00:00",
+ "maj": "2026-12-24T02:42:39+00:00",
  "articles": [
   {
    "gn": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNb1VzREpEdnF3NG1IY2xnWXBCNTdrV2tUcUVFTVlXRjZody0tVmpiN0tXWEw0eVhzNkM2ZHNmTjE0N3VxZ0lGVUtJX3JZTnVya2VtaW5TZl9FRFhWN0xCblNfMUFHRDZZaXlWMkViWjR1aDc0RUdRc2ZodjNIcnpNV1dqc19OSXJYbTBwdUNoaFNDbkJfd0RxMVRiSk9pc0xKeDQ4T2pqZ3hDSGtjRUtPckxiZFhrWDZxRm1NLVh0SXRSSkFJLVA2ZVNydUVZZ2RZbjRQREtkaEpMUDlNZWc?oc=5",
@@ -19,7 +19,7 @@
    "d": "2026-12-24T02:03:31+00:00",
    "lang": "en",
    "t": "Fix GTA 6 Installation Issues on PS5 and Xbox Series X",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcnJ4WUFjNTM1d25LdFZiczJsTWVMX0FmaWZWYVNXc1NfN243TTdCRWtPVUVnbTFZb0R3aFl6MGkzcVJkSk5vYWJ5N3YycGwxN01DNVhHNUJQdzJiX1pncjduOUFzM21XSm1SVE5RaUJPWmRWYUlfaUg4UnFOeXY0b2xWQTgzR05VRV80TjFTdXl6aXJkYkFIX2xkVGFmczQ?oc=5",
@@ -27,7 +27,7 @@
    "d": "2026-12-24T01:33:52+00:00",
    "lang": "en",
    "t": "How to Solve the Grayson Ghost Cat and Missing Pets Mystery in GTA 6",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcVRWYk5qOHBDWGFUbEVwU0VhNkc5U090Rk95cS1qVm00SGRHMl9EX1dReUpUZDZiZW9IUGJDTHF0dEZ0OEZTWHVnWHJCTFpBbEg5S052SnlSUDZCejZJaWlCZ29uak80QUlYR0tJcm9KT1RpYlNwWVZ0clRpSGtCNlNLcGNzNzR3V0dUaWNDTU81dXFRX2psTDhoLUhNMjFHTGZEeTg4ZzR3VUVWdW1kQ01nUjZsWUpHeVk1UXg1TQ?oc=5",
@@ -131,7 +131,7 @@
    "d": "2026-12-24T00:00:06+00:00",
    "lang": "en",
    "t": "A prominent voice actor from GTA 6 is receiving death threats over how his character treats Lucia in-game",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc2w0aVFrdzhMT2kxUFBVbDR6SjdDaTJJQWtfcWRwLTg2dFBEemdRU2R6SWxSOWIyZGZNNFBIaVAwTW9faVhwOC1iQkc4eVNCb2oyMHRkNXpKcWQ2QnRwYjRvbEk4UC1Jd05KZ0ZOWkZTOWNmQzhfby1RbWxhVGExZXU1NVU2QTNDS2xWcnc0Ukx0UmFfcGJkMkdtSk9XNVRreGkw0gGoAUFVX3lxTE1kWUgyalg1aTdPWTVsdWl2RjBDa3NGcnVHdFBZRTJuMFFVU1hZME8zcnJRMlNtbE01eEhYX051Qk00UWpLVDdUaUhqSEkyV3pJS1ZtdGkxRGFFemY2azJDOVVkZHNiOWpPSXV0YUxKeXZrTWV6RGh5SldueUtjQ1NHMkdYNEV2a2hCR0FhN09UTXNWSUNBeGdNR3g3N1VxWURXeUFvYW80Wg?oc=5",
@@ -151,7 +151,7 @@
    "d": "2026-12-23T23:15:08+00:00",
    "lang": "en",
    "t": "About 90% of GTA 6 PS5 players tracked by PSNProfiles haven't earned the final story trophy",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZTFZUlBoWFNRRjZ0OFU3V0w4MHU5UlpITnh6Y2FyRy1GNjZwbkpGUndUcWZqZ3lvN21UajVoQ0M5cUVBcW5FcjBwcS1yTFJ4Z1FmVUdkZjYxendXMzRrTFdfOHQ4cEZWVkJrYzVWSFptdjNJeG4wRmFjTDF4enh4c3AyRUYtdkZDQTJyTg?oc=5",
@@ -202,24 +202,12 @@
    "pub": "2026-12-23T22:25:00Z"
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdjA2RldMNmJuazRrOElrcHltRXpEaXRTOUdxbVRSN1hWcU9kR2ZJbGdXcUpoZVJXU0NDeFFqNHdvSXRYTGJvV2tZalVwQTQwZV9JRnNXbTM3T0dydVdmbjdxemU4em5TYTRvTi1DbkdtSmtBLU96ZVhxaTRLay15VmJuMkxLSllMd3ctWVk3MjY2QXY0NjI4dnlNakhiLW8?oc=5",
-   "s": "stephanelarue.com",
-   "d": "2026-12-23T22:32:00+00:00",
-   "lang": "fr",
-   "t": "GTA 6 : menacé, Mike Forbs propose avec humour des excuses vidéo sur Cameo",
-   "u": "https://stephanelarue.com/gta-6-menace-mike-forbs-propose-avec-humour-des-excuses-video-sur-cameo/",
-   "img": "https://stephanelarue.com/wp-content/uploads/2026/12/gta-6-menace-mike-forbs-propose-avec-humour-des-excuses-video-sur-cameo-logo-1536x864.jpg",
-   "chapeau": "GTA 6 : visé par des menaces pour le rôle de Boobie Ike, Mike Forbs a répondu par l’humour avec une offre d’excuses en vidéo sur Cameo.",
-   "txt": "Stéphane Larue Journaliste — rédaction assistée par IA, relue et validée Publié le 23 décembre 2026 à 23h32 4 min de lecture Publicité À retenir\nMike Forbs, qui incarne Boobie Ike dans GTA 6, a répondu par l’humour aux joueurs qui l’ont pris à partie. Le vendredi 18 décembre 2026, l’acteur américain a proposé des excuses en vidéo personnalisée sur la plateforme Cameo, selon Inven Global .\nTrois jours plus tôt, le 15 décembre, Mike Forbs avait raconté dans un entretien avec le vidéaste Young Deuces avoir reçu des messages haineux et des menaces de mort.\nDepuis la sortie du jeu, le 19 novembre, des joueurs reprochent à Mike Forbs les répliques que son personnage adresse à Lucia. « Comment oses-tu parler comme ça à ma copine ? », lui a-t-on écrit, a-t-il rapporté en anglais.\nL’acteur pensait aussi ouvrir son premier courrier d’admirateur, avant d’y découvrir une insulte raciste. Le détail de son témoignage figure dans notre premier article sur les menaces visant Mike Forbs .\nLe Parisien a également relayé le récit de l’interprète de Boobie Ike.\nLe ton de certains messages a changé avec le temps, d’après l’acteur. Des joueurs lui disent désormais que Boobie Ike compte parmi leurs personnages préférés.\nLeur réserve demeure : « Mais je n’aime toujours pas la façon dont tu parles à ma copine », résume Mike Forbs en citant l’un d’eux.\nMike Forbs s’était d’abord présenté pour un rôle moins important, sans savoir qu’il s’agissait de GTA. Il a ensuite été rappelé pour jouer Boobie Ike, patron de club à Vice City.\nL’acteur, originaire de Miami, a réécrit des dialogues à l’audition pour les rapprocher du parler local. Son travail sur le jeu a commencé en 2021, bien avant la sortie et les informations clés sur GTA 6 .\nLe cyberharcèlement suppose des agissements répétés, y compris sur les plateformes de jeu. La victime peut déposer plainte jusqu’à six ans après le dernier fait, indique Service-Public .\nAvant tout signalement, il faut conserver des captures d’écran datées des messages. Un adulte peut saisir la plateforme concernée ou Pharos, et un mineur peut appeler le 3018, gratuit et anonyme.",
-   "pub": "2026-12-23T23:32:00+01:00"
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYXVoSEl5TkluUWhzNUVJRXpESVo1TDY5TzhCc0t2ZzFnb2NmR1B2Qy1JZnMwRThGRnB6OUR1TkxwTS1SWUhUdk1tS2E0Ti0xM0RHaUxZNE5uVXJJR24zT3JPMGY0TG04clN5NFhCOVBVQmx1a0g5OXh5dGF6VWhESGlZdURmM0ZKbEcxakpzMjBxN1FSVHNFMVJvMVN5LWJHbWZiTjFBaGplNlY5MU1lZy1BUllUdWVabGFjelJpMFNvdVlkb1BIQmxFdkJyVGdiNW9PUk9wOGxHbTA3cl8w?oc=5",
    "s": "JeuxVideo.com",
    "d": "2026-12-23T22:30:06+00:00",
    "lang": "fr",
    "t": "GTA 6 : 1 mois après sa sortie record, seuls 11 % des joueurs ont fini l'histoire, et voici ce qui les bloque",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "HTTP Error 429: Too Many Requests"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVW51MWlJd3Z5ZFJmdnlzX180ejFnWnRqRzFTc1pLQkRCV1lzdVNQamhxdjdmNEc3emNiQURlMlpySnBJYWFxZ2lQU0xTSU1xRkluYlg3TURtamVWZHZQRVloMlgzVG9RQUwyaWtycFRLQmxUcFdYMkhfbGtPY2FVZ2lsc2hiUHd4TEgxR05JaTYzZDN4U2JiTw?oc=5",
@@ -239,7 +227,7 @@
    "d": "2026-12-23T22:12:41+00:00",
    "lang": "en",
    "t": "Travis Scott Casts Manni Perez as Lucia in GTA 6 Video",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMUpkQTFxT3FKY2ROSTI1ZG1aWDdEQ3hMbW10TElfWjFPdkM4ZjZxN0NNUXFpTkUteEc1MFNvRVhmWUhtRkxTSW90Uk1zLWVxYWdtZHVNSW1na1NLd1JCdU9iMWM5YVF4UlFaY0hGOV9wUkk5NnI2ZDd4QVZzNTJPY1ZseHRPOTFHQWNxc1BTQVZVZFgwSi1uSzhOWjA4aHhkamc?oc=5",
@@ -259,7 +247,7 @@
    "d": "2026-12-23T21:50:23+00:00",
    "lang": "en",
    "t": "Lucia Actor Manni Perez Kicks Ass While Bringing Her GTA 6 Character To Life In New Travis Scott Video",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOXBQYTJVUzctdzhDMXJlRGhKeDdUWV9mMlZEUC1NMFNIb1YtSW1ia2dQR2RoeVBpVDV1RVZkd21hY240Q3RKWDBRTzVLblU0T3gwem9UdlZ4VEktREdTMGNtOFoyVHpoQmV0eG55aGdzQ1ZfaFplX21hZXlYX3JMWWVGSkl6cTJ3MzlPbUpR?oc=5",
@@ -291,7 +279,7 @@
    "d": "2026-12-23T20:40:08+00:00",
    "lang": "fr",
    "t": "À 35 ans, la star du rap Travis Scott s'offre Lucia de GTA 6 pour reconstruire le chapitre 1 du jeu dans un clip marquant",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOaE5yeTlOTmlXS0M1UFphVTJmWDltTzBYa01XRmVodVdDZW15WDM2cWlpN2tMdmJ2eGE2QkJ6MkFySzMtN0JSa25vNnhFX1hNa2ViSG9RdlpqSVV2cGFYWXVSbFl4bkNfV252WUZfV0I4RG42a2hXRk1qdmgtMUd6dmNCN3oxeHZwMGhOcWFIRnBUZzM0bE5aR2c2dHBYSWo1UDNDMzV3SW9iMlpDSmV0ZkFBQXdRNmtRMm96cVFEVHNiUEtjaWsyUU5BQlB1V0Y1NU11ZEZDdjN0am1rT2dhaTQyN0tral92cWNlNmJVcDB4blNSUVV2WUxKUWczMFhGekpRZ0ZzVzBqTVZJVnFhQTVaNWM5X3R6?oc=5",
@@ -299,7 +287,7 @@
    "d": "2026-12-23T19:10:08+00:00",
    "lang": "fr",
    "t": "13 millions de joueurs ne pouvaient plus jouer à GTA 6, cette panne illustre ce qui déplait le plus aux consommateurs dans l'industrie du jeu vidéo",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQYTg4dkxrMEVkNWxSdUV6ZUdUa3BSNDFEMzdHZHV2WUFvQ2F6ZWt0SHltRXRGa1NmNEUxb0RkNEVTeFNTYkhzSk5GUWxyR0FXdDBNZGt5dVQwdmFpb2xaTllQNkNpbEdnZS1oMWY2QThKbUd4UWMzZjlLQ0luSUNNZ2JJaWtXMTBTam9SUEJqcVo3NW9MZjJHT2hmUjZwcWZiM1k0WFNuamtIQVdla3I2SHAtbVNKVFMyUFd6X1l1TVdQMmIwVlNZTUliZmszdWtlUXV0a1NHWmQ5aF9JRmM3SlpnWFpsOUJuUjhDV0cyTlNQMlVWdXZPNXBFRXFIOU9maElEN3pIM3U2U0RfVE9zenBfU2JlOVFUTzFac2UyYWUtQW1zczY1Vkx0dVVTY1VLbXc?oc=5",
@@ -319,7 +307,15 @@
    "d": "2026-12-23T18:21:38+00:00",
    "lang": "fr",
    "t": "Les fans de GTA 6 ont décidé que Lucia leur appartenait, et l'acteur qui incarnait Boobie en a fait les frais dans la vraie vie",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNVUJvaklVSmpRQWJrV25jSVdhSGlSbzlfTWc5NFh3Z0txQ1VKR1FtUnFrU2lfck9wbG5IVnVjaW1BeUYyOV9lRW1TRHB6TFVFdjNDZWp0eVFYTzdDSnpQek9hRi1hS24zejJKalNGTHBUUm1nbDFjNnBiSXJBTm5Qb2lEbkJWZTlNWld1cHh5QzNNYmNxOFluNGpfMVdOM2VwQWI2QTRITEdsdFlLT1RwUWxZdkEyalg0REl3MFFyWjU5Z25KcE9qTEliMFhvQk9NUDJfcm5WaUhXT3ZkcUs5MXhRSFllR0FzYzhjck4tcUFWcmVraFMwbUNOR2Y3SmFNb2c2dTBYaW9DZ3RYc3E2c3JaYnk?oc=5",
+   "s": "Psychologies.com",
+   "d": "2026-12-23T17:59:29+00:00",
+   "lang": "fr",
+   "t": "GTA 6, le jeu vidéo le plus transgressif du moment, nous rappelle une vérité sur l'amour que beaucoup de couples finissent par oublier",
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNXRlVFM0cFhFZmU0NFBwLXJfOGxVQUg4eWxHa3lIOEhLMzNvVDdjQVRmY01YQ2N4eTF1MXhieGpFMWs2NEQ5YWVOeld1T3I4OXNyM2NEOUhYdnJGYnpvMlFRb1Q5WXl1Sk1rU0p4eFdEU1RBU2F6LWdMS3RkNndBWDJ3WUhMazMzRXFocFIxdnlCdTI5VmVoa3JGTQ?oc=5",
@@ -353,11 +349,7 @@
    "d": "2026-12-23T13:01:11+00:00",
    "lang": "en",
    "t": "GTA 6 Leaked Story Expansion Sounds Too Good To Be True",
-   "u": "https://www.imdb.com/news/ni66165264/?ref_",
-   "img": "",
-   "chapeau": "",
-   "txt": "",
-   "pub": "",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -431,7 +423,7 @@
    "d": "2026-12-23T02:13:29+00:00",
    "lang": "en",
    "t": "Is Liberty City coming to GTA 6? Rockstar hasn't said, but players found a hidden district",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -479,7 +471,7 @@
    "d": "2026-12-22T17:35:00+00:00",
    "lang": "en",
    "t": "GTA 6 Online Leak Sparks PS5 And Xbox Crossplay Hype But There's A Catch",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -566,7 +558,7 @@
    "d": "2026-12-21T19:24:11+00:00",
    "lang": "en",
    "t": "GTA 6: Online Multiplayer Leaks Officially Debunked",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -601,7 +593,7 @@
    "d": "2026-12-21T16:07:00+00:00",
    "lang": "fr",
    "t": "Une importante fuite concernant GTA 6 Online s'est avérée fausse.",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -675,7 +667,7 @@
    "d": "2026-12-20T20:24:31+00:00",
    "lang": "fr",
    "t": "Une nouvelle fuite révèle des détails sur GTA 6 Online: cross-play, Gold Bars, gameplay et plus encore",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -762,7 +754,7 @@
    "d": "2026-12-10T08:00:00+00:00",
    "lang": "en",
    "t": "Grand Theft Torrent: First Days of the GTA 6 Leak",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -771,7 +763,7 @@
    "d": "2026-12-10T08:00:00+00:00",
    "lang": "en",
    "t": "GTA VI Release Sparks a New Wave of Malware",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
