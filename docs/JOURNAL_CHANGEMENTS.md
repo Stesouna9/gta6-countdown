@@ -67,3 +67,7 @@
 ## 24/12/2026 (vague 15 : coffres et récompenses)
 - Codes des coffres : les 20 codes publiés confirmés par 3 à 5 guides (KeenGamer, GTABoom, GTABoss, FinalBoss, TheTab). 15 codes ajoutés (35 au total) après contre-vérification par un second agent : repaire du Final Chapter (1982), entrepôts Black Eagle et Leonida Carrier, hôtel Marbelle, planque de Watson Bay, garages de missions (Vamos '74, Raul, Vanessa, maison de fête)… Écartés : 5 codes qui révèlent l'intrigue de fin (bunker du président, site noir IAA, hangar d'une mission tardive), 2 codes qui varient selon la partie, 1 code à source unique. Le chapitre ne s'affiche plus quand il est inconnu ; consigne « tapez tous les chiffres » (codes de 4 à 6 chiffres).
 - Récompenses : 41 missions de plus ont leur récompense, confirmée par deux sources (121 sur 151) ; vouvoiement rétabli dans 3 d'entre elles.
+
+## 24/12/2026 (vague 16 : Bible 97 → 106 fiches)
+- 9 personnages : Mattia Tauro, Petra et César Navarro, Lorena Caminos, et les figures des séries annexes Kenton Rees, Bret Vogel, Tyrone Russo, Andy Cellerica, Dr Merle. Rédigées, vérifiées par source, puis relues (noms de guides retirés, fait révélateur de fin de partie retiré de la fiche de Mattia). Images : jamais le portrait d'un autre personnage, ni une image déjà prise par une autre fiche (le contrôle de doublons compare maintenant les noms de fichiers).
+- tools/traduire.py : 21 noms de plus figés.
