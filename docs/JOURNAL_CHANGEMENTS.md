@@ -85,3 +85,6 @@
 ## 24/12/2026 (vague 20)
 - Relecture des 3 articles parus depuis le matin : propres.
 - Astuces de missions : 27 missions de plus ont une astuce confirmée par deux sources (119 sur 151) ; pour les 32 autres, aucune astuce ne concordait entre deux guides, rien n'est ajouté.
+
+## 24/12/2026 (vague 21 : Bible 116 → 119 fiches)
+- Comtés de Leonida (Vice-Dale, Mariana, Kelly, Leonard, Lummox), Easter eggs et secrets (sans quêtes de fin de partie), Distribution et doubleurs. Vérifiées sur deux sources ; phrases d'hésitation d'avant la sortie retirées ; l'article sur une carte issue d'une fuite n'est ni lié ni utilisé comme image.
