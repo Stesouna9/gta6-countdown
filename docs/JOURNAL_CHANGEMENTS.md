@@ -77,3 +77,6 @@
 
 ## 24/12/2026 (vague 18 : Bible 106 → 114 fiches)
 - Véhicules (4) : motos, tout-terrain et variantes All-Terrain, voitures classiques et muscle cars, vélos. Armes (4) : armes de mêlée, fusils de précision, armes de poing, lanceurs et grenades. Modèles, prix et lieux vérifiés sur deux sources ; relecture de style (plus de références aux listes sources). 30 noms de modèles figés pour la traduction.
+
+## 24/12/2026 (vague 19 : fiches guide)
+- Bible 114 → 116 : « Manquables par chapitre » (5 points de non-retour, ce qu'il faut finir à chaque chapitre, sauvegardes manuelles) et « Feuille de route du 100 % et du platine ». Vérifiées sur deux sources ; alignées sur la correction du matin (la méditation du balcon du chapitre 1 n'est requise pour aucun trophée).
