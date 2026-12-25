@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-25T01:43:00+00:00",
+ "maj": "2026-12-25T02:00:01+00:00",
  "articles": [
   {
    "gn": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZi1MUkdyRy14NWJXdUxmbjU1cTdtaDdZNGFaOEpTencxZ1RudEdtekNiSGNDR0M0OGs3X09hMU8tNWVKdXRoV0JvWURXZV85WXpRMnU3Z1RqQzZST3NfSWxGaC1Xd1BOM3JSSVRRejdnN3JDd05EOUk1am9iZV9yWWN2Y21hZUx3anpoTFR0TjJ6bWt5ZVlLQnFmaGVLc0U?oc=5",
@@ -91,7 +91,7 @@
    "d": "2026-12-24T21:20:08+00:00",
    "lang": "fr",
    "t": "GTA 6 : cet acteur a reçu des menaces parce que son personnage dans le jeu traite mal Lucia. Certains joueurs croient vraiment qu'ils sont en couple avec elle...",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "HTTP Error 429: Too Many Requests"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdE5KZk5uUEEzRVVBQ3NPQ2lDaE5zczdYNkhqMkhDVUY0WW91eGtNcTdHSi0xQTVocHVQRE5XRFJqaV94TmxVUk05ajBYYjFlejVlMmFPajhwRG5wdFkxTGlhdlNYalcweGI4ZHMyZlI0MXE0UW45c1gxeU9DRUxiRUROUjMxSGFYZEZCWnphQk9aRnR0YlVtcUpMTWRTSGc?oc=5",
@@ -147,7 +147,7 @@
    "d": "2026-12-24T19:10:09+00:00",
    "lang": "fr",
    "t": "À 67 ans, le mythique créateur de Fable Peter Molyneux est sous le choc face à GTA 6 : « on ne voit ça qu'une fois par génération",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTE4yaHJtX2E2bklQcGRqUUpUa3A0V2Rra0NDNUhWRmVaWUx0THdqc05sTWVoM3VxeXAyNm51eDJoZHkwN2I4SVNzaHVNemZBbnRiREN0emo2YlFnRnl1NGZYNm9veU1mR3NrWEVvNWZXZEdYNlhvQW43VlRUYnFKMHEwRXEzVUtKUlgtb2E0eFRNb3dqNDVQZDFJYS03a2IxbFQ5X3kzeVVBODNiaExlVERuWDRfMmZ4eDROcEdTWnJVcG5tbTRvcXhFNF9lcVl1YVkzTVA4Zm41Y2c3alU0WUJiTQ?oc=5",
@@ -222,6 +222,14 @@
    "pub": "2026-12-24T18:08:29+00:00"
   },
   {
+   "gn": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTlhKaVRZSGhPZDduV1A0Z3ZrTWtFaUdDaGFBYmFXYVRYcmlfd2J0Q2swcmNFS1llbmtHS1JPR3pQS3J0emFXeGZ3QXhlbF9PdGI2NjcxemJielFjbkpMcDU2TU1JSlBQYzhNVmZqRE4xN2JJQXhzQmZwMzY5dnI3ZHRaa0cyb3pyc1RVeFRBZTIyUFdyLV92SWRnWXcxYTg?oc=5",
+   "s": "ELLE",
+   "d": "2026-12-24T18:01:20+00:00",
+   "lang": "en",
+   "t": "From GTA 6 to Miu Miu, Fashion Is Suddenly on Miami Time",
+   "erreur": "429 : passage suivant"
+  },
+  {
    "gn": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHY19xWnFiWWxyQmZpZVpyczAxVlVpQUhrUl9XMGVYcV9ic2pyUXRyZ1ZiZlBLYWRoRWFsWGlyOUpwVThHTjh6eFVpanFwUVRhOFZvMHZudjhMZGNHN1VsT2M0dGw4Zw?oc=5",
    "s": "ScreenRant",
    "d": "2026-12-24T18:00:19+00:00",
@@ -234,24 +242,12 @@
    "pub": "2026-12-24T18:00:19Z"
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQmJKZ05meGRVYV85RWQ4Q3FWbUtaQktSZEpCczFMV2NlRUs0amdhT0R1ZkM2Y25weFRlZnc1OU5CT2FWRHBkUGx0MVZSTS1fUVNLOTYxdWdmYUdybGRhSDlrT0ZqTXM2c2FDejZPLXdqTnJSUTNHRUFha19VRlpxZGd2aUZXa3lydTRoaF8xb2JEa19Sb2JxcXZwd0ZKVUdV?oc=5",
-   "s": "Yahoo",
-   "d": "2026-12-24T18:00:00+00:00",
-   "lang": "en",
-   "t": "From GTA 6 to Miu Miu, Fashion Is Suddenly on Miami Time",
-   "u": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/gta-6-miu-miu-fashion-180000097.html",
-   "img": "https://s.yimg.com/lo/mysterio/api/3c18692fe72e7fdb8330388f16278304bcf8de9b2c867d3852977b3d894f00b6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Felle_570%2F9a3bf5c531d14fe56ed31b0fac3d1411.jpg_up.jpg",
-   "chapeau": "The Miami aesthetic is taking over fashion, from GTA 6-inspired styling to Miu Miu’s scuba tops, neon brights, and pool-ready runway looks.",
-   "txt": "The Miami Aesthetic Is Taking Over Fashion GEOFFROY VAN DER HASSELT - Getty Images Sickeningly bright neons , pool-ready bra tops, and aloha shirts: winter may have only just arrived, but on the runways, and across fashion culture, we're firmly on Miami time. With '80s opulence surging and Grand Theft Auto 6 set in Vice City, a fictionalized Miami, the moment feels primed for over-the-top dopamine dressing and escapist heat. Designers have been flirting with video game character dressing for several seasons, but the Miami filter makes the fantasy feel more wearable, with a decadent streak borrowed from Miami Vice (1984–1989). Hot-weather staples return every spring/summer season, but for 2027 they have merged into something more sublime: the glossy, tropical uniform of Florida's buzziest city. At Miu Miu's spring/summer 2027 show, models sped down a royal purple runway in scuba-style tops, crystal bras, and mini board shorts. Loewe made the reference literal with a transparent spaghetti-strap striped dress whose neckline was rolled like a towel, while Loro Piana leaned into a campier Miami mood with Hawaiian shirts and bucket hats.\nMiu Miu spring/summer 2027.[\"Filippo Fior\", \"Launchmetrics.com/spotlight\"]\nDressing like a new wave Miami beach-goer could be the secret to feeling joyful on a frigid winter day. The mood speaks to both glamour and escapism, and it's pretty much the exact opposite of quiet luxury.\nIn the most literal way, Miu Miu already paid homage to the new Grand Theft Auto 6 by commissioning a short film from director Celia Rowlson-Hall in which dancers seek out human connection (wearing full Miu Miu, of course) in glitchy, robotically chaotic stiff video game movements. \"I had been seeing people make GTA -style videos online, and they really made me laugh,\" the director told ELLE. \"But the more I thought about them, the more fascinated I became by the idea that we're now using our human bodies to replicate virtual bodies.\"\nNothing represents the distinctly Miami aesthetic better than neon, however, and it's truly everywhere for 2027. Marc Jacobs, Balenciaga , Vaquera, 7 For All Mankind, and Melitta Baumeister all worked the hottest shades of obscene pink and jaw-dropping tones of highlighter yellow and green into their collections. Vaquera in particular gave us hugely oversize, editorial shapes that recalled the giants that defined the glory of '80s fashion: Claude Montana and Thierry Mugler included. With the little matching neon headbands styled with sculptural spiked hair, it felt like both a gaze at the future and a look back at the past.\nThat's the beauty of neon and the Miami look in general; there's a certain kind of comfort and nostalgia to it because of its familiarity, whether it's personal or drawn from archetypes and tropes.\nThose eye-searing colors can recall 2008 or the '80s, and those pool shorts, swimsuit bra tops, and aloha shirts feel like a literal interpretation of a lost summer before phones existed.\nTrust Us—These Editor-Approved Fragrances Will Have You Smelling Like a Dream",
-   "pub": ""
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQM0JZaHVGWVRoVHhBWGNKTGpXQndOc0RFZmlIZGJ4bS1SRWdPeUtaX29pNlhMbTZKMmpMR1c3c21QYkpVT1p2cmNhZ1FOOG1tUGpVWmtQTktMUld2dVhPOWxIaFM4eVdEcWo5ZG5MTmJzeENwb1ZUaDg2WlNJOGR1WWluZGM5RVIyNjhFYmhCWkVPNzg5NkZZNHA5aS1UMl80aFRTbjM1QzFIemlDSkZDUjFnUUZNcUxaclMybWptZXFZaUJWWlkxbHRRN1ZOX0pYWlhz?oc=5",
    "s": "JeuxVideo.com",
    "d": "2026-12-24T17:45:12+00:00",
    "lang": "fr",
    "t": "GTA 6 devrait recevoir 5 nouveaux chapitres gratuits en janvier : notre enquête tranche le débat",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBXd0xib19QRy1tYWdMWVVPRzBRYVBKODc0TXQzal9meGtEUmJFaFdWTzEtcVIwbS1SYUlBU1J5aXZpS0J5NTFWYXBNRVlidjFINDJWdk5STm1vTTlOcFJyaUVBY1JrV3RnWjJFOHdpdl9lRHU5M1M1dlRXa1g?oc=5",
@@ -420,11 +416,7 @@
    "d": "2026-12-23T13:01:11+00:00",
    "lang": "en",
    "t": "GTA 6 Leaked Story Expansion Sounds Too Good To Be True",
-   "u": "https://www.imdb.com/news/ni66165264/?ref_",
-   "img": "",
-   "chapeau": "",
-   "txt": "",
-   "pub": "",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -498,7 +490,7 @@
    "d": "2026-12-23T02:13:00+00:00",
    "lang": "en",
    "t": "Is Liberty City coming to GTA 6? Rockstar hasn't said, but players found a hidden district",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -546,7 +538,7 @@
    "d": "2026-12-22T17:35:00+00:00",
    "lang": "en",
    "t": "GTA 6 Online Leak Sparks PS5 And Xbox Crossplay Hype But There's A Catch",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -646,7 +638,7 @@
    "d": "2026-12-21T16:07:00+00:00",
    "lang": "fr",
    "t": "Une importante fuite concernant GTA 6 Online s'est avérée fausse.",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -720,7 +712,7 @@
    "d": "2026-12-20T20:24:31+00:00",
    "lang": "fr",
    "t": "Une nouvelle fuite révèle des détails sur GTA 6 Online: cross-play, Gold Bars, gameplay et plus encore",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -781,7 +773,7 @@
    "d": "2026-12-10T08:00:00+00:00",
    "lang": "en",
    "t": "Grand Theft Torrent: First Days of the GTA 6 Leak",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -790,7 +782,7 @@
    "d": "2026-12-10T08:00:00+00:00",
    "lang": "en",
    "t": "GTA VI Release Sparks a New Wave of Malware",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -824,12 +816,8 @@
    "s": "CoinGlass",
    "d": "2026-11-26T00:31:15+00:00",
    "lang": "fr",
-   "t": "Cours des futures CyberLeek | Perpétuel CYBERLEEK : cours, OI et financement | CoinGlass",
-   "u": "https://www.coinglass.com/fr/currencies/CYBERLEEK",
-   "img": "https://cdn.coinglasscdn.com/static/og/coin.png?v=1",
-   "chapeau": "1 CyberLeek vaut $0.0006630 aujourd'hui, −0.75% sur 24 h, capitalisation $485.89 k, ATH $0.03143. Avec graphique CYBERLEEK en temps réel, bougies et convertisseur de devises.",
-   "txt": "",
-   "pub": "",
+   "t": "Cours des futures CyberLeek | Perpétuel CYBERLEEK : cours, OI et financement",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
