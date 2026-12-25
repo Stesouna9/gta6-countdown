@@ -37,7 +37,16 @@ def gtx(qs, l):
         time.sleep(4 + i * 6)
     raise RuntimeError(f"échec {l}")
 
+try:  # 25/12 : le zh-TW de Google renvoyait des titres vides, des phrases en anglais et du simplifié ; tw = zh converti (OpenCC)
+    import opencc
+    try: CC = opencc.OpenCC("s2twp")
+    except Exception: CC = opencc.OpenCC("s2twp.json")
+except Exception:
+    CC = None
+
 def article(src, l):
+    if l == "tw" and CC:
+        return {k: CC.convert(v) for k, v in article(src, "zh").items()}
     t, d, h = (proteger(html.escape(src["t"], quote=False)), proteger(html.escape(src.get("d", ""), quote=False)), proteger(src.get("h", "")))
     rt, rd, rh = gtx([t, d or ".", h or "."], l)
     return {"t": html.unescape(nettoyer(rt)).strip(), "d": html.unescape(nettoyer(rd)).strip() if d else "", "h": nettoyer(rh) if h else ""}
