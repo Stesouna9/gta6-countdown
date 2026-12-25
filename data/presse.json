@@ -1,6 +1,14 @@
 {
- "maj": "2026-12-25T05:03:45+00:00",
+ "maj": "2026-12-25T05:23:59+00:00",
  "articles": [
+  {
+   "gn": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa09kM3JqSFRPWWJrTWFuRTBja2EwMV9VU0tvMTMwMTZiS1VSM0JSTFNUNlRXUWlxVlp4WThWNGlKYWZBZVNnaG4xQ0J1LXBBTW5IT2l5RVNHQXJhRWlEaUlOTG82aVBVMVVTN2ZUTWdwbGVyT0l0ejU4SERtZkl0Zy1LSndxeUUzWnBGTF84ZjJITklQbTJVU3VvYi0zd0dCYnp5YjJ0aWhVWm52QW95Ti16b1pwNldSNXc?oc=5",
+   "s": "Top Gear",
+   "d": "2026-12-25T05:03:21+00:00",
+   "lang": "en",
+   "t": "GTA 6 Progen Royal Ruby Emerus review: a track car that’s (technically) road legal",
+   "erreur": "429 : passage suivant"
+  },
   {
    "gn": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUzgzV3JXN1dvc1ZLY1RQZy1MNlRPWmw0c0cxTng1VExNWTRtT3RlazRYS0I5aFNYZTNMM0RHWHNpZmx4UVJ0Y2tEMmhCOHBJRDJScl9vbEVMLVQ2NEtDTFJYX2I2MEI4RWM2YktsOTUwMHNzSVhELWwzRVZMYU52bjZjd3l2MXk0Y2g1ZXF0aUtmbWpHV19fODFTU28?oc=5",
    "s": "Business Insider",
@@ -8,6 +16,14 @@
    "lang": "en",
    "t": "Wish your boyfriend took errands as seriously as his GTA missions? A former banker vibe-coded an app for that.",
    "erreur": "429 : passage suivant"
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNcThKcG4wd0JmT0hqZVZfbkFuS1RObG5mMm5KMmFXQlVVQTlTdTFqbEc5bFFTRk1Send6dGpOM3R2Q2Y4SUxJN0hTbEtIN216cWlTbEszVGFOWDNnYmgyZllkZFhLRnhMXzh0SG1VeGdfdTRSSm9TVEZpYVpRX3pPbTB4WXc2MEFJMUVWZXQ0RDhPX0V1eDJHV3VUMTZVMnBfeW5QdUlNRGs0ZVFQYllYSHByeXptLUlvbTdEcnpZNHFSX1RmWjRJajhfeEc1bFhfMzBCTV9LN09IMVhJS3NVb3kzSQ?oc=5",
+   "s": "La Crème Du Gaming",
+   "d": "2026-12-25T05:00:40+00:00",
+   "lang": "fr",
+   "t": "GTA 6 sur PC : VODKA 0.9.2 introduit les profils de mods, un jour après l'offensive de Take-Two",
+   "erreur": "HTTP Error 429: Too Many Requests"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeDZ4Sm13ZGZCcVFrdDU5b25MVE82QThnXzV5dllXMDd1SGlDbkFZN3cwUVJBU3hZZGdKMTN4TmVXRS15U0VyZkt5dnR5anBMZG5kYjUwQU1vRmFGNVp6X1Q2N1MySi1fZ3FDeFVXaW1seDg3WWY1czVkSVNtckNITG5sZ01LSHo3MUY5NTRn?oc=5",
@@ -40,14 +56,6 @@
    "chapeau": "Le maker Morph a adapté un test de grossesse pour afficher des séquences du jeu, atteignant plus de 12 images par seconde malgré une résolution limitée.",
    "txt": "Le maker Morph a adapté un test de grossesse pour afficher des séquences du jeu, atteignant plus de 12 images par seconde malgré une résolution limitée.\nSoutenez-nous : Le maker connu sous le nom Morph a réussi à faire fonctionner des extraits de GTA 6 sur un écran de test de grossesse Clearblue . Le bricolage combine un boîtier d'origine, un microcontrôleur ESP32-S3 et un logiciel maison appelé MicroStream pour transformer un appareil médical attendu dans une salle de bain en support de jeu vidéo inattendu.\nLe projet montre la capacité de certains bidouilleurs à détourner des objets grand public, ici un test de grossesse Clearblue, pour y loger une miniature vidéo issue d'une Xbox. Selon le récit du creator, l'ensemble a été bouclé en deux jours, entre la programmation, les modifications du matériel et les corrections techniques nécessaires pour obtenir un affichage exploitable.\nPour visualiser le résultat, Morph a conservé la coque d'origine mais retiré l'écran prévu normalement pour afficher un test. À cette place, il a installé un panneau couleur de 160 × 80 pixels, afin de recevoir un flux vidéo réduit au maximum.\nUne carte d'acquisition récupère ensuite le flux vidéo provenant d'une Xbox avant de le transmettre à un PC. Sur cet ordinateur, MicroStream, un logiciel écrit spécifiquement par Morph, compresse les images et diminue leur volume avant leur envoi vers le petit écran.\nMorph a observé que la carte ESP32-S3 semblait rester à l'extérieur du montage, reliée à l'écran par une nappe sortant de la coque. Dans cette configuration, le test de grossesse sert principalement de boîtier hôte pour un mini-écran externe plutôt que de système entièrement intégré.\nLes premiers essais ont été complexes, car l'image ne se rafraîchissait qu'environ une fois toutes les deux secondes. Cette cadence rendait toute observation fluide impossible et obligeait Morph à revoir la chaîne technique complète.\nLe lendemain, Morph a changé de bibliothèque graphique et commencé à compresser les images avant leur transmission. Grâce à ces ajustements, il a dépassé les 12 images par seconde, tout en restant loin des 30 images par seconde visées par GTA 6 sur Xbox Series X.\nMorph calcule que son affichage utilise 99,85 % de pixels en moins. La perte de détail est immédiatement visible : le texte à l'écran devient illisible, une poubelle peut passer pour un personnage et, pendant un vol de voiture, il peut être difficile de distinguer si le véhicule est sur la route.\nMorph n'est pas le premier à détourner un test de grossesse. En 2020, le programmeur Foone Turing avait déjà montré des portages non officiels après des démarches menées par Microsoft. Cette version reposait aussi sur un remplacement de l'écran et de la puce d'origine, avec un écran monochrome de 128 × 32 pixels.\nLe montage de Morph affiche environ trois fois plus de pixels que celui utilisé en 2020 et ajoute la couleur. La comparaison met en évidence l'évolution des adaptations matérielles, même si la qualité visuelle demeure volontairement dégradée pour tenir dans le format disponible.\nLe bidouilleur Aaron Christophel, alias atc1441, a publié un firmware open source capable de faire fonctionner le jeu sur un moniteur de fertilité et de grossesse Clearblue d'origine. According to the description, l'appareil utilise le microcontrôleur, l'écran tactile et le lecteur de bandelettes d'origine comme gâchette, sans soudure ni modification matérielle.\nLorsqu'il demande à ses abonnés sur quel objet faire tourner GTA 6 la prochaine fois, Morph ouvre la voie à une nouvelle série de détournements technologiques liés aux consoles, aux écrans de测试 de petite taille et aux objets du quotidien convertis en supports vidéo inhabituels.\nNous avons résumé cette actualité afin que vous puissiez la lire rapidement. Si l'actualité vous intéresse, vous pouvez lire le texte intégral ici.\nRead the full story at Frandroid Morph GTA 6 Clearblue Aaron Christophel Foone Turing Xbox Series X Get an alert when there is news on Technology",
    "pub": "2026-12-25T00:20:00.000Z"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1kNkJvUURMVXR6YW9Nd3A1MTFKQmN2QUJTYnRQSmhNWnROM2R2eUV5czFVYlZCSGdRVWh3eFdYUWQ3MU5nczVEQUNERHFILTd2OER3VjFQWTNnR05LMW1OQ0NR?oc=5",
-   "s": "Connectesport",
-   "d": "2026-12-25T00:17:03+00:00",
-   "lang": "fr",
-   "t": "Un set LEGO GTA 6 est-il vraiment en préparation ?",
-   "erreur": "HTTP Error 429: Too Many Requests"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOT2NfWWVIRk9KSC0tZVc4NUZCSGh6WGs5ZnVENldGYXFjOEJ0NjBmaEFwQTVPQmsteFZsVlJJWGdUcXp5ZzQ5bnhBR0dHRTZDZHlWazBhVXhmeTFDV3FnajNuRUgwdGo0czVYSWVxMUpPamE1SW85Q0tHdDRoa0ZxcUNaR25MU1NrdVpPM0F4WFVnazk2bElXZ19CX2hfZU0?oc=5",
@@ -252,18 +260,6 @@
    "chapeau": "À la résidence seniors Domitys de Serris, place à un atelier pas comme les autres: des sessions de GTA VI ! Jacqueline et Nicaise sont déjà totalement accros. Le jeu leur permet de retrouver une certaine liberté, tout en se rapprochant.",
    "txt": "À la résidence seniors Domitys de Serris, place à un atelier pas comme les autres: des sessions de GTA VI ! Jacqueline et Nicaise sont déjà totalement accros. Le jeu leur permet de retrouver une certaine liberté, tout en se rapprochant.\nVous allez être redirigé vers la plateforme Dailymotion sur laquelle le contenu est hébergé afin de pouvoir le signaler\nGTA VI : streamers et fans découvrent le jeu au Grand Rex à Paris\nDes pièces exclusives de GTA VI exposées au cinéma Mk2 bibliothèque à Paris\nPour la première fois, GTA VI sort uniquement en version dématérialisée\nSortie de GTA VI : On a filmé les premières réactions du streamer @mehdoshe\nL'EFFET GRABLY - Quand les politiques reprennent les codes de GTA VI\nLes joueurs du monde entier plongent dans la superproduction \"GTA VI\"\nGTA VI: Sébastien, ambulancier, a profité toute la nuit du jeu évènement\nGTA VI: quand les politiques reprennent les codes du jeu vidéo",
    "pub": ""
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdDZucWFRTURDRDZIZ2hDMFRvN0ZUaXFzUm1DR1V4c3p4cFRwc0ZmaXlkejFiSVQ2Vklmd1l3Q1VvLUpKZGlCeklRZ0dsdWdHSWFJN2Q2M0pnY3A5STZHdTFiLUhwUDVqZTVsVXYtTExLdE5NSE9lRXRydDRKVm5XdU5lRWJ6T0JuSHB4WHBjYTBsc0pMYjNTVTlDeUM5RkRCSnBlcmprLTU5cFhsVHhBS3YwZC03Wmw3bEE2R0M2MjNlR1pKZmtfclBWb092bjhobUhYbzFrcHc?oc=5",
-   "s": "VICE",
-   "d": "2026-12-24T18:08:29+00:00",
-   "lang": "en",
-   "t": "27 Metal Songs May Have Been Cut From ‘GTA 6’ After Slayer’s Kerry King Admitted to Vetoing Bands He Didn’t Like",
-   "u": "https://www.vice.com/en/article/27-metal-songs-may-have-been-cut-from-gta-6-after-slayers-kerry-king-admitted-to-vetoing-bands-he-didnt-like/",
-   "img": "https://www.vice.com/wp-content/uploads/sites/2/2026/11/Slayer-Shut-Down-Their-Los-Angeles-Show-After-Fans-Created-a-Mosh-Pit-in-Their-Seats.jpg?w=1200",
-   "chapeau": "Kerry King previously confessed to vetoing numerous metal songs from \"GTA 6\", and it's now reported that it may have been over two dozen.",
-   "txt": "X Share on Facebook (Opens in new window) Facebook Share using Native tools Share Copied to clipboard Add Us On Google The controversy around GTA 6 and its Kerry King-curated heavy metal in-game radio station continues to grow. It’s now reported that the Slayer guitarist may have had a hand in cutting over two dozen songs from “ The Chamber .”\nAccording to The PRP , individuals who’ve surveyed the game’s code found empty entries for as many as 27 tracks. The outlet also notes that early previews for Grand Theft Auto 6 indicated songs like Prong‘s “Snap Your Fingers, Snap Your Neck” and Deep Purple‘s “Smoke On The Water” would be included. However, neither song is in the game currently.\nThe newly uncovered data comes after King previously confessed to vetoing songs from the GTA 6 metal station. “I’m sure the first pass at it, I was probably not interested at all,” King told Radioactiva Colombia . “Because I like to be very hands-on in things I do and things that have my name attached to it.”\n“So, at one point,” he went on to share, “they’re like, ‘Oh, cool, pick out songs you want to have on your radio station.’ And I thought really hard about it, between friends of mine in bands, bands I admire, historical bands that I like. And then they send back some of my names with some other ones; I’m like, ‘I would never pick this song. I would never pick that song. I hate this f**cking band.’”\n“So, we had to go back and forth a couple of times until, ‘Alright, I’m happy with this,’” King finally said.\nWhile we don’t have any specifics regarding who King vetoed from GTA 6 , there has been some speculation. One band whose name came up is Avenged Sevenfold.\nOn social media, a fan questioned why the band was not involved. Interestingly, A7X frontman M. Shadows replied and shared some interesting information. “ We were paid for music and likeness, yet it hasn’t shown up yet,” he revealed. “We hope it does at some point. Amazing game.”\nAt this time, GTA 6 developer Rockstar Games does not appear to have addressed the controversy.\nX Share on Facebook (Opens in new window) Facebook Share using Native tools Share Copied to clipboard More From VICE Screenshot: Brent Koepp All Guardia Brothers GTA 6 Safe Codes and Locations 3 hours ago By Brent Koepp",
-   "pub": "2026-12-24T18:08:29+00:00"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQM0JZaHVGWVRoVHhBWGNKTGpXQndOc0RFZmlIZGJ4bS1SRWdPeUtaX29pNlhMbTZKMmpMR1c3c21QYkpVT1p2cmNhZ1FOOG1tUGpVWmtQTktMUld2dVhPOWxIaFM4eVdEcWo5ZG5MTmJzeENwb1ZUaDg2WlNJOGR1WWluZGM5RVIyNjhFYmhCWkVPNzg5NkZZNHA5aS1UMl80aFRTbjM1QzFIemlDSkZDUjFnUUZNcUxaclMybWptZXFZaUJWWlkxbHRRN1ZOX0pYWlhz?oc=5",
