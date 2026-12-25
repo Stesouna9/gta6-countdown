@@ -96,3 +96,10 @@
 ## 24/12/2026 (vague 23)
 - Soluce, seconde passe avec d'autres guides : 19 récompenses et 16 astuces de plus (récompenses 140/151, astuces 135/151). Écartées : une astuce de la dernière mission qui dévoilait la fin, et une astuce sur le choix de tuer ou d'épargner Felipe (par prudence).
 - Bible 120 → 124 : Kat Rosselli, Burim, Benedict Halifax, Felipe.
+
+## 25/12/2026 (vague 24 : relecture et traductions)
+- Relecture des articles du 24/12 au soir et du 25/12 (DLC solo, Silvex, Linkin Park et Korn, navire fantôme, coiffure de Lucia, Mothercore, mode Miami, South Park) : deux phrases internes retirées (navire fantôme, coiffure de Lucia), « motocross », « radio metal », concordance des temps, ancre « sortie.html ». Les articles dont le sens changeait ont été retraduits dans les 15 langues.
+- Chinois traditionnel : le zh-TW de Google laissait des titres vides, des phrases en anglais et du simplifié. Le tw vient maintenant du zh converti par OpenCC (traduire.py et traduire_i18n.py, repli sur l'ancien comportement sans OpenCC) ; 8 articles et 141 clés i18n refaits.
+- Clés i18n vides comptées comme absentes : 143 retraduites (pt, ja, zh, hi, ru, id, pl, vi) ; ed_std_i, resté en anglais, retraduit dans 15 langues. 7 versions d'articles vides ou restées en anglais retraduites.
+- Soluce : 54 récompenses de missions s'affichaient en français dans les 16 langues (pas de champ « re » dans data/soluce/gta6.json) ; anglais ajouté, retraduction automatique. Récompense de Bad Driver neutralisée (elle dévoilait la mort possible d'un personnage).
+- À voir avec Solange : 2 articles du 24/12 (épaves de Key Lento, Peewees) publiés en HTML seulement (fr + 5 langues), absents de data/articles.json, du sitemap et de l'index du journal. Noms figés : le possessif anglais se perd à la traduction (« Lucia Frisuren » en allemand, idem pl, tr).
