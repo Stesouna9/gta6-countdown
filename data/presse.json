@@ -1,6 +1,22 @@
 {
- "maj": "2026-12-25T08:27:54+00:00",
+ "maj": "2026-12-25T08:48:11+00:00",
  "articles": [
+  {
+   "gn": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVFdWWFc2OVk4Wmt1WHVpeVpQOThwbGM3Ui1KbXB2d0RLemJnMkR5bEdqSnB1MDdxRTN6S0VGZjhMRC1ITmpWNmVpbFZtRzFEZTZGRE56LW5hZmUyZ3lYX0t6NGlWeWVLT0NzbTVvakhTbks3YTJKSHRoYjNCZkRmbXJLTERROS04SFFTeFNnd0lIMWdDdlAtajdQbF9sa0k?oc=5",
+   "s": "CNET France",
+   "d": "2026-12-25T08:30:00+00:00",
+   "lang": "fr",
+   "t": "GTA 6 : une extension en préparation ? Ce que l’on sait vraiment",
+   "erreur": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQndEdTU4SmF4c0xYdks5X1VQUVM2NlFialBIRGM1MmxoVnlLNDJuX0FkSElKaWNXQkZqWjZpVWZydElYU2NKWmxCc2YxU1hmamo5UHk0NFVWNlZVVFVWSDU5eTk4aVdPelR1aGFwbm5MWW1pa1g1dmtsNzVHSHY3YUJHUUp1bWgwSVFLa0Y3SjYxWXMyUmVkeno0NVk?oc=5",
+   "s": "stephanelarue.com",
+   "d": "2026-12-25T08:23:18+00:00",
+   "lang": "fr",
+   "t": "Codes de triche GTA 6 : un seul suffit à bloquer sauvegarde et trophées",
+   "erreur": "429 : passage suivant"
+  },
   {
    "gn": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb2puQkpDSXl5cm5UY21Pb1k4a2Nmak9XUVpyV21nLUlQQlFXZHBqQjAyaFdoZTBjWk8teS1mUmhGdVZxdzVCaFFjcHMydEFUbkM3UjFnR05UUzF1SzlpWG5neWE3a2x3ZnU5WGVVTmtzTEtZbEJWZHBOZ0Zpa2gwME9fSTJFSmlOQ0NoOTc2YUs2bnhBd3RaU0Q5SXVyNThHZ1hJYTVvT3FEOUo0eEtPNnlTRQ?oc=5",
    "s": "GTA BOOM",
@@ -19,19 +35,15 @@
    "d": "2026-12-25T07:40:09+00:00",
    "lang": "fr",
    "t": "Si cette rumeur est vraie, on sait déjà le jeu sur lequel va travailler Rockstar après GTA 6",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaWlVWDJSSkcwbVN6eGlnSG5RQkpTdlNERkpZNWhaRWlIbXROU01GYV9wVE5OTHFYSnZ1SkZEdDBFSmtvMUpWRXQzMFhXWHJOdFNUU09iZFZ6dVZDMjl4VDJTRmNjX01TVy1XcjdiQUlqOS01eHQ4WUdhMmYydkFDbWY3YkRGdVlUZGo3OE56VldTUlpJTWNCd1JVbnV2NWJzNEhpdHFVSmM1R3lPZHdsaTJJSjIwSTJkZ21WZ2ZCanB6cEVEbkN2S1pTZk5DVy0xR0ZkZnRkWQ?oc=5",
    "s": "Le Nouvel Obs",
    "d": "2026-12-25T07:30:17+00:00",
    "lang": "fr",
-   "t": "Client Challenge",
-   "u": "https://www.nouvelobs.com/societe/20261225.OBS303015/est-ce-bien-raisonnable-de-succomber-a-gta-vi-le-cadeau-empoisonne-de-ce-noel-2026.html",
-   "img": "",
-   "chapeau": "",
-   "txt": "",
-   "pub": ""
+   "t": "Est-ce bien raisonnable de succomber à “GTA VI”, le cadeau “empoisonné” de ce Noël 2026 ?",
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc2pfUGxIQklPbEc1MkMtZHV5SjhiSVBhcDhWZnpxMXp5c3hOZmZ3TDBTUXVXVGNkVmpsU215VFhvNlBmWnZUUDh5TVFxT0xJMkktenZ0X3o2SV9iYmNSQ0xJbFdSamNQT3ZESXBnX3U2SXJrei1qenFfTFNkSXJHbFIzSWJPS0k3?oc=5",
@@ -51,7 +63,7 @@
    "d": "2026-12-25T07:00:00+00:00",
    "lang": "en",
    "t": "GTA 6 Hides 5 Christmas Secrets: Where to Find Them All",
-   "erreur": "<urlopen error [SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1129)>"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb2xjYXZnQ2ExNGNnaXJRZ3B0LW9Mcm01U3VqNGsxXzJyOGdkV1hSNzZUUzR6c3I3WkgzZS1ObGRWTXgwbm5DRlJlX0lyY19XUTN5VkltY2U5VDRvVHBObXVUVVhSNVEtLUFuQy1XcWFSZW1OR3ZtMUNUQjdjYWptdm1pZzJNblNhLU5wT0ZJblBhTGVSTDk0bUxHbFpjN0QzMXNicU5zVFRjTFFjRjFLR1Bn?oc=5",
@@ -71,11 +83,7 @@
    "d": "2026-12-25T05:03:21+00:00",
    "lang": "en",
    "t": "GTA 6 Progen Royal Ruby Emerus review: a track car that’s (technically) road legal",
-   "u": "https://www.topgear.com/car-news/gaming/gta-6-progen-royal-ruby-emerus-review-a-track-car-thats-technically-road-legal",
-   "img": "https://www.topgear.com/sites/default/files/images/news-article/2026/12/91f4510f3b78aaad2ea936bc1bef8893/Grand%20Theft%20Auto%20VI_20261216124115.jpg?w=1280&h=720",
-   "chapeau": "Progen’s one of a kind, standout supercar - we 'drive' the Royal Ruby Emerus",
-   "txt": "",
-   "pub": "2026-12-25T05:00:00+00:00"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUzgzV3JXN1dvc1ZLY1RQZy1MNlRPWmw0c0cxTng1VExNWTRtT3RlazRYS0I5aFNYZTNMM0RHWHNpZmx4UVJ0Y2tEMmhCOHBJRDJScl9vbEVMLVQ2NEtDTFJYX2I2MEI4RWM2YktsOTUwMHNzSVhELWwzRVZMYU52bjZjd3l2MXk0Y2g1ZXF0aUtmbWpHV19fODFTU28?oc=5",
@@ -83,11 +91,7 @@
    "d": "2026-12-25T05:01:01+00:00",
    "lang": "en",
    "t": "Wish your boyfriend took errands as seriously as his GTA missions? A former banker vibe-coded an app for that.",
-   "u": "https://www.businessinsider.com/inspired-gta-6-missions-vibe-coded-app-boyfriend-errands-2026-12",
-   "img": "https://i.insider.com/6b223394633baedd7425181e?width=1200&format=jpeg",
-   "chapeau": "Jess Yin heard about her friends' boyfriends running errands for Lucia in \"GTA 6.\" She vibe-coded an app to send her own boyfriend on missions, too.",
-   "txt": "",
-   "pub": ""
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNcThKcG4wd0JmT0hqZVZfbkFuS1RObG5mMm5KMmFXQlVVQTlTdTFqbEc5bFFTRk1Send6dGpOM3R2Q2Y4SUxJN0hTbEtIN216cWlTbEszVGFOWDNnYmgyZllkZFhLRnhMXzh0SG1VeGdfdTRSSm9TVEZpYVpRX3pPbTB4WXc2MEFJMUVWZXQ0RDhPX0V1eDJHV3VUMTZVMnBfeW5QdUlNRGs0ZVFQYllYSHByeXptLUlvbTdEcnpZNHFSX1RmWjRJajhfeEc1bFhfMzBCTV9LN09IMVhJS3NVb3kzSQ?oc=5",
@@ -119,7 +123,7 @@
    "d": "2026-12-25T03:03:26+00:00",
    "lang": "en",
    "t": "GTA 6 Lucia Caminos Hairstyle Can Be Lost Forever",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZi1MUkdyRy14NWJXdUxmbjU1cTdtaDdZNGFaOEpTencxZ1RudEdtekNiSGNDR0M0OGs3X09hMU8tNWVKdXRoV0JvWURXZV85WXpRMnU3Z1RqQzZST3NfSWxGaC1Xd1BOM3JSSVRRejdnN3JDd05EOUk1am9iZV9yWWN2Y21hZUx3anpoTFR0TjJ6bWt5ZVlLQnFmaGVLc0U?oc=5",
@@ -127,7 +131,7 @@
    "d": "2026-12-25T00:20:00+00:00",
    "lang": "fr",
    "t": "Un bidouilleur fait tourner GTA 6 sur un test de grossesse Clearblue en deux jours",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOT2NfWWVIRk9KSC0tZVc4NUZCSGh6WGs5ZnVENldGYXFjOEJ0NjBmaEFwQTVPQmsteFZsVlJJWGdUcXp5ZzQ5bnhBR0dHRTZDZHlWazBhVXhmeTFDV3FnajNuRUgwdGo0czVYSWVxMUpPamE1SW85Q0tHdDRoa0ZxcUNaR25MU1NrdVpPM0F4WFVnazk2bElXZ19CX2hfZU0?oc=5",
@@ -207,7 +211,7 @@
    "d": "2026-12-24T21:20:08+00:00",
    "lang": "fr",
    "t": "GTA 6 : cet acteur a reçu des menaces parce que son personnage dans le jeu traite mal Lucia. Certains joueurs croient vraiment qu'ils sont en couple avec elle...",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdE5KZk5uUEEzRVVBQ3NPQ2lDaE5zczdYNkhqMkhDVUY0WW91eGtNcTdHSi0xQTVocHVQRE5XRFJqaV94TmxVUk05ajBYYjFlejVlMmFPajhwRG5wdFkxTGlhdlNYalcweGI4ZHMyZlI0MXE0UW45c1gxeU9DRUxiRUROUjMxSGFYZEZCWnphQk9aRnR0YlVtcUpMTWRTSGc?oc=5",
@@ -239,7 +243,7 @@
    "d": "2026-12-24T20:19:39+00:00",
    "lang": "fr",
    "t": "GTA 6 devrait recevoir 5 nouveaux chapitres gratuits en janvier : notre enquête tranche le débat",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeEgxUExQeHV5TENXWnRnejd5eVVTLW5RQ0ZWWGJEWGZfQ183dEo1Szlvb2ZEaDRPRjBsLWtacTNxdGowV01GOXVidWw2X1g0LWZndm9kRkJPWnJoNmZRMExBMEUyVlJiRWQ3SkdxRGdIX0NTWkJXd0YyRHBkU3dsd3R4cmZiUFpEbXhJQmN3Yml2WElDQzJjekRZMlBMZmxSWUMxUnVkVWdRZTR6cHY4?oc=5",
@@ -247,7 +251,7 @@
    "d": "2026-12-24T20:07:49+00:00",
    "lang": "en",
    "t": "GTA 6 PC Port VODKA Is Discontinued Two Days After Take-Two’s Takedown",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOazlDYzBhVTRhNWs0NTJ4MnpMSHFXNGkwbVEySnZXazJhNVJKdy1ScEItTkRBbmJ1LWx2eVdrUnBTeS1XUHZvZ2dzQVVuS2FhYWdIV0VYNXFlS181QnM0RDF1d3FNZnFydExBLXZaUEVkMEhsamVCVHhoU01JdEhvZ3E3Z0V5Z3VtZVV0VkJGTDVtRGtYa2xobGZZODFkcS03VFZlbmhTanNpZUpuU3c?oc=5",
@@ -279,7 +283,7 @@
    "d": "2026-12-24T19:10:09+00:00",
    "lang": "fr",
    "t": "À 67 ans, le mythique créateur de Fable Peter Molyneux est sous le choc face à GTA 6 : « on ne voit ça qu'une fois par génération",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObk83aGRfVWtkQ3BiWVlNYVdpdHVlV3RzZFEzMGNnSENIdFFIb29NWU1WMXBZQXRxa29UOUlEMG1hb0w1SjU4ZEg4NDJPV1JMU3h0TVFoeFJCOS1GWkhWSEVNd0ZRcGN2aExhdG1wNlNqSXZwZzdldS1wMGhkTHlYLVVqaVlmbDFVR1NFOXF5bkRVQdIBlwFBVV95cUxOOEF2ZG1kMERvT0FUNTY2QTZYMDhQS1hzcGEyUWU1dVViU0VtNXd2MzBXQUxrT2ZkMXBweWF2RTNTR0c2VGpDMGxJTk5iQkpqYTE5eVM3Wm5heVdRczE5eW1tanBobkxUQVNOejNnM2lIUEFOVVdETXZFV0NEd0gyMHF1UzZzME1JanpfQzRxcVBmMGJhd1pF?oc=5",
@@ -306,18 +310,6 @@
    "pub": "2026-12-24T18:30:05+00:00"
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYkdZakxFeVlkUWMtZFF6aHdRaEVkRjJMWWFLbExiRXdkNG5RRHg1SDFTUEx0MjQwYXg5dldpdGpyYkR0aW11X0t3Mldrc1Nsbmx0ZzlxVkNNZ3U3VnNjSFBsR1J5MEhGZUJRZEtLeGEyR0Uwa3VKTjJjNDZNRVUtQV9GVTJTeEFqaFp4N3NPNWRpSzhxUV9lUTRkRFFDdWphVDU1aUFWZUZpUQ?oc=5",
-   "s": "Orange Actualités",
-   "d": "2026-12-24T18:13:51+00:00",
-   "lang": "fr",
-   "t": "Jeux vidéo: ces grands-mères sont accros à GTA VI : Actualités - Orange",
-   "u": "https://actu.orange.fr/videos/societe/jeux-video-ces-grands-meres-sont-accros-a-gta-vi-CNT000002uiYkK.html",
-   "img": "//proxymedia.woopic.com/api/v1/images/2284%2Fv%2Fi3Qss1hBM3o1kT-sP%2Fx240?format=1200x630&facedetect=1&quality=85",
-   "chapeau": "À la résidence seniors Domitys de Serris, place à un atelier pas comme les autres: des sessions de GTA VI ! Jacqueline et Nicaise sont déjà totalement accros. Le jeu leur permet de retrouver une certaine liberté, tout en se rapprochant.",
-   "txt": "À la résidence seniors Domitys de Serris, place à un atelier pas comme les autres: des sessions de GTA VI ! Jacqueline et Nicaise sont déjà totalement accros. Le jeu leur permet de retrouver une certaine liberté, tout en se rapprochant.\nVous allez être redirigé vers la plateforme Dailymotion sur laquelle le contenu est hébergé afin de pouvoir le signaler\nGTA VI : streamers et fans découvrent le jeu au Grand Rex à Paris\nDes pièces exclusives de GTA VI exposées au cinéma Mk2 bibliothèque à Paris\nPour la première fois, GTA VI sort uniquement en version dématérialisée\nSortie de GTA VI : On a filmé les premières réactions du streamer @mehdoshe\nL'EFFET GRABLY - Quand les politiques reprennent les codes de GTA VI\nLes joueurs du monde entier plongent dans la superproduction \"GTA VI\"\nGTA VI: Sébastien, ambulancier, a profité toute la nuit du jeu évènement\nGTA VI: quand les politiques reprennent les codes du jeu vidéo",
-   "pub": ""
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oTmR1VFF6VGxKa3ZkVDBBZXVXVWVYZE90ZWdCa0xwcUhrVjQ5UGt5VjMzcEZ0dkRCa2txR0wzQ2tHTE5admtLZ21nWnpsUlVwSE8wdGpjSjRpYURVY2s3RU9tb0lTVlNQQzlXN1F1MA?oc=5",
    "s": "GameRant",
    "d": "2026-12-24T17:41:49+00:00",
@@ -329,18 +321,6 @@
    "txt": "By Drew Swanson Published Dec 24, 2026, 12:41 PM EST Drew Swanson is a News Article Editor from the Pacific Northwest of the United States. Being a gamer all his life and enjoying everything from ARPGs like Diablo to JRPGs like Pokemon and Persona, his love of digging into game lore and history naturally led to a passion for sharing these ideas with others through writing. He has been writing about games professionally for over 4 years, with bylines as a Contributing Writer at High Ground Gaming for 2 years before joining GameRant. He also has a background in video game studies with a degree from Washington State University, where he also won the Showcase for Undergraduate Research and Creative Activities Award in 2021 for his writing and design work on the game Quest for Arete. Sign in to your GameRant account Grand Theft Auto 6 may be missing a huge number of cars, according to newly datamined information. Files for hundreds of vehicles in Grand Theft Auto 6 were uncovered in this leak, including many that don't appear in the game at all. It's unclear if these missing cars were cut content, or are planned to be released at some point in the future.\nCars and car culture are a huge part of the GTA series' identity, so its no surprise that Rockstar has gone out of its way to include 277 base vehicle models in GTA 6 , with the ability to customize them for even more variations. The massive size of GTA 6 's map means players could spend dozens of hours in Leonida and not find every vehicle present in the game. However, it seems like some players will be searching forever for some of the GTA franchise's iconic cars since many of them aren't even in the game yet.\nClose Image via GameRant; Source: Rockstar Games Image via GameRant; Source: Rockstar Games According to a datamine from GTA Wiki admin WildBrick142 and reported by Rockstar Intel , GTA 6 contains files for hundreds of cars, many of which are not available in the game. The list features an assortment of cars fans will recognize from GTA 5 and GTA Online that seem to have been cut from GTA 6 . This includes listings for cars like:\nGTA Online fans will notice popular car models like the Deity, Buffalo, and two different Cheetah models. It's unclear which specific models this list refers to since the placeholders only include numbers for variations. However, fans can make an educated guess that some of GTA Online 's most popular cars like the Buffalo S or EVX are what this list refers to, since in this case, the '19 Buffalo is GTA 6 's version of the Buffalo STX.\nWith this in mind, it's entirely possible that this list is simply a leftover from GTA Online and was used as a placeholder in GTA 6 . On the other hand, these unused vehicle files could point to the cars coming when GTA 6 Online launches in the future. There's also the possibility that these cars will be added in a future DLC expansion for GTA 6 .\nCars aren't the only unused data found in the files for GTA 6 . Another recent datamine found over 500 missing songs from GTA 6 that never made it into the final version of the game. After a long 13 years in development, it's understandable that some parts of GTA 6 would change over the course of that time. It's also entirely possible that some of this content is planned for a future update, but Rockstar has remained tight-lipped about the release date for GTA 6 Online , as well as the game's PC port. Until official indication is made that more content is coming to GTA 6 , fans can only speculate on why this content is missing from GTA 6 .\n47 8.5 /10 Grand Theft Auto 6 10 stars 9 stars 8 stars 7 stars 6 stars 5 stars 4 stars 3 stars 2 stars 1 star Like Follow Followed Action Adventure Systems OpenCritic Reviews Top Critic Avg: 98 /100 Critics Rec: 99% Released November 19, 2026 ESRB Rating Pending - Likely Mature 17+ Developer(s) Rockstar Games Publisher(s) Rockstar Games 8 Images Close Where to play Close WHERE TO PLAY DIGITAL FX Wiki Wiki",
    "pub": "2026-12-24T17:41:49Z",
    "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HYTFlUWJmdEphVExpeTVjNEpVU2RVUktRY3ZqaFpKdVJMaFk2R3pCQlRQY0JzRVdCNklQYjRISWNhamEwRGRaSlFQX3NNWUVLdnYzZDNVTGtPQy1mRWc?oc=5",
-   "s": "Dexerto.fr",
-   "d": "2026-12-24T17:21:45+00:00",
-   "lang": "fr",
-   "t": "Les 10 mods GTA 6 qu’on rêve de voir à la sortie sur PC - Dexerto",
-   "u": "https://www.dexerto.fr/gta/mods-gta-6-pc-1667977/",
-   "img": "https://www.dexerto.fr/cdn-image/wp-content/uploads/sites/2/2026/12/24/GTA-6-Mods.jpg",
-   "chapeau": "Coopération, immobilier, codes de triche illimités, nouveaux métiers : voici les mods GTA 6 qu’on aimerait voir débarquer à la sortie sur PC.",
-   "txt": "GTA Les 10 mods GTA 6 qu’on rêve de voir à la sortie sur PC par Ludovic Quinson Publié : 24 déc. 2026, 09:21 Sauvegarder pour plus tard Sauvegarder pour plus tard Rockstar Games Ajouter comme source préférée sur Google Suivre sur Google News Si GTA 6 offre déjà une liberté impressionnante sur consoles, sa sortie sur PC devrait ouvrir un tout nouveau champ des possibles grâce aux moddeurs. Voici les mods que nous aimerions voir débarquer en priorité.\nPlus de dix ans après sa sortie sur PC, GTA 5 continue de profiter d’une communauté de modding particulièrement active. Des simples améliorations graphiques aux serveurs RP , en passant par les transformations complètes de Los Santos, les créations des joueurs ont largement contribué à la longévité du jeu.\nEt avec l’immensité de Leonida , le niveau de détail de GTA 6 et les nombreuses mécaniques introduites par Rockstar Games, le potentiel est encore plus important. Alors que la version PC se fait toujours attendre, voici les mods qui pourraient nous donner envie de recommencer l’aventure.\nAvec deux protagonistes qui passent une grande partie de leur aventure ensemble, GTA 6 semble être le candidat idéal pour une expérience en coopération. Imaginez pouvoir incarner Jason tandis que votre ami contrôle Lucia, organiser vos braquages ensemble, improviser des courses-poursuites ou simplement explorer Leonida à deux.\nRendre l’intégralité de la campagne jouable en coopération représenterait un véritable défi technique pour les moddeurs, notamment lors des changements de personnage et des cinématiques. Mais la possibilité de partager le mode libre avec un ami serait déjà un excellent début.\nLes codes de triche de GTA 6 sont probablement parmi les plus contraignants de toute la franchise. Vous devez non seulement terminer l’histoire principale, mais également accomplir différentes missions et différents défis pour les débloquer individuellement.\nGTA 6 va encore plus loin dans le réalisme avec des mécaniques dignes du RP\nUn mod fait débarquer Arthur Morgan dans GTA 6 avec ses interactions de RDR2\nUn mod permettant d’accéder à tous les cheat codes dès le début de l’aventure, tout en conservant la possibilité de sauvegarder sa progression, serait particulièrement bienvenu.\nOn aimerait également retrouver des effets complètement absurdes, comme la gravité lunaire, des véhicules sans adhérence ou encore la possibilité de modifier la physique du jeu à volonté.\nUne fois l’ histoire terminée et plusieurs millions de dollars accumulés, les possibilités de dépenser sa fortune dans GTA 6 restent relativement limitées.\nPouvoir acheter une villa à Starfish Island, un appartement de luxe au cœur de Vice City ou une maison isolée dans les Leonida Keys donnerait une toute nouvelle dimension à la progression financière.\nOn pourrait même imaginer un système de personnalisation des intérieurs et d’acquisition d’entreprises générant des revenus réguliers, comme des boîtes de nuit, des garages automobiles ou des bars.\nAvec les centaines de véhicules disponibles dans GTA 6, les amateurs de belles mécaniques ont largement de quoi s’occuper. Encore faut-il avoir suffisamment de place pour conserver leurs trouvailles.\nUn immense garage personnalisable permettant d’exposer ses voitures rares, ses véhicules uniques et ses supercars serait un incontournable.\nMais pourquoi s’arrêter aux voitures ? La possibilité d’acheter des hangars pour stocker ses avions et ses hélicoptères, ainsi que des emplacements dans les marinas pour collectionner des bateaux, serait particulièrement adaptée à la géographie de Leonida.\nMalgré le nombre impressionnant d’intérieurs accessibles dans GTA 6, certaines portes restent désespérément fermées, y compris celles de bâtiments que vous avez pourtant visités durant l’histoire.\nUn équivalent du célèbre mod Open All Interiors de GTA 5 permettrait de redécouvrir de nombreux lieux en dehors des missions. Les moddeurs pourraient même aller plus loin en créant leurs propres intérieurs pour les hôtels, les casinos, les centres commerciaux et les immeubles actuellement inaccessibles.\nAvec autant de mystères et d’easter eggs disséminés dans Leonida, chaque nouveau bâtiment accessible serait une raison supplémentaire de repartir en exploration.\nGTA 6 dispose déjà de nombreuses mécaniques qui pourraient servir de base à un véritable jeu de simulation de vie. Jason et Lucia peuvent notamment manger, faire du sport et voir leur apparence évoluer selon leurs habitudes.\nUn mod de survie pourrait",
-   "pub": "2026-12-24T09:21:45.000Z"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTGNXQXJPT0RITW01cXhJclIxeW1WQlR4UVkwZms4VEcyUzFzSEhKQVlJeXVtV3dOT1gyd1dOYUw3dWVuOHRXQXRmYU5kbTV5dzY1M3otUElyQU1ialJVZEt2NWVXZFdfM29iRHJKWk8xRTFHbkRrTUhWMVl6UEdXZUdVdlp3c1N4MXNtMk1zZ1NEUUdtdTZzbWlBRQ?oc=5",
@@ -413,11 +393,7 @@
    "d": "2026-12-23T13:01:11+00:00",
    "lang": "en",
    "t": "GTA 6 Leaked Story Expansion Sounds Too Good To Be True",
-   "u": "https://www.imdb.com/news/ni66165264/?ref_",
-   "img": "",
-   "chapeau": "",
-   "txt": "",
-   "pub": "",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -491,7 +467,7 @@
    "d": "2026-12-23T02:13:00+00:00",
    "lang": "en",
    "t": "Is Liberty City coming to GTA 6? Rockstar hasn't said, but players found a hidden district",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -539,7 +515,7 @@
    "d": "2026-12-22T17:35:00+00:00",
    "lang": "en",
    "t": "GTA 6 Online Leak Sparks PS5 And Xbox Crossplay Hype But There's A Catch",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -548,7 +524,7 @@
    "d": "2026-12-22T11:03:09+00:00",
    "lang": "fr",
    "t": "GTA 6 Online : ne vous emballez pas, cette énorme fuite sur le multijoueur n’est pas fiable",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -622,7 +598,7 @@
    "d": "2026-12-21T16:07:00+00:00",
    "lang": "fr",
    "t": "Une importante fuite concernant GTA 6 Online s'est avérée fausse.",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -644,7 +620,7 @@
    "d": "2026-12-21T13:29:50+00:00",
    "lang": "fr",
    "t": "GTA 6 Online : crossplay PS5-Xbox et Gold Bars en fuite",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -692,7 +668,7 @@
    "d": "2026-12-20T20:24:31+00:00",
    "lang": "fr",
    "t": "Une nouvelle fuite révèle des détails sur GTA 6 Online: cross-play, Gold Bars, gameplay et plus encore",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -753,7 +729,7 @@
    "d": "2026-12-10T08:00:00+00:00",
    "lang": "en",
    "t": "Grand Theft Torrent: First Days of the GTA 6 Leak",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -762,7 +738,7 @@
    "d": "2026-12-10T08:00:00+00:00",
    "lang": "en",
    "t": "GTA VI Release Sparks a New Wave of Malware",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -796,12 +772,8 @@
    "s": "CoinGlass",
    "d": "2026-11-26T00:31:15+00:00",
    "lang": "fr",
-   "t": "Cours des futures CyberLeek | Perpétuel CYBERLEEK : cours, OI et financement | CoinGlass",
-   "u": "https://www.coinglass.com/fr/currencies/CYBERLEEK",
-   "img": "https://cdn.coinglasscdn.com/static/og/coin.png?v=1",
-   "chapeau": "1 CyberLeek vaut $0.0006540 aujourd'hui, −3.40% sur 24 h, capitalisation $478.60 k, ATH $0.03143. Avec graphique CYBERLEEK en temps réel, bougies et convertisseur de devises.",
-   "txt": "",
-   "pub": "",
+   "t": "Cours des futures CyberLeek | Perpétuel CYBERLEEK : cours, OI et financement",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
