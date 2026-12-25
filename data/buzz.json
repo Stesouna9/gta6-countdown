@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-24T20:13:00+01:00",
+  "updated_at": "2026-12-25T22:13:00+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -10929,6 +10929,11 @@
       "at": "2026-12-24T20:13:00+01:00",
       "label": "Veille GTA 6",
       "summary": "Newswire Rockstar et page GTA VI vérifiés : aucune nouvelle publication GTA VI après le 11 décembre. Recherches publiques X, Instagram, TikTok et YouTube : aucun post GTA VI récent avec publication originale contrôlable et vrai média admissible. Les résultats récents sont des articles de presse, des reprises ou des sujets plus anciens ; non ajoutés. data/x_alertes.json est vide depuis le 5 décembre ; la couverture des réseaux sociaux reste non exhaustive. Aucun sujet ajouté."
+    },
+    {
+      "at": "2026-12-25T22:13:00+01:00",
+      "label": "Veille GTA 6",
+      "summary": "Newswire Rockstar vérifié : aucune publication GTA VI nouvelle depuis le 11 décembre. Recherches publiques X, Instagram, TikTok et YouTube : résultats récents limités à des articles de presse, reprises ou spéculations, sans publication sociale originale nouvelle avec média contrôlable. data/x_alertes.json est vide depuis le 5 décembre ; la couverture des réseaux sociaux reste non exhaustive. Aucun sujet ajouté."
     }
   ],
   "coverage": {
