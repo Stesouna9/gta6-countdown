@@ -1,14 +1,6 @@
 {
- "maj": "2026-12-25T00:38:35+00:00",
+ "maj": "2026-12-25T00:58:49+00:00",
  "articles": [
-  {
-   "gn": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1kNkJvUURMVXR6YW9Nd3A1MTFKQmN2QUJTYnRQSmhNWnROM2R2eUV5czFVYlZCSGdRVWh3eFdYUWQ3MU5nczVEQUNERHFILTd2OER3VjFQWTNnR05LMW1OQ0NR?oc=5",
-   "s": "Connectesport",
-   "d": "2026-12-25T00:17:03+00:00",
-   "lang": "fr",
-   "t": "Un set LEGO GTA 6 est-il vraiment en préparation ?",
-   "erreur": "HTTP Error 429: Too Many Requests"
-  },
   {
    "gn": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOT2NfWWVIRk9KSC0tZVc4NUZCSGh6WGs5ZnVENldGYXFjOEJ0NjBmaEFwQTVPQmsteFZsVlJJWGdUcXp5ZzQ5bnhBR0dHRTZDZHlWazBhVXhmeTFDV3FnajNuRUgwdGo0czVYSWVxMUpPamE1SW85Q0tHdDRoa0ZxcUNaR25MU1NrdVpPM0F4WFVnazk2bElXZ19CX2hfZU0?oc=5",
    "s": "OpenCritic",
@@ -87,7 +79,7 @@
    "d": "2026-12-24T21:20:08+00:00",
    "lang": "fr",
    "t": "GTA 6 : cet acteur a reçu des menaces parce que son personnage dans le jeu traite mal Lucia. Certains joueurs croient vraiment qu'ils sont en couple avec elle...",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 429: Too Many Requests"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdE5KZk5uUEEzRVVBQ3NPQ2lDaE5zczdYNkhqMkhDVUY0WW91eGtNcTdHSi0xQTVocHVQRE5XRFJqaV94TmxVUk05ajBYYjFlejVlMmFPajhwRG5wdFkxTGlhdlNYalcweGI4ZHMyZlI0MXE0UW45c1gxeU9DRUxiRUROUjMxSGFYZEZCWnphQk9aRnR0YlVtcUpMTWRTSGc?oc=5",
@@ -316,6 +308,14 @@
    "chapeau": "Quelques semaines après la sortie de GTA 6 sur consoles, le YouTubeur MORPH fait tourner le jeu sur un test de grossesse Clearblue. Derrière la blague, un hack inattendu qui interroge autant Rockstar que la créativité des joueurs.",
    "txt": "Quelques semaines après la sortie de GTA 6 sur consoles, le YouTubeur MORPH fait tourner le jeu sur un test de grossesse Clearblue. Derrière la blague, un hack inattendu qui interroge autant Rockstar que la créativité des joueurs.\nAlors que les joueurs PC attendent toujours une annonce de Rockstar Games , un vidéaste vient de cocher une case totalement improbable dans l’histoire de GTA 6 . Le YouTubeur MORPH a réussi à afficher le jeu sur un simple test de grossesse numérique Clearblue , dans une expérience aussi absurde que techniquement solide.\nPubliée une poignée de semaines après la sortie de Grand Theft Auto VI sur consoles, sa vidéo et un Short de 31 secondes cumulant plusieurs millions de vues montrent Lucia et Jason bouger sur un écran de… 160 x 80 pixels. De quoi intriguer toute la communauté : comment fait-on tenir Vice City dans 12 800 pixels, bien avant une hypothétique version PC officielle ?\nPremier point clé : GTA 6 ne tourne pas « dans » le test de grossesse. Le jeu reste exécuté sur une Xbox Series X reliée à une carte de capture, puis à un PC portable. Sur ce PC, MORPH a développé un logiciel maison nommé MicroStream qui récupère le flux vidéo, le réduit en 160 x 80, compresse chaque image et l’envoie en Wi-Fi.\nCôté matériel, le test Clearblue a été entièrement vidé de son électronique d’origine. MORPH a remplacé l’afficheur de base par un écran couleur de 160 x 80 pixels, piloté par un microcontrôleur ESP32-S3 relié par une nappe qui sort discrètement du boîtier. En pratique, le test sert donc de minuscule moniteur externe pour la Xbox, après deux jours de code, de soudures et de réglages.\nLors du premier essai, le résultat était catastrophique, avec environ 0,5 image par seconde, soit une nouvelle image toutes les deux secondes. En changeant de bibliothèque graphique et en compressant davantage chaque frame, MORPH est parvenu à dépasser les 12 FPS. C’est moins de la moitié de l’objectif des 30 FPS visés par GTA 6 sur Xbox Series X , mais suffisant pour donner une impression de mouvement.\nLe problème vient surtout de la définition : 12 800 pixels, soit environ « 99,85 % de pixels en moins » qu’un téléviseur 4K à 8,3 millions de pixels. MORPH parle de « graphiques terribles » et raconte qu’il a pris une poubelle pour un passant, incapable de distinguer clairement les silhouettes. Les textes à l’écran sont illisibles, les voitures se devinent plus qu’elles ne se voient, ce qui transforme chaque poursuite en pari.\nCette performance s’inscrit dans la lignée du mème « Will it run DOOM ? » popularisé par le programmeur Foone Turing , qui avait déjà fait tourner Doom sur un test de grossesse en 2020 avec un écran monochrome 128 x 32. MORPH va plus loin avec la couleur et plus de pixels, mais le résultat reste surtout une démonstration technique.\nÀ ce jour, GTA 6 est officiellement jouable uniquement sur PlayStation 5 et consoles Xbox Series X|S . Rockstar Games n’a toujours pas annoncé de version PC, malgré un portage Linux non officiel déjà aperçu à 30 FPS. Dans ce contexte, voir le jeu s’afficher sur un test de grossesse illustre bien la frustration et la créativité d’une partie de la scène PC.\nLe hack de MORPH ne remplace évidemment pas un vrai portage PC, mais il nourrit le buzz autour de GTA 6 et perpétue la tradition des détournements absurdes. En attendant que Rockstar se décide, les joueurs savent au moins une chose : Vice City tient, littéralement, dans un test de grossesse Clearblue .",
    "pub": "2026-12-24T15:30:08+00:00"
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE11d2kyWDE4MnBLSWFfcTZmVkZsRWZvaGJvX1g2MTd6OUQ2S0VCQURyOS1WT05pNWVmQnBqckg5c2tmUVVWQ1BPc2piMVRGZnZyQ2EyaG1QVFJ3NXFSSjMwaHR2V1U5aVBO?oc=5",
+   "s": "pro-gamer.fr",
+   "d": "2026-12-24T15:21:14+00:00",
+   "lang": "fr",
+   "t": "Guide GTA 6 : les 44 coques de téléphone, prix et magasins",
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWEhUYTBGaEJRYzY1RE84UHpYSzBuUEgxRUVzcko5NTk4emtPaFI2c09Xakp1czkzUWR1ZURuNy1mWm5LWFhaaUwxcmRyY1ZPT1RlOWJoX0xrcWVWUGY1OGl2WlBIbXoxMEozOXhwSFlmTTNIejdxODA3SXprOUJhenNFQjZzakFPNG1semdUdXVielp4Z0NDVDBGVUtBRzd6UVBkQUlVTzIxY1ZsbUpMQ3VBNGUzUzA4THJtUGN3RjFwNk5N?oc=5",
