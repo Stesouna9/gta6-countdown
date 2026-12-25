@@ -1,13 +1,17 @@
 {
- "maj": "2026-12-25T20:22:23+00:00",
+ "maj": "2026-12-25T20:43:43+00:00",
  "articles": [
   {
    "gn": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZTdsZXc0Y3hqeUwtZm1qTUozNjlpWDZsQzhnSk9iNkJWdWZORGJ5b0pZcDVmOXozNjR0YTlBQTdyZUpfOC1tNEYxcWpLalpQcjl2aXdHbFRCdGRHLXRfUGR2Tm9EVkNqQXNiT3RTLURvTzVqR1ItdlA0SmRWOUFIbDNraFh4eXh1TzhCVDF3Wl9VTjFKVEZqUnlYampCUkZDT0dOWDliMkxTSHMtSFd2SE5oM3ZXXzJfZjFmbFlDVXZFMjdybFhF?oc=5",
    "s": "GTA BOOM",
    "d": "2026-12-25T20:07:23+00:00",
    "lang": "en",
-   "t": "Akamai Says It Served Nearly 2 Exabytes of GTA 6 and Blocked Dozens of Attacks",
-   "erreur": "429 : passage suivant"
+   "t": "Akamai Says It Served Nearly 2 Exabytes of GTA 6 and Blocked Dozens of Attacks | GTA BOOM",
+   "u": "https://www.gtaboom.com/akamai-says-it-delivered-nearly-2-exabytes-of-gta-6-while-blocking-dozens-of-ddos-attacks-at-launch-f5bc",
+   "img": "https://media.gtaboom.com/variants/1920/media/images/84/24/akamai-says-it-delivered-nearly-2-exabytes-of-gta-6-while-blocking-dozens-of-ddos-attacks-at-launch-1.jpg",
+   "chapeau": "Akamai delivered more than 1,990 petabytes of GTA 6 to consoles and blocked dozens of DDoS attacks on Rockstar at launch, the largest at 471 Gbps.",
+   "txt": "Akamai Technologies, the network company that delivered Grand Theft Auto VI to consoles, says it moved more than 1,990 petabytes of the game between the first preloads and the November 19 unlock. It did it while fending off dozens of distributed denial-of-service (DDoS) attacks on Rockstar Games during launch week. Akamai puts the total at nearly 2 exabytes, or roughly 400 million HD movies.\nMost of the traffic from GTA VI arrived early. Akamai says 70% of the total volume had already reached consoles by the time the game unlocked, after preloads stayed open for more than 10 days. Rockstar moved the preload date up to November 10 with a download of up to 212 GB and New Zealand got it first at 209.8 GB on PS5 . Akamai dates the opening to November 9 because its charts run on UTC. Technically speaking, midnight on November 10 in New Zealand still fell on November 9 in UTC.\nIts traffic peaks show the same pattern. In its December 22 breakdown of the launch , Akamai says combined console traffic on its platform rose about 50% and peaked near 55 terabits per second (Tbps) once preloads opened. Launch day pushed it to about 65 Tbps, which Akamai compares to more than 4 million simultaneous 4K streams. By its count, GTA VI traffic alone topped what its entire network carried at its all-time peak in 2017. After launch, console traffic settled around 40 Tbps, still about 50% higher than before preloads began.\nZoom image: Akamai line chart of GTA 6 console download bandwidth in terabits per second, comparing the baseline week, preload week and launch week of November 2026. Akamai's chart compares console download traffic across the baseline, preload and launch weeks of November 2026. Akamai's numbers come from the other end of the pipe we watched in November. Internet exchange operator DE-CIX hit a record 33.01 Tbps as the preload opened while Virgin Media O2 logged its busiest day ever. DE-CIX then edged past that with 33.03 Tbps on November 18 . Akamai cites the same DE-CIX and Virgin Media records in its post. The exchanges measured traffic crossing their networks. Akamai measured the game files it served.\nRockstar credited Akamai for the result. \"Rockstar Games relied on a close partnership with Akamai, with collaboration starting months ahead of preloads and continuing through the historic, and incredibly smooth release of Grand Theft Auto VI ,\" said Tom Shepherd, Rockstar's senior vice president of online services. \"Akamai's global delivery system was critical to this success.\"\nAkamai's post also lists the rough spots. It says sign-in issues increased for several hours on November 18 ahead of the unlock. Because GTA VI unlocked at midnight in each region , Akamai saw more than 38 separate midnights, each one sending millions of consoles to request the game within seconds of each other. Some of those requests hit momentary errors, but Akamai says downloads kept flowing. The rolling midnights are also what made the New Zealand trick possible and Ampere Analysis estimates more than 2 million players used it to start early .\nZoom image: Akamai chart of packets matched per hour by a Rockstar firewall deny rule from November 17 to 24, 2026, spiking to 45.6 billion in one hour on November 18. One of Rockstar's firewall deny rules matched 45.6 billion packets in a single hour on November 18. The attacks came in volume. Akamai's Prolexic service automatically mitigated dozens of DDoS attacks on Rockstar during launch week, many of them larger than 100 gigabits per second (Gbps). The largest reached 471 Gbps and 75.4 million packets per second. Prolexic stopped more than 60 TB of attack traffic that week. One of Rockstar's own firewall deny rules matched more than 135 billion packets between November 17 and 24, including 45.6 billion in a single hour on November 18. Akamai also says it blocked an HTTP flood of about 9.2 million requests against rockstargames.com in just under two minutes and that Prolexic has stopped more than 1,000 DDoS attacks on Rockstar's infrastructure since August 2026. According to Akamai, the attacks were mitigated without disrupting downloads.\nAkamai says it protects the networks, websites and APIs of both Rockstar and parent company Take-Two Interactive . Rockstar has been a target for years, from the 2022 leak that ended with Arion Kurtaj's seven-year sentence to the April breach claimed by ShinyHunters, which led Dutch police to arrest a man the FBI calls one of the group's alleged leaders .\nThe delive",
+   "pub": "2026-12-25T20:07:23.277+00:00"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XcWJBeWdGRm15eFZ3eGtYLUZndlpPVlRoNkFnT0g3X0VETVRrUFdZSkdrLUhsd2FrQ2VpVGVoa0luNzdWRHlwN2t0ekJxT1ZORXpLalpqdmc1NHNfNkE?oc=5",
@@ -15,7 +19,7 @@
    "d": "2026-12-25T20:00:00+00:00",
    "lang": "en",
    "t": "All GTA 6 Chapters Ranked From Worst To Best",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSi02cVVLRF94WlZ1dDVVRXRVeHVpODNPY2w3ZW80ZUwwUkRSYWx2aDN0MFVxVGRVN0RpZHgzQUdwTTNFeXBSTmdVZVh4Vk93LWFMZ3B4bEp5bTJNZUlDRUdzVm9lMGxmTjQ5WkZDYWJyZ1ZjUWVFOFdxTDlqcDRHSXRWZEpsZGtmRTRFc2ZKZk1KdVVwT0lfbDNwNnpjVjY3d284R0V3cGR4UlhyV0NCYms2S2R5dXYzYjFqaUdR?oc=5",
@@ -23,7 +27,11 @@
    "d": "2026-12-25T19:31:00+00:00",
    "lang": "en",
    "t": "Take-Two files SixM trademark, as GTA 6 Online PC mod with same name releases",
-   "erreur": "429 : passage suivant"
+   "u": "https://www.notebookcheck.net/Take-Two-files-SixM-trademark-as-GTA-6-Online-PC-mod-with-same-name-releases.1488529.0.html",
+   "img": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/GTA6SixM.jpg",
+   "chapeau": "Take-Two could follow up on its FiveM acquisition with a role-playing sequel. Trademarks appeared in the US and UK for user-managed SixM servers. Before the rumored GTA 6 Online launch, multiplayer projects relying on unauthorized PC ports surfaced under the same title.",
+   "txt": "Based on unofficial GTA 6 PC ports , several role-playing mods called SixM already exist. Curiously, Take-Two has just applied for trademarks in the US and UK with the identical name. The company may be looking for another legal tool besides DMCA takedowns to halt these multiplayer projects . Language in the filings could also hint at features for the next GTA Online .\nOn social media, Tex2 spread the news about the trademark activity. The first appeared in the UK on December 21st, with the US document emerging on December 23rd. Take-Two hopes to claim the rights to the SixM name and a successor to the FiveM platform it acquired. Still, the applications are only pending at this time.\nThe description of the services is familiar to FiveM loyalists and multiplayer GTA 6 PC projects. It mentions modifying and customizing games, as well as software to manage servers. Hosts would be given the tools and support to run their own communities and develop mods.\nThe timing of the filings seems suspicious, given that an unofficial SixM had just announced a beta test. Participants can open their own role-playing servers accommodating up to 512 users. Through Lua scripts, players can tweak gameplay in endless ways or create unique missions .\nOther multiplayer initiatives are in the works as potential alternatives to GTA 6 Online . Take-Two has pursued DMCA takedowns against the PC ports they depend on. Yet releasing a retail Windows build may complicate copyright infringement claims. The trademarks could block any rival bearing the same branding into 2027 and beyond.\nTake-Two bought Cfx.re in 2023, the authors of FiveM and RedM. The NoPixel V role-playing servers are now also accessible in Rockstar’s launcher. The trademarks suggest the companies will assert more control over user-made assets. They reference a marketplace to share game scripts and virtual items like maps , cars , and clothing.\nAccording to a recent Kotaku report , GTA 6 Online could arrive in summer 2027. Until then, legal teams will likely be busy confronting any FiveM or SixM imitators.\nTake-Two SixM UK trademark , Take-Two SixM US trademark , Tex2 X account",
+   "pub": ""
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9rV0Z3ZUY1N0RlMmJleUlHV1pfS1M1REl5SGZqLWkteE81Z0dXZ2kxVDVYWEt6aS1wRDVyY1BZd09FaUpjZU5SeVVSWW14TkpiVExtbzVQcWh0Z2YwaGxJQ0lBVXd6N3lhc3R4V1l6Z016TU5vdTVXRjFFT08tZw?oc=5",
@@ -31,7 +39,7 @@
    "d": "2026-12-25T19:13:32+00:00",
    "lang": "en",
    "t": "GTA 6 Phone Apps: How to Unlock Every One for Jason and Lucia",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWXFmS2I3VU9kbTdpUDFKemVQME5hQzU0NEVkcW5rZzlBN0N2cWpXTElpSUx4OW93ZGF5Y1Jwc3NQbTNYYWFzUG5VV2NqaUtZU1RUMXh5MTllUVdSMy1RcmFHVjFKOGJ0WEZLdUtIc3hkRlFuQ3pTMkk4RXlnbFlrWERORGw?oc=5",
@@ -56,6 +64,18 @@
    "chapeau": "Andy actress Mallory Wu says she doubled for Lucia and Jason, recalled a helicopter stunt setup and played background characters.",
    "txt": "Mallory Wu plays Andy , the friend Jason visits to collect Lucia's clothes early in Grand Theft Auto VI but she reveals that her work on the game went well past that one role. In a podcast interview published December 23, Wu said she also body-doubled for Lucia Caminos and Jason Duval during pickup scenes and reshoots. She added that she played a run of background characters across roughly two years of extra sessions.\nWu explained that Rockstar Games ran two separate stages. Manni L. Perez usually shot on one of them with Dylan Rourke and the pickup scenes that were not big acting moments for the leads went to doubles. Wu said she often worked those days with two performers she named only as Mickey and Henry. When Rockstar brought in actors who could not make the original shoot day, the crew marked out the floor with the exact footsteps from the first take and the doubles had to match every step.\nWu credited a director she named as Mia with the idea. After a long day in a room with Perez, Mia noticed the two moved alike and asked Wu whether she wanted to double for her. One of those days stood out. \"They were like, so today you are swinging from a ball of cocaine that's hanging out of a helicopter and you have a rifle on your back,\" Wu recalled in the full interview on YouTube , adding that she asked whether she could have breakfast first.\nWu's first day on GTA VI paired her with Perez for eight hours. The crew built the skeleton of a car on the mocap stage, with Wu in the front seat and Perez in the back, for the getaway sequence that matches Andy's ride out of Key Lento in Home Sweet Home . Perez had already spent two years on the game by then. Wu recorded Andy's ambient reactions separately in a vocal booth. If Jason lingers too long at Manatee's Rest when he picks up the clothes, Andy has about 25 different responses, according to Wu.\nShe saved her biggest praise for Andy's own questline, which she called the Cellerica mission. Wu said she learned online it was almost cut because it was \"a little silly,\" and she called it outlandish and unlike her. The questline runs from the deliveries in Climbing the Cellerichain and Peach to the finale in Puff Puff Pass .\nThe background roles are a list of their own. Wu said she plays a stripper trying to distract a rapper, a hard-nosed male executive at a record company, a guest drinking champagne on a yacht and a woman who throws an air conditioner off an overpass with her boyfriend. She said the overpass shot made it into Grand Theft Auto VI: An Extended Look and was the first glimpse she ever saw of her own acting in the game.\nWu also walked through how long the secret lasted. She said Rockstar hired her in 2020 and she kept the role to herself for six years. Her auditions used stock sides and code names. She thought she was booking a commercial until she reached the Long Island studio and saw the posters on the walls. Later she sat through a four-hour facial capture session in a rig she described as a bubble with about 400 cameras.\nAbout a month before launch, she said, performers got an email reminding them of their NDAs \"because someone broke it.\" She does not know who it was. Her account lines up with how long Rockstar spent recording lines for the game and with J. Eddie Martinez, who kept his Andrés de León role from his son for about five years .\nZoom image: Mallory Wu sits across from two podcast hosts on a brick-walled set while discussing her roles in GTA 6, including body-doubling for Lucia. Wu described doubling, NPC roles and six years of secrecy in a 54-minute interview. Wu also said she once worked with an older man, around 50, on what he told her was his first motion capture job ever. He asked her how the helmet worked. On the way out, the crew talked about coming to see his show. It was The Lion King , he played Scar and he called himself a Broadway actor. She never said his name.\nOur own check of the credits points in one direction. Of the two dozen Broadway Scars, standbys and understudies we searched for, only one appears anywhere in Rockstar's GTA VI credits: Michael Hollick, credited in the main cast as The Hitman, the role that brings Niko Bellic back . Broadway records list Hollick as Scar's standby from 2017 to April 2023 and as Scar himself from April to June 2023 and once again from April to July 2025. He was born in 1973, which put him right around 50 when Wu could have met him, but Hollick performed the motion capture as well as the voice for Ni",
    "pub": "2026-12-25T19:07:32.52+00:00"
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMifkFVX3lxTE56RVUtY0dVNFBXMWpQa3NJd1h5dkVKMkpPR3lKcGU3R2pnNW5XVEZrS2FhcHZHaTJYSUpXSDR6SlRLYll1T2ZsRHVLVEVta0dXeDhabGZwTlI4TXNOQUw3QjJvNDJwRTFpeDNPZjVnMFdLVno0eUlPQWY2QV9idw?oc=5",
+   "s": "Yahoo Tech",
+   "d": "2026-12-25T19:00:00+00:00",
+   "lang": "en",
+   "t": "Your GTA 6 Ultimate Edition Guide: First Chapter Bonuses Revealed!",
+   "u": "https://tech.yahoo.com/videos/gta-6-ultimate-edition-guide-190000090.html",
+   "img": "https://s.yimg.com/lo/mysterio/api/2602a6e526c4815e9cec23d1a7351add1544f86c765d8d0703a0a2bd226b5cb6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpc_gamer_708%2F90c608604923e773d4be275f5fcb7ce6.jpg",
+   "chapeau": "Maximize your GTA 6 Ultimate Edition experience from the start! Discover all the early-game exclusives, from custom cars and tattoos to special activities, and plan your progression.",
+   "txt": "Maximize your GTA 6 Ultimate Edition experience from the start! Discover all the early-game exclusives, from custom cars and tattoos to special activities, and plan your progression.",
+   "pub": ""
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPX2otOGFmQndkcjA4X2p6UEZVZFJpMVJpNHg2eXFwUE4xaC1RYXBNU3dvZnlaZ2VXbmU0ODAxbmoyak94VUNqWHFOQ0gyN1lRYzVKY0VwR1h6U2lGS3VYN3d0YV84d1daY2VwWDlsd09WRmpZbGJjVWRBQ2xXNzJjUDBCRFFMMHNMb2NfS0tDQVdxdXIzUHBORk1FVWRpbHRQbDJ5UHl4dXNkYjBmbEZJMXRMaVU4S1dNQXNCaS1mTE1YNUpUaGFSQThRSnB6a1BiaVZlUUNsLWVQN0JWaXVoZVB0bzUwc3NFcGlMdFVyeWIzQmFQWGJ5SjdoTElwOXg4RkhnZ1dPbUF0S1BMRWFZSzBZbWNWejlIc2lYQmVYQXRyQW1jVGVyT0tuQQ?oc=5",
@@ -92,6 +112,18 @@
    "chapeau": "Explore a world with KPop Demon Hunters vibes in an exciting new open-world RPG set to launch in January 2027.",
    "txt": "By Angharad Redden Published Dec 25, 2026, 1:00 PM EST Known as 'Cyberpunk 2077's' biggest fan, Angharad is a Welsh games writer who thrives in anything related to digital storytelling. If a video game explores the intricacies and horrors of womanhood, she is there. Thanks to previous work at GAMINGbible, GameByte, The Loadout, Game Luster, Angharad has built a strong understanding of both the digital world and what fans want from it and is eager to share her thoughts and expertise with readers. Sign in to your ScreenRant account It may have been over a year since KPop Demon Hunters was added to Netflix , but it is safe to say that the animated musical has become something of a cultural phenomenon. Going on to receive multiple accolades, record-breaking numbers, card games , and collaborations with other hit games , we have not even got started on the sequel which is currently in development.\nWith both children and adults falling in love with its colorful art style, stunning vocals and performances, and songs that are a bit too catchy, KPop Demon Hunters tells the story of a K-Pop girl group who lead double lives as demon hunters. However, they soon find their loyalties tested when they face off against a rival boy band, who just so happen to be demons.\nAlthough an official KPop Demon Hunters video game has not yet been released, one upcoming urban open-world RPG definitely gives off the same vibes, especially if you just so happened to mix it with the likes of Grand Theft Auto VI .\nDeveloped by Naked Rain Studio and set to launch on 15 January 2027, ANANTA is a stunning action-adventure RPG where you will take on the role of a variety of characters and \"explore everything from bustling business districts and hidden alleyways, to quiet tea towns and buzzing old streets.\"\nAs you assemble your team, you will meet a diverse bunch of characters and forge connections as you join up to face the threats lurking in the shadows.\nThe moment you set foot in Nova City, you start making a name for yourself.\nIt's time to build your reputation, and save the world while you're at it.\nFeaturing exhilarating martial arts-inspired combat, two cities to explore, and activities to take part in 24/7, boredom is not an option in ANANTA. By streaming your every move, how you spend each day is entirely up to you, whether that means heading to a club at 3am or taking to the streets to embark on some races.\nCharacters walking down a beach in Ananta. By inhabiting a bunch of diverse characters, you will be able to step into the shoes of any role: NCCA officer, genius hacker, or gang leader. However, with unlimited exploration, you are guaranteed to run into some oddballs, as you travel by car, bike, boat, or plane. As the official Steam description reads, \"If you can see it, you can go there. So, where to next?\"\nWith neon-soaked streets, toppling skyscrapers, and vast oceans to explore, the world is your oyster, and when ANANTA launches in just a few weeks, you will soon find yourself devoid of any free time in this KPop Demon Hunters/GTA VI -style open-world RPG.\n287 8.8 /10 9 /10 KPop Demon Hunters 10 stars 9 stars 8 stars 7 stars 6 stars 5 stars 4 stars 3 stars 2 stars 1 star Like Follow Followed PG Animation Fantasy Action Comedy Music Family Release Date June 20, 2025 Runtime 96 minutes Director Chris Appelhans, Maggie Kang Writers Hannah McMechan, Chris Appelhans, Maggie Kang, Danya Jimenez Producers Michelle Wong 8 Images Close Cast See All Arden Cho Rumi (voice) May Hong Mira (voice)",
    "pub": "2026-12-25T18:00:18Z"
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1vVGM2VG9lcURHNVA0Z3VWdnA0WF9iVjNWendONXVaWGpKbjlOQUtMdkIwVmVhNE00emUxc29MNXBfXzh0MXdhcG81YmRpczIwYktSOWNnUmdLVlNCRjRXZTZyeHl5ekJDRjY5UnljZFR0aThqYmpZcHJR?oc=5",
+   "s": "Yahoo Tech",
+   "d": "2026-12-25T18:00:00+00:00",
+   "lang": "en",
+   "t": "GTA 6's Combat Looks Like A Blast",
+   "u": "https://tech.yahoo.com/videos/gta-6s-combat-looks-blast-180000816.html",
+   "img": "https://s.yimg.com/lo/mysterio/api/0c5bf8818a65581c198dd17b6c662e212338eda7916644c7abf49c0e35ccc14a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgamesradar_vertical_videos_172%2F3d85511a587f51c12195874c24a02e58.jpg",
+   "chapeau": "This compilation of gameplay footage showcases the intense and dynamic combat expected in Grand Theft Auto 6. From high-speed car shootouts to chaotic heists and brutal melee takedowns, the action looks more realistic and thrilling than ever.",
+   "txt": "This compilation of gameplay footage showcases the intense and dynamic combat expected in Grand Theft Auto 6. From high-speed car shootouts to chaotic heists and brutal melee takedowns, the action looks more realistic and thrilling than ever.",
+   "pub": ""
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KVHJtLUgtbG4tNTdVV1J1SC1DTFByajJVelVMbExUU3U0QUI5V3RnbElMSTF3RDlTMGliVE9hTEhyQVR4eENmQ05jdWFITERsU2E0VGFkSmJKU0RpOFd6RXZaWi1JZWlwTFJCRzFFWjg?oc=5",
@@ -147,7 +179,11 @@
    "d": "2026-12-25T16:12:00+00:00",
    "lang": "en",
    "t": "The inflatable races and playing GTA 6 at work | Good Day Holiday Show",
-   "erreur": "429 : passage suivant"
+   "u": "https://www.cbsnews.com/gooddaysacramento/video/the-inflatable-races-and-playing-gta-6-at-work-good-day-holiday-show/",
+   "img": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/25/20a87be2-53d6-4888-b6e7-30f5eac5ce23/thumbnail/1200x630/d377ff6914df722d80ceda0a29ba6ca8/dda0ed02023a7e61a2eeb1c4ffacee47-6.jpg",
+   "chapeau": "We",
+   "txt": "",
+   "pub": ""
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNd0FZX1UyazVlbkpfRlJrd2RmYkd2QndfcXJvVi1ES3VZSnkwNjVKYVk4X2o0ZkdRZHFRTGpvNHFJM2Q3V0FCME5tZ0pzUUNVdGpISURiVFJMZmNqQ0dRSHVaSlNrRGg2SV8yOGJLYkZMM3VUbERNd3VvNkNNU3VJdjZabl9tbGU3RG9zLXNjUk9JZW9Wem41RmxmWjVJUkR0WWtFWTRhU0k2a0NxUU42d0l3VlpiTjlnNDdMV3dzVUU0Ny13S2tvMjJWVVNBUDRRZEE?oc=5",
@@ -198,18 +234,6 @@
    "pub": "2026-12-25T16:00:07+01:00"
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPT0Q5bTdSazlMRWs0VnNiY19yamlGUVU5bTZwakhxdTV0YmRROVZsR1ZGOE1qX1N1YVJKQUNwYV8wU3JtYVRJdGZfdXR0X3M4ckpWakg0bVFZbmlIcm9uZmtiVXZxZ2I0dFh6UGR4M2JxMEo2Z25PTldwbnN2ZktVT2IxSE4tWDFleGVQNnZIVHZjT2lqVkMxamR3?oc=5",
-   "s": "80 Level",
-   "d": "2026-12-25T15:00:00+00:00",
-   "lang": "en",
-   "t": "Game Industry 2026: GTA 6, BioWare's Closure & Sony's Digital Shift",
-   "u": "https://80.lv/articles/2026-gaming-industry-recap-gta-6-bioware-s-closure-sony-s-digital-shift",
-   "img": "https://cdn.80.lv/api/upload/meta/51577/images/6b295dee4f63d/contain_1200x630.jpg",
-   "chapeau": "Let's revisit this year's biggest events in games and tech, from GTA 6's record launch to EA's $55 billion sale, BioWare's closure, and Sony's farewell to discs.",
-   "txt": "Let's revisit this year's biggest events in games and tech, from GTA 6's record launch to EA's $55 billion sale, BioWare's closure, and Sony's farewell to discs.\nAs 2026 comes to an end, let's look back at what happened in the gaming and tech industries this year: from the release of Rockstar's GTA 6 and EA's acquisition to PlayStation's farewell to physical discs, Xbox's restructuring, and the shake-up in NVIDIA's leadership.\nGrand Theft Auto 6 was released 13 years after GTA 5, making headlines, prompting people to take days off , and officially becoming Game of the Year at The Game Awards 2026.\nThe open-world action-adventure from Rockstar Games also became the biggest PlayStation launch and the largest entertainment launch across all industries , surpassing Avengers: Endgame.\nIn July, Sony announced that it would stop producing physical discs for new games on its consoles starting in January 2028. Games released before that date will still be available on disc.\nThe decision raised concerns about game preservation . The Video Game History Foundation said that museums and archives lack legal tools to preserve digital-only games. Players also started a petition titled \" Don't Kill the Disc: Tell Sony to Keep Physical PlayStation Games .\" Sony later issued an official statement saying it would stay the course.\nAs part of a major restructuring, Xbox let go of 3,200 workers and moved four studios out of its management: Double Fine, Compulsion Games, Ninja Theory, and Undead Labs.\nCompulsion Games, Double Fine, and Undead Labs have become independent studios, while Ninja Theory reportedly faced closure. Lyon-based Arkane faced a different situation: French labor law required a search for a potential buyer before the studio could be shut down, and, reportedly , Microsoft is now close to selling it to an undisclosed buyer.\nThe company's franchises also experienced changes. Halo development moved to Activision, and Xbox laid off 268 more employees across Halo Studios, other first-party studios, and management. Bethesda now includes Obsidian, which will continue working on its current projects, including Grounded, as well as the new Fallout project being developed in collaboration with Bethesda Game Studios. King took over Microsoft Casual Games, while Playground and Turn 10 merged into a single studio focused on the Forza and Fable franchises.\nElectronic Arts, the company behind The Sims and Battlefield, was acquired by Saudi Arabia's Public Investment Fund (PIF), Silver Lake, and Affinity Partners. The deal is valued at $55 billion.\nEA then reportedly laid off 400 workers, including 50 from BioWare, the studio behind Mass Effect, Dragon Age, and the original Baldur's Gate games. The studio was permanently closed. The company will focus on Battlefield, Apex, Marvel's Iron Man, the next Star Wars Jedi game, FC, The Sims, and skate.\nIn December, news about further changes appeared: Electronic Arts will merge with Saudi-owned Savvy Games Group to form Savvy Entertainment, a new company owned by Saudi Arabia's PIF. The company will unite EA and Savvy's portfolios, including Scopely and ESL FACEIT Group.\nAs mentioned above, BioWare has been shut down . The Canadian studio is known for Mass Effect, Dragon Age, Baldur's Gate, Neverwinter Nights, Star Wars: Knights of the Old Republic, and other popular titles.\nBioWare's closure drew a strong reaction, including a petition calling on the Canadian government to provide BioWare with the capital needed to secure its independence and intellectual property. The petition gathered over 2,700 signatures in two days, enough to go to Parliament.\nBioWare co-founder Trent Oster recently said he was exploring options to secure the rights to Mass Effect and Dragon Age. However, a ccording to Oster, fellow co-founder Greg Zeschuk, and an industry analyst, doing so would cost $200 million or more .\nThe last months of 2026 were also marked by a shake-up in NVIDIA's top management. In November, the company's board opened an independent investigation following reports that CEO Jensen Huang had allegedly become the target of a foreign intelligence effort . Huang reportedly admitted to having a close relationship with an alleged Chinese spy. The company then announced a new interim CEO as Huang resigned , but he later returned to his post . After his reinstatement, NVIDIA cut Huang's salary to $1 .\nThe new year promises plenty of upcoming releases to look forward to. We'll learn who wins at the Oscars",
-   "pub": "2026-12-25T15:00:00+00:00"
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1hcVhfTGpEM3lHbzMzNm1KWHdTWE5zcVc4c0poWE5oNW03S3M1bGdaZTN3OHdOYlNjTFpzd19tOXZMbkt4ZGdCZE5EMjc0TDJOLU5UbmNHdmh2WUtlX2c?oc=5",
    "s": "pro-gamer.fr",
    "d": "2026-12-25T14:48:48+00:00",
@@ -234,20 +258,12 @@
    "pub": "2026-12-25T14:30:17+00:00"
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcW5LZEVDNGVndVBGT2UwZ1BUdTZEQkVRcGFhUUthcTZ5cGRKcDVOMU95dHh0R1ZDdzBxWlNkamQ1aExlMVR2TklxVUFuWDVHOWtwRnQ2dHo1WF90djJNcDducENlVExiRmxYamhHc3N2ZWE4a0stYmdRbnFTQVh5ckhrTXdTSl9UWmRQNTdodjNwaEx0eVl2OUdkaW9kUGtOOTdkdkhNRkk3V0ZSNHI0RXZhQ3c?oc=5",
-   "s": "ComicBook.com",
-   "d": "2026-12-25T14:30:00+00:00",
-   "lang": "en",
-   "t": "Every Missable Mission & Reward in GTA 6 Chapter 1 New Players Need to Get Now",
-   "erreur": "429 : passage suivant"
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWlV6dTgwdTVSNmpMMXJ0NjlKb1JTVFpuU09CblNQbXZCQkhSY0dYR0tkVk1VV3RrR1NFeEtTSnU5bVlJcHcyUDc0ekdFSXhzZnlvZE9uWVVyVi1LMlJBSnY3VG43aWVvYUNaUkpkSnVscGtWeUFzcnppdnh6T3hleUlZaUEtaHBrcDZtd0YtOEloV1E?oc=5",
    "s": "EGW.News",
    "d": "2026-12-25T14:16:47+00:00",
    "lang": "fr",
    "t": "GTA 6 pourrait devenir le dernier jeu à être créé à 90 % par des humains",
-   "erreur": "HTTP Error 429: Too Many Requests"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMkhoTVI2X29VcFNvb29CaTdLWlYyMkJ2VllPd1BvYmxRTnJrNDRYY1dsMndlaHY1eHgyRGRKeWVMOFliX2IxcUNjN2RWbTZ3SURDV0gwMjZaMWsyUm1fUlZrckFPUXo2VGVLWmUzYTctZ2NpR3FGNjg0Q25OOXZZNXFaTWlyQVFXUlpsSE1ha2RJZUdzWVZiZDB3d2NHeWNWcU1yRnNQRFcxX3JYSEdoQkFRYUxUSzRGRzdxd0ZKMFpWVHNvdkg3Y2R5c25uR1FJcUp0My13?oc=5",
@@ -292,7 +308,7 @@
    "d": "2026-12-25T12:40:46+00:00",
    "lang": "fr",
    "t": "Manni L. Perez revient dans le rôle de Lucia dans un nouveau clip de GTA 6 avec Travis Scott",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObGpRc0ZDV0M3cy1Gc3Q5aVZkUlkzV0lUb1h1dVNPS2xNZjlUcHlRN2ZOUTlfb185S2ZMVGgwNHlmYmJVVGxLaHctY3lGV3hqRWc4ZEV1emtQLUNJTC1IWF9LaDRyQXVLM09WTmJhX01hSGJhdHVwMDU2ZUlvbjRuc2t2TUQ3MDA3bFE2VkNmbHlMUQ?oc=5",
@@ -336,7 +352,7 @@
    "d": "2026-12-25T09:27:07+00:00",
    "lang": "fr",
    "t": "Bloqué dans GTA 6 ? Tous nos guides, astuces et secrets réunis au même endroit",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oTmR1VFF6VGxKa3ZkVDBBZXVXVWVYZE90ZWdCa0xwcUhrVjQ5UGt5VjMzcEZ0dkRCa2txR0wzQ2tHTE5admtLZ21nWnpsUlVwSE8wdGpjSjRpYURVY2s3RU9tb0lTVlNQQzlXN1F1MA?oc=5",
@@ -422,7 +438,11 @@
    "d": "2026-12-23T13:01:11+00:00",
    "lang": "en",
    "t": "GTA 6 Leaked Story Expansion Sounds Too Good To Be True",
-   "erreur": "429 : passage suivant",
+   "u": "https://www.imdb.com/news/ni66165264/?ref_",
+   "img": "",
+   "chapeau": "",
+   "txt": "",
+   "pub": "",
    "cyberleek": true
   },
   {
@@ -496,7 +516,7 @@
    "d": "2026-12-23T02:13:00+00:00",
    "lang": "en",
    "t": "Is Liberty City coming to GTA 6? Rockstar hasn't said, but players found a hidden district",
-   "erreur": "429 : passage suivant",
+   "erreur": "HTTP Error 403: Forbidden",
    "cyberleek": true
   },
   {
@@ -544,7 +564,7 @@
    "d": "2026-12-22T17:35:00+00:00",
    "lang": "en",
    "t": "GTA 6 Online Leak Sparks PS5 And Xbox Crossplay Hype But There's A Catch",
-   "erreur": "429 : passage suivant",
+   "erreur": "HTTP Error 403: Forbidden",
    "cyberleek": true
   },
   {
@@ -561,19 +581,6 @@
    "cyberleek": true
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNFp0ZkNCQ1pndVIwd3JBLUh6VmNYNmYyS3RBVWpIaG1CMVhleHhzR3dKMm1qc0tTbU56dFZfRnBxdDYzTS16cG1mQjRMQjhpalhvdVZQY3VZQ3FqNkRhVTBkMG53R2dXMnVZaUtuVzlpOXJ3SG5vVzhNVXlhSWF5N1M4OGo1Z1N5clMtLTZJcF9KQWRpeWdOYmRHMm9fcjBsYWNMbkp0NzNkM2xzQmI1ZHBRMm1JbWk1bGZsNg?oc=5",
-   "s": "IGN",
-   "d": "2026-12-22T10:53:52+00:00",
-   "lang": "en",
-   "t": "'Even Though the Game Is Finally Here, There's Still So Much Left to Discover' — the GTA 6 Superfans Who Spent Years Piecing Together the Map Now Have a New Mission",
-   "u": "https://www.ign.com/articles/the-gta-6-mapping-project-is-over-but-for-the-people-behind-it-the-work-has-only-just-begun",
-   "img": "https://assets-prd.ignimgs.com/2026/12/22/gtavi-55-1797936668395.jpg?width=1280&format=jpg&auto=webp&quality=80",
-   "chapeau": "Now GTA 6 is out, what will the army of people who worked for years to piece together its map ahead of launch do next? We spoke to them to find out.",
-   "txt": "Back in 2022, a group of dedicated Rockstar fans banded together after rough leaks from an early build of GTA 6 appeared online. For the past four years, the group has been meticulously poring over every official and unofficial snippet, from screenshots to trailers and leaked gameplay, to map out Leonida ahead of the game’s release.\nBy the time the biggest Rockstar breach of all time happened in August 2026 with Cyberleek, the GTA 6 mapping community already had a good picture of what Leonida and Vice City would look like in the game, from the swampy wilds of Grassrivers to the peaks of Mount Kalaga, and the towns peppered across the map: Port Gellhorn, Ambrosia, and the Keys.\nThe only real question marks were the large open areas at the north of the map and what sits at the southwest, which we know now is the military base. Here’s how the GTA 6 mapping project looked ahead of the big 2026 leak, which filled in some of the gaps:\nAs you can see, they got pretty close, even nailing the massive size of the airport attached to Vice City’s waist. On the left of the map, you can see the reference photos, which the mappers used to triangulate portions of the map and orient themselves to draw up an accurate rendition from the bird’s-eye view.\n“We'd compare screenshots and footage from official trailers with other available material, looking for the same buildings, landmarks or other recognizable details from different angles,” Laze, one of the mappers, told IGN.\n“For example, if we spotted a particular building in a trailer and found the same building in another video from a different perspective, we could use those reference points to work out its exact position and even determine where the camera was located. From there, we could reconstruct the surrounding environment, identify roads and gradually place other buildings and locations. We repeated this process across the entire map.”\nMappers also used real maps and photos of locations in Florida that Rockstar replicated in GTA 6, connecting those locations with what had been shown. Rockstar’s worlds aren’t 1:1, but they usually do a good job of condensing down a place, capturing its soul almost in shorthand while retaining what makes it identifiably the place the developers are basing it on.\nSome community members were focused on identifying in-game brands and businesses. Others focused on the geometry of buildings or topography of the map. All discoveries were confirmed and shared with the GTA Wiki to give players as much accurate information as possible before the game’s launch. It’s a staggering amount of work for something that would eventually be revealed officially anyway, but the mappers did it for the love of the game.\n“I've been involved since 2023, and what fascinated me from the beginning was seeing so many people come together and put so much passion into one thing,” Laze said. “You also get to meet so many amazing people along the way and hear all kinds of different ideas and perspectives. I think that's what made the whole thing so special.\n“The project was never just one person or one group doing everything. Different people and groups had their own responsibilities, and a lot of the progress came from sharing information and working together. For example, the visual map itself was created by a group led by Yanis and DuPz0r. They took the research, discoveries and geographical findings gathered by the community and turned them into the actual visual map. My role was to bring it to stateofleonida.net and make it available on the website.\n“Rolux (gtadb.org) also played a major role, particularly in the triangulation process. He maintained his own database containing thousands of mapped locations and markers. We worked very closely together, sharing discoveries and keeping our respective projects in sync. It was never simply a case of one project taking information from the other. We collaborated and contributed to the research together.”\nThe leaks were a vindication of the work because they confirmed a lot of the conclusions the mappers had drawn about Leonida, while also giving them more to work with. The official gameplay trailer in Netflix’s GTA 6 Extended Look built on that even more. Then, when Cyberleek dumped the game’s Xbox source code, the information in that leak gave the mappers elevation data, allowing them to adjust the map heights to accurately represent the game’s topography.\n“Even with all the additional material, we never knew whether we had ac",
-   "pub": "2026-12-22T10:53:51.789Z",
-   "cyberleek": true
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOQkR0WkRiTEZFeTk5ZWR6aFVOY09hQVNfTEV6MkZaUkhNekFIZjdkWjhWUGNaYnA2d3JtSkpfNlRhTzZFZ19wMW55cExmRExrRlFoNG5tQjEtZGlYakpndHBOYjEyZ2lTTkJVQXlnLVVYemd4MTdvYnNIS3dGYUd5Nmk3TTFUWHpMMVVJQ0ZOOFF2LWJ0WWRPclo0dHUwTThJYUJlbE1pZVY2YUptX04xSWNZVDkzWGFaUGNEbWJmR2NFQ2dQUk9XMzh1OUZic2tHVEFNRExWTXZMdzZIelRpTEd4MGhtRFFTV2o2aV83bnBLcjkzZUM2TWk0RERiclFMc3F6Q3ZheTR3YnA3NUVsZDByU2RMYk84Y0VBY1FaXzBqdzlCREE?oc=5",
    "s": "La Crème Du Gaming",
    "d": "2026-12-22T10:00:57+00:00",
@@ -584,6 +591,19 @@
    "chapeau": "Treize ans après Skyrim, une fuite signée Jason Schreier relance le débat sur la date de sortie de The Elder Scrolls 6: Sentinel côté Xbox. Que cache vraiment ce calendrier qui s’aligne sur la prochaine console Project Helix ?",
    "txt": "Treize ans après Skyrim, une fuite signée Jason Schreier relance le débat sur la date de sortie de The Elder Scrolls 6: Sentinel côté Xbox. Que cache vraiment ce calendrier qui s’aligne sur la prochaine console Project Helix ?\nDepuis la sortie de Skyrim en 2011, les fans attendent toujours une date pour The Elder Scrolls 6: Sentinel . Aucune annonce officielle n’a filtré, mais une nouvelle fuite solide vient de préciser la fenêtre visée en interne par Xbox .\nProvenant d’un message Discord de Jason Schreier , journaliste chez Bloomberg, cette info converge avec d’autres indiscrétions sur l’état du développement et sur la future console Project Helix . De quoi éclaircir, enfin, le calendrier probable du RPG pour les joueurs qui misent sur l’écosystème Xbox.\nSur Discord, cité par un Redditor, Jason Schreier lâche cette phrase : « lol Xbox wishes TES6 could make 2028 ». Selon lui, 2028 est donc la cible rêvée par Microsoft , mais vue en interne comme un meilleur scénario possible, pas comme un engagement ferme.\nLe même journaliste rappelait déjà en novembre 2026 que la sortie était « more than 2 years away », ce qui pointe vers fin 2028 au plus tôt. De son côté, Jez Corden (Windows Central) parle plutôt d’un horizon 2029, cohérent avec un développement réellement actif depuis 2023 et un cycle AAA d’environ cinq ans.\nCette fenêtre colle parfaitement aux rumeurs autour de Project Helix , la prochaine Xbox que Fortune situe vers les fêtes 2028. Si The Elder Scrolls 6 sort à ce moment, il pourrait servir de titre de lancement ou de vitrine de début de génération, exactement le genre de « system-seller » dont Xbox a besoin.\nPour les joueurs Xbox , cela signifierait un RPG pensé pour un hardware plus musclé : monde plus vaste, chargements plus courts, framerate plus stable, meilleur usage du ray tracing. Ajouté jour un dans le Xbox Game Pass , un tel monstre pèserait lourd sur les abonnements et l’image de la marque.\nReste la question des plateformes. Ni Bethesda Game Studios ni Microsoft n’ont confirmé une sortie sur PS5 ou PS6 . Asha Sharma , patronne de la branche gaming, insiste sur la nécessité de contenus vraiment exclusifs, tout en esquivant soigneusement toute réponse précise sur le cas de The Elder Scrolls 6 .\nCôté développement, Todd Howard affirme que The Elder Scrolls 6: Sentinel est désormais la priorité du studio depuis la sortie de Starfield . Le gros du travail a commencé autour de 2023, avec l’objectif de proposer un immense open world situé à Hammerfell, la région de Lenclume.\nSelon plusieurs rapports, des versions jouables circulent déjà en interne. En août 2026, Asha Sharma a assisté à une longue session, salué les graphismes et la narration, et un fan invité au studio a pu tester le jeu. Le cœur du projet tourne donc, mais tout indique qu’il faudra encore au moins deux ans avant une sortie grand public.",
    "pub": "2026-12-22T10:00:57+00:00",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR2Myc3A0bEJzZ0Yzam5yOG5CNzM4TXhleEZsTWpWc2p0bENPSHJYcURxRldEc05OZkJXQmRzTC1XaFNyRDd6dTFOUWE2UEc4YTBCSTlHSl9zUFhRUzhvWmpZZURjeTBqSkZrSjByUWh0YUNVQWVUUDlQeG54OGg0TTBLM1NGQXlVV0xDSnVaVFgxWElSWWljNW9waDI3a2pWdEZNMV9kY3ZMMEVKRGJWY0pIdnk?oc=5",
+   "s": "Around Prague",
+   "d": "2026-12-22T09:54:41+00:00",
+   "lang": "en",
+   "t": "GTA 6 Online Leak: What We Know About the Crossplay and Gold Bars Claims",
+   "u": "https://aroundprague.cz/en/news/technology/gta-6-online-leak-what-we-know-about-the-crossplay-and-gold-bars-claims",
+   "img": "https://aroundprague.cz/assets/images/resources/72440/cover.jpg",
+   "chapeau": "A Reddit leak claimed GTA 6 Online would add PS5-Xbox crossplay and Gold Bars. Dataminer Tex2 says the files do not show that. Here is what is known.",
+   "txt": "Prague 7° Cloudy Exchange rate EUR 24,47 USD 22,92 Petrol / Diesel 37,64 · 39,63 Kč Popular today at 21:40 News Curious Packers Star Micah Parsons Wears a Grinch Mask to Soldier Field on Christmas today at 21:30 News UK Christmas swim safety: what the RNLI wants you to check before a festive dip today at 21:25 News U.S. Avengers: Doomsday Post-Credits Scene Explained: Russo Says Secret Wars Gets Weird today at 21:05 News World Christchurch Fire: Homes Destroyed and About 600 People Evacuated Over Christmas today at 21:00 News World What the Christmas Day Storms Mean for Sydney and NSW Residents A widely shared GTA 6 Online leak, which claimed PlayStation 5 and Xbox players would be able to team up and that a new premium currency called Gold Bars was coming, is not supported by the game's files, according to Rockstar Games dataminer Tex2. Rockstar has not announced GTA 6 Online or confirmed any of the features in the post.\nComicBook.com reported that the leak began circulating on Dec. 20, when a Reddit user named Roro said multiplayer details had turned up in the Xbox version of GTA 6. Tex2, a longtime Rockstar dataminer who shares findings on GTAForums, then dismissed it. According to Gizbot, Tex2 wrote that there are \"no config files, no Shark Cards, and no gold bars\" in the files.\nGameGPU reported that Tex2 checked the game's archives and found that the Xbox Series X build holds no configuration files for Shark Cards, Gold Bars or the multiplayer modes listed in the post. Tex2 also explained that strings cited as proof of crossplay, including CrossNetworkFriend and MatchmakingService, are part of the standard Xbox Game Development Kit, the toolset studios use to build Xbox games. GameGPU added that such strings appear in most modern games for Microsoft's ecosystem, so they do not show that Rockstar plans particular features.\nGizbot summarized the claims. Roro reportedly found four \"cross-network flags\" hinting at PS5 and Xbox players sharing a session, one of which could limit crossplay to friends. The post also mentioned 12 co-op missions, modes called Sumo, Capture and Zone, a spectator mode, a wagering system, slot machines, a return of Shark Cards and a paid subscription similar to GTA+ available from launch day.\nGameGPU listed further items from the post: 25 Microsoft Xbox Gaming Services, 338 PvP animations, 292 PvE animations and 12 co-op mission configuration files, along with exploit detection, reputation tracking and chat filtering. Gizbot describes the 12 items as co-op missions, while GameGPU calls them configuration files, so reports differ on how the figure was presented in the original post.\nGizbot adds a possible explanation for the Gold Bars claim: Red Dead Online already uses gold as its premium currency, and the original poster later said the name could be a placeholder.\nThe 32-player sessions that fans speculated about may have a similar origin. According to ComicBook.com, Tex2 believes those references are leftovers from Red Dead Redemption 2, not evidence of a planned feature. GameGPU described them as old technical fragments, including an outdated 32-player lobby limit, and said they are the only real traces of multiplayer in the archives.\nFor anyone hoping to play with friends on another console, nothing has changed. Gizbot noted that GTA Online has never supported crossplay, and Rockstar has not said whether GTA 6 Online will. ComicBook.com said crossplay could still happen and that the final game may include extra currencies or subscription options, but this particular leak is not evidence of either. Gizbot added that code in a game's files is not a promise, because features are often dropped or delayed.\nThe subscription talk comes with context. Gizbot pointed out that GTA+ arrived more than eight years after GTA 5 launched, so a paid plan from day one would be a change. That remains a claim from the leak, not a Rockstar announcement. Gizbot also said Rockstar has not announced a PC release date for GTA 6, so it is unclear whether PC players would be part of any crossplay.\nComicBook.com advised readers to treat the latest claims with plenty of skepticism until Rockstar shares more.\nRockstar has not revealed GTA 6 Online, its modes, its economy or a release date. GameGPU said analysts and insiders previously suggested the studio may delay the full launch of GTA 6 Online to summer 2027 or later. Gizbot likewise cited a recent report pointing to no earlier than summer 2027 and stressed that t",
+   "pub": "2026-12-22T10:54:41+01:00",
    "cyberleek": true
   },
   {
@@ -618,7 +638,7 @@
    "d": "2026-12-21T16:07:00+00:00",
    "lang": "fr",
    "t": "Une importante fuite concernant GTA 6 Online s'est avérée fausse.",
-   "erreur": "429 : passage suivant",
+   "erreur": "HTTP Error 403: Forbidden",
    "cyberleek": true
   },
   {
@@ -692,7 +712,7 @@
    "d": "2026-12-20T20:24:31+00:00",
    "lang": "fr",
    "t": "Une nouvelle fuite révèle des détails sur GTA 6 Online: cross-play, Gold Bars, gameplay et plus encore",
-   "erreur": "429 : passage suivant",
+   "erreur": "HTTP Error 403: Forbidden",
    "cyberleek": true
   },
   {
@@ -735,25 +755,12 @@
    "cyberleek": true
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYXJhY2ZvZ0g3YkUwMFpkYkxaaFBvZThrc1VOczJ5ZU00LWJqUmpiWmdpeXRyTlpkOEx4M213aFRVZENFT2RUUUx2azB5SlIyXzU0ekQ4aTM5a0trRkJuUEhuV1R4dHhJWlF2R3N4LVN2a0l4bU9nX2pzSDVsS21fY29YcE5kdDVuRFRZVkgtaWtKSFBMR1F5azlR?oc=5",
-   "s": "Notebookcheck",
-   "d": "2026-12-13T08:00:00+00:00",
-   "lang": "en",
-   "t": "Fans finish GTA 6 on PC using a leaked Xbox build",
-   "u": "https://www.notebookcheck.net/Fans-finish-GTA-6-on-PC-using-a-leaked-Xbox-build.1477038.0.html",
-   "img": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/GTA6PCBannerNewest80.jpg",
-   "chapeau": "A PC gamer reports completing the full GTA 6 story on an unofficial port. The run used an Nvidia GeForce RTX 5060, an AMD Ryzen 5 8400F and 32GB of DDR5 memory, and held 25 to 40 fps with frame generation turned on.",
-   "txt": "An unofficial GTA 6 PC port has carried a player through the game's full single-player campaign, less than a month after Rockstar Games released the title on PlayStation 5 and Xbox Series X|S on 19 November. The player shared the milestone on Reddit , while Rockstar has yet to announce a Windows version of the game.\nThe run took place on a mid-range desktop with an Nvidia GeForce RTX 5060, an AMD Ryzen 5 8400F, and 32GB of DDR5 RAM, holding between 25 and 40fps with frame generation switched on. The player used the LarpCity build for most of the campaign and switched to the newer Vodka build at the 84% mark, a build that runs more smoothly on mid-range PCs and imports save files from earlier builds.\nThe ports run code from a leaked Xbox Series X|S build that a leaker known as CyberLeek released in late November, which community developers have recompiled for Windows. Players still report stuttering, frame rate drops and shadow artifacts, and handhelds such as the Asus ROG Ally X hover around 20 fps.\nTake-Two Interactive, Rockstar's parent company, has filed copyright notices that removed 3,007 GitHub repositories on 24 November and about 7,800 more on 1 December. Developers have continued the work under new project names.\nRockstar has not announced an official PC release date. A GamesBeat report from October, citing four unnamed industry sources, claimed the studio is targeting the first quarter of 2027, a window Rockstar has not confirmed.",
-   "pub": "",
-   "cyberleek": true
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hVjhGUE5zYm5GM1B4WHZvd3lLMFhKTE5fcGphVF9ISU5keFkxRk5HcTBXUHV5ZTctd2hjbHphc3JFbnNORVZ4RzlYQnhla2dNWURpN3ZFR2Q0cmVyenNSbUg5OXhfM01URmlldg?oc=5",
    "s": "Bitsight",
    "d": "2026-12-10T08:00:00+00:00",
    "lang": "en",
    "t": "Grand Theft Torrent: First Days of the GTA 6 Leak",
-   "erreur": "429 : passage suivant",
+   "erreur": "HTTP Error 403: Forbidden",
    "cyberleek": true
   },
   {
@@ -762,7 +769,7 @@
    "d": "2026-12-10T08:00:00+00:00",
    "lang": "en",
    "t": "GTA VI Release Sparks a New Wave of Malware",
-   "erreur": "429 : passage suivant",
+   "erreur": "HTTP Error 403: Forbidden",
    "cyberleek": true
   },
   {
@@ -797,7 +804,7 @@
    "d": "2026-11-26T00:31:15+00:00",
    "lang": "fr",
    "t": "Cours des futures CyberLeek | Perpétuel CYBERLEEK : cours, OI et financement",
-   "erreur": "429 : passage suivant",
+   "erreur": "The read operation timed out",
    "cyberleek": true
   },
   {
@@ -805,8 +812,21 @@
    "s": "La Crème Du Gaming",
    "d": "2026-11-25T08:00:00+00:00",
    "lang": "fr",
-   "t": "Quelques heures après la dernière fuite de Cyberleek, les moddeurs ont déjà réussi à lancer GTA 6 sur PC et les progrès s'enchaînent",
-   "erreur": "429 : passage suivant",
+   "t": "Quelques heures après la dernière fuite de Cyberleek, les moddeurs ont déjà réussi à lancer GTA 6 sur PC et les progrès s",
+   "u": "https://www.lacremedugaming.fr/jeux/gta/gta-6/quelques-heures-apres-la-derniere-fuite-de-cyberleek-les-moddeurs-ont-deja-reussi-a-lancer-gta-6-sur-pc-et-les-progres-senchainent-235766.html",
+   "img": "https://sf.lacremedugaming.fr/wp-content/uploads/creme-gaming/2026/11/quelques-heures-apres-la-derniere-fuite-de-cyberleek-les-moddeurs-ont-deja-reussi-a-lancer-gta-6-sur-pc-et-les-progres-senchainent-1200x660.png",
+   "chapeau": "Quelques heures après la dernière fuite de Cyberleek, des moddeurs font déjà booter GTA 6 sur PC, écran titre et menus à l’appui. Mais derrière ces exploits spectaculaires, que vaut vraiment ce fameux « GTA 6 jouable sur PC » qui affole les réseaux ?",
+   "txt": "Quelques heures après la dernière fuite de Cyberleek, des moddeurs font déjà booter GTA 6 sur PC, écran titre et menus à l’appui. Mais derrière ces exploits spectaculaires, que vaut vraiment ce fameux « GTA 6 jouable sur PC » qui affole les réseaux ?\nQuelques heures après la mise en ligne du fichier exécutable Xbox de GTA 6 par le hacker Cyberleek , des moddeurs sont déjà parvenus à lancer le jeu sur PC. Sur certaines configurations, le logo de Rockstar Games apparaît, l’écran titre se charge, puis la séquence de configuration initiale défile comme sur console avant de planter. Pour un titre officiellement limité à la PS5 et à la Xbox Series, la vitesse des progrès surprend même les habitués de la scène modding.\nTout est parti de la fuite d’une build Xbox Series d’environ 209 Go, publiée le 19 novembre, mais inutilisable sur PC sans son exécutable. D’après Notebookcheck, ce dernier a été ajouté quelques jours plus tard, déclenchant une véritable course contre la montre pour faire booter GTA 6 nativement sous Windows. Où en est vraiment ce portage non officiel, et faut-il déjà croire aux vidéos de « GTA 6 jouable sur PC » qui envahissent les réseaux ?\nLa clé, c’est que la version Xbox Series de GTA 6 repose sur une architecture processeur x86-64, la même famille que la majorité des PC de jeu. Les kits de développement Xbox utilisent des API proches de DirectX 12, ce qui réduit la distance technique à parcourir pour Windows. Plutôt que d’émuler entièrement la console, les moddeurs peuvent réécrire une partie des appels système et traduire les shaders pour qu’ils soient acceptés par un GPU PC.\nRésultat : alors qu’au départ le jeu se contentait de lancer l’exécutable avant de crasher immédiatement, Notebookcheck rapporte qu’il passe désormais l’écran de boot et tout l’outil de configuration initiale. Certaines équipes affirment même atteindre la cinématique d’intro autour de 30 à 40 images par seconde, mais aucun monde ouvert jouable et stable n’a été montré de façon crédible.\nUn moddeur mentionne déjà environ 770 Go occupés sur SSD après décompression du dump Xbox et recompilation de plus de 26 000 shaders, ce qui donne une idée du chantier. À ce stade, l’expérience se limite à faire démarrer l’exécutable Xbox, afficher les menus et observer où le jeu plante pour corriger les appels manquants. Aucun installateur simple ni lanceur Windows « prêt à cliquer » n’existe pour le grand public.\nParallèlement, d’autres bidouilles ont consisté à faire tourner GTA 6 via une PS5 en streaming local sur PC, puis à injecter le DLSS 5 de Nvidia . Le DLSS est une technique qui rend le jeu dans une résolution plus basse puis reconstruit une image plus nette, ce qui permet de débloquer le frame rate au‑delà de 30 fps et d’améliorer la fluidité. Mais là encore, on reste dans le domaine de la démonstration technique, pas d’un port PC natif et distribué.\nNotebookcheck estime qu’au rythme actuel, une build PC non officielle pourrait apparaître sur des sites de piratage dans les jours à venir. Cela ne signifie pas pour autant une version stable : la plupart de ces « GTA 6 PC full version » ont toutes les chances d’être des malwares déguisés , capables de voler mots de passe, comptes de jeu ou cryptomonnaies. Juridiquement, télécharger et exécuter ces fichiers reste de toute façon illégal.\nOfficiellement, Rockstar Games et Take-Two Interactive n’ont annoncé aucun port PC de GTA 6 . La seule façon légale d’y jouer sur ordinateur reste le Remote Play ou le cloud depuis sa propre console. Dans le même temps, l’auteur de la fuite se justifie : selon Notebookcheck, Cyberleek affirme « se battre contre les fonctionnalités verrouillées derrière des paywalls et les 20 dollars facturés en plus pour l’Ultimate Edition », tout en utilisant un memecoin $CYBERLEEK pour financer son projet, sans le rendre obligatoire pour accéder aux fichiers. Rockstar chercherait activement à l’identifier par des moyens juridiques, pour l’instant sans succès.\nAu final, oui, GTA 6 boote déjà sur certains PC de moddeurs, ce qui est un signal fort sur la proximité technique entre Xbox Series et Windows. Mais non, il n’existe toujours pas de « GTA 6 jouable sur PC » accessible, fiable et sûr pour le joueur lambda. Pour l’instant, le feuilleton profite surtout aux passionnés de reverse engineering et aux cybercriminels à l’affût des plus impatients.",
+   "pub": "2026-11-25T06:30:00+00:00",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOelRpczB4VzBqM1A3TVFMTXVIVzI2YjlDeWFxN29tS0VLSUI2aTRST1h0UTlsbXIxUzZLMGFoV0Jia0VvSHNFaEJ1Wk5hbmJ0MDBfMEVQYXBGamtUNkNJVUwtRXp6cDFoYzl1UGhIcXpWOGNWeVp3Zkt1bWZ2TEZFbXFmNmZYOEhhY0VEX3RhOTN2cEZP?oc=5",
+   "s": "Journal du Geek",
+   "d": "2026-11-25T08:00:00+00:00",
+   "lang": "fr",
+   "t": "GTA 6 sur PC : la version pirate baisse les voiles",
+   "erreur": "HTTP Error 403: Forbidden",
    "cyberleek": true
   }
  ]
