@@ -1,6 +1,14 @@
 {
- "maj": "2026-12-26T06:36:15+00:00",
+ "maj": "2026-12-26T06:56:31+00:00",
  "articles": [
+  {
+   "gn": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWmJhRDU3YUV1c1l1M28zOXo3cHZLUXFNWkdVc0pqU291ZE00eUNjU2VxcXZuQTBkSkxySG95eVRtdmppR29remdFOVNTMVpqWndiZzgzcjFYNlZCdFU1N2YwbmVUZWVWZDJUU3hZMF9xNnR5OGNudFBldWcxSUVPc3BJS0FSQ05TWW1QTFdDNTFxSXM3UDA0UjBWajFuZnM0ZzR0dE5aWC1fUGVJb05KZ3ZYbDdubUU3dlBOdDFWZU5hRjNtR0NsV29YVlc0NVBjOE1lc1FMZUJqRXFtazRTUw?oc=5",
+   "s": "TheSiteOueb",
+   "d": "2026-12-26T06:27:48+00:00",
+   "lang": "fr",
+   "t": "GTA 6 : pourquoi l’histoire des cinq chapitres supplémentaires gratuits ne tient pas la route",
+   "erreur": "HTTP Error 429: Too Many Requests"
+  },
   {
    "gn": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWHliNE5PYjRNUFp1aHlaWWpVVGNfbkZIdHBMLXFBSnB2clVhY194cVp4MmpZeDAtejRCN0xTNU9mVkZBM2ZTaHRJMjhCSEFoaW1sUlgzNW9MczR1WVdPYlo0Rl9ISDZIQi1Cd1hrQUdZb0pPa05aMHNTXzdDRGM0NFlBY216LUpDY0FxUEk1MXBET1o2Tk41MjdFNWtrcnNXczJOQWJNUlpxRlNaNVo1MGNONi0wQm93My0xc19qRHZQbi1uU0UtRkVRX0M4c2RPeVpj?oc=5",
    "s": "GameGPU",
@@ -47,7 +55,7 @@
    "d": "2026-12-26T03:46:20+00:00",
    "lang": "fr",
    "t": "Un portage non officiel de GTA VI réalisé par le développeur CNF offre 90 FPS sur une GeForce RTX 5090 sans chute d'images.",
-   "erreur": "HTTP Error 429: Too Many Requests"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaDRpZnRSdUNGcVhHVVp0X1BXTXhEV0o2MGpBbWdSYkFRNmJvdDN2WjlGUVB4aHJfQ0I2VXFFanItNy1EZWRQcXFMWGhONEE3N2VMNEdiNldES3phc21QamFlXzlObXlrQmdPSDBzT1ZnUGxhRHI4VmZwQnpuckl2OHJiTUpHOEZaOGJKcms4dWJCTGRGSUc5WDRudlBwSkZSaEYyVGg0YjdpWlpEN0d0T0FjSElCYU50Nkc5a1c4RHJ3VmhfMmdjN0piMWhpakE?oc=5",
@@ -92,18 +100,6 @@
    "lang": "en",
    "t": "GTA 6 Mod Loads the Los Santos Map From GTA 5",
    "erreur": "429 : passage suivant"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSlIzNFE2dFN5bDhOS0xGTmFYQm1OS2xyRl9HYnpkVUM1bjRRU1BqeEV6X2sxb1dSMU1jR2VjWDJDTm43TnJRcFdJUVh1cXM4RUo3OE5KR3JWUzg4eVRUNWZ4WW1wck9kSE85eXNoWXUxaHVyN2FzdmlmTjdrT1pCSUlYSFjSAYoBQVVfeXFMTmNkQVlWWExlVzAxLURCalN2Z0JseldEaTY4QzN6SzRhSTZ3MVk0SE1pRklpcEd2WlF3R3haajA4MFZDb3NjVHBoZ1Z5aENZNzRGNWhPdTdRX2Jnalp2V2psMWlVYkVFVlZQZG10Vlp6RU9fdEhzY0t2dkJ4YlhUd3dhSU5iWlFqTTJR?oc=5",
-   "s": "Wccftech",
-   "d": "2026-12-26T00:30:00+00:00",
-   "lang": "en",
-   "t": "Grand Theft Auto VI's Unofficial PC Port VIPT Gets Path Tracing with Ray Reconstruction, Improving Lighting in the Already Stunning Vice City (But Dropping 40% Performance)",
-   "u": "https://wccftech.com/grand-theft-auto-vi-vipt-unofficial-pc-port-path-tracing/",
-   "img": "https://cdn.wccftech.com/wp-content/uploads/2026/12/HaZ0hkaXgAAVaye-1920x1080.jpg",
-   "chapeau": "VIPT, a fork of Grand Theft Auto VI's unofficial PC port VODKA, adds path traced lighting to Rockstar's award-winning open world game.",
-   "txt": "VIPT , a fork of the VODKA Grand Theft Auto VI unofficial PC port , has added path tracing to Rockstar's latest open world masterpiece, showing off substantial visual improvements in some shots, though others aren't that different.\nModder noasden used ReSTIR, path guiding, light cache, and NVIDIA's DLSS Ray Reconstruction to path trace the following effects:\nVehicle lights, smoke, hair, clouds, haze, and the far distance are still the default ones. Even so, enabling path tracing in VIPT appears to shift away from flat, tinted rasterized/baked lighting toward physically grounded multi-bounce global illumination, crisper contact shadows, and more coherent specular reflections. Rather than simply making every scene brighter or more saturated, the more advanced lighting reins in exaggerated ambient fills and restores natural color balance.\nArguably, one of the biggest differences can be seen in the screenshots below, where path traced lighting truly brings the promenade and lawn to life . By the way, all of these screenshots were grabbed by the modder with the following specs: 3060 Ti (8GB VRAM), 1440p, DLSS Quality, path tracing profile set to Normal (the available options are Light, Normal, High, and Max). The base settings are those of the Xbox Series X version, except where path tracing overrides them, of course.\nUnsurprisingly, noasden says that VIPT is heavy on literally every graphics card right now, with an expected 40% performance drop . With the aforementioned PC and settings, the modder reports running Grand Theft Auto VI between 16 and 17 FPS . The much more powerful RTX 5080 is said to run at 22 FPS , though it's not a perfect comparison because it was taken with DLSS set to Native (DLAA) at 1440p.\nOf course, this should be taken as an experiment more than a playable version of the game. Who knows if even Rockstar themselves will attempt to support path tracing on the official PC version; even on the older, and obviously lighter, Grand Theft Auto V, the Enhanced Edition 'only' added ray traced global illumination, reflections, ambient occlusion, and shadows.\nRockstar has never actually spoken about the PC version of Grand Theft Auto VI , but industry whispers point to the first quarter of 2027 as a potential target .\nAbout the author : With over two decades of experience in gaming journalism, Alessio Palumbo has led the gaming vertical at Wccftech since August 2015. He started working at a young age for Italian websites like Everyeye.it, Gamestar.it, Nextgame.it, and Multiplayer.it before kickstarting the indie English-language publication Worlds Factory as its founder and Editor in Chief. In the last decade, he has coordinated the overall output of Wccftech's gaming section, managed PR relations, assigned reviews, produced daily news coverage, edited gaming content as needed, and delivered game reviews. Arguably, his trademark content is the long series of exclusive developer interviews that have been cited by Wikipedia and by the biggest news media and gaming publications. His passion for technology also makes him knowledgeable when it comes to gaming hardware and tech. His favorite genres include RPGs, MMORPGs, and action/adventure games.",
-   "pub": "2026-12-26T00:30:00+00:00"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPbDE2OGNUc2Q5VHdSZWdpUGo4Q0g3UzM3VUlaQ3dJbGx6Z293LVlTNlRVVGc1T1Y1VFE0UnB6aFhxSDRSeWpfdHF3dnJWaEU1QW5pNVdoeWZ3ZFZER0FhLWp2X281TGE2QlVWTHNaLURaNHozdkRRTEFvRUJsejQwUFJXRm5yOF9RemtDMTZJMnNOdFRvekcwQWo2ZmNCcGQxYVJtVW1UUlRkdlhyY0VqTG1EY0xfSE1lWmszNlZkejRrVFNiOXBkbnhfVmNLdDNFaVNmZnFyaHFZVlpuLVRuTk1FQXRQS0VrejM2b3BTdFo?oc=5",
@@ -267,6 +263,14 @@
    "pub": "2026-12-25T15:53:09+00:00"
   },
   {
+   "gn": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9rV0Z3ZUY1N0RlMmJleUlHV1pfS1M1REl5SGZqLWkteE81Z0dXZ2kxVDVYWEt6aS1wRDVyY1BZd09FaUpjZU5SeVVSWW14TkpiVExtbzVQcWh0Z2YwaGxJQ0lBVXd6N3lhc3R4V1l6Z016TU5vdTVXRjFFT08tZw?oc=5",
+   "s": "destroy all fanboys!",
+   "d": "2026-12-25T19:13:32+00:00",
+   "lang": "en",
+   "t": "GTA 6 Phone Apps: How to Unlock Every One for Jason and Lucia",
+   "erreur": "429 : passage suivant"
+  },
+  {
    "gn": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPX2otOGFmQndkcjA4X2p6UEZVZFJpMVJpNHg2eXFwUE4xaC1RYXBNU3dvZnlaZ2VXbmU0ODAxbmoyak94VUNqWHFOQ0gyN1lRYzVKY0VwR1h6U2lGS3VYN3d0YV84d1daY2VwWDlsd09WRmpZbGJjVWRBQ2xXNzJjUDBCRFFMMHNMb2NfS0tDQVdxdXIzUHBORk1FVWRpbHRQbDJ5UHl4dXNkYjBmbEZJMXRMaVU4S1dNQXNCaS1mTE1YNUpUaGFSQThRSnB6a1BiaVZlUUNsLWVQN0JWaXVoZVB0bzUwc3NFcGlMdFVyeWIzQmFQWGJ5SjdoTElwOXg4RkhnZ1dPbUF0S1BMRWFZSzBZbWNWejlIc2lYQmVYQXRyQW1jVGVyT0tuQQ?oc=5",
    "s": "La Crème Du Gaming",
    "d": "2026-12-25T18:30:11+00:00",
@@ -301,14 +305,6 @@
    "chapeau": "Trois touristes disparus depuis plus de vingt ans, un hangar abandonné et une salle des trophées glaçante : Port Gellhorn cache un tueur en série dans GTA 6. Comment le démasquer ? On vous guide pas à pas.",
    "txt": "Rockstar Games a toujours aimé glisser des tueurs en série dans ses mondes ouverts. GTA V avait son Infinity Killer , Red Dead Redemption 2 son boucher de Saint-Denis. Grand Theft Auto VI (GTA 6) perpétue la tradition avec une enquête aussi discrète que glaçante, nichée dans la torpeur de Port Gellhorn .\nTout part d'un détail que beaucoup de joueurs ont croisé sans y prêter attention : trois avis de recherche punaisés à la réception du Starlet Motel , où Jason et Lucia posent leurs valises. Trois touristes volatilisés il y a plus de vingt ans, jamais retrouvés. Comment lancer l'enquête, où chercher les disparus et que vous réserve le dénouement ? Voici notre soluce pas à pas.\nL'enquête, intitulée \" Gellhorn's Missing Tourists \" en version originale, est accessible à partir du chapitre 2, une fois installé à Port Gellhorn. Aucune icône ne la signale sur la carte : c'est à vous de la débusquer.\nDirection donc la réception du Starlet Motel . Sur le pilier blanc à côté du comptoir, trois affiches de personnes disparues attendent votre attention. Examinez-les avec l'interaction de focus. Votre téléphone enregistre alors un nouveau contact, la ligne d'information du comté de Kelly dédiée aux disparitions. Si rien ne se passe, ne vous inquiétez pas : rendez-vous directement à l'étape suivante, l'enquête se poursuit.\nProchain arrêt : un hangar à l'abandon, envahi par la végétation, situé juste en face du garage de Moses , à Port Gellhorn. Ne perdez pas de temps avec le rideau métallique de l'entrée principale, il est condamné. Faites plutôt le tour par la droite du bâtiment : une brèche au ras du sol vous permet de vous faufiler à l'intérieur en rampant. Pour ce faire, suivez les renards.\nSuivez ensuite le couloir. Aux deux tiers environ, une porte à droite donne sur une pièce baignée de lumière rouge. Traversez-la, écartez la bâche en plastique et entrez dans la pièce suivante. L'ambiance devient franchement malsaine : casiers, coupures de presse... Bienvenue dans la \"salle des trophées\" du tueur. Dans trois casiers, des photos encadrées montrent chacune un lieu de Port Gellhorn . Examinez-les toutes : elles sont enregistrées dans la galerie de votre téléphone, dans un album baptisé \" Creepy Photos \". Ce sont vos trois pistes.\nLes trois corps peuvent être retrouvés dans l'ordre de votre choix. À chaque découverte, choisissez \"Signaler le corps\" : votre personnage appelle alors la ligne d'information pour prévenir de sa trouvaille.\nDirection la casse automobile voisine du Pay 'n' Spray . Escaladez la clôture ornée d'un panneau NO PARKING et filez au fond du terrain. Repérez une berline rose rouillée, coincée sous d'autres carcasses, avec sa plaque PRTYGRL. Ouvrez le coffre : la première victime s'y trouve.\nCap au nord de Port Gellhorn, vers le grand château d'eau rouillé qui domine un parc de mobil-homes. Entrez dans le mobil-home bleu pâle le plus proche du château d'eau, reconnaissable au matelas appuyé contre sa façade. À l'intérieur, examinez les lattes de plancher abîmées sur la droite : la deuxième victime repose dessous.\nLa dernière piste est la plus difficile à repérer depuis la route. Dirigez-vous vers les marais à l'ouest de la ville, en direction de Wild Hog Point, jusqu'à un petit lac. Longez la rive en vous aidant de la photo : il faut retrouver l'arbre mort, dépouillé de ses feuilles. Juste à côté, une voiture rouillée est à moitié engloutie dans l'eau. Approchez-vous pour l'examiner et signaler le corps. Gardez un œil sur la surface : les alligators rôdent.\nUn conseil avant de signaler ce troisième corps : faites une sauvegarde manuelle. Si vous mourez ou si l'appel est interrompu à ce moment-là, l'enquête peut se retrouver bloquée.\nAttention, spoiler. Après le troisième signalement, patientez : l'homme de la ligne d'information finit par vous rappeler, pas forcément tout de suite, pour vous donner rendez-vous au hangar. Si l'appel tarde, continuez l'histoire et surveillez votre téléphone. Jason et Lucia doivent tous deux être jouables pour boucler l'enquête.\nSauvegardez, puis retournez dans la salle des trophées. Un vieil homme à lunettes vous y attend. Il vous désigne un casier, qui contient une nouvelle photo... celle de Jason et Lucia. Vous l'aurez compris : l'aimable bénévole de la ligne d'information n'est autre que le tueur, et vous êtes ses prochaines cibles. Il passe à l'attaque : suivez les indications à l'écran pour le repousser.\nLe dénouement dépend d'un choix fait en amont : vous présentez-vous se",
    "pub": ""
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQM0JZaHVGWVRoVHhBWGNKTGpXQndOc0RFZmlIZGJ4bS1SRWdPeUtaX29pNlhMbTZKMmpMR1c3c21QYkpVT1p2cmNhZ1FOOG1tUGpVWmtQTktMUld2dVhPOWxIaFM4eVdEcWo5ZG5MTmJzeENwb1ZUaDg2WlNJOGR1WWluZGM5RVIyNjhFYmhCWkVPNzg5NkZZNHA5aS1UMl80aFRTbjM1QzFIemlDSkZDUjFnUUZNcUxaclMybWptZXFZaUJWWlkxbHRRN1ZOX0pYWlhz?oc=5",
-   "s": "JeuxVideo.com",
-   "d": "2026-12-25T16:23:23+00:00",
-   "lang": "fr",
-   "t": "GTA 6 devrait recevoir 5 nouveaux chapitres gratuits en janvier : notre enquête tranche le débat",
-   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNd0FZX1UyazVlbkpfRlJrd2RmYkd2QndfcXJvVi1ES3VZSnkwNjVKYVk4X2o0ZkdRZHFRTGpvNHFJM2Q3V0FCME5tZ0pzUUNVdGpISURiVFJMZmNqQ0dRSHVaSlNrRGg2SV8yOGJLYkZMM3VUbERNd3VvNkNNU3VJdjZabl9tbGU3RG9zLXNjUk9JZW9Wem41RmxmWjVJUkR0WWtFWTRhU0k2a0NxUU42d0l3VlpiTjlnNDdMV3dzVUU0Ny13S2tvMjJWVVNBUDRRZEE?oc=5",
