@@ -412,8 +412,14 @@ for l, p in PRIX.items():
 def news(l, n=6):
     try: return json.load(open(f"data/news_{l}.json", encoding="utf-8"))[:n]
     except Exception: return []
-AJ = {"fr": ("aujourdhui", f"J-{J} avant GTA 6 : le point du jour", f"Ce qui s'est passé aujourd'hui autour de GTA 6, à {J} jours de la sortie, et ce qui est confirmé.", "Dans la presse aujourd'hui", "Ce qui est sûr"),
-      "en": ("today", f"{J} days until GTA 6: today's briefing", f"What happened around GTA 6 today, {J} days before launch, and what is confirmed.", "In the press today", "What is certain")}
+if J >= 0:
+    _AJ_FR = (f"J-{J} avant GTA 6 : le point du jour", f"Ce qui s'est passé aujourd'hui autour de GTA 6, à {J} jours de la sortie, et ce qui est confirmé.")
+    _AJ_EN = (f"{J} days until GTA 6: today's briefing", f"What happened around GTA 6 today, {J} days before launch, and what is confirmed.")
+else:  # après la sortie : pas de compte à rebours négatif (bug J--37)
+    _AJ_FR = ("GTA 6 : le point du jour", "Ce qui s'est passé aujourd'hui autour de GTA 6, et ce qui est confirmé.")
+    _AJ_EN = ("GTA 6: today's briefing", "What happened around GTA 6 today, and what is confirmed.")
+AJ = {"fr": ("aujourdhui", _AJ_FR[0], _AJ_FR[1], "Dans la presse aujourd'hui", "Ce qui est sûr"),
+      "en": ("today", _AJ_EN[0], _AJ_EN[1], "In the press today", "What is certain")}
 AJ2 = {"fr": ("Ce que dit la communauté", "Nouveautés merch et collectors", "Le saviez-vous"), "en": ("What the community says", "New merch and collectors", "Did you know")}
 FAITS = json.load(open("data/faits.json", encoding="utf-8"))
 def liste(f, n=8):
