@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-26T16:12:30+01:00",
+  "updated_at": "2026-12-26T18:12:00+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -10983,6 +10983,11 @@
       "at": "2026-12-26T16:12:30+01:00",
       "label": "Veille GTA 6",
       "summary": "Recherche publique X, Instagram, TikTok, YouTube et canaux Rockstar effectuée. data/x_alertes.json contient posts=[] (maj 5 décembre, relevé périmé, donc aucune matière X). data/presse.json (maj 26/12 14:57 UTC) : 70 articles, surtout guides et reprises ; aucun post social GTA VI nouveau admissible, et le clip Travis Scott du 23/12 est déjà dans items. Aucun sujet ajouté."
+    },
+    {
+      "at": "2026-12-26T18:12:00+01:00",
+      "label": "Veille GTA 6",
+      "summary": "Passage (clé API Haiku) : data/x_alertes.json toujours posts=[] (maj 5 décembre, relevé périmé, aucune matière X). data/presse.json : 70 articles de presse, aucun post social GTA VI nouveau admissible. Aucun sujet ajouté."
     }
   ],
   "coverage": {
