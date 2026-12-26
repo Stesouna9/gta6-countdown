@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-26T18:12:00+01:00",
+  "updated_at": "2026-12-26T20:12:45+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -10988,6 +10988,11 @@
       "at": "2026-12-26T18:12:00+01:00",
       "label": "Veille GTA 6",
       "summary": "Passage (clé API Haiku) : data/x_alertes.json toujours posts=[] (maj 5 décembre, relevé périmé, aucune matière X). data/presse.json : 70 articles de presse, aucun post social GTA VI nouveau admissible. Aucun sujet ajouté."
+    },
+    {
+      "at": "2026-12-26T20:12:45+01:00",
+      "label": "Veille GTA 6",
+      "summary": "Passage (Haiku, clé API). data/x_alertes.json toujours posts=[] (maj 5 décembre : relevé Chrome périmé, aucune matière X depuis cette date). data/presse.json (maj 26/12 19:02 UTC) : 70 articles de presse, surtout guides, reprises et avis ; aucun post social GTA VI nouveau admissible, rien à corroborer. Pas de recherche navigateur. Aucun sujet ajouté."
     }
   ],
   "coverage": {
