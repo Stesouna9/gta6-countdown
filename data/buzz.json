@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-26T10:13:56+01:00",
+  "updated_at": "2026-12-26T14:26:06+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -10973,6 +10973,11 @@
       "at": "2026-12-26T10:13:56+01:00",
       "label": "Veille GTA 6",
       "summary": "Recherche publique effectuée sur X, Instagram, TikTok, YouTube et les canaux Rockstar. Le clip officiel « Burn This Shit Down » de Travis Scott, publié sur sa chaîne YouTube le 23 décembre et issu de l’album GTA VI, a été vérifié avec sa miniature réelle et ajouté ; la sortie et la présence de Manni L. Perez sont corroborées par Inven Global. Le Newswire consultable ne montre pas de nouvelle annonce GTA VI après les publications de novembre. Un miroir public signale un post Rockstar du 25 décembre, mais l’URL X originale et son média ne sont pas contrôlables ; non ajouté. Les recherches X/Instagram/TikTok restent non exhaustives, TikTok refusant l’accès automatisé. data/x_alertes.json contient posts=[] et date du 5 décembre, donc relevé périmé. Aucun autre sujet admissible retenu."
+    },
+    {
+      "at": "2026-12-26T14:26:06+01:00",
+      "label": "Veille GTA 6",
+      "summary": "Passage de veille permanente. Recherche publique effectuée sur X, Instagram, TikTok, YouTube et les canaux Rockstar. Le clip officiel de Travis Scott « Burn This Shit Down », publié le 23 décembre, est déjà présent dans les items ; aucun doublon. Les résultats presse du 24 au 26 décembre ne constituent pas une nouvelle publication sociale GTA VI admissible. La page Newswire Rockstar est accessible mais son contenu n’est pas lisible par l’extraction ; les recherches publiques X/Instagram/TikTok ne sont pas exhaustives et TikTok bloque l’accès automatisé. data/x_alertes.json contient posts=[] avec une mise à jour du 5 décembre, relevé périmé. Aucun sujet nouveau retenu."
     }
   ],
   "coverage": {
