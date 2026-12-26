@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-26T14:26:06+01:00",
+  "updated_at": "2026-12-26T16:12:30+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -10978,6 +10978,11 @@
       "at": "2026-12-26T14:26:06+01:00",
       "label": "Veille GTA 6",
       "summary": "Passage de veille permanente. Recherche publique effectuée sur X, Instagram, TikTok, YouTube et les canaux Rockstar. Le clip officiel de Travis Scott « Burn This Shit Down », publié le 23 décembre, est déjà présent dans les items ; aucun doublon. Les résultats presse du 24 au 26 décembre ne constituent pas une nouvelle publication sociale GTA VI admissible. La page Newswire Rockstar est accessible mais son contenu n’est pas lisible par l’extraction ; les recherches publiques X/Instagram/TikTok ne sont pas exhaustives et TikTok bloque l’accès automatisé. data/x_alertes.json contient posts=[] avec une mise à jour du 5 décembre, relevé périmé. Aucun sujet nouveau retenu."
+    },
+    {
+      "at": "2026-12-26T16:12:30+01:00",
+      "label": "Veille GTA 6",
+      "summary": "Recherche publique X, Instagram, TikTok, YouTube et canaux Rockstar effectuée. data/x_alertes.json contient posts=[] (maj 5 décembre, relevé périmé, donc aucune matière X). data/presse.json (maj 26/12 14:57 UTC) : 70 articles, surtout guides et reprises ; aucun post social GTA VI nouveau admissible, et le clip Travis Scott du 23/12 est déjà dans items. Aucun sujet ajouté."
     }
   ],
   "coverage": {
