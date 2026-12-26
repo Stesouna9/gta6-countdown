@@ -1,8 +1,27 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-26T08:13:00+01:00",
+  "updated_at": "2026-12-26T10:13:56+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
+    {
+      "id": "youtube-travis-scott-burn-this-shit-down-video-2026-12-23",
+      "title": "GTA 6 : Travis Scott dévoile le clip de « Burn This Shit Down »",
+      "summary": "Le clip officiel de « Burn This Shit Down », morceau de Grand Theft Auto VI: The Album, met en scène Travis Scott aux côtés de Manni L. Perez, l’actrice qui interprète Lucia. La vidéo prolonge l’univers musical de GTA VI dans une production publiée sur la chaîne officielle de l’artiste.",
+      "url": "https://www.youtube.com/watch?v=vpx3xSFXfSo",
+      "platform": "YouTube",
+      "author": "Travis Scott · chaîne officielle",
+      "status": "Officiel",
+      "published_at": "2026-12-23",
+      "checked_at": "2026-12-26T10:13:56+01:00",
+      "evidence": "Vidéo publiée sur la chaîne YouTube officielle de Travis Scott ; le titre précise « from GTAVI: The Album ». La publication datée du 23 décembre 2026 et sa miniature YouTube (JPEG 1280 × 720, HTTP 200) ont été contrôlées. Inven Global confirme la date de sortie, le lien avec la bande-son de GTA VI et la présence de Manni L. Perez (article de corroboration). Aucune métrique de portée n’est reprise.",
+      "visual": "Clip à Vice City",
+      "image": "https://i.ytimg.com/vi/vpx3xSFXfSo/maxresdefault.jpg",
+      "image_alt": "Travis Scott et Manni L. Perez assis dans une pièce sombre, image du clip Burn This Shit Down",
+      "image_credit": "Travis Scott · image de sa vidéo officielle",
+      "embed_type": "youtube",
+      "cta": "Voir le clip officiel sur YouTube",
+      "corroboration": "https://www.invenglobal.com/articles/30424/gta-6s-lucia-joins-travis-scott-in-bloody-burn-this-shit-down-video"
+    },
     {
       "id": "x-jaikrishna-halteres-sortie-salle-2026-12-17",
       "title": "GTA 6 : un joueur sort d’une salle de sport avec des haltères",
@@ -10949,6 +10968,11 @@
       "at": "2026-12-26T08:13:00+01:00",
       "label": "Veille GTA 6",
       "summary": "Page GTA VI officielle et Newswire Rockstar vérifiés : pas de nouvelle publication GTA VI confirmée dans les canaux officiels consultables. Un miroir public non officiel recense un post Rockstar daté du 25 décembre, mais l’URL originale X et son média ne sont pas contrôlables ; non ajouté. Recherches publiques X, Instagram, TikTok et YouTube non exhaustives, avec résultats récents surtout presse, reprises ou guides ; aucun nouveau sujet vérifiable avec vraie image pertinente. data/x_alertes.json contient posts=[] (dernière mise à jour le 5 décembre, relevé périmé). Aucun sujet ajouté."
+    },
+    {
+      "at": "2026-12-26T10:13:56+01:00",
+      "label": "Veille GTA 6",
+      "summary": "Recherche publique effectuée sur X, Instagram, TikTok, YouTube et les canaux Rockstar. Le clip officiel « Burn This Shit Down » de Travis Scott, publié sur sa chaîne YouTube le 23 décembre et issu de l’album GTA VI, a été vérifié avec sa miniature réelle et ajouté ; la sortie et la présence de Manni L. Perez sont corroborées par Inven Global. Le Newswire consultable ne montre pas de nouvelle annonce GTA VI après les publications de novembre. Un miroir public signale un post Rockstar du 25 décembre, mais l’URL X originale et son média ne sont pas contrôlables ; non ajouté. Les recherches X/Instagram/TikTok restent non exhaustives, TikTok refusant l’accès automatisé. data/x_alertes.json contient posts=[] et date du 5 décembre, donc relevé périmé. Aucun autre sujet admissible retenu."
     }
   ],
   "coverage": {
