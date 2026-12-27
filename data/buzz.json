@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-27T12:12:30+01:00",
+  "updated_at": "2026-12-27T14:12:30+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -11018,6 +11018,11 @@
       "at": "2026-12-27T12:12:30+01:00",
       "label": "Veille GTA 6",
       "summary": "Passage (Haiku, clé API). data/x_alertes.json toujours posts=[] (maj 2026-12-05, aucune matière X depuis 22 jours). data/presse.json (maj 27/12 11:05 UTC) : seules URL sociales ou Rockstar hors items sont des articles de presse (Complex, Soulja Boy), pas des publications à relayer. Pas de recherche navigateur. Aucun sujet ajouté."
+    },
+    {
+      "at": "2026-12-27T14:12:30+01:00",
+      "label": "Veille GTA 6",
+      "summary": "Passage (Haiku, clé API). data/x_alertes.json toujours posts=[] (maj 2026-12-05, aucune matière X depuis 22 jours). data/presse.json : 2 liens hors items, un article Complex (Soulja Boy, 50 Cent) sans publication sociale vérifiable, et une image CDN. 0 sujet ajouté."
     }
   ],
   "coverage": {
