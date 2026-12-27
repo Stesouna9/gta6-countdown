@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27T06:40:42+00:00",
+ "maj": "2026-12-27T07:00:56+00:00",
  "articles": [
   {
    "gn": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTWpHRFNzM1dYNGJPMHJsZWlCRzlHaTJqMFFGd0t6R2lMTzVfRzNoTmVod05CTlk4ZzhRVVJKaWxPZ0Z2QkpwN1JEbEtoekpEM2JwZ1pKVGpDb0VVREl4cTUwS0VNRmZmVDNWS1RMTVpkMl9Tc0diVl80ZXJFcmhxc2l4SlZhSHg0eWhZRWFPT1NmMGhvQmNrQm5tbXJERy1aUTNsZ2pMX0l2c0lmVUgweGpvRTl4LWR4WmlTTW1rT0FZS3VZaU9qR2JVSUM2SUdhMGRMaUt5QzhvemdGaW1YZE5JT2Z6Zw?oc=5",
@@ -26,18 +26,6 @@
    "pub": "2026-12-27T06:00:00.000Z"
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNclY0anNQaEZPSV9ONEFsMjVZR2k2ZDE2cVpSSmkxakphS0xjYlhFTkR2b2xLVDlEX2djUWpFSzNTT1hVX1J3VlV4UHFMN3RCQ18tNEgzY0c1dWFWaHNaWjFjWUYxRUJGLWZmUWFlZVhYVkVhWGdDVDNtaXdldGw5RVVkNlZiOTVCV000bDR1R1ZMUFAzd1NJelRtNXc2ZXlIU0k3X2xUYmxvQTlaa21mQjRHRzBfV00tMTh3?oc=5",
-   "s": "GameGPU",
-   "d": "2026-12-27T05:46:25+00:00",
-   "lang": "fr",
-   "t": "Le portage non officiel de GTA VI par CNF offre 64 FPS en 4K native avec DLAA sur une GeForce RTX 5090.",
-   "u": "https://fr.gamegpu.com/news/igry/neofitsialnyj-port-gta-vi-ot-cnf-vydajot-64-fps-v-nativnom-4k-dlaa-na-geforce-rtx-5090",
-   "img": "https://gamegpu.com/images/1_2026/NEWS/Q1/Feb/neofitsialnyj-port-gta-vi-ot_8b2d4_1_gpu.webp",
-   "chapeau": "La nouvelle version de GTA VI sur PC, développée par CNF, offre jusqu",
-   "txt": "RU ▾ RU ▾ Le portage non officiel de GTA VI par CNF offre 64 FPS en 4K native avec DLAA sur une GeForce RTX 5090. Maxim Boldson JEUX Décembre 27 2026 Vues: 509 Le développeur cnf, créateur de la version originale non officielle de Grand Theft Auto VI pour PC, a publié de nouveaux résultats de benchmarks pour les résolutions 4K native et 1080p avec l'anticrénelage DLAA activé, et a également présenté un menu de paramètres graphiques repensé. Sur une configuration équipée d'une carte graphique GeForce RTX 5090 et d'un processeur Ryzen 9 7950X3D, la dernière version du portage atteint 64 images par seconde dans la zone côtière d'Ocean Beach, tout en consommant 10.6 Go de VRAM. Dans des environnements urbains plus simples, le taux d'images par seconde se maintient entre 50 et 54, même avec l'illumination globale activée. Ultra Le benchmark GI chute à 42 FPS avec 13.5 Go de VRAM. La seconde configuration de test, avec une carte graphique GeForce RTX 2070 SUPER de 8 Go et un processeur Core i7-9700, offre 19 à 21 FPS en 1080p natif avec DLAA, consommant entre 5.8 et 6.0 Go de VRAM. Le menu des paramètres mis à jour sépare les ombres, l'éclairage, les reflets, l'eau et le post-traitement en catégories indépendantes et ajoute des options distinctes pour le rendu des ombres. Les joueurs peuvent désormais désactiver complètement le voile thermique, le flou de distance et le vignettage. Le portage actuel prend déjà en charge le HDR (High Dynamic Range) et les écrans ultra-larges 21:9. Les profils graphiques de la PS5 Pro sont en cours d'optimisation, et l'implémentation du rendu neuronal DLSS 5 et des fonctionnalités améliorées de la manette DualSense a été reportée à des mises à jour ultérieures.\nL'analyse télémétrique détaillée de six scènes en mode DLAA natif révèle la répartition de la charge entre les composants et la stabilité de la fréquence d'images selon les plateformes. Sur une configuration GeForce RTX 5090 et Ryzen 9 7950X3D à Ocean Beach, le 1 % des performances les plus faibles est de 40 FPS, le temps de rendu moyen atteint 15.4 ms et la latence au 99e centile est de 21.8 ms. À City Park, la fréquence d'images moyenne est de 54 FPS, le 1 % des performances les plus faibles chutant à 20 FPS, avec un temps de rendu de 18.0 ms, une latence au 99e centile de 29.5 ms et une consommation de VRAM de 12.8 Go. La scène de Larry's Lagoon fonctionne à 50 FPS avec un 1 % des performances les plus faibles stable à 41 FPS, un temps de rendu de 19.8 ms, une latence de 23.4 ms et une consommation de VRAM de 13.3 Go. L'illumination globale est activée. Ultra En ville, le GI minimal (1 % Low) chute à 18 FPS, le temps de rendu passe à 23.8 ms et le 99e percentile atteint 40.4 ms. Lors des quatre tests en 4K, le GPU GeForce RTX 5090 est utilisé à 98-99 %, tandis que l'utilisation du système (CPU Ryzen 9 7950X3D) reste entre 38 et 49 %, ce qui indique une limitation purement graphique. Sur une configuration avec une GeForce RTX 2070 SUPER et un Core i7-9700, le jeu atteint 21 FPS en centre-ville, avec un GI minimal (1 % Low) de 12 FPS, un temps de rendu de 42.1 ms, une latence de 69.6 ms et 5.8 Go de VRAM. Dans la scène de l'Overpass, la fréquence d'images est de 19 FPS avec un minimum de 15 FPS (1 %), un temps de rendu de 50.3 ms, une latence de 63.2 ms et une consommation de mémoire vidéo de 6.0 Go. La charge système globale du processeur octocœur Core i7-9700 atteint 97 à 99 %, ce qui constitue une limitation importante. CPU et réduit la charge sur la GeForce RTX 2070 SUPER à 81–87 %.\nLe projet cnf est devenu le point de ralliement de la communauté non officielle des portages PC de Grand Theft Auto VI après l'arrêt du développement du lanceur Vodka le 24 décembre 2026. L'auteur de Vodka, SKUZA, a fermé le projet deux jours après avoir supprimé le dépôt GitHub à la demande de Take-Two Interactive. Contrairement aux versions précédentes de larp, ​​la nouvelle version du jeu proposée par cnf utilise un moteur de rendu DirectX 12 entièrement natif, sans couche de traduction de shaders intermédiaire. Cette approche a permis de réduire considérablement la charge du pipeline et d'atteindre plus de 60 images par seconde en 4K native sans mise à l'échelle sur les configurations haut de gamme. Auparavant, des testeurs avaient publié de courtes vidéos de cette version du jeu en 4K avec mise à l'échelle DLSS. Quality Sur une GeForce RTX 5090, le jeu affiche une fréquence d'images moyenne d'environ 58 FPS, mais les utilisateurs ont constaté des",
-   "pub": "2026-12-27T07:46:25+02:00"
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTjF5SDY1WldNYlkza0NjeHZ6MWFwVDlwWVRKeGp5NlpVcE10RURWVTJUS1NXa0VXRXIyZkJ2Y2xndkRIS1JKa2tRdXJRYWg5ZkEtRjVsUTJEOUVBRkszc2JKdlplWEdZeGFNNzBobmduNERzWndneGhrU21HSVZPRXA5OEUtUWNnN1dGUGoyaTMweFVJcnp5QVBPOG1RdU93cnFSaEZKTQ?oc=5",
    "s": "GAMINGbible",
    "d": "2026-12-27T03:00:00+00:00",
@@ -55,7 +43,7 @@
    "d": "2026-12-27T02:58:08+00:00",
    "lang": "en",
    "t": "ER Doctors Ask Rockstar to Ban Hospital Violence in 'GTA 6'",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSGJ2UXhFVjZhc1g1VmFSWUhkRFVTMUxfZmVBdXFGOVlCLXZZaWd2RzFCd01EVExsclNMNXVmVnVzV0ZlM25LR2VMb0ZzRDBKLVVZWTFhN21OV1REY0R3NERSeTdTUWRGY1U3TFBpeHh6Um1KYkFMY0ZlaHpGSEV3OEVsYWdjdnBWZVE?oc=5",
@@ -75,7 +63,7 @@
    "d": "2026-12-27T02:01:18+00:00",
    "lang": "en",
    "t": "Michael Jai White Says Adult Gaming Is Wasted Time",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdmVoSTF3YWtHMEhIU1ZITkI2LWFDQ05kX0xVNTJnMGIxaGFnclFybnBmbzRKbzlMR3liVzJYSXNlbjBaMEJnRkJlSTU1WVFSTmV3WUxwcXRwbG8xR0VPYmE3SUNZR2I0VER3UUhJZExNbUJ6cVIxM0RvU0plZElsUw?oc=5",
@@ -155,11 +143,7 @@
    "d": "2026-12-26T21:14:33+00:00",
    "lang": "en",
    "t": "GTA 6's Lucia and Travis Scott Just Gave Fans a Taste of a GTA Movie",
-   "u": "https://www.imdb.com/news/ni66168560/?ref_",
-   "img": "",
-   "chapeau": "",
-   "txt": "",
-   "pub": ""
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeUJzVkx5Z3hESjRjZjY5bkRUYXFnWWUybUd6TmxFbGhRWlRkWTJQS3RXY0tlcFV0UHRTOU9ITVRWV0Y4VzdvejJES2NsSUZvcDVIcFpkY2tyOGV1WTNYbjZ5TzlYdTc1THFxV0RtQ2xsbFlzVEx0em9kRGptMGlGVWRrTU9JZnItdTVEdXo0bFYyVmlLOWc?oc=5",
@@ -191,7 +175,7 @@
    "d": "2026-12-26T20:36:50+00:00",
    "lang": "fr",
    "t": "La bande-son de GTA 6 a dépassé 1 milliard d'écoutes sur Spotify",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "HTTP Error 429: Too Many Requests"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaXRUaEVOazBDZ2J0ZlJqZkt4ZmtaelE2ZE43RlFmX1ZwYlVoNDNEejB3SUpoR2QyNjNwUEZKWk5JMzB2ZVk4LWR0X3V3dGNSUUtsbTRqV2VfVVBTd1czWWIzX3F3UmFOX0xNa1lQY0J6Z1lYYXlQMlE1dlBIVE5QUVl3SzdCNkU?oc=5",
@@ -199,7 +183,7 @@
    "d": "2026-12-26T20:19:30+00:00",
    "lang": "en",
    "t": "All GTA 6 Cheats—Best Grand Theft Auto 6 Cheat Codes",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSEhDZm9xY3l2SnNxOWFxWkxBTDhnREI5TjU2MU1OSUx4d2pFSFkzWjhnSmdtOEpVdDdKVzdpX3hxamRpWHJqaHM3TUpaNGF4LWRfdk55WlM1cmVMYUJheUZ4MmZqcm9pekNDa0N4UTRtTnU1THNheHJjcGwyMTlTVFVGeGg4RnVkOFF1VzhOUERXc3BCQU1JeWRlbk1SYXdEaUwzZU9kWmVpX0hnbUtpY1lfTk0zQ2JNeUY2bDZNYlNyWk9ySWhoRV9yb3VhaFR3c0tYV1liX3RoZw?oc=5",
@@ -219,7 +203,7 @@
    "d": "2026-12-26T20:00:00+00:00",
    "lang": "en",
    "t": "Jason Really Isn’t As Boring As You Think in GTA 6",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOc090WExwMFRBV25lWnZHblQ2VTItWjBtY095LWU3Z0dKcDIydmhWVUpoeWxYcTBSSzlVTEtQQkhwSkE4eXAyYUxBYm1kQWJOR1FsNVlUY2REa0l2bnAzbDF3Tnp3dVNuUlBnSWVpZDM4TWNCVmFnWlExSTZQN0tVazZva0hSOFlwLUg2MWpTY1NxQQ?oc=5",
@@ -227,11 +211,7 @@
    "d": "2026-12-26T20:00:00+00:00",
    "lang": "en",
    "t": "GTA 6: What Happens If Jason Neglects Lucia?",
-   "u": "https://in.ign.com/grand-theft-auto-vi/280371/gta-6-what-happens-if-jason-neglects-lucia",
-   "img": "https://sm.ign.com/t/ign_in/video/g/gta-6-what/gta-6-what-happens-if-jason-neglects-lucia_f9cx.1200.jpg",
-   "chapeau": "Jason and Lucia's relationship is a big part of GTA 6, but what happens when you put absolutely no effort into it?From ignoring Lucia to actively sabotaging their relationship, we've put together a montage of funny gameplay moments and unique interactions that can occur when Jason decides to be the worst boyfriend in Leonida. Rockstar really did think of everything.For more GTA 6 tips, secrets, and discoveries, check out our IGN Strategy Guide at https://www.ign.com/GTA.",
-   "txt": "",
-   "pub": "2026-12-26T20:00:00+00:00"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9kSTNyQzl4T3djWTFMVnJFYWJMZzUydEpwZWJrVVpYbjZWdVRRbmRBYklTa0VXSnY0TnBDTkk0akdadC1JMnp6aVdFYmRuc0ppVVNkclRPTkozQS1GakRCWmVMOVZuT3RzRDk4SlFkVQ?oc=5",
@@ -299,11 +279,7 @@
    "d": "2026-12-26T19:06:08+00:00",
    "lang": "en",
    "t": "DC Actress Can't Stop Playing Grand Theft Auto 6 on PS5",
-   "u": "https://www.imdb.com/news/ni66168445/?ref_",
-   "img": "",
-   "chapeau": "",
-   "txt": "",
-   "pub": ""
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeTV3dlVtN1lOeGJTYmJMUVZBM21CQXVmbUdIVHJ2U1ZaQXRNVDZ4Vk1rSzdmc2V2ZXVQb3k5OFpjM2p2bGVMaVhJV3lzSm1WZmhOWG51NE9LMGZNZ1VDbHd5ZDV2bHBPSWtMeXBaZlhoVm1VTW1xcXp6UVU0V0FpbFl5OGQ0TDhhbjFSNU03dVZjNms?oc=5",
@@ -311,7 +287,7 @@
    "d": "2026-12-26T19:02:43+00:00",
    "lang": "en",
    "t": "The Best Thing About GTA 6 Is That It Sounds Like Home",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNN3NFbDZPTWNiOFpDTXdZU1VUaVVpaE1RMjlZZVFnMUs4Z05Cb2FfYjl3UEMwbWtfbldKZk5feUpaV3RNMWhtT3FmVEdMNV9ZeGxrLTJmek1iVWVvOVp2dEZNVDQ1aGYyb2ZuN2t2U3h1VDhlb3FlbGJkY3NVOURrYmJDYTJkbU1IMWRZaExCRjgtY244a09QNWZMazdCcnpTNGFxeUxaSENwNWJzaXdBX3pQQUlJTXY0Um5ZVmgyQzZOSjkwa3hB?oc=5",
@@ -336,6 +312,14 @@
    "chapeau": "La version 0.9.0 de Larp More Better pour GTA 6 sur PC est disponible. Path Tracing, DirectStorage 1.4 et une consommation de mémoire vidéo réduite de 1.94 Go.",
    "txt": "RU ▾ RU ▾ Le portage GTA 6 LMB 0.9.0 reste basé sur Larp et dispose d'un rendu des chemins complet. Maxime Lichkovaxa JEUX Décembre 26 2026 Vues: 1495 L'équipe derrière le portage non officiel de Grand Theft Auto 6 sur PC, Larp More Better (LMB), a publié une mise à jour majeure, la version 0.9.0, nom de code Moonshot, le 26 décembre 2026. Alors que d'autres plateformes PC alternatives adoptent rapidement la plateforme Hustler, les créateurs de LMB ont conservé l'architecture de Larp et retravaillé en profondeur les aspects techniques. La principale nouveauté est un mode de jeu complet. Path Tracing avec deux niveaux de qualité, qui fonctionnent conjointement avec la reconstruction de rayons NVIDIA DLSS et l'illumination globale basée sur les niveaux UltraLe lanceur mis à jour convertit désormais les fichiers de la version console en un fichier exécutable standard larp.exe pour Windows, même si les utilisateurs ont toujours besoin de leur propre copie légale du jeu.\nLes modifications techniques apportées à LMB 0.9.0 concernaient le moteur de rendu DirectX 12, le sous-système de flux de données et la gestion de la mémoire vidéo. Les développeurs ont implémenté la prise en charge de DirectStorage 1.4 avec décompression directe des textures. GPULe jeu bénéficie également d'une prise en charge du calcul asynchrone et d'un traitement géométrique optimisé. Des tests internes sur une GeForce RTX 5090 ont démontré que l'optimisation géométrique permet un gain de 3.62 FPS, le calcul asynchrone un gain de 3.82 FPS, et l'accélération du streaming de textures une augmentation de 3.65 % du taux d'images moyen et de 9.87 % du taux le plus bas. Les améliorations apportées à la reconstruction de rayons DLSS de NVIDIA ont permis de réduire la consommation de mémoire vidéo de 1.94 Go dans les configurations limitées à 12 Go de VRAM. De plus, les développeurs ont publié une version optimisée du portage pour les processeurs AMD Zen 5, amélioré le sous-système audio et activé instantanément 44 des 76 paramètres du moteur, sans redémarrage. Le nouveau moteur de rendu requiert une carte graphique compatible DirectX 12 et Shader Model 6.6. La décompression initiale des textures nécessite environ 65 Go d'espace libre et une recompilation complète des shaders.\nLa sortie de LMB 0.9.0 a intensifié la concurrence entre les portages amateurs de Grand Theft Auto 6 suite à la fermeture du populaire projet VODKA et à la suppression de ses copies de GitHub. Larp More Better se retrouve désormais en concurrence directe avec de nouveaux forks comme Tequila et Nerr, et les testeurs préparent déjà des mesures comparatives de performances de la nouvelle version sur des cartes graphiques de milieu de gamme, notamment la GeForce RTX 4070. D'après les premiers retours des joueurs équipés de cartes graphiques GeForce RTX 5070 Ti et de processeurs Core i9-13900K, la version mise à jour du portage offre 45 à 50 FPS en 1440p avec le support actif. Path Tracing et l'illumination globale Ultra avec le profil de qualité PS5 Pro. Grand Theft Auto 6 est sorti officiellement le 19 novembre 2026, exclusivement sur PlayStation 5 et Xbox Series X/S. Rockstar Games n'a pas encore annoncé de date de sortie pour la version PC.\nПоказать комментарии 0 Обсудить в 𝕏 JEUX Des utilisateurs de Reddit ont discuté de la possibilité de faire tourner GTA 6 sur la console portable Steam Deck à plus de 35 FPS. 26-12-26 JEUX Maxim Lichkovaxa 77 Un joueur a acheté une console Microsoft Xbox de première génération, rare, à un adolescent pour seulement 61 dollars. 26-12-26 JEUX Maxim Boldson 218 Le portage de The Last of Us sur PlayStation Vita a bénéficié d'un prologue jouable et d'un objectif de 30 images par seconde. 26-12-26 JEUX Maxim Lichkovaxa 809 Capcom a publié la mise à jour 1.320.000 pour Resident Evil Requiem sur PC, PS5 et Xbox Series X 26-12-26 JEUX Evgen Kovalov 671 Sony prépare le lancement de Marvel's Venom sur PlayStation 5 et PlayStation 6. 26-12-26 JEUX Evgen Kovalov 1 263 Le test de performance de la GeForce RTX 5070 Ti a comparé les portages de Grand Theft Auto VI de DARNER et LARP-SANDWICH avec LMB et VODKA. 26-12-26 JEUX Maxim Lichkovaxa 323 NVIDIA DLSS 5 a transformé les graphismes Resident Evil Requiem en une image 4K photoréaliste 26-12-26 JEUX Maxim Boldson 2 102 Grand Theft Auto VI a reçu un pack de shaders pour les PC bas de gamme équipés d'une carte graphique. GeForce RTX 3060 6GB 26-12-26 JEUX Maxim Lichkovaxa 614 La GeForce RTX 5070 Ti accélère Grand Theft A",
    "pub": "2026-12-26T18:48:15+02:00"
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE84OXlBbEFhNHVod3RMVElCWWFhbVI3VHBSUUczcFcydGJfcUhXY1dWRXh2b2xac1dtVV9ibHZRUjJQNnZlUkppVkVSc0NKejhwbnZqSG1rX056T0thcUE?oc=5",
+   "s": "pro-gamer.fr",
+   "d": "2026-12-26T16:22:47+00:00",
+   "lang": "fr",
+   "t": "GTA 6 sur PC : un mod ajoute le Path Tracing en temps réel, mais même une RTX 5080 plafonne à 22 FPS",
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSi02cVVLRF94WlZ1dDVVRXRVeHVpODNPY2w3ZW80ZUwwUkRSYWx2aDN0MFVxVGRVN0RpZHgzQUdwTTNFeXBSTmdVZVh4Vk93LWFMZ3B4bEp5bTJNZUlDRUdzVm9lMGxmTjQ5WkZDYWJyZ1ZjUWVFOFdxTDlqcDRHSXRWZEpsZGtmRTRFc2ZKZk1KdVVwT0lfbDNwNnpjVjY3d284R0V3cGR4UlhyV0NCYms2S2R5dXYzYjFqaUdR?oc=5",
@@ -408,11 +392,7 @@
    "d": "2026-12-23T13:01:11+00:00",
    "lang": "en",
    "t": "GTA 6 Leaked Story Expansion Sounds Too Good To Be True",
-   "u": "https://www.imdb.com/news/ni66165264/?ref_",
-   "img": "",
-   "chapeau": "",
-   "txt": "",
-   "pub": "",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -486,7 +466,7 @@
    "d": "2026-12-23T02:13:00+00:00",
    "lang": "en",
    "t": "Is Liberty City coming to GTA 6? Rockstar hasn't said, but players found a hidden district",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -534,7 +514,7 @@
    "d": "2026-12-22T17:35:00+00:00",
    "lang": "en",
    "t": "GTA 6 Online Leak Sparks PS5 And Xbox Crossplay Hype But There's A Catch",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -621,7 +601,7 @@
    "d": "2026-12-21T16:07:00+00:00",
    "lang": "fr",
    "t": "Une importante fuite concernant GTA 6 Online s'est avérée fausse.",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -695,7 +675,7 @@
    "d": "2026-12-20T20:24:31+00:00",
    "lang": "fr",
    "t": "Une nouvelle fuite révèle des détails sur GTA 6 Online: cross-play, Gold Bars, gameplay et plus encore",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -712,82 +692,12 @@
    "cyberleek": true
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9GenJlZFprVWJtbFZwempwTHNiUWhtWm1TV1cxRWtxWXZ6ZnFGZHZGY1U4cWtFZ25MZnBUOGFLSEpLSEdvU19FZFl4dmJpZGVpQnJFOW9taU5UbEo2c0VFMmo1NA?oc=5",
-   "s": "Bleap",
-   "d": "2026-12-20T04:11:16+00:00",
-   "lang": "en",
-   "t": "1 EUR to CYBERLEEK - Euro to CyberLeek Live Exchange Rate",
-   "u": "https://www.bleap.finance/converter/euro-to-cyberleek",
-   "img": "https://cdn.bleap.finance/website-images/bleap-og-beyond-money.jpg",
-   "chapeau": "Check the live rate for 1 EUR to CYBERLEEK. Convert Euro to CyberLeek with Bleap, see how much CYBERLEEK you'll get, and trade with zero fees in the app.",
-   "txt": "Card Cashback Trade Savings Brazilian account Tools Compare cards Explore crypto Blog Events About us Careers Legal EN 1 EUR to CYBERLEEK 1 Euro converts to 1,618.46 CyberLeek Live rate EUR CYBERLEEK EUR to CYBERLEEK Historical Price 1 CYBERLEEK = 0.00061787 EUR\nMarket Cap $483.03K Circulating Supply 729.85M CYBERLEEK Max Supply 1,000M CYBERLEEK 24h Volume $1.09M Convert EUR to CYBERLEEK The EUR/CYBERLEEK rate today is the live price between Euro and CyberLeek. In the tables below you can see common conversions from Euro to CyberLeek, and from CyberLeek to Euro.\nCyberLeek is a digital asset that can be traded, transferred, and stored using blockchain-based or digital financial infrastructure.\nDigital assets represent value in digital form and may serve different purposes depending on their design. Some enable payments or decentralized applications, while others represent tokenized versions of traditional financial assets.\nYou can buy CyberLeek (CYBERLEEK) on digital asset trading platforms that support the asset.\nPlatforms such as Bleap allow users to buy digital assets in one place with no fees.\nWith Bleap, users can access digital asset markets while maintaining control of their funds through a non-custodial MPC wallet and can also use a connected Mastercard card to spend assets globally.\nBlockchain networks maintain a decentralized ledger that records transactions and ensures the security and integrity of digital assets.\nDifferent networks can support different functionalities, such as payments, smart contracts, or tokenized assets.\nThe circulating supply of CyberLeek is 729,850,088 CYBERLEEK .\nCirculating supply refers to the number of tokens currently available and actively trading in the market.\nThis metric is often used to calculate the market capitalization of a digital asset.\nThe highest recorded price of CyberLeek (CYBERLEEK) was $0.03436 , reached on Aug 23, 2026 .\nThe all-time high represents the highest price the asset has ever reached in its trading history. This metric helps provide context about previous market peaks and long-term price performance, allowing users to compare the current price with historical highs.\nThe lowest recorded price of CyberLeek was $0.0004808 , reached on Sep 15, 2026 .\nThe all-time low represents the lowest price observed since the asset began trading publicly.\nTracking historical lows helps illustrate how the asset’s value has evolved over time.\nThe value of CyberLeek is determined by supply and demand in digital asset markets.\nSeveral factors can influence demand for a digital asset, including its use cases, adoption, market liquidity, technological development, and broader market conditions.\nBecause digital asset markets operate globally, prices can change continuously.\nDigital assets like CyberLeek can be stored in digital asset wallets.\nWallets allow users to securely hold and manage their assets, send transactions, and interact with blockchain networks.\nSome wallets are custodial, meaning a platform manages the keys, while others are non-custodial, allowing users to control their own private keys and assets directly.\nImportant: Trading features available in the Bleap app are not regulated under MiCA and do not benefit from MiCA investor protections. Learn more\nAccess to tokenized real-world assets like xStocks, ETFs, and Gold is strictly prohibited for users in the US, UK, and other restricted regions. By using Bleap, you confirm you are eligible to trade these products and understand the risks involved in decentralized markets.\nPreStocks provide economic exposure only to private companies and confer no ownership, voting, dividend, or other legal rights, and are not affiliated with or endorsed by the referenced companies. Access is prohibited for US persons and other ineligible regions; these are high-risk instruments with no guaranteed secondary-market liquidity and may result in total loss of funds.",
-   "pub": "",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1FZkk5SXJ3QW1ZdmtJRV9qa2VuMl9IX2JINXZQNERXcXlFdUlNRmlJRjExUEJlWnpXVFVKSHc0cmZDSHVlMWhzcmN0UTR4ZERXV3pvZU8tZW5ITkptQTBlM0Fn?oc=5",
-   "s": "Bleap",
-   "d": "2026-12-19T08:20:03+00:00",
-   "lang": "en",
-   "t": "1 CYBERLEEK to SOL - CyberLeek to Solana Live Exchange Rate",
-   "u": "https://www.bleap.finance/converter/cyberleek-to-sol",
-   "img": "https://cdn.bleap.finance/website-images/bleap-og-beyond-money.jpg",
-   "chapeau": "Check the live rate for 1 CYBERLEEK to SOL. Convert CyberLeek to Solana with Bleap, see how much SOL you'll get, and trade with zero fees in the app.",
-   "txt": "Card Cashback Trade Savings Brazilian account Tools Compare cards Explore crypto Blog Events About us Careers Legal EN 1 CYBERLEEK to SOL 1 CyberLeek converts to 0.000010999 Solana Live rate CYBERLEEK SOL CYBERLEEK to SOL Historical Price 1 SOL = 90,913.34 CYBERLEEK\nMarket Cap $483.03K Circulating Supply 729.85M CYBERLEEK Max Supply 1,000M CYBERLEEK 24h Volume $1.09M Market Cap $35.67B Circulating Supply 596.64M SOL Max Supply No data yet 24h Volume $1.77B Convert CYBERLEEK to SOL The CYBERLEEK/SOL rate today is the live price between CyberLeek and Solana. In the tables below you can see common conversions from CyberLeek to Solana, and from Solana to CyberLeek.\nSOL is the native cryptocurrency of the Solana blockchain, a high-performance network designed for decentralized applications and crypto-assets. SOL is used to pay for transaction fees, for staking to… See more\nUse a bank account or transfer from your self-custody wallets\nSwap CyberLeek for Solana, and 2000+ other tokens, without a trading fee.\nYou keep control of your crypto in your own self-custodial wallet.\nSpend your crypto with the Bleap card and get up to 20% cashback.\nSolana is a digital asset that can be traded, transferred, and stored using blockchain-based or digital financial infrastructure.\nDigital assets represent value in digital form and may serve different purposes depending on their design. Some enable payments or decentralized applications, while others represent tokenized versions of traditional financial assets.\nYou can buy Solana (SOL) on digital asset trading platforms that support the asset.\nPlatforms such as Bleap allow users to buy digital assets in one place with no fees.\nWith Bleap, users can access digital asset markets while maintaining control of their funds through a non-custodial MPC wallet and can also use a connected Mastercard card to spend assets globally.\nBlockchain networks maintain a decentralized ledger that records transactions and ensures the security and integrity of digital assets.\nDifferent networks can support different functionalities, such as payments, smart contracts, or tokenized assets.\nCirculating supply refers to the number of tokens currently available and actively trading in the market.\nThis metric is often used to calculate the market capitalization of a digital asset.\nThe highest recorded price of Solana (SOL) was $293.31 , reached on Jan 19, 2025 .\nThe all-time high represents the highest price the asset has ever reached in its trading history. This metric helps provide context about previous market peaks and long-term price performance, allowing users to compare the current price with historical highs.\nThe lowest recorded price of Solana was $0.5008 , reached on May 11, 2020 .\nThe all-time low represents the lowest price observed since the asset began trading publicly.\nTracking historical lows helps illustrate how the asset’s value has evolved over time.\nThe value of Solana is determined by supply and demand in digital asset markets.\nSeveral factors can influence demand for a digital asset, including its use cases, adoption, market liquidity, technological development, and broader market conditions.\nBecause digital asset markets operate globally, prices can change continuously.\nDigital assets like Solana can be stored in digital asset wallets.\nWallets allow users to securely hold and manage their assets, send transactions, and interact with blockchain networks.\nSome wallets are custodial, meaning a platform manages the keys, while others are non-custodial, allowing users to control their own private keys and assets directly.\nImportant: Trading features available in the Bleap app are not regulated under MiCA and do not benefit from MiCA investor protections. Learn more\nAccess to tokenized real-world assets like xStocks, ETFs, and Gold is strictly prohibited for users in the US, UK, and other restricted regions. By using Bleap, you confirm you are eligible to trade these products and understand the risks involved in decentralized markets.\nPreStocks provide economic exposure only to private companies and confer no ownership, voting, dividend, or other legal rights, and are not affiliated with or endorsed by the referenced companies. Access is prohibited for US persons and other ineligible regions; these are high-risk instruments with no guaranteed secondary-market liquidity and may result in total loss of funds.",
-   "pub": "",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBKci03eEhFMlFfaTJSZjZFelZFYXBSUG8zWjNjaTY3aXprcGpNVFFhUzZZYlVoNm9aeXZlTkZNdFo5QkNlUlM1SS1yUHVEZ3BRWUN0dGE1SnRwREkzREZiV1d3?oc=5",
-   "s": "Bleap",
-   "d": "2026-12-14T11:59:14+00:00",
-   "lang": "en",
-   "t": "1 CYBERLEEK to ETH - CyberLeek to Ethereum Live Exchange Rate",
-   "u": "https://www.bleap.finance/converter/cyberleek-to-eth",
-   "img": "https://cdn.bleap.finance/website-images/bleap-og-beyond-money.jpg",
-   "chapeau": "Check the live rate for 1 CYBERLEEK to ETH. Convert CyberLeek to Ethereum with Bleap, see how much ETH you'll get, and trade with zero fees in the app.",
-   "txt": "Card Cashback Trade Savings Brazilian account Tools Compare cards Explore crypto Blog Events About us Careers Legal EN 1 CYBERLEEK to ETH 1 CyberLeek converts to 0.00000042221 Ethereum Live rate CYBERLEEK ETH CYBERLEEK to ETH Historical Price 1 ETH = 2,368,488.22 CYBERLEEK\nMarket Cap $483.03K Circulating Supply 729.85M CYBERLEEK Max Supply 1,000M CYBERLEEK 24h Volume $1.09M Market Cap $190.76B Circulating Supply 122.34M ETH Max Supply No data yet 24h Volume $8.81B Convert CYBERLEEK to ETH The CYBERLEEK/ETH rate today is the live price between CyberLeek and Ethereum. In the tables below you can see common conversions from CyberLeek to Ethereum, and from Ethereum to CyberLeek.\nEthereum is a global, open-source platform for decentralized applications. In other words, it is a decentralized blockchain platform that enables developers to build and deploy smart contracts and app… See more\nUse a bank account or transfer from your self-custody wallets\nSwap CyberLeek for Ethereum, and 2000+ other tokens, without a trading fee.\nYou keep control of your crypto in your own self-custodial wallet.\nSpend your crypto with the Bleap card and get up to 20% cashback.\nEthereum is a digital asset that can be traded, transferred, and stored using blockchain-based or digital financial infrastructure.\nDigital assets represent value in digital form and may serve different purposes depending on their design. Some enable payments or decentralized applications, while others represent tokenized versions of traditional financial assets.\nYou can buy Ethereum (ETH) on digital asset trading platforms that support the asset.\nPlatforms such as Bleap allow users to buy digital assets in one place with no fees.\nWith Bleap, users can access digital asset markets while maintaining control of their funds through a non-custodial MPC wallet and can also use a connected Mastercard card to spend assets globally.\nBlockchain networks maintain a decentralized ledger that records transactions and ensures the security and integrity of digital assets.\nDifferent networks can support different functionalities, such as payments, smart contracts, or tokenized assets.\nCirculating supply refers to the number of tokens currently available and actively trading in the market.\nThis metric is often used to calculate the market capitalization of a digital asset.\nThe highest recorded price of Ethereum (ETH) was $4,946.05 , reached on Aug 24, 2025 .\nThe all-time high represents the highest price the asset has ever reached in its trading history. This metric helps provide context about previous market peaks and long-term price performance, allowing users to compare the current price with historical highs.\nThe lowest recorded price of Ethereum was $0.433 , reached on Oct 19, 2015 .\nThe all-time low represents the lowest price observed since the asset began trading publicly.\nTracking historical lows helps illustrate how the asset’s value has evolved over time.\nThe value of Ethereum is determined by supply and demand in digital asset markets.\nSeveral factors can influence demand for a digital asset, including its use cases, adoption, market liquidity, technological development, and broader market conditions.\nBecause digital asset markets operate globally, prices can change continuously.\nDigital assets like Ethereum can be stored in digital asset wallets.\nWallets allow users to securely hold and manage their assets, send transactions, and interact with blockchain networks.\nSome wallets are custodial, meaning a platform manages the keys, while others are non-custodial, allowing users to control their own private keys and assets directly.\nImportant: Trading features available in the Bleap app are not regulated under MiCA and do not benefit from MiCA investor protections. Learn more\nAccess to tokenized real-world assets like xStocks, ETFs, and Gold is strictly prohibited for users in the US, UK, and other restricted regions. By using Bleap, you confirm you are eligible to trade these products and understand the risks involved in decentralized markets.\nPreStocks provide economic exposure only to private companies and confer no ownership, voting, dividend, or other legal rights, and are not affiliated with or endorsed by the referenced companies. Access is prohibited for US persons and other ineligible regions; these are high-risk instruments with no guaranteed secondary-market liquidity and may result in total loss of funds.",
-   "pub": "",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hVjhGUE5zYm5GM1B4WHZvd3lLMFhKTE5fcGphVF9ISU5keFkxRk5HcTBXUHV5ZTctd2hjbHphc3JFbnNORVZ4RzlYQnhla2dNWURpN3ZFR2Q0cmVyenNSbUg5OXhfM01URmlldg?oc=5",
-   "s": "Bitsight",
-   "d": "2026-12-10T08:00:00+00:00",
-   "lang": "en",
-   "t": "Grand Theft Torrent: First Days of the GTA 6 Leak",
-   "erreur": "HTTP Error 403: Forbidden",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBkM09GSWkyenF6TDlHdWpkcXg1UnJkSnB2VWNNVlNUYVJ1X3NfSXRFSWtUdGFLdXRmS3VyWFZNOFBOV3FSMFRLdVR6cE51Z1lER2l6YjhJTQ?oc=5",
-   "s": "Huntress",
-   "d": "2026-12-10T08:00:00+00:00",
-   "lang": "en",
-   "t": "GTA VI Release Sparks a New Wave of Malware",
-   "erreur": "HTTP Error 403: Forbidden",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4ydmpITXZtb2hsYjMxZ3lha0s0WlJ3YUhkc1JmeG1wSC0ySzJLSmZnVTR0b2xvM3NOUmYxdFM1S3M1aVdyWVdBUmtKTnBIMS1OU3JRQlFBdEJyNkRRdllrWC0yaXpOWGFKVGtjc3I4dXhORjZOMDRN?oc=5",
-   "s": "Make Tech Easier",
-   "d": "2026-11-26T08:00:00+00:00",
-   "lang": "en",
-   "t": "Cyberleek released the missing executable for its leaked 209GB GTA 6 Xbox build, and an open source project says the game now boots on Windows but runs at about 1 frame per second in the world, not playable - Make Tech Easier",
-   "u": "https://maketecheasier.com/cyberleek-gta-6-xbox-executable-released/",
-   "img": "https://maketecheasier.com/wp-content/uploads/2026/11/cyberleek-gta-6-xbox-executable-released-featured-scaled.jpg",
-   "chapeau": "Cyberleek released the main executable for its leaked 209GB GTA 6 Xbox build on 23 November, and the open source VIctory project says the game boots on Windows but runs at about 1 frame per second in the world, not playable.",
-   "txt": "Practical fixes for the tech you already own. Free, a few times a week.\nThe main executable for the leaked Xbox build of Grand Theft Auto 6 began circulating on 23 November 2026, according to TalkEsport . XDA Developers reported that the executable had become public and completed the Xbox build. Cyberleek put the size of the rest of that build at around 209GB, according to TalkEsport. The open source project VIctory says in its GitHub README that the game boots on a Windows PC and reaches the prologue. The project reports about 1 frame per second in the game world and describes the game as unplayable at that frame rate.\nPC Gamer reported that Cyberleek had released a near-complete Xbox build the previous week but had held back the main executable. Cyberleek had said it would release the file when its crypto coin reached a $15 million market cap or on 23 November, whichever came first. TalkEsport reported that the rest of the build had been online since 19 November. According to accounts tracking the release, which TalkEsport cited, the executable began circulating shortly before 3pm UTC on 23 November.\nCyberleek called the release “an early Christmas gift” for followers, according to PC Gamer. The outlet reported that Cyberleek framed the release as a handover to people trying to get the game running on PC. Cyberleek added, “The torch passes to the open source recomp and emulation projects.” PC Gamer’s Andy Chalk wrote that Cyberleek appeared to have followed through on the release and said he had not verified whether the executable was genuine.\nXDA identified Cyberleek as the same individual or group behind GTA 6 leaks from earlier in the year. It also reported that Cyberleek had published SHA-256 hashes for both the executable and its ZIP archive. XDA’s report appeared on 23 November, the day the executable began circulating, and the outlet updated it on 24 November.\nTalkEsport reported that clips showed the leaked build reaching its opening settings screens on PC within hours of the executable’s release. TalkEsport said none of the progress it covered had been independently verified.\nVIctory’s GitHub repository was created at 21:47 UTC on 23 November 2026, according to GitHub’s records. The project uses the GPL-3.0 license. The repository was created the same day the executable began circulating, according to the dates reported by GitHub and TalkEsport. In a status update dated 25 November 2026, the README says the title boots, the menus run at 30 fps and the game loads its world. The README also says it plays the intro cutscene and reaches the prologue.\nThe menus and the world run at different speeds in VIctory’s account. The README says, “Not playable yet, because of the framerate: about 1 frame per second in the world.” The project reports testing on one machine running Windows 11 and equipped with an AMD RX 6700 XT graphics card with 12 GB of memory. The frame rates and milestones in the README describe that test. The README names the frame rate as what keeps the game from being playable. It also warns that entering the world hung the GPU in earlier builds and that a run can still end on a GPU fault.\nXDA’s 24 November update named VIctory among the unofficial GTA 6 PC projects tracked by a site called PortWatch VI, and said that site probably isn’t an entirely accurate picture of the projects’ status. The same update reported, according to Leonida developer NotRexed, that the Leonida project was removed from GitHub after a DMCA notice .\nPC Gamer warned that files from strangers can contain malware. TalkEsport reported that security firms were warning about fake GTA 6 PC downloads spreading malware. Make Tech Easier reported that a GTA 6 PC port scam kit was being offered on the dark web for $200 in Bitcoin or Tether, citing NordVPN.\nAs of TalkEsport’s report, Rockstar Games had yet to announce a PC version of GTA 6. The outlet reported that neither Rockstar Games nor Take-Two Interactive had made a public comment about the leak. VIctory’s README says the game reached the prologue in its Windows test. The project’s account says the game was unplayable because of the frame rate once it loaded the world.\nMake Tech Easier has since reported on the GitHub repository of the unofficial CGBJ port returning 404 after it posted a Windows launcher .",
-   "pub": "2026-11-26T04:23:24+00:00",
-   "cyberleek": true
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1sRFNiWVQ5Y2RXZjZnaUlLNVVabE5NWEhZLWhhTVhKVHA2b2JJTUV4cE9iOUxRYWI0VjVJakd1TVB5ZURFMzVjUW51VzV4VDRROWFtSlg2dHBHMWFYV3c?oc=5",
    "s": "CoinGlass",
    "d": "2026-11-26T00:31:15+00:00",
    "lang": "fr",
    "t": "Cours des futures CyberLeek | Perpétuel CYBERLEEK : cours, OI et financement",
-   "erreur": "HTTP Error 404: Not Found",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -809,7 +719,7 @@
    "d": "2026-11-25T08:00:00+00:00",
    "lang": "fr",
    "t": "GTA 6 sur PC : la version pirate baisse les voiles",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -823,6 +733,60 @@
    "chapeau": "Ca travaille dur.",
    "txt": "Take-Two semble s’attaquer aux nombreux portages de GTA 6 sur PC actuellement en cours de développement, suite à la publication présumée par Cyberleek d’une version Xbox non autorisée du jeu. Cette semaine, Cyberleek aurait publié le fichier exécutable de la version Xbox incomplète de GTA 6 qu’il aurait divulguée la semaine précédente, déclenchant ainsi une course au sein de la communauté des développeurs amateurs pour porter cette version sur PC. Il existe même un site web qui recense les différentes tentatives visant à recompiler, émuler ou porter sur PC la version Xbox Series qui a fait l’objet d’une fuite.",
    "pub": "2026-11-25T17:55:57+00:00",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUm5GenBUVUViVzJER0R1bk9jUE1OcEUwM1RYcGtoZ3FYaFQySk5FeEQ2NGUtLWFiUDRXclZHcm5UNVJIOUotZHVzZ1pYcXMxMDBDbEMwQ1F6TEtCbFh4c2t2REloR1JMMTZNZlIwX2FzdE16MzQ0ZXlSWW1EdDNKb0tsYm1qTVZHeUpSZ3hWOUwtcDRKR3hGS2RkbmtRaTVOalpwdDV1OXZUbkE2V0EzMnE0WHZuWjB6VlA2aDZ6bUdWbWszM0FfVVZkQjFhanhQQ3pMbXVMbzE5WlZRcHNqSlc2NHlDT2k4QVgwZ1h0Q2kyeWIydXNv?oc=5",
+   "s": "La Crème Du Gaming",
+   "d": "2026-11-24T08:00:00+00:00",
+   "lang": "fr",
+   "t": "Cyberleek passe à l'acte et publie l'intégralité de GTA 6 sur Xbox et veut désormais le faire tourner sur PC",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9UTGZtaXNYU1gzNDhoanJMb2hNSFFjaC1RcndrNEd1NUlDXzd5UUtlNmtKTVhXN2wyOEsyRkFuVTVrS2h6NEpfS0lXVWI0YVFkX3d1ektpRWlEckpEN3BsZG90dlJEd1oxcHFFTDBLVmg1TFBWY0ZMNjV0UQ?oc=5",
+   "s": "overclocking.com",
+   "d": "2026-11-24T08:00:00+00:00",
+   "lang": "fr",
+   "t": "GTA VI : Cyberleek distribue l’exécutable du jeu !",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVXNpV1YwSjJIX0xBMjVQLVY1R0lEYzh1bTYxbnBRVjVlaHZhVE1CT3ZGbHNlQTBoMDgyOEZaRHo0Ni1fMXJpeFNZMjlibjFjVjllM29jUXV6WTBBNGJadkJGcExsaTJURDV6WnlZbHhVMzZCb09WRmpyM1Uwd05NTW1nMkJJQkp0UUdLd2hiQ1ZJajNNcHZRMnJaQl8waG4yaFp6N0VjRnhMMjMyWWtTTUptdlZScGd3UUtsN1hEV3lhdmwwamFwZmJpczJ0TXVjNFJxUzJqODRYNThKTXRjWTh4M0JDcGtK?oc=5",
+   "s": "Notebookcheck.fr",
+   "d": "2026-11-24T08:00:00+00:00",
+   "lang": "fr",
+   "t": "Cyberleek publie le .exe de la version Xbox de GTA 6, augmentant les chances de voir un portage jouable sur PC",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOOExVallTczdoNUFnZ0xJcHdQb3N0dlhSa1BSeWZJdGZJb3RVZ3Nva2tpdzhoQzI5WEZVaUtRUmtlNk0xb0VkM19xbXRmOUNob2ZydFlfdVhlMFF5cl93WmRkWDMwMVdvNWM5Y1RiWXdZbTJIT1hHcVloalFPbXFDaVlOTFdQa2xOZEF2SXFhWGtCNVhDelRZMDV5Q2dlQml4QUVvcmlVTDUyekNTTU1OTGVPRERPWC1OUnl2a29nOERDZ19ueDNjNEt5T081eWVnN3hnd3JwUFpoVXpk?oc=5",
+   "s": "IGN France",
+   "d": "2026-11-23T08:00:00+00:00",
+   "lang": "fr",
+   "t": "Le leaker GTA 6, Cyberleek, publie un fichier .exe qui correspondrait à un projet de recompilation natif du jeu sur PC, réalisé à partir d'une version Xbox",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYkVnMnhaQzFwZy1PLUhZQ2pwV0ZoTFZVeEM0dlpBSktZd3FTWVgyUzlYeHE0VlFzUFBUUmpHNnZvVzhic0ZqWUJ4VmJ0NEl2ZmZVZEhQV2FEVXVoMDZpQkJQS3FwdTBGbE03TXYwWE5sd2lMRWYtU25xcTl3MkRNNUd6Y0JOVzFtVW5pUndvdEdZVUtWRGd2RnJQZ1V0bkVmZHZsWWQzQmJLdzNkVnhDX2xB?oc=5",
+   "s": "Always For Keyboard",
+   "d": "2026-11-23T08:00:00+00:00",
+   "lang": "fr",
+   "t": "Cyberleek publie enfin l'exécutable de GTA VI qui pourrait accélérer son arrivée sur PC",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWG9wdDM4ZUZtc3MxSDlSRzhLdWZlek15elJiVng3U0J1b0ZHRDNvWFZRZ0VaMXNybEN4cWhUblJIcC1CeEEyazFxR25UeVhOaDB6eF9pTWFSbTVfNG5KUkc3M1dkVVBIeHgxTzRUblpoQm8yUmtzZjRaek05NXBPeXJiOFZXeVpGZHROOV96eUl6SjdmLUxTLWplQUVsUFpD?oc=5",
+   "s": "KultureGeek",
+   "d": "2026-11-23T08:00:00+00:00",
+   "lang": "fr",
+   "t": "GTA 6 sur PC : Cyberleek partage l’exécutable, le portage Leonida progresse",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   }
  ]
