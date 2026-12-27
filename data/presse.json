@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27T02:51:21+00:00",
+ "maj": "2026-12-27T02:55:53+00:00",
  "articles": [
   {
    "gn": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNTXJiNEZxS2EtTkc2UW9NYWQ3TUNheTU1dGZ0amFEZHBmbUh4UHRVUUJXV2V2UjhxSjJHMTRzYlRxRUg2anl5SlhVbUhxZERSYlFZZmtRLWRxOXdQN29QY3l6RjlpVDd5cWpjazhhWHkycWtZZ2pLbGc4SC1Hc3dIekljRXEwVlptWTZVSWV6enEzcDB2RzlnNVdEb01QUVl5MEhNYWlGMzhaT3pUcGpnTlY4X2dCMlk1RlJEZ3dabnZOWTl4NmZ5TXBLbGdBQi1kdFZkODdsZnNfUHlDVVFwNDBuakFmN2JYRFNqaFBtVWNNeFI5MkR2QUFrT1BOU1lvNUdzejJxam0?oc=5",
@@ -7,7 +7,7 @@
    "d": "2026-12-27T02:01:18+00:00",
    "lang": "en",
    "t": "Michael Jai White Says Adult Gaming Is Wasted Time",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLVhhYXBJY2VBU0NzNU5nRjVONEsyclI1LWdVdzVoVTFSMUU0Rl8tMHdURVQzSWxoZXQ0SjlXU0VUQ2p0QTdtaVhTSU44SGNxdFNRZ2VTUjV6aEdrVG8yQzk0SHpoV1p5NzU5X0d4WjNKWDJqSmJtTnF4azU1TTVNa1ZPeE12a1gzX0Q5WXFqUlpMaDNiakFzWExhM2VNMWctdG5aSnhnZw?oc=5",
@@ -111,11 +111,7 @@
    "d": "2026-12-26T21:14:33+00:00",
    "lang": "en",
    "t": "GTA 6's Lucia and Travis Scott Just Gave Fans a Taste of a GTA Movie",
-   "u": "https://www.imdb.com/news/ni66168560/?ref_",
-   "img": "",
-   "chapeau": "",
-   "txt": "",
-   "pub": ""
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeUJzVkx5Z3hESjRjZjY5bkRUYXFnWWUybUd6TmxFbGhRWlRkWTJQS3RXY0tlcFV0UHRTOU9ITVRWV0Y4VzdvejJES2NsSUZvcDVIcFpkY2tyOGV1WTNYbjZ5TzlYdTc1THFxV0RtQ2xsbFlzVEx0em9kRGptMGlGVWRrTU9JZnItdTVEdXo0bFYyVmlLOWc?oc=5",
@@ -147,7 +143,15 @@
    "d": "2026-12-26T20:36:50+00:00",
    "lang": "fr",
    "t": "La bande-son de GTA 6 a dépassé 1 milliard d'écoutes sur Spotify",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaXRUaEVOazBDZ2J0ZlJqZkt4ZmtaelE2ZE43RlFmX1ZwYlVoNDNEejB3SUpoR2QyNjNwUEZKWk5JMzB2ZVk4LWR0X3V3dGNSUUtsbTRqV2VfVVBTd1czWWIzX3F3UmFOX0xNa1lQY0J6Z1lYYXlQMlE1dlBIVE5QUVl3SzdCNkU?oc=5",
+   "s": "Insider Gaming",
+   "d": "2026-12-26T20:19:30+00:00",
+   "lang": "en",
+   "t": "All GTA 6 Cheats—Best Grand Theft Auto 6 Cheat Codes",
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSEhDZm9xY3l2SnNxOWFxWkxBTDhnREI5TjU2MU1OSUx4d2pFSFkzWjhnSmdtOEpVdDdKVzdpX3hxamRpWHJqaHM3TUpaNGF4LWRfdk55WlM1cmVMYUJheUZ4MmZqcm9pekNDa0N4UTRtTnU1THNheHJjcGwyMTlTVFVGeGg4RnVkOFF1VzhOUERXc3BCQU1JeWRlbk1SYXdEaUwzZU9kWmVpX0hnbUtpY1lfTk0zQ2JNeUY2bDZNYlNyWk9ySWhoRV9yb3VhaFR3c0tYV1liX3RoZw?oc=5",
@@ -246,16 +250,20 @@
    "pub": "2026-12-26T20:36:45+01:00"
   },
   {
+   "gn": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNblY0NWNkTzJkV2htUUlWNTBBSWFaR2pHNVVUcENDdG1TMllCLXlxdDJ2ZWJ1bE82OFVDYWxiYlJhQUduaEo3WUFrMS1XcTVwT1lGeS1vYzJqRmx0TnFONDhSZlRfYzBOM3FKTXVnY1RoMnRVRVBEdV9oak52UHhHRDVYU1Y2Z29iVkhBa0FaXzFmVmhPUzR1Uno5Zw?oc=5",
+   "s": "Dexerto",
+   "d": "2026-12-26T19:34:18+00:00",
+   "lang": "en",
+   "t": "YouTuber plays GTA 6 on a pregnancy test before PC release",
+   "erreur": "429 : passage suivant"
+  },
+  {
    "gn": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jWEZ5ckoxOS1HTWJvbkNWbTlacDBybDJZRFUyWG9Lb2tzQmNjek96S2pJWWp3Q29LdnhBR0ZqbkFaRkQ3YkhjTTZCSmxBRXdHNUdUdUlNeTdaSmw5YTF3aU92dlJQck0?oc=5",
    "s": "IMDb",
    "d": "2026-12-26T19:06:08+00:00",
    "lang": "en",
    "t": "DC Actress Can't Stop Playing Grand Theft Auto 6 on PS5",
-   "u": "https://www.imdb.com/news/ni66168445/?ref_",
-   "img": "",
-   "chapeau": "",
-   "txt": "",
-   "pub": ""
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeTV3dlVtN1lOeGJTYmJMUVZBM21CQXVmbUdIVHJ2U1ZaQXRNVDZ4Vk1rSzdmc2V2ZXVQb3k5OFpjM2p2bGVMaVhJV3lzSm1WZmhOWG51NE9LMGZNZ1VDbHd5ZDV2bHBPSWtMeXBaZlhoVm1VTW1xcXp6UVU0V0FpbFl5OGQ0TDhhbjFSNU03dVZjNms?oc=5",
@@ -263,15 +271,7 @@
    "d": "2026-12-26T19:02:43+00:00",
    "lang": "en",
    "t": "The Best Thing About GTA 6 Is That It Sounds Like Home",
-   "erreur": "HTTP Error 403: Forbidden"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNEZVZ1dwMkxNRl9yOHNncWcwRV84QWVNYkdfLW9EV0p4LU90czhJdDl4RFdjNW8weVlKTEh4U3Y4a1BSVElZa0hrYlNGaHFoQThQRFQtVkk0dEFEemJBU0pzM3JHbmFoRlc5OE5FLUpyNXEyU1liTUJFbDUtNHJrX3IyWVRReHhIUFdUcU1lTC15Y3YwZ2o4UlR3bVY1NHc3b2lZaA?oc=5",
-   "s": "GameSpot",
-   "d": "2026-12-26T19:00:00+00:00",
-   "lang": "en",
-   "t": "Jason Goes On A Shopping (Robbing) Spree in GTA 6 – Leonida Man: Episode 4",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNN3NFbDZPTWNiOFpDTXdZU1VUaVVpaE1RMjlZZVFnMUs4Z05Cb2FfYjl3UEMwbWtfbldKZk5feUpaV3RNMWhtT3FmVEdMNV9ZeGxrLTJmek1iVWVvOVp2dEZNVDQ1aGYyb2ZuN2t2U3h1VDhlb3FlbGJkY3NVOURrYmJDYTJkbU1IMWRZaExCRjgtY244a09QNWZMazdCcnpTNGFxeUxaSENwNWJzaXdBX3pQQUlJTXY0Um5ZVmgyQzZOSjkwa3hB?oc=5",
@@ -284,14 +284,6 @@
    "chapeau": "Pendant un an, Amir a économisé pour s'offrir une copie de \"Grand Theft Auto VI\", qui coûte une petite fortune en Iran, où des millions de gamers se réfugient dans les jeux vidéo pour échapper à la guerre. Rencontre.",
    "txt": "Deux jeunes jouent à des jeux vidéos dans un cybercafé en Iran. Image d'illustration. © Getty Images Par AFP Publié le 26 décembre 2026 à 19h46. Lecture : 2 min Lire plus tard Sauvegardé Partager Facebook Pinterest X (ex Twitter) Linkedin Copier le lien Ajouter GEO France à vos sources préférées Sur Instagram, les jeunes Iraniens font tomber les clichés\nCe passionné de 33 ans, qui n'a pas souhaité donner son nom de famille, n'aurait \"pas pu débourser 100 dollars d'un coup\" à la sortie du dernier opus à succès de la saga de Rockstar Games paru en novembre. Une telle somme représente plus d'un mois de salaire minimum dans le pays, où le rial a chuté à des niveaux historiquement bas, résultat notamment de bientôt 10 mois de guerre au Moyen-Orient et des sanctions américaines contre la République islamique . Alireza, qui vit lui aussi à Téhéran , déplore cette situation. \"Je ne pense pas que les habitants des pays développés (...) doivent mettre de l'argent de côté spécialement pour s'acheter un jeu\" , dit à l'AFP le jeune homme de 29 ans. C'est \"un des meilleurs moyens pour nous de s'évader un moment, d'oublier tout ce qui se passe autour de nous et de retrouver un peu de paix intérieure\" , confie-t-il.\nPour les 29 millions de gamers iraniens, soit un tiers de la population, selon des chiffres cités par l'agence officielle Irna, télécharger le jeu s'apparente toutefois au parcours du combattant en raison des fréquentes coupures d'internet.\nLui raconte avoir mis 10 jours - \"vraiment pas une mince affaire\".\nLa connexion est parfois instable dans ce pays sous le coup de sanctions internationales et la censure y est sévère, mais les Iraniens ont recours à des solutions techniques de contournement.\nPour Arash, 36 ans, qui a acheté le jeu grâce à des cartes cadeaux et y a déjà consacré des heures, c'est \"une expérience comme il n'en avait jamais vraiment vécu avant\" . La sortie de \"GTA VI\" a mis fin à 13 ans d'attente pour les fans iraniens de la saga, après l'interdiction du précédent opus peu après sa sortie en 2013, les autorités craignant une \"invasion culturelle\" occidentale.\nLe jeu avait été banni en raison de \"scènes de nudité et de relations sexuelles, de scènes de violences explicites à l'encontre de civils et de policiers, de la consommation de drogues et d'alcool, ainsi que de la promotion de la culture des gangs\" , selon le magazine Donya-ye Bazi. Pour l'heure, GTA VI reste autorisé en Iran. Mais jeudi, un procureur de la province de Kerman (sud) a annoncé une interdiction de commercialisation, en citant une décision de la Fondation iranienne du secteur.\nPatron d'un cybercafé dans le centre de Téhéran, Hamed, 42 ans, dit ne pas avoir reçu de consigne officielle mais il a fait le choix de ne pas installer le jeu dans son établissement, contrairement à d'autres gérants. \" C'est clairement un jeu réservé aux plus de 18 ans et il faut y jouer seul, sans la famille autour\" , considère-t-il.\nAlors que les autorités ont coupé l'accès à internet pendant près de trois mois au plus fort de la guerre déclenchée fin février par l'offensive américano-israélienne, certains se préparent en achetant des logiciels qu'ils pourront utiliser hors ligne. Arash, qui juge les jeux vidéo \"indispensables\" à sa survie, espère ainsi avoir \"de quoi s'occuper si internet est coupé\" .\nEt pour ceux qui préfèrent des jeux vidéo made in Iran, il y a tout un choix de titres aux accents guerriers. \"Commander of the Resistance : Amerli Battle\" s'inspire par exemple du puissant général Qassem Soleimani, tué par une frappe américaine en Irak en 2020. D'autres, diffusés par le ministère de la Défense, mettent à l'honneur des opérations menées contre Israël.\nLa dernière guerre est aussi au coeur d'un jeu en ligne baptisé \"Ramadan War\" , du nom de la phase la plus intense des affrontements, et le détroit d'Ormuz , verrouillé depuis des mois par Téhéran, a donné lieu aux \"Défenseurs du détroit\" .\nLa Maison Blanche n'est pas en reste et a publié des vidéos des frappes américaines en Iran reprenant la musique et les codes de GTA.",
    "pub": "2026-12-26T18:46:00+00:00"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1iV2h0NlFjZnptOWZET3dyM2lCbTJEbDFKNnZsaXdkOEdhWW9MNlNFQ2FyNHI3UnhsbW9zWUk2Y2tQUUJCUDVMc3VMX3lUWV9veDlOVC01cG95MGxmNEJOQllLTmNHWGFlS1d3?oc=5",
-   "s": "HotHardware",
-   "d": "2026-12-26T18:30:00+00:00",
-   "lang": "en",
-   "t": "Can I Play GTA 6 On PC? You Can With This Port But There’s a Catch",
-   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOa005U0RwR1FtdXVDM3VZVkk4c28yQ2xidVdMZ1ZCZS1CT3M2R29SV3FtbWZNSXNJTGp3Y0N5VU85RkNrYUtGLUYtTlNQX2ExN010bHAyMml4ZjZNWTU4SXZqd2NyLTFSRjNjdmd1OWNneEt1ZjJqYVRRY0hNZHNWSjVtMVc0eWJPRGtGV2pIbWd4UFBYZ3IzVDZYd0hDc0NnQXljcTlMMU1GMlIxLVZFSQ?oc=5",
@@ -336,7 +328,7 @@
    "d": "2026-12-26T15:21:24+00:00",
    "lang": "fr",
    "t": "Les plus grands événements de jeu de 2026 – Partie 1: GTA 6, le triomphe de Capcom, le passage de Kojima à Xbox et bien plus encore",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNGc3Q1BzM3hFTldtWHV1cTMxWVpocVlTUjdZUEM3c1MzeVFQd0Y0UkJkdkRMT2ItT2Nua1R4aU5FVlRXbGU4RXNJZXhZVm1PNmVPWVB3Mi0tQjNscDNQMDNPV0lVUVFSS3NjclFCSE9BNHl1Wlk5R0t5N0ZJTDZhRWxVRnVDQUFfd1U1QV9kMEt5WEI1amVHemJXRzM4MFdGSVNJS0xzbDdUMVBGNW55VmpGVlNjTG1zYWc?oc=5",
@@ -344,7 +336,7 @@
    "d": "2026-12-26T15:00:12+00:00",
    "lang": "fr",
    "t": "Malgré GTA 6 et Ocarina of Time, 2026 n'est pas un si grand cru du jeu vidéo",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSi02cVVLRF94WlZ1dDVVRXRVeHVpODNPY2w3ZW80ZUwwUkRSYWx2aDN0MFVxVGRVN0RpZHgzQUdwTTNFeXBSTmdVZVh4Vk93LWFMZ3B4bEp5bTJNZUlDRUdzVm9lMGxmTjQ5WkZDYWJyZ1ZjUWVFOFdxTDlqcDRHSXRWZEpsZGtmRTRFc2ZKZk1KdVVwT0lfbDNwNnpjVjY3d284R0V3cGR4UlhyV0NCYms2S2R5dXYzYjFqaUdR?oc=5",
@@ -417,11 +409,7 @@
    "d": "2026-12-23T13:01:11+00:00",
    "lang": "en",
    "t": "GTA 6 Leaked Story Expansion Sounds Too Good To Be True",
-   "u": "https://www.imdb.com/news/ni66165264/?ref_",
-   "img": "",
-   "chapeau": "",
-   "txt": "",
-   "pub": "",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -495,7 +483,7 @@
    "d": "2026-12-23T02:13:00+00:00",
    "lang": "en",
    "t": "Is Liberty City coming to GTA 6? Rockstar hasn't said, but players found a hidden district",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -543,7 +531,7 @@
    "d": "2026-12-22T17:35:00+00:00",
    "lang": "en",
    "t": "GTA 6 Online Leak Sparks PS5 And Xbox Crossplay Hype But There's A Catch",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -617,7 +605,7 @@
    "d": "2026-12-21T16:07:00+00:00",
    "lang": "fr",
    "t": "Une importante fuite concernant GTA 6 Online s'est avérée fausse.",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -691,7 +679,7 @@
    "d": "2026-12-20T20:24:31+00:00",
    "lang": "fr",
    "t": "Une nouvelle fuite révèle des détails sur GTA 6 Online: cross-play, Gold Bars, gameplay et plus encore",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -752,7 +740,7 @@
    "d": "2026-12-10T08:00:00+00:00",
    "lang": "en",
    "t": "Grand Theft Torrent: First Days of the GTA 6 Leak",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -761,7 +749,7 @@
    "d": "2026-12-10T08:00:00+00:00",
    "lang": "en",
    "t": "GTA VI Release Sparks a New Wave of Malware",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -783,7 +771,7 @@
    "d": "2026-11-26T00:31:15+00:00",
    "lang": "fr",
    "t": "Cours des futures CyberLeek | Perpétuel CYBERLEEK : cours, OI et financement",
-   "erreur": "HTTP Error 404: Not Found",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -805,7 +793,7 @@
    "d": "2026-11-25T08:00:00+00:00",
    "lang": "fr",
    "t": "GTA 6 sur PC : la version pirate baisse les voiles",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
