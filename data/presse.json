@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27T10:03:45+00:00",
+ "maj": "2026-12-27T10:04:29+00:00",
  "articles": [
   {
    "gn": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZGtIcGRnWHFXYUxaWkR1d1pZbHN0aVpzN1RDV1YySzFXbGVPbU55MGRJc2haNi1Pb1dscjFPNmxJaWttYkVSTFZ3dkNQQ2VYOVhYOWVJUlNDMXhUQXF3V0tFMmtocTdDWlcza3BWSEV1Q1c3cHpfbExld09XSkVqZF95cFVKVm5SSk0tLWZvakZMNmREYXpCOVdvOVItVElGQ1VxOTZSdEx2R3Rub0E?oc=5",
@@ -31,7 +31,7 @@
    "d": "2026-12-27T09:28:28+00:00",
    "lang": "en",
    "t": "What did Michael Jai White say about video games? The GTA 6 actor called adult gaming 'wasted time'",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNl9hNG1FMFk0TzF0UmEzSnhXSy1xcnFiQ00yMXhCSlRvZTRZVzVhVVQ5bWM2VHFVNHRrcnYwMEJtNE9hRnQ2czc5WnpLWXlpZTNfaU1ETXVMeWNWY1N4MXowQmVWaEFrLTFVUmIwTGduZVl3Q0dJZ1JWa1ZpS0hfY2FnSXRzbXVJNHpjbl9FNA?oc=5",
@@ -147,7 +147,7 @@
    "d": "2026-12-27T02:58:08+00:00",
    "lang": "en",
    "t": "ER Doctors Ask Rockstar to Ban Hospital Violence in 'GTA 6'",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSGJ2UXhFVjZhc1g1VmFSWUhkRFVTMUxfZmVBdXFGOVlCLXZZaWd2RzFCd01EVExsclNMNXVmVnVzV0ZlM25LR2VMb0ZzRDBKLVVZWTFhN21OV1REY0R3NERSeTdTUWRGY1U3TFBpeHh6Um1KYkFMY0ZlaHpGSEV3OEVsYWdjdnBWZVE?oc=5",
@@ -167,7 +167,7 @@
    "d": "2026-12-27T02:01:18+00:00",
    "lang": "en",
    "t": "Michael Jai White Says Adult Gaming Is Wasted Time",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdmVoSTF3YWtHMEhIU1ZITkI2LWFDQ05kX0xVNTJnMGIxaGFnclFybnBmbzRKbzlMR3liVzJYSXNlbjBaMEJnRkJlSTU1WVFSTmV3WUxwcXRwbG8xR0VPYmE3SUNZR2I0VER3UUhJZExNbUJ6cVIxM0RvU0plZElsUw?oc=5",
@@ -259,7 +259,7 @@
    "d": "2026-12-26T20:36:50+00:00",
    "lang": "fr",
    "t": "La bande-son de GTA 6 a dépassé 1 milliard d'écoutes sur Spotify",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "HTTP Error 429: Too Many Requests"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaXRUaEVOazBDZ2J0ZlJqZkt4ZmtaelE2ZE43RlFmX1ZwYlVoNDNEejB3SUpoR2QyNjNwUEZKWk5JMzB2ZVk4LWR0X3V3dGNSUUtsbTRqV2VfVVBTd1czWWIzX3F3UmFOX0xNa1lQY0J6Z1lYYXlQMlE1dlBIVE5QUVl3SzdCNkU?oc=5",
@@ -416,11 +416,7 @@
    "d": "2026-12-23T13:01:11+00:00",
    "lang": "en",
    "t": "GTA 6 Leaked Story Expansion Sounds Too Good To Be True",
-   "u": "https://www.imdb.com/news/ni66165264/?ref_",
-   "img": "",
-   "chapeau": "",
-   "txt": "",
-   "pub": "",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -520,7 +516,7 @@
    "d": "2026-12-22T17:35:00+00:00",
    "lang": "en",
    "t": "GTA 6 Online Leak Sparks PS5 And Xbox Crossplay Hype But There's A Catch",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -620,7 +616,7 @@
    "d": "2026-12-21T16:07:00+00:00",
    "lang": "fr",
    "t": "Une importante fuite concernant GTA 6 Online s'est avérée fausse.",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -707,7 +703,7 @@
    "d": "2026-12-20T20:24:31+00:00",
    "lang": "fr",
    "t": "Une nouvelle fuite révèle des détails sur GTA 6 Online: cross-play, Gold Bars, gameplay et plus encore",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -768,7 +764,7 @@
    "d": "2026-12-10T08:00:00+00:00",
    "lang": "en",
    "t": "Grand Theft Torrent: First Days of the GTA 6 Leak",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -777,7 +773,7 @@
    "d": "2026-12-10T08:00:00+00:00",
    "lang": "en",
    "t": "GTA VI Release Sparks a New Wave of Malware",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -799,7 +795,7 @@
    "d": "2026-11-26T00:31:15+00:00",
    "lang": "fr",
    "t": "Cours des futures CyberLeek | Perpétuel CYBERLEEK : cours, OI et financement",
-   "erreur": "HTTP Error 404: Not Found",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -821,7 +817,7 @@
    "d": "2026-11-25T08:00:00+00:00",
    "lang": "fr",
    "t": "GTA 6 sur PC : la version pirate baisse les voiles",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
