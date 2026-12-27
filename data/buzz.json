@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-27T18:12:39+01:00",
+  "updated_at": "2026-12-27T20:12:42+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -11033,6 +11033,11 @@
       "at": "2026-12-27T18:12:39+01:00",
       "label": "Veille GTA 6",
       "summary": "Passage (Haiku, clé API). data/x_alertes.json toujours posts=[] (maj 2026-12-05 : relevé Chrome du Mac arrêté, aucune matière X depuis 22 jours). data/presse.json (maj 2026-12-27 16:57 UTC) : aucune URL x.com, instagram, tiktok ni rockstargames.com ; articles de presse seuls, non retenus comme sujets Buzz. Pas de recherche navigateur. Aucun sujet ajouté."
+    },
+    {
+      "at": "2026-12-27T20:12:42+01:00",
+      "label": "Veille GTA 6",
+      "summary": "Passage (Haiku, clé API). data/x_alertes.json toujours posts=[] (maj 2026-12-05, relevé Chrome du Mac arrêté). data/presse.json (maj 2026-12-27 18:56 UTC) : titres buzz sans URL de post social vérifiable (fan, presse seule) : aucun sujet ajouté, la presse seule ne corrobore pas une publication sociale."
     }
   ],
   "coverage": {
