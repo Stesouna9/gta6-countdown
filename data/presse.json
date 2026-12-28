@@ -1,6 +1,14 @@
 {
- "maj": "2026-12-28T07:11:29+00:00",
+ "maj": "2026-12-28T07:31:43+00:00",
  "articles": [
+  {
+   "gn": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOb0dWWm9yQVZXY3dwN0N3dkZXcmhsaVMza25CSmcxeFJGcFdLbEhuZ3g1ZXRqVFItanVIaWdTX292c0FxbXJqM2pha3JxNHdJWk9fWVBMVS1qQ0l4cFRaWk1hS1JJX1FhazVOaVVxZEZKdU85OVo3RlJfa2J3WVRCZ1ZXMmUyaWFkc2RpdTlNbDZZQV9QUWx4VHp0MHhMVThnbDJXd3lJRkhTdjVfUi1ma25fMzZaWDNvZ3V0R0lFOFB4YlowUlJGNllWMUI1QQ?oc=5",
+   "s": "IGN France",
+   "d": "2026-12-28T07:14:16+00:00",
+   "lang": "fr",
+   "t": "Les urgentistes américains demandent à Rockstar de retirer la violence à l'hopital de GTA 6",
+   "erreur": "HTTP Error 429: Too Many Requests"
+  },
   {
    "gn": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRWwzNXNCZ3k2cjhuYVRtUmdzZ0NiSDAzSHZZbU9YcDBBZ1FZYzVQN0xCOEhFeGxBSG1BV2lUSkNHaUZNZ3Zrd2ZCNWppdnNKaDNhRTc5X0VVWXpPV19ZZDVHY3RiTkl2ZFRRXzk4QjJ3RkduTXlwRWFONTVvTVYxRy0wdFdVMllYUnlQVm52R2NrVEZ6eG5Cbmd0TUJPZVd6aGo3SERnaXBDWjcy?oc=5",
    "s": "Son-vidéo.com",
@@ -26,12 +34,20 @@
    "pub": "2026-12-28T06:30:44+00:00"
   },
   {
+   "gn": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPYzcwVnNjN0RYWnVkek5DdndVOGd5V3I5c0w5NDkxZlA2a2txMWxQOHZFVjR6bUpncC1YQ1N6RXdFaEhvdDZDMnF5M0JKZDFTa2RSY0xyZTNWdlJTR2dQTFZ1d0laTmtwMzIxX1EyRDVTdFF4Q1lWN010OEhGVVc1YVpFdXN5dGRuaVBPMXIwNEhpX2JKRklGM0w2SC0yUUdmaGlJT1BSM1JiRWp4VjZ0Q1ptVWJjTHI0YmFfdXBheTZqcGVFeTJuTDhQWEY4RUhDQldveDlvSFVDQmNoVEtzdHdmTlRCWEwyZXRxWnFyX1dWNl9lTWpSZDhQQVJuN3FjMEY2N1pCV2JTVGdCZWc?oc=5",
+   "s": "Sud Ouest",
+   "d": "2026-12-28T06:25:31+00:00",
+   "lang": "fr",
+   "t": "GTA VI : comment le titre de Rockstar Games illustre l’influence croissante du marketing de la malbouffe dans le jeu vidéo",
+   "erreur": "429 : passage suivant"
+  },
+  {
    "gn": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUkpkQ3VJa3IyZy0yM1hYS3pVZUpJbzAxX2pVLVJtOEQxNEpSckN3cjYtVWtjLVE4dGtuZTJUM05tWHc1M1JpUmVQcDd5MmFwLUIzNkJNMVFiQkJ6bjhlYk8xdE9idVRGWjVHVWo0VkhuMVY3b2pPVF9ROFpJVUhGcEJtak1oNHdzS2ZzQmtfajUyY3cyMnRoTnY3UzlIWjUyNHBUcVhn?oc=5",
    "s": "JeuxVideo.com",
    "d": "2026-12-28T06:05:11+00:00",
    "lang": "fr",
    "t": "J'ai joué 120 heures à GTA 6 : voici ce qui manque dans le jeu",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOS2o2OXJaazBwNWVIdkZwdTczSThxNTJmT3pLemhYek1nbERneVpnRG9laHZZRUVwS0U4MlhpalV4OE1oLW0yLU5YNXdtcFVnY2lab0RPQ1hUWlNMcUpFTXI3OEhuWDZHTEFhRVdwWjFFbkxzU2FXU3NBVDJJMHhQRnBDc0tjUXRiSmlBSmVXcnJhNW1vWGVjMEw1Znc0VHBESW1zNUJPa1FYaFZCSGRSWEVZUXVSWE81cE5rS1J4anZVZjJPWUtQcVU1NFBsNmNKY0k4b2x5VTJNbXhWTHhMU21seW9jUENiT3pCTXNTMk9oOEFpTFdkelBWaXo4d3NwQ0E?oc=5",
@@ -51,7 +67,7 @@
    "d": "2026-12-28T04:57:22+00:00",
    "lang": "en",
    "t": "GTA 6 Mission: Read the Label",
-   "erreur": "<urlopen error [SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1129)>"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9iQlJhX3o5dmVKYkVfZ1JDUnZuQUNPM2xCX3BvNlplNHZGaHRONUd6UkVzQjl5dVU1Mml3d1NTNW1tZnFvMVN3ejFadmdrczBFU25jNWVXZ21JNGhlbVJRTHVQX3BqaWQyYXVzQzktNU03UVRVbUFUag?oc=5",
@@ -59,7 +75,7 @@
    "d": "2026-12-28T04:52:46+00:00",
    "lang": "en",
    "t": "GTA 6 Mission: Climbing the Cellerichain",
-   "erreur": "<urlopen error [SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1129)>"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90MEtid0YzN0VJeXluUzBsSTVVS0RtUUN3dWpxeHMwcElzT2NzOTltRmRFZmNVR1hRU3AySGFhbnpRMDBZS25LdzJpRXpWY1FaVDctSmg3Y0dFTGdiZDNHS1ZtbThkRlNESFA4?oc=5",
@@ -67,7 +83,7 @@
    "d": "2026-12-28T04:48:33+00:00",
    "lang": "en",
    "t": "GTA 6 Mission: Mami Knows Best",
-   "erreur": "<urlopen error [SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1129)>"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Wd256OFFLTzJJNEFQTVQ3Q1JxRGlBekluWUkxclYtTUJIdXZoa1dvRHliREZNNFNzSGFkNzc0SnBfcFFUS3h2NV9PcXAwWnJjYndOWU9EYWN6emluOGROamhZWFd6UQ?oc=5",
@@ -75,19 +91,15 @@
    "d": "2026-12-28T04:30:44+00:00",
    "lang": "en",
    "t": "GTA 6 Mission: Top Billing",
-   "erreur": "<urlopen error [SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1129)>"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQd1p1U3A0SGp5STVIVGs0YnpjcGlVYW9kWDRiS3FFUHRFaFlzWlVBLTZEaUUxRjZIMlJIaEhweHlrcnhXanhGVmJiSGdxRWVrZHoxYWZ1U2k2TGY3NVg3bU5mRnVma3g1bXRhX2JrcGVjanVBaE02VWNYUHpPb3llVVNOLVUtMGxMNXVZVXRRaTEyR2RITU5nX3NXQjV2WlY5ZTNRS1RfWUdveVh2dUpMUHdtMHRXdDVvYk1QcEdteXpjbklzdGlEdTQ3ckFybmdaOUxpMDNGQkJYT1EzQnZmdXJ0OVo5UDkxWWJDN2QtclliUQ?oc=5",
    "s": "Le Monde.fr",
    "d": "2026-12-28T04:30:05+00:00",
    "lang": "fr",
-   "t": "Client Challenge",
-   "u": "https://www.lemonde.fr/pixels/article/2026/12/28/les-jeux-preferes-du-monde-en-2026-gta-vi-cairn-the-legend-of-zelda-ocarina-of-time-remake_6826023_4408996.html",
-   "img": "",
-   "chapeau": "",
-   "txt": "",
-   "pub": ""
+   "t": "Les jeux vidéo préférés du « Monde » en 2026 : « GTA VI », « Cairn », « The Legend of Zelda : Ocarina of Time Remake »",
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1YemNMNTN1dHNDWWxJLUlKTXkwelVudlVZVzFQNXAyeXJqVTdUUl9uNEtGRTFpU1JRQVpWdTJoZjJSeXpJSENtTDhtLWk1R3hTM1gwa3RvYnVRdERZcndoLWlpS3FkZw?oc=5",
@@ -95,7 +107,7 @@
    "d": "2026-12-28T04:21:34+00:00",
    "lang": "en",
    "t": "GTA 6 Mission: Boobie Time",
-   "erreur": "<urlopen error [SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1129)>"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9NeXVKTGdQNHI2YlMtVzlQSVZYVXdrTTlXWmRZdlBabnZYOExSN2tuWHNiZmRNZ0M2eG5CaUUwYkJrVjIzVEJSLXRyOUl1akoyVVE1RzV1NjZPeWlnNXVZRWtjc2hoVWxIRGVqOTF4SG9mbjhROXpJNzRlWQ?oc=5",
@@ -194,40 +206,28 @@
    "pub": "2026-12-28T01:00:00+00:00"
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1mSEtmV0VYUm1mbGRXQm9taVhOcGVQWUtyOGt1Z3BIZjBCdXE2TkI2YjJnSjlTZ3dNcV9vRGNJUHhkN0VkNzNSOEFRWEZaeE15ZThwdFRmeHNvUEtxTGRYRWRIYTBGRmJ6LWJpN3BycWZVdkl1aHVPVVZ3?oc=5",
+   "gn": "https://news.google.com/rss/articles/CBMid0FVX3lxTE96eVZVRzhvNzZibDBXY0hfNVplQWdmNWlvWDRuVk1DVTlHS3VYaDBHUWVVdEx6WUpUTnhlMll0akVHZm13OXAtZkRnNG54Nm04TEpiaWV3UHZvZmJSN3BVLWpwSnZjZzRLUHRZVGxKb0FkdVpXYlJN?oc=5",
    "s": "IGN",
-   "d": "2026-12-28T00:48:16+00:00",
+   "d": "2026-12-28T00:56:40+00:00",
    "lang": "en",
-   "t": "GTA 6: Team Building | Gameplay Walkthrough (4K) - IGN",
-   "u": "https://www.ign.com/videos/gta-6-team-building-gameplay-walkthrough-4k",
-   "img": "https://assets-prd.ignimgs.com/2026/12/28/template-copy-29-1798416680347.png?width=1280&format=jpg&auto=webp&quality=80",
-   "chapeau": "In this Grand Theft Auto 6 gameplay walkthrough, we show you exactly how to complete the Team Building mission in Chapter 4. Use the timestamps to jump to key parts of the mission as Jason and Lucia explore Leonida.0:00 - Start0:40 - Driving to the warehouse3:11 - First opponent4:04 - Second opponent5:09 - Third and fourth opponents5:51 - Meeting with RaulFor more GTA 6 locations, collectibles, Easter eggs, walkthroughs, and tips, check out IGN&#39;s GTA 6 Strategy Guide! https://www.ign.com/wikis/gta-6",
-   "txt": "In this Grand Theft Auto 6 gameplay walkthrough, we show you exactly how to complete the Team Building mission in Chapter 4. Use the timestamps to jump to key parts of the mission as Jason and Lucia explore Leonida.\nFor more GTA 6 locations, collectibles, Easter eggs, walkthroughs, and tips, check out IGN's GTA 6 Strategy Guide! https://www.ign.com/wikis/gta-6",
-   "pub": "2026-12-28T00:34:15.955Z"
+   "t": "GTA 6: Child's Play | Gameplay Walkthrough (4K)",
+   "erreur": "429 : passage suivant"
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMie0FVX3lxTE81RzFTMFpYYkRubkpWbGdzZmhPRnQyc3BnclZvemZoc3A3T1lJdEh3UHVpam1LUmxkMVhiQnhFQ1lCbERqMWNBNDVZVDZRblBQbDZpeUlPWWFBSktWVUhzbnBFNXRYVnlTQ043djV5M1lvb2hHMEVxUFZpTQ?oc=5",
+   "gn": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSFFRWlBZeXJYZE5EVnZUbFRtTzlxYjVKTlRCUHVDODNYbUxoMzdHd3F1dUhqSXFvOGowUFNzN3dmYXBFbENHUm9aWmNLb2dldHp6VGlpSmUyUHFCUU1paEtrYlZnOWFPZDgyVTFQemktUEk3bElNT1RiV2Z6RENvZHhXSkEwdGNOdUE?oc=5",
    "s": "IGN",
-   "d": "2026-12-28T00:48:16+00:00",
+   "d": "2026-12-28T00:56:40+00:00",
    "lang": "en",
-   "t": "GTA 6: Fresh Evidence | Gameplay Walkthrough (4K) - IGN",
-   "u": "https://www.ign.com/videos/gta-6-fresh-evidence-gameplay-walkthrough-4k",
-   "img": "https://assets-prd.ignimgs.com/2026/12/28/template-copy-20-1798416680347.png?width=1280&format=jpg&auto=webp&quality=80",
-   "chapeau": "In this Grand Theft Auto 6 gameplay walkthrough, we show you exactly how to complete the Fresh Evidence mission in Chapter 4. Use the timestamps to jump to key parts of the mission as Jason and Lucia explore Leonida.00:00 - Start01:12 - Driving to Starfish Island03:05 - Breaking into the mansion09:13 - Finding the surveillance room09:43 - Solving the surveillance room puzzle10:48 - Escaping the mansionFor more GTA 6 locations, collectibles, Easter eggs, walkthroughs, and tips, check out IGN&#39;s GTA 6 Strategy Guide! https://www.ign.com/wikis/gta-6",
-   "txt": "In this Grand Theft Auto 6 gameplay walkthrough, we show you exactly how to complete the Fresh Evidence mission in Chapter 4. Use the timestamps to jump to key parts of the mission as Jason and Lucia explore Leonida.\nFor more GTA 6 locations, collectibles, Easter eggs, walkthroughs, and tips, check out IGN's GTA 6 Strategy Guide! https://www.ign.com/wikis/gta-6",
-   "pub": "2026-12-28T00:29:22.101Z"
+   "t": "GTA 6: Adventures in Babysitting | Gameplay Walkthrough (4K)",
+   "erreur": "429 : passage suivant"
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5seldvMzl2UkxaVGItV0pwOFdmTFA0TDdYcGlhQTNYX2FLWDlLYWJMc1M4UHhsT01aRkszQTRPdDdyVm8zc05sc2IzcVZYS05IR2ZaVk95bTItS3dKNEpYQkN0TnZuTl9ESl9NeXJLckU5UEVFNnc?oc=5",
+   "gn": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ab2NvM0tOamxQRUdJaWx6RXNmMUQwTTVkT1ZHODBsLXRSTzlwVlBqX0xLblA1QVM0WHJJUko2WUlWT2NvalZvc1pFMm9QR1V1UktlN29OeFFlVlo4U0YxNWNCR0JJZEl4c3ZRYTV5TlNzalpSSWN3d3B3?oc=5",
    "s": "IGN",
-   "d": "2026-12-28T00:43:23+00:00",
+   "d": "2026-12-28T00:56:40+00:00",
    "lang": "en",
-   "t": "GTA 6: Headliners | Gameplay Walkthrough (4K) - IGN",
-   "u": "https://www.ign.com/videos/gta-6-headliners-gameplay-walkthrough-4k",
-   "img": "https://assets-prd.ignimgs.com/2026/12/28/template-copy-21-1798416680347.png?width=1280&format=jpg&auto=webp&quality=80",
-   "chapeau": "In this Grand Theft Auto 6 gameplay walkthrough, we show you exactly how to complete the Headliners mission in Chapter 4. Use the timestamps to jump to key parts of the mission as Jason and Lucia explore Leonida.00:00 - Start00:22 - Setting up VYB03:38 - Choosing and catering to the VIPs05:57 - Sexyy Redd shows up09:55 - DWNPLY crashes the partyFor more GTA 6 locations, collectibles, Easter eggs, walkthroughs, and tips, check out IGN&#39;s GTA 6 Strategy Guide! https://www.ign.com/wikis/gta-6",
-   "txt": "In this Grand Theft Auto 6 gameplay walkthrough, we show you exactly how to complete the Headliners mission in Chapter 4. Use the timestamps to jump to key parts of the mission as Jason and Lucia explore Leonida.\nFor more GTA 6 locations, collectibles, Easter eggs, walkthroughs, and tips, check out IGN's GTA 6 Strategy Guide! https://www.ign.com/wikis/gta-6",
-   "pub": "2026-12-28T00:32:12.009Z"
+   "t": "GTA 6: VCIA Takedown | Gameplay Walkthrough (4K)",
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX01rV2lhUjd6MEpydWllV284TzNZY2FvQlc4c2VlNW1UdThFWmpTSGhEbERVaWNjMkJoMzZ2WmdWbGxvLTBxWUV5RUloS01BRWc1RkxPTmxPdFY5Ul9vSThGakMwT2ZkMWJVSzlSSlhXdjZ1MW9uczdJTzI2cjJvOUdSdENnWlFhdlp2VGZyaG0wd1g2d2pLRTNSbVkzRnVkOXQ0YkdOZ2F4SkE?oc=5",
@@ -271,7 +271,7 @@
    "d": "2026-12-27T21:04:02+00:00",
    "lang": "fr",
    "t": "Un mois après GTA 6, Action relance cet accessoire PS5 à 5,99 € qui vous fait gagner du temps de jeu : c’est un carton",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPa2NwWDYtZ3RZZW40TnlvaFNrUVo3czEzSkNWQ2k2Sml5WVBmbExnWU50OTEyOVZUVXVQOTNNZUhTS19WSnhSMmxmNV81SHFESzNPZzN0cWE3U19tancweGJ1eVNLZXV2d2R1UGNoNEc4dnJfVXVIRnVKS2ZYb1lRYVhiR1pqU1Fkblk4Ukg4M3BEQmM3MXZhQXc4b3N5ajRHMGtBdC1aWGVLRmQ4ajUxc2FzV1VJR2pPOXVTM19IOTdYS2tLRWxud3IwMHNRRE9ZQ1BJbFJqR09kYWxNcFdkNnpmVC1EdGxNdU9vRVlFTWxrZGhCV3JRUmxR?oc=5",
@@ -291,7 +291,7 @@
    "d": "2026-12-27T20:24:23+00:00",
    "lang": "en",
    "t": "GTA 6: Latest Leak Suggests Marketplace Feature Reserved for Online",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -317,30 +317,6 @@
    "chapeau": "À Waning Sands, deux parcours de golf vous attendent. Un seul fait progresser la ligne des 100 %, et le détour par Leaf Links n’y changera rien.",
    "txt": "Le mini-golf de GTA 6 réserve une petite vexation aux habitués des grands parcours. Vous pouvez sortir du Mount Hailes Club après une belle partie, traverser Leonida pour jouer à Leaf Links et retrouver votre compteur de mini-golf exactement comme vous l’aviez laissé. À Waning Sands, il suffisait pourtant de changer d’enseigne.\nWaning Sands accueille l’un des cinq parcours de golf recensés dans le jeu au Mount Hailes Club. La même localité abrite aussi Frontier Adventure Golf . Pour le joueur qui vise les 100 %, c’est cette deuxième adresse qui mérite le déplacement.\nL’autre grand parcours de Grand Theft Auto VI se trouve à Vice Beach, du côté de Leaf Links. Avec le Mount Hailes Golf Challenge, il occupe une place bien visible dans le répertoire des activités sportives. Les deux proposent une partie de golf parfaitement valable. Le problème apparaît quand on regarde la rubrique précise que le jeu demande de remplir.\nDans la progression, les sports figurent parmi les activités. Chaque parcours a sa propre entrée et le menu permet de consulter les meilleurs scores. La présence des cinq parcours dans ce même menu masque une distinction importante. Or l’objectif des deux mini-golfs pose une question que le score ne permet jamais de trancher. Dans combien de mini-golfs différents le joueur a-t-il terminé une partie ?\nUn habitué de Frontier Adventure Golf peut ainsi battre plusieurs fois son record et en rester à un seul lieu validé. Un débutant qui joue une fois à King Gator Adventure Golf , à Buckskin Swamp, puis une fois au Dino Golf Challenge de Frogswater a déjà rempli la condition. Les deux joueurs ont de bonnes raisons de se féliciter en regardant le menu des sports, mais ils regardent deux lignes différentes.\nLes deux parcours voisins permettent de mesurer ce que cette règle change à l’échelle de Leonida. Quelqu’un qui se limite à Waning Sands peut essayer les deux formes de golf en restant sur place. Il lui manque encore une destination pour la progression. À l’inverse, la tournée de Buckskin Swamp et de Frogswater permet de terminer cette partie des 100 % sans avoir vu un seul des deux grands parcours.\nLa liste de progression privilégie donc la découverte de plusieurs versions du même loisir. Le carnet de scores donne au contraire une bonne raison de revenir exactement au même endroit. Au Mount Hailes Club, le rival à battre reste le joueur que l’on était lors de la visite précédente.\nLe prochain Grand Theft Auto de Rockstar suit Jason et Lucia dans l’État fictif de Leonida, avec Vice City au centre de l’aventure.",
    "pub": "2026-12-27T20:45:38+01:00"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1jVlE5RWJjeUxfc2VHOGFQVDU2blcxR0l3NVVVZkRlaF9sT2VYTVo5LWo3RURYN1gxN1BzOV9KeGRlQ01ZTUxqSjItb0VQeG54QzFqTDNFd2FtekhpNkVFR3M3T0xIZnFlSGljbUpQcHpNRFE?oc=5",
-   "s": "jeu.video",
-   "d": "2026-12-27T19:42:47+00:00",
-   "lang": "fr",
-   "t": "GTA 6, pourquoi les stands de rue échappent parfois au compteur",
-   "u": "https://jeu.video/article/gta-6-street-food-stands-cafes-compteur",
-   "img": "https://jeu.video/images/AYVoeuA62sF1Ighm8KNBZyDBXWvlNRzpeD9s6iN9w-Y/rs:auto:1600:900:1:1/g:sm/czM6Ly9qZXV2aWRlby1ib2x0LXN0b3JhZ2UvdXBsb2Fkcy8yMDI2LzEyL2d0YTYtbGVvbmlkYS0xNC05ZmVmN2EyNTM3ZWQxZDU0LmpwZw.webp",
-   "chapeau": "À Key Lento comme à Downtown, on trouve de quoi manger à chaque détour. Encore faut-il savoir ce que la carte de GTA 6 range dans les cafés et les stands.",
-   "txt": "La street food de GTA 6 a son petit mystère comptable. Dans son inventaire des vendeurs de rue , PowerPyx relève que le compteur Street Food de la carte s’arrête à 118 stands . Quelques marchands ambulants supplémentaires ont bien leur repère sur la carte, mais leur découverte ne fait pas avancer ce compteur. Le relevé les inclut aussi. Si votre compteur affiche 117, il reste donc un point de vente à valider. Prendre le dernier nom que vous n’avez pas barré sur la liste de PowerPyx serait un pari, car le site ne précise pas quels stands sont exclus des 118.\nChez Chihuahua Hotdogs, on pourrait presque organiser un voyage à travers l’État sans changer de menu. L’enseigne apparaît à Key Lento, dans les Grassrivers, à Salton et à Balsero. À Downtown, la liste de PowerPyx la mentionne deux fois. Une même marque vous donne ainsi rendez-vous à plusieurs adresses, y compris dans un même quartier.\nPour retrouver ces vendeurs, ouvrez la carte de Grand Theft Auto VI et choisissez l’icône des couverts. Dans la rubrique Street Food , le repère à surveiller est un petit chariot blanc. Vous y verrez passer des noms assez éloignés de l’idée qu’on se fait d’un stand de saucisses. Déjà Brew Coffee et A-Roamer Wild Coffee y ont aussi leurs entrées.\nLe cas de Volcano Coffee Co. résume bien le problème. À Salton, son nom figure dans la liste des vendeurs de rue. À Capri, on le retrouve parmi les cafés et les établissements de vente à emporter , aux côtés de Brewtiful Coffee Co. et de Mezzasega Espresso. Deux adresses de la même enseigne peuvent donc vous amener à ouvrir deux filtres différents.\nCette deuxième catégorie possède son propre compteur, qui va jusqu’à 87 . Ses adresses habituelles sont signalées par des couverts bleus. Dans le comté de Mariana, des commerces comme Key Lento Candy ou Jeb’s Snack Bar ont droit à un pictogramme blanc et restent en dehors de ce total.\nPowerPyx indique en ouverture de ses deux relevés que les aliments vendus par les marchands de rue comme par les cafés améliorent temporairement les caractéristiques du personnage. Pour suivre les découvertes à Salton, le chiffre à comparer avant et après le passage devant Volcano Coffee Co. est celui de Street Food, en bas à gauche de la carte. À Capri, c’est le total de Cafes & Takeout qu’il faut surveiller. Le même nom sur la devanture ne suffit pas à choisir entre les deux compteurs.\nQuant au joueur venu prendre un café à Salton, il peut se consoler. Son adresse était bien sur la carte, simplement rangée avec les hot-dogs.\nLe prochain Grand Theft Auto de Rockstar suit Jason et Lucia dans l’État fictif de Leonida, avec Vice City au centre de l’aventure.",
-   "pub": "2026-12-27T20:42:47+01:00"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9FTkhDc0ZNZ2dEOWJORUxnLVdESVRoNHZLOG5SNnIwUU5tZXRDWjlQYW5IclNDZ0VfdHNfb1pHUHc5Q1dlWWdzUUJ1b2Zqa3BPN2F2QWZ2RjFEVHR0d1F0RklKb2JMcndtZmpzc01RZW9DdkhIMlpuRHEzOHc?oc=5",
-   "s": "jeu.video",
-   "d": "2026-12-27T19:39:07+00:00",
-   "lang": "fr",
-   "t": "GTA 6, comment réussir les vols sur la tranche à Vice City",
-   "u": "https://jeu.video/guide/gta-6-vols-tranche-knife-flights-avion-vice-city",
-   "img": "https://jeu.video/images/n4hSrGpTUsgHzXk95OomlrGg0ASMD6j5q7I2V-w9qTM/rs:auto:1600:900:1:1/g:sm/czM6Ly9qZXV2aWRlby1ib2x0LXN0b3JhZ2UvdXBsb2Fkcy8yMDI2LzEyL2d0YTYtbGVvbmlkYS0xMC05MGJiNTExMzYxNDhlZTdjLmpwZw.webp",
-   "chapeau": "Vous passez entre deux tours sans valider le vol ? Trouvez un avion à Key Lento, vérifiez l’angle des ailes et identifiez les passages oubliés de Vice City.",
-   "txt": "Les vols sur la tranche dans GTA 6 se jouent sur un détail qui se voit bien depuis l’arrière de l’avion. Au moment où vous passez entre les tours, une aile doit pointer vers le ciel, l’autre vers le sol. Si vous avez traversé l’intervalle à plat en profitant de la petite taille de votre appareil, vous avez réussi un joli passage. Le jeu attend encore sa cascade.\nD’après le relevé des quarante Knife Flights , tous les avions conviennent. Vous pouvez donc commencer avec celui de la piste de Key Lento , près de chez Jason. Prenez un taxi jusqu’à la piste. Une fois en vol, mettez le cap sur Vice City, où se trouvent les immeubles à viser.\nL’aéroport international de Vice City paraît plus commode, surtout si vous êtes déjà en ville. Certains jets y sont cependant équipés de traceurs. Le relevé des avions de Leonida signale qu’en prendre un peut déclencher une poursuite avec des avions de chasse. Vous pouvez donc vous en tenir à l’appareil de Key Lento pour vous entraîner à viser une ouverture entre deux façades.\nLes quarante passages se trouvent à Vice City . Vous pouvez laisser de côté les grands bâtiments du reste de Leonida. Pour commencer, choisissez une paire de tours que vous reconnaissez facilement de loin, puis faites un premier tour des lieux dans le jeu pour repérer votre sortie.\nSur la tentative suivante, donnez-vous une longue ligne droite. Placez le nez de l’avion face à l’espace entre les deux immeubles. Inclinez ensuite l’appareil jusqu’à ce que les ailes soient à la verticale. Gardez cette position pendant la traversée. Attendez d’avoir dégagé les deux tours pour ramener les ailes à l’horizontale.\nSi le passage ne compte pas, séparez les difficultés. Vérifiez d’abord que l’endroit figure parmi les quarante emplacements répertoriés. Si vous avez la bonne paire d’immeubles, reprenez votre approche en surveillant l’orientation des ailes. Une inclinaison de virage ordinaire laisse encore les deux extrémités de l’avion largement de part et d’autre du fuselage.\nDans les activités du menu de progression de Grand Theft Auto VI , ouvrez les cascades, puis Knife Flights . Pour obtenir les noms, allez sur la carte, sélectionnez la loupe d’exploration et cherchez Stunt Spots . La rubrique des vols sur la tranche y apparaît après la découverte du premier emplacement.\nUn repère reste affiché après la réussite. Pour éviter de tourner en rond, notez le nom entier de la trajectoire, y compris le point cardinal qui le termine. Plusieurs bâtiments sont associés à deux ou trois passages distincts.\nAvant de retourner à Key Lento chercher un nouvel appareil, comparez votre liste avec ces quatre groupes. À eux seuls, ils représentent onze lignes de la collection, alors qu’on pourrait croire avoir fait le tour de la question après quatre passages.\nSi vous cherchez uniquement à terminer les cascades nécessaires aux 100 %, gardez un dernier chiffre en tête. La liste de progression de PowerPyx regroupe 130 sauts avec tremplin, 202 passages sous les ponts, 40 vols sur la tranche et 25 sauts en parachute. Sur ces 397 cascades, 300 suffisent. Vous pouvez laisser une paire de tours récalcitrante derrière vous et reprendre votre vol sous les ponts.\nLe prochain Grand Theft Auto de Rockstar suit Jason et Lucia dans l’État fictif de Leonida, avec Vice City au centre de l’aventure.",
-   "pub": "2026-12-27T20:39:07+01:00"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNXRlVFM0cFhFZmU0NFBwLXJfOGxVQUg4eWxHa3lIOEhLMzNvVDdjQVRmY01YQ2N4eTF1MXhieGpFMWs2NEQ5YWVOeld1T3I4OXNyM2NEOUhYdnJGYnpvMlFRb1Q5WXl1Sk1rU0p4eFdEU1RBU2F6LWdMS3RkNndBWDJ3WUhMazMzRXFocFIxdnlCdTI5VmVoa3JGTQ?oc=5",
@@ -426,11 +402,7 @@
    "d": "2026-12-23T13:01:11+00:00",
    "lang": "en",
    "t": "GTA 6 Leaked Story Expansion Sounds Too Good To Be True",
-   "u": "https://www.imdb.com/news/ni66165264/?ref_",
-   "img": "",
-   "chapeau": "",
-   "txt": "",
-   "pub": "",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -530,7 +502,7 @@
    "d": "2026-12-22T17:35:00+00:00",
    "lang": "en",
    "t": "GTA 6 Online Leak Sparks PS5 And Xbox Crossplay Hype But There's A Catch",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -591,7 +563,7 @@
    "d": "2026-12-21T16:07:00+00:00",
    "lang": "fr",
    "t": "Une importante fuite concernant GTA 6 Online s'est avérée fausse.",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -678,7 +650,7 @@
    "d": "2026-12-20T20:24:31+00:00",
    "lang": "fr",
    "t": "Une nouvelle fuite révèle des détails sur GTA 6 Online: cross-play, Gold Bars, gameplay et plus encore",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -778,7 +750,7 @@
    "d": "2026-12-10T08:00:00+00:00",
    "lang": "en",
    "t": "Grand Theft Torrent: First Days of the GTA 6 Leak",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -787,7 +759,7 @@
    "d": "2026-12-10T08:00:00+00:00",
    "lang": "en",
    "t": "GTA VI Release Sparks a New Wave of Malware",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -822,7 +794,7 @@
    "d": "2026-11-25T08:00:00+00:00",
    "lang": "fr",
    "t": "GTA 6 sur PC : la version pirate baisse les voiles",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   }
  ]
