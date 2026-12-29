@@ -1,13 +1,17 @@
 {
- "maj": "2026-12-29T16:40:50+00:00",
+ "maj": "2026-12-29T17:01:33+00:00",
  "articles": [
   {
-   "gn": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbUZ4YmFUbS10MlA2Y1NpUWNJV0Z4Zmxfa1BQY0wxaFVpSm1NUzkzTTYwVkNxLXJESWdpT1ZLRDg4akRTbHQzNDQ4NC1HUXd6OE0xZWF3YWtGM3hwVEVCaUU0ZEh2Z29jUmVqaEFOczZackdnUmlCMzNrbDdCUlJhQzdHN2lCekZDd3duSERSWThhaDRObGJjV1pqaEN5STA?oc=5",
-   "s": "Pasquale Pillitteri",
-   "d": "2026-12-29T16:32:07+00:00",
-   "lang": "en",
-   "t": "ER doctors ask Rockstar to remove hospital violence from GTA 6",
-   "erreur": "429 : passage suivant"
+   "gn": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XbGlGOWRWZVhoMUxyOXRDR0xGWTFBbzFSOHFZLU12ajloWnNsMW8yUERjQ2FfaUMwOElvdFg5TlFwQl9WUUJqdkMxemZiV3V0Z1FCUTYyRFJvWENJbU9YYVh0RnEyUDg?oc=5",
+   "s": "Rom-Game.fr",
+   "d": "2026-12-29T16:44:12+00:00",
+   "lang": "fr",
+   "t": "GTA VI sur PC : Tequila prend la relève de VODKA et atteint 45 images par seconde en 1440p",
+   "u": "https://www.rom-game.fr/news/7916-gta-vi-pc-tequila.html",
+   "img": "https://www.rom-game.fr/multimedia/og/news/gta-vi-pc-tequila-une-20261229-162036.webp.jpg",
+   "chapeau": "Portage PC non officiel de GTA VI, Tequila succède à VODKA : moteur de rendu natif, 45 images par seconde en 1440p, DLSS 5, mais aussi des copies piégées.",
+   "txt": "La course aux portages PC non officiels de Grand Theft Auto VI change de visage. Le 24 décembre, skuza a mis fin à VODKA , deux jours après le retrait de son dépôt GitHub à la demande de Take-Two . Le projet, qui venait de dépasser les 40 images par seconde et la cadence de la PS5 Pro , survit pourtant à travers ses dérivés. L'un des plus en vue s'appelle Tequila , et sa version 0.8.1, parfois présentée à tort comme une « 8.1 », est sortie le 28 décembre.\nLancé le 11 décembre par le développeur recompdev , Tequila est une couche de compatibilité : elle fait tourner sous Windows , en Direct3D 12, la version Xbox Series du jeu. Le projet, libre et gratuit, repose sur le code de VODKA , complété de correctifs venus d'autres portages, dont Larp More Better . Il vise la fidélité à l'image des consoles et la régularité de l'affichage.\nSa principale nouveauté est arrivée le 26 décembre avec la version 0.7.0 : un moteur de rendu natif, facultatif et expérimental. Le programme construit une version Windows du jeu à partir de la copie du joueur, une opération qui peut prendre plus d'une demi-heure au premier démarrage. Sur la machine de son auteur, équipée d'une RTX 4080 SUPER , la moyenne passe ainsi de 30 à 42,1 images par seconde en 3440 × 1440, sur environ 35 minutes de conduite en ville.\nLa 0.8.0 a ensuite réduit les saccades des premiers trajets, ajouté un path tracing expérimental et proposé quatre réglages pour le rendu neuronal du DLSS 5 , de l'intensité générale au rendu de la peau. Réservé jusque-là aux cartes RTX de Nvidia , le projet s'ouvre aussi aux Radeon d' AMD et aux Arc d' Intel , sans garantie de fonctionnement sur tous les modèles. Publiée trois heures plus tard, la 0.8.1 s'attache à la stabilité : elle fragmente moins la mémoire vidéo des cartes de 8 à 12 Go et ne bute plus sans fin sur un shader qui fait planter le pilote.\nUn joueur a comparé quatre versions sur un même parcours, en 1440p reconstruit par le DLSS depuis une image de 1712 × 960, avec ray tracing et Ray Reconstruction. Tequila 0.8.1 en rendu natif l'emporte avec 45 images par seconde, devant Larp More Better 0.9.1 (37) et Vodka Continued 1.1.3 (36), une reprise indépendante de VODKA . La version classique de Tequila ferme la marche à 31 images par seconde, mais ses ralentissements les plus sévères restent les moins marqués du lot. L'auteur du test juge d'ailleurs les écarts de moyenne moins importants que la régularité de l'affichage quand la caméra tourne.\nLes chiffres plus flatteurs qui circulent demandent une lecture attentive. Sur la chaîne Get Droid Tips , une RTX 4090 et un Ryzen 7 9800X3D affichent jusqu'à 97 images par seconde en 4K, ray tracing au maximum. La moitié est toutefois produite par la génération d'images : le jeu n'en calcule que 48. Comme avec LPZ Framegen sur PS5 , le mouvement paraît plus fluide sans que les commandes répondent plus vite. Dans les moments les plus lourds, la cadence réelle tombe entre 25 et 32 images par seconde.\nLe rythme des mises à jour rend chaque mesure vite périmée. Dès le 29 décembre, la 0.8.2 a refait le gestionnaire de mods, accéléré le démarrage de la version native et corrigé des blocs sombres dans le ciel sur RTX 50 . Testée à son tour avec le rendu natif, elle plafonne aux mêmes 97 images par seconde affichées, avec 2,2 Go de mémoire vidéo en moins et un blocage d'une demi-seconde sur la plage.\nLe succès attire les imitateurs. Une enquête publiée le 26 décembre a recensé plusieurs pages usant du nom Tequila . L'une recopie la présentation du projet, et un site de suivi des portages classe son archive comme malveillante : le fichier est identique, à l'octet près, à celui d'un autre prétendu portage. Une autre promet le jeu complet dans une archive d'environ 4 Mo et invite à l'exclure de l'antivirus. Le procédé prolonge celui des faux émulateurs et vrais malwares apparus dès la sortie du jeu. Le programme d'origine n'a fait l'objet d'aucun signalement de ce type, mais aucun examen indépendant de ses fichiers n'a été publié non plus.\nReste la question du jeu lui-même. Tequila ne contient aucun fichier de GTA VI et réclame un dossier de la version Xbox Series , qu'un disque ou un achat sur console ne fournit pas directement. Dans ses demandes de retrait publiées le 22 décembre, Take-Two soutient que les fichiers attendus par ces portages sont des copies non autorisées. L'éditeur y vise VODKA , pas Tequila , mais les milliers de dépôts déjà tombés sur GitHub donnent une idée de la suite possib",
+   "pub": ""
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPb2dMdmpON21NNHhyaUlRLWdiSWd2a2tLeWRJWUYwS2hJMUhYeGlkQWQ3ZjdITWFyNTFqckFIM1ZoUzNMVGQ4RUNuZXh5c1NhQXVLMDVlbDVBMWxxNXlwQ1lhWTVaY2VnNlVnNlYtb2RacFJNTG04RWN1T1Y3SXV5YkFiZUxxQkg3U2JvZHA1Y0U?oc=5",
@@ -15,15 +19,7 @@
    "d": "2026-12-29T16:32:06+00:00",
    "lang": "fr",
    "t": "GTA 6, des urgentistes demandent à Rockstar de retirer la violence à l'hôpital",
-   "erreur": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcFFRLWpVcDRwMk9IZHhPQ3I1R0QzZllhSm1Ob3kzYWlGeXJ5eVRXR2cwdl9VSE1udFh2NDF4bmx0N09aeTdGaHNtMFJ1dng2THZwY2w2b1ZYTGtyRmE5R2lNYml0LV9TVGJaWFp6TFN3QWRDVTFPUVY5Vk14MHB1Z1NINWpRdVJibTVrcFp3?oc=5",
-   "s": "Kotaku",
-   "d": "2026-12-29T16:30:53+00:00",
-   "lang": "en",
-   "t": "Emergency Physicians Ask Rockstar To Remove Hospital Violence From GTA 6: ‘This Is Not A Game, It Is A Reality We Face Every Day’",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 520: <none>"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQLTNETy1NVzJTOWRvOFBmQnFQTWcwWUNSVWRRdkhJYlpGUUQzS0hObFNCa09TN3VLdWhpdWVGeFE3dGpsV0h4ak0zallXWVJtM29ZZU92TkJRWVRFX2xmaFl0RmZ0RDg5bnBrWkZmdU1zSERtNkxYajFOQ0RoZGx4T0VXdERPUFF3a194MWR1bEhrTHlaN2JnQ1lJaXpCWFVLVUNMVnM4c2ktREdTRHl3cFg4UEVmVk5rc1haM3NsQXBVNHdFQS1iSGNlNGVVVTRwT0E?oc=5",
@@ -31,39 +27,7 @@
    "d": "2026-12-29T16:30:09+00:00",
    "lang": "fr",
    "t": "Fresques 1010 GTA 6 : Où les trouver pour obtenir la Cheetah et le garage gratuit du chapitre 3",
-   "erreur": "429 : passage suivant"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRW5fLU1RVnA5QnBCMHFKWGFRV2Y5eXFiUlhqeGRIY1duSnJoYmtuVklmdkRyRDB1Yjd2WFJ5Y3U1ajdibXl1bUNXZTlZYU1RZ0VTN21HajJ4N29pcC1OQUdTMTVtWkZrTGRmcE1sNVJCbjBmNVRQcVZGUW9Gd3BxemVsUjlRUlllRklUNXdIamxCam9IU21tcFJhdUM1dkVLa1hIbG54YXlnRllHN3FoS0JGOA?oc=5",
-   "s": "Mashable SEA",
-   "d": "2026-12-29T16:03:50+00:00",
-   "lang": "en",
-   "t": "Unofficial GTA 6 PC port mods are already spiraling out of control, literally",
-   "erreur": "429 : passage suivant"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPc3lfUEhhYmJqVzZRdXlQeEZ4QXpKNGJSWVU2UnpEX3lHNEllMmc3ZER6YzhMcTVqQ2FUU3UwTVFCNExnX1NKUENlN2hVSmJqNEJjZ2tnSVFBOUJGbE5hT0FYQUFybC12aGozYTVKZHl5Snh2TlRGM3RMT0pKMlNjQm55bEZVR3NaZkhHNERxdHRacE5FT3luZ1EzZnIyUlNSSXZsQ0VKRHNoVFlvZVNNWlJsbnYtdHM1R1dKQy1NTFlDOW5IbzJyRWFISHBxTHdOcEItMUt1YzhRNWtEeTVfcmpfdE5TeDBhaFBtWVNiRmR6YWs?oc=5",
-   "s": "IGN Southeast Asia",
-   "d": "2026-12-29T16:00:46+00:00",
-   "lang": "en",
-   "t": "'Make the Fighting Like GTA 6 and Def Jam Vendetta' — Soulja Boy Is Vibe Coding His Own Official AI Video Game",
-   "erreur": "429 : passage suivant"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRDN1ZG5YNl9BaHowQ0lBZVdCV0EwN05RTFkyRzNMVmNxSTM2bGpRXzdlSl9KbVEtMVkzQjhnUnowWU5ZT2hCWVJ4blUzenhDRVN3Wk5SWkU0cnpnOVNKTGRybXBtVXUwMkZmWVJ6ZnFJN1JwNnZiMGZFYXY2bkxDaFhoR1hYUlV2dDVfTnFkTnZCekhFQ19rTU05WWNCNER6ek9RdXp0aGpnS2dTTDBPZzg5bkZIWjdvWG5jVHdjdTVFWXFKTHMyNGo2VlM0M25VWGctZHZyS0E5RWlnb3c?oc=5",
-   "s": "Pocket Gamer.biz",
-   "d": "2026-12-29T15:49:00+00:00",
-   "lang": "en",
-   "t": "Paige Cook's top stories of 2026: GTA 6's record-breaking launch, Xbox's turbulent year, the Digital Fairness Act and more",
-   "erreur": "429 : passage suivant"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOZHpjSmR1VHRFTzlsZk9oY0xLZEx1WmhOMnZ6bGhYdDctaVVreHZOS3E3UjlPZDlHU2pHUDhjMDlfZElqazU2dGxZY1BoQU5nbnFOZGRRbWwtTDg2b24xTVJEZGpUdmtMR0haY0xsUDR1bHR3RzdYRnZtTWQwWUw1cUQyOGhNSTlFZm8zSm1DdkNJLU4tbF9fcEN6ZVMtaWZic1MzWEptNXVuTWx1WGY3eERJSmZlT1VNWDJ4X3RsMnVxVERDcTRveWZfYi1UeW9uWGxrVzZxWXM1RDlYbklsbnFpVTgyUTFhdG1CQVUzOExQb01xeVN5dlg4bHA2ZG5CWHF0Q21oTTRDWnRFSGIxVG5UWlFYQjZ1dEd1bFFxOTFxMm9oWDlF0gGsAkFVX3lxTFBxTS1lejRIejlVUzhmU0sxaXFzaHN1X0JTUGMyc3ZyZUlZNnFIZGMyQzEtdzVkTWQzSFBiemxyWFNJcXB3WWhTZG9DUmVFaWZDcnpzQVRpLWpYNV9ZRWZleWZ0OU1VdENpZy1aN2xZRmktcnhtZ3c3Zk5VU1BBQTBPMEgzWWdiZmc0NzJfU1JKTmVDNVJRM2g0X2VIVXJuU3liRWhUdXVjaElEY2RtMlI2ZFhuTktHOUR2Qm40TlhhZ3FaNmxtb1RiUjE0dkxrUzhaeS1FYUlwNTBvdGZvOTlGdkd2RG5nanRnNFhTdWdMSWxybDU5VTJCQXdMLWFDTXQ3M1Z6NC15dFhMNThVaWx0dC1CUm9RY25vam5lYV9Nb2s4bDc5MTNjZTFYVw?oc=5",
-   "s": "The Economic Times",
-   "d": "2026-12-29T15:46:08+00:00",
-   "lang": "en",
-   "t": "GTA 6 update leak: Players could soon get two graphics settings they've been asking for – here's what Rock",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbUJJUl9NYWEzX2d0MXZqMGJPNkhrU3VvblExSGtsbTZjek1kRXZrcGxvdjYtbGN4NERTUzIwNmNDYzNmV0VDREpYNF9BdEhEQkw1S3pyYnBkVWVDZ0ZIaE9MMWxnWUE0MFBNUWNfNlpmNnVGVEJkRkRZZ0h0a0R6V2M5N3hZeUNUbERQUXFJVXBuN0VNRUFSbVNPZmV1UkhBZ3VFVmR6a2hLemozQnJv?oc=5",
@@ -71,7 +35,7 @@
    "d": "2026-12-29T15:38:38+00:00",
    "lang": "fr",
    "t": "GTA VI est «une perte de temps» pour Michael Jai White, l'interprète du charismatique personnage de Kordell dans le jeu",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS25PNzhEMGRJcTU4dWJGdkNBc1R6MWpXM1B0WFk1U1B3aUU5WUc2TVFDcWt3bDFnalFMMU51VXFGRGFzMXowdTJmTmpzNkhsTS03akxSU0J1UXZWU19TdHNYNHRZTmkxNnphanp1emtkVnZkMnJjSk5HLWNUaUhqTDkyX3E4M2tfZnVTaW5BcTlkbkVsSlZickRjc0s2SHlGUUpLdW1IcWJOUjFfUXNNWnV5OUMyMElvUDJJ?oc=5",
@@ -86,14 +50,6 @@
    "pub": ""
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQTF5MzdldTNPMEVCRjV0aHN2UVJrRE9YNXNhdnhDMGJPOTlhc3Z3dTNqWVRmQk5HUWRvZzZVTktVNm9Xam1HWUdxXzJLLWpFck9fVHlpTXNkZG1YYXpxUmEzcGxoTnJRejRxcUVwSzNicEhJOFc2OVplTm82MFpkTExzMDlUcE9QVnkxQ3hSSXVlMHRUSDNOOGVpZ3BOWWc?oc=5",
-   "s": "Complex",
-   "d": "2026-12-29T15:31:19+00:00",
-   "lang": "en",
-   "t": "‘GTA 6’ Star Mike Forbs Declares He's the ‘Real Boobie Ike’ Amid Rockstar Lawsuit",
-   "erreur": "429 : passage suivant"
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPdng2M1A3VlR1MzgzWC1DUllrQjdSQUg4ZDdPRU5sbWtmc0V0RGdtUDkxVGVhdU9LclR2SnJyTVZrRmYxMEhaYzBWLUdfaWNoZXBqbFhFR1NkQjBaTzJyUk5ZZzNqeklGdEVXQUF1MUVvdWgxMHhRZGdaYV9jdGdHZUYwZ2VhWUROUWRtSjRnSUJiRG85eVlUa1Y5Z3AyWFlGSHdhZzBWUnhxWmdCLV9WX3dWc3ZHMXRGZ2xGRVhOVm03cTUzUWV1UnltYmZjRTgzNE04akJPRWxSVWpQSWwzLXdEVTg5VzIydy13bVJwaHJSenEzRThVN1NEcTBSY1ExWkVZLVlKUlY?oc=5",
    "s": "Notebookcheck.fr",
    "d": "2026-12-29T15:30:29+00:00",
@@ -106,66 +62,6 @@
    "pub": ""
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTDl1UTZNRURvVkIzSVZJdjlWUGhhYy1aOXVSQlNfTGFhZVRMbWdnOUI0TEFueTQ0WUsxZGYzY3lGTkIyOURYYjRnXzhEMW1wTi1DNGFFd1BzQ0x6UDl0ZnJnSzVFWkZabVBmcjh4TWZzVmtldWFMRjdZQWhEVDZJcWhYVGZrbW1RRGJaNw?oc=5",
-   "s": "The Independent",
-   "d": "2026-12-29T15:29:00+00:00",
-   "lang": "en",
-   "t": "GTA 6 update leak reveals two new features players have been waiting for",
-   "erreur": "429 : passage suivant"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNWNFVzVacDlrQm9taFV2UFlpdDZ6b0Jybl8wd09CZFBzemZGbnBVT01XSmNKTzh3WjJJWUlWaDhHbWh4THV0VkJWOHN6SHlRWTRXNmR3bjVENjFQSkt2UDJFMFdDTVZMNExlb3dWUkRGQ1BLeUpoNGZVdDMwaVhsUmlTY09JRnB6VUFz?oc=5",
-   "s": "FandomWire",
-   "d": "2026-12-29T15:24:16+00:00",
-   "lang": "en",
-   "t": "GTA 6 Actor Says Gaming Doesn’t Interest Him as a “Grown Man”",
-   "erreur": "429 : passage suivant"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSHZ6bncwdXhWTDVXTjBraTVEMF9RWGFLTVBpQ0w2SmlTc1NFTnhtNkI4X0tDdlNYWWRyOV9TeDRLa0Y1UWtSZnpHZnBleU9KTDhZQ0p1RDVsb1l5U25CSlM3MGlKVkJoYloyYUhUdzhQZmMwV2FLVWVYcHhneHA5SWtCcnh0ZHpNamxTRFJ2eHRIanlvNE5uNFlIVUtMRmhl?oc=5",
-   "s": "OpenCritic",
-   "d": "2026-12-29T15:23:33+00:00",
-   "lang": "en",
-   "t": "GTA 6 Chapter 2 Character Suffers a Grim Fate Many Players Missed",
-   "erreur": "429 : passage suivant"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRXBUNk01eXdhdVNkLWc4X0hQbUtUbGNkT3ZHUFNYT25sVnRLTWI0Z0FqQXplUlo5dXZ1MXcyRzJCdWZlRV9zOUxMX1BxcXcwQUN2dFNlNkhmNC1xRkdqZ3E1V0FLNWtDSndMWm53bmdmbzJsR2MxRlpQQ0Z3Ql9obUZoNFVtbUV4OW00a1J4TjRkRi1ZUHE1cGVn0gGYAUFVX3lxTE42YWRKRVdTdzZERG5zNXhFT0M3V0xIVHJ0NWRJQ1hxcjlYeW5qSGlOLTRsallSY0FvdW5STjlGMkU4dGRmaEpfdGtTRDl0dk1PVlJ0dUVNekxzYW05NC1oaWxDY3laVkpZeU5OTUdEV3lyR19hZ2FVVVlEeWtaQlctR1NOTTRCdktXYmE1U0tIUlNKRV91XzFK?oc=5",
-   "s": "Українські Національні Новини (УНН)",
-   "d": "2026-12-29T15:14:43+00:00",
-   "lang": "en",
-   "t": "Why American doctors are calling on GTA 6 developers to change the game",
-   "u": "https://unn.ua/en/news/why-american-doctors-are-calling-on-gta-6-developers-to-change-the-game",
-   "img": "https://unn.ua/img/2026/12/29/1798557283-1897-large.webp",
-   "chapeau": "УНН Society ✎ An association representing more than 38,000 medical professionals is asking for violent missions to be removed and hospitals to\nbe made safe zones. R…",
-   "txt": "An association representing more than 38,000 medical professionals is asking for violent missions to be removed and hospitals to be made safe zones. Rockstar has not yet responded.\nThe American Association of Emergency Physicians, which represents the interests of more than 38 thousand medical professionals, sent an open letter to Rockstar Games calling on the company to remove scenes of violence in medical facilities from GTA 6. In the organization’s view, the ability to attack doctors, nurses and patients in a virtual world contributes to the normalization of aggression toward medical workers in real life, UNN reports.\nMedical professionals are calling on the developers to remove missions involving violence on hospital grounds. They also propose turning virtual medical facilities into safe zones where players cannot attack people.\nRockstar Games has not yet commented on the association’s appeal.\nAccording to the results of a survey conducted among American doctors in 2024, 91% of respondents said that they or their colleagues had faced threats or physical attacks.\nA similar trend has also been recorded in Europe. In 2025, 66% of the hospitals surveyed in Germany reported an increase in the number of such incidents.\nAt the same time, the statistics cited do not establish a direct link between violence in video games and attacks on medical workers.\nThe online mode for GTA VI will not arrive before the summer of 2027 16.12.26, 17:21 • 4061 view",
-   "pub": ""
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04V3QwQTIzRXRGVnpqbzJYTmwtVHJTSmNDTExJVDgySVlNTVhvX25XUFVpQ2hmelU3cmthbmRGR3ZnVlhLcXk0RjZkY2FGdlFjWjVqbWJYN0xjdGJOUU04clR2WHQxME52QmtNemZMSDdUN0JuR2R0bHFxTUZTcTA?oc=5",
-   "s": "Eurogamer.net",
-   "d": "2026-12-29T15:14:20+00:00",
-   "lang": "en",
-   "t": "GTA 6 actor says Rockstar used his likeness for Boobie Ike, and the character's credited actor has responded",
-   "u": "https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness",
-   "img": "https://assetsio.gnwcdn.com/GTA-6-Bricked-Up---Header.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-   "chapeau": "An actor who worked on GTA 6 is suing Rockstar, claiming his likeness was used for Boobie Ike. The character's credited actor, Mike Forbs, has hit back.",
-   "txt": "An actor who worked on GTA 6 is suing Rockstar Games , claiming the studio used his likeness for the character Boobie Ike, who is credited to a different actor.\nAs reported by TMZ , George Anthony Richardson filed the lawsuit in New York last week. Richardson said he began working with Rockstar in June 2022 on motion capture, voice, and recording performances for the game, and while he acknowledges he was paid for that work, he now claims his \"identifiable facial, physical, and performance characteristics\" were used for Boobie Ike and in GTA 6's promotional materials, and that this went beyond the rights he granted in his agreement.\nThis is the real Boobie Ike and yall should know the rest by now.. https://t.co/q2upHpFQef\nRichardson says a casting director denied that Rockstar had scanned him or based Boobie Ike's appearance on him, and said only his voice was used elsewhere in the game. In GTA 6's official credits, Mike Forbs is listed as Boobie Ike, while Richardson is credited under \"The Local Population\".\nThe suit names Rockstar and other companies involved in the game, and includes claims of breach of contract and unjust enrichment.\nResponding on social media, Forbs has rejected Richardson's claims, insisting that he is \"the real Boobie Ike\". Commenting on X/Twitter, Forbs said : \"More people trying to be Boobie than fans trying to be Lucia\".\nTMZ's report does not say what damages Richardson is seeking, nor does it include a response from Rockstar or parent company Take-Two.\nWe already knew that both PlayStation and Xbox said the open-world crime game had broken pre-order records for their respective digital stores, but GTA 6 is now not only the best-selling video game in the US in November 2026 - and the best-selling title released in 2026 altogether - but it has also broken industry records by claiming the biggest video game launch in US history based on dollar sales. GTA 6's release also saw gaming hardware spend increase by 56 percent compared to November 2025.",
-   "pub": "2026-12-29T15:14:20+00:00"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1JZHFvQ3p4UkctRVctZ0EwYW96UGttTnc0M2FQOVhsTlF3R1BxZ2FBeVEwanFfM2NBV1J3S0xMM2Q2YmpGSWFSdXVCUTQyNjRlYjlTNXplZGtyOVhSM3h5emJVQVdsVWVQcEE0czRVY29lQW1tQ2hLN21Zaw?oc=5",
-   "s": "ScreenRant",
-   "d": "2026-12-29T15:11:33+00:00",
-   "lang": "en",
-   "t": "GTA 6 Money Glitch Lets Players Earn $10 Million In 5 Minutes",
-   "u": "https://screenrant.com/gta-6-money-glitch-yasmani-10-million-5-minutes/",
-   "img": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/jason-smiling-gta-6.jpg?w=1600&h=900&fit=crop",
-   "chapeau": "GTA 6 players are getting more creative around money in Leonida.",
-   "txt": "By Sharmila Ganguly Published Dec 29, 2026, 10:11 AM EST Sharmila is an engineer-turned-gaming hardware journalist and freelance contributor at ScreenRant who has been covering the gaming and tech industry since 2021. While she first built her expertise writing about video games, she has since pivoted towards gaming hardware, with a focus on PC components, peripherals, handhelds, and performance-driven tech. When she’s not testing gear or writing about the latest hardware trends, she can usually be found diving into competitive shooters or keeping up with the evolving esports scene. Sign in to your ScreenRant account Making money in Grand Theft Auto 6 can be a bit of a grind, especially if you've had your eye on some of the more expensive cars in Vice City. Thankfully, the community has always been rather good at finding ways around money problems.\nPlayers have now discovered another money glitch which, according to a video shared by content creator OLL on X on December 27, 2026, can earn them as much as $10 million in five minutes. Interestingly, it's an improvement on a glitch that players were already using earlier this month, allowing them to duplicate and sell valuables without having to drive across the map.\nIf you've been keeping up with the money glitches in GTA 6 , you're probably already familiar with the trick involving ladders and stash bags. The latest version revolves around Yasmani, a fencer who operates out of a shop called Tropik Haze in Little Cuba.\nYou'll need to have reached Chapter 3 of the story to do business with Yasmani, so those of you who only picked up GTA 6 over Christmas may have a little way to go yet. The idea is to climb onto the roof of his shop with a bag of valuables, then interrupt the animation of picking up the bag by climbing a ladder. If you've timed it correctly, the contents of the bag will increase in value. Normally, you'd have to hand over your stash to a fence to make any money from it. With this method, however, you can leave the bag upstairs and still sell its contents to Yasmani. The bag will be there when you get back, ready for another round of duplication.\nAlthough OLL claims you can make $10 million in five minutes, some sources put the payout at roughly $200,000 every 20 seconds. That works out to $3 million over the same period, which is still an obscene amount of money for a few trips up and down a building.\nI expect Rockstar to patch this one up soon, so players would want to make the most of the glitch while it lasts. Those who played GTA 6 at launch may remember being able to duplicate valuables simply by dropping and retrieving a stash bag—there was no need for the ladder like the one at present. Rockstar's December 8 update put an end to that particular trick, although its official patch notes didn’t specifically mention the exploit.\nRemember the lengths players went to in GTA 5 , where you could make billions by investing in the stock market around Lester's assassination missions? Of course, it was not a money cheat and GTA 5 ' s stock market was an actual part of the game, so there was little reason for Rockstar to take that away. The same can’t be said for the stash bag glitch in GTA 6 , though.\nAll that said, as much as having millions at your disposal in Grand Theft Auto 6 sounds fun, you may find the prospect of making money from some of Leonida's more elaborate jobs losing a chunk of its appeal afterward.\n10 /10 Grand Theft Auto 6 Like Follow Followed Action Adventure Systems OpenCritic Reviews Top Critic Avg: 98 /100 Critics Rec: 99% Released November 19, 2026 ESRB Rating Pending - Likely Mature 17+ Developer(s) Rockstar Games Publisher(s) Rockstar Games Engine Rockstar Advanced Game Engine (RAGE) 8 Images Close FX Wiki Wiki",
-   "pub": "2026-12-29T15:11:33Z"
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWHBRVDk0OHlYTkttTGRaVDJ4Qjh6b1hsMmxmOW5KbkRpRkFBdWR3dndEZVJWUmtONEZaOVRBdzZGb1NEY2piejl1bHV3THJ3RWEtQm9XN251OU1wR0ZwM1lkSGNBUzB6ZGdhSWVOeG9ROFQ1STBLeTJSMTg3REx1OGhlc1FmN2VacmJBbmdiRTZVM091QnRIYVJtZU9ON28?oc=5",
    "s": "Begeek",
    "d": "2026-12-29T15:00:52+00:00",
@@ -176,35 +72,6 @@
    "chapeau": "La mission de Papa Audacity peut enfin rapporter gros dans GTA 6, mais à une condition : vendre vos DacityCoins au bon moment.",
    "txt": "La mission de Papa Audacity peut enfin rapporter gros dans GTA 6, mais à une condition : vendre vos DacityCoins au bon moment.\nDans la suite de missions de Papa Audacity , le seul moment où vous touchez du vrai argent mérite presque un post-it sur l’écran. Si vous laissez passer la bonne fenêtre dans GTA 6 , vous ratez le meilleur paiement de toute la storyline. Et là, oui, c’est franchement rageant.\nLe meilleur timing pour vendre vos DacityCoins ($DCTY), c’est juste après la sortie de l’hélicoptère, juste avant le stunt final de la mission The Audacity . À ce moment-là, la vente vous rapporte 25.250 dollars, soit la seule récompense vraiment concrète de l’arc Papa Audacity .\nBon, il y a un piège. La notification indique que le coin vaut 5,05 dollars quand vous montez les escaliers, mais ce prix est déjà actif dès que vous quittez l’hélico. Du coup, mieux vaut vendre immédiatement. Si vous montez trop loin, le jeu vous enferme dans la phase finale et vous perdez la possibilité de vendre. Pas idéal, surtout quand on comprend que Papa Audacity préparait son rug pull depuis le début.\nUne première fenêtre de vente s’ouvre pendant l’ascenseur qui vous emmène à la fête. Là, vous pouvez encaisser 22.350 dollars. Ce n’est pas ridicule, clairement.\nMais le cours continue de grimper jusqu’au tout dernier moment utile. Si vous avez peur d’oublier, vendre plus tôt reste une option propre. Si vous voulez le maximum, il faut tenir quelques minutes de plus. C’est le genre de mission qui vous fait croire que vous gérez, puis vous punit pour trois marches de trop.\nGTA 6 : les plus gros butins se cachent dans les coffres des banques GTA 6 : les braquages demandent bien plus que de sortir son arme GTA 6 : voici comment voler un avion de chasse et semer le chaos Impossible de tricher avec un achat de DacityCoin Ne cherchez pas la combine, Rockstar Games l’a fermée. Vous ne pouvez pas acheter de DacityCoin à aucun moment de cette storyline dans GTA 6 , l’option reste bloquée du début à la fin.\nOn voit très bien l’idée. Si l’achat était autorisé, cette suite de missions deviendrait une machine à cash un peu trop facile. Pour une fois, le jeu vous laisse sentir l’arnaque crypto jusqu’au bout, mais sans vous donner le moyen d’en profiter à l’envers.\nLa quête commence avec The Unknown Stuntman , au sud-ouest de Ocean Beach , dans la zone Vice Beach de Vice-Dale County . La mission peut apparaître automatiquement sur la carte. Sinon, il faut interagir avec le panneau d’affichage dans le hall de l’appartement où vivent Jason et Lucia pendant le chapitre 3.\nPetit détail à ne pas rater, il faut donner vos coordonnées à l’ Audacity Engineer à la fin pour poursuivre la storyline. Elle compte six missions, avec un déblocage un ou deux jours après chaque étape : Trail By Tire , Catching A Whale , Quit Your Job, Sell Your House , The Unknown Stuntman , Audacity Stunts et The Audacity . Et Audacity Stunts avance en plusieurs temps : une première série de défis arrive sur la carte, puis une autre après un délai et un texto.\nRédacteur sur Begeek.fr depuis 2014, passionné par les jeux vidéo, les séries TV et le cinéma.\nUne erreur dans cet article ? Nous apportons le plus grand soin à chaque article et nous appuyons sur des sources fiables. Personne n'est à l'abri d'une erreur : si vous en repérez une, signalez-la , nous la corrigerons au plus vite.",
    "pub": "2026-12-29T16:00:52+01:00"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVVFmYl9NRmtlVDJERmxtUGM5bU5PT29ZRDhwSXpCc0lvZ0FOU3BXYjYwak9EVXZQTUc5eHlZQzJ1Nl84Y1BzTlJfSU1rMGs3NENMVkRnUzNQRUZqRlVhNTFQb3RuMzhONEU1TnlvWnFMRWhtNXZTVHo1d0J1RnVMU3g4Q2YtYUNmQzY5VTVYYVphd0dNTUJjLQ?oc=5",
-   "s": "IGN",
-   "d": "2026-12-29T15:00:00+00:00",
-   "lang": "en",
-   "t": "I Explored GTA 6 Solely on Foot, and It Might Be the Best Way To Discover Leonida's Best Side",
-   "erreur": "429 : passage suivant"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVUZHbnotdDlQdzVpUF9EZkJVTE05NTZrcUtZSjl5NUh1Ym53OXVKY3o1U3NkNU0tQ3RGNUJPazUyNlM2NmZTd1lNSFp0b3EyMXdpLWdVaDMwNlM2b2o2b2pPalA4YnZhTXdQQVRpekQ1TTZqWjE4bjYtOXVia1h6WnFaZng?oc=5",
-   "s": "Shacknews",
-   "d": "2026-12-29T15:00:00+00:00",
-   "lang": "en",
-   "t": "Shacknews Best PS5 Game of 2026 - Grand Theft Auto 6",
-   "u": "https://www.shacknews.com/article/151680/grand-theft-auto-6-best-ps5-game-2026",
-   "img": "https://d1lss44hh2trtw.cloudfront.net/assets/articles/2026/12/15/shacknews-awards-2026-best-ps5-game-grand-theft-auto-6-20261215075832-ee9abd67_feature.jpg",
-   "chapeau": "Rockstar",
-   "txt": "Feature Shacknews Best PS5 Game of 2026 - Grand Theft Auto 6 Rockstar's long-awaited open-world crime story delivered everything that was promised and then some.\nThis felt like a light year for PlayStation 5 first-party titles. However, Sony's console didn't need them this year. Rockstar Games was there to do the heavy lifting in 2026 with the long-awaited Grand Theft Auto 6, a game that was everything that everyone said it would be and so much more.\nGrand Theft Auto 6 leaves an impression out of the gate. It's a Hollywood blockbuster in every way, from the way it frames its Florida-inspired setting to the way it fully realizes its fleshed-out characters. After that first mission, which introduces players to the revamped control scheme, the story hits the ground running and doesn't look back.\nThere was a lot of speculation of what GTA as a crime-filled love story would look like, but few expected it to be lovingly crafted and heavily detailed to this degree. The way that Jason and Lucia interact with each other is one thing, but the manner in which the game incentivizes you to make them the ideal Bonnie and Clyde is unlike anything in a triple-A blockbuster to this point. Their relationship and their circumstances make them infinitely more likable than most GTA protagonists that came before them. They aren't perfect by any means, but it's impossible not to come out of the story rooting for them, especially when the game crafts scenes like their initial meeting and their first night after Lucia gets out of jail.\nBeyond the story, there are so many activities to dive into. Players can take part in races, play different sports, take on various challenges, go treasure hunting, go skydiving, perform stunts on the ground or in the air, and so much more. The world is big enough to explore and marvel at the tiniest detail that Rockstar nailed down about every inch of its world. There's all the weird stuff that just happens on a moment-to-moment basis, whether it's a random robbery, an angry pedestrian encounter, or a road rage incident that just happens out of the blue. Few games have ever reached this level of emergent gameplay, where just about anything can happen and you'll have a story to tell on social media or at the company water cooler the next day.\nAll of this is best experienced on a PlayStation 5, where Rockstar makes the absolute most of the DualSense controller. The adaptive triggers add to various elements of the game, like the different handling of its vehicles, the feedback on various weapons, and even the way it works for different activities, like working out or playing pool. In a wild way, the adaptive triggers even help you stay under the radar, since a half trigger pull will usually keep your vehicle driving at the speed limit. There are nuances to driving in GTA, something I never expected to see.\nWhile PlayStation had some strong first-party efforts, like fellow nominees Saros, Marvel's Wolverine, and Marvel Tokon: Fighting Souls, nothing could touch Grand Theft Auto 6 in terms of pure spectacle. It's a monument to what's possible in game development when talented development teams are given time and freedom to work. It's the best thing you'll play on a PS5 this year.\nBe sure to read the rest of the Shacknews Awards in our Year of the Games: 2026 feature.\nShacknews staff does not use generative artificial intelligence (AI) in their content. Shacknews strictly prohibits the use of its content for AI training or to generate text, including text in the style or format used for this publication. Shacknews reserves all rights to this work.\nOzzie has been playing video games since picking up his first NES controller at age 5. He has been into games ever since, only briefly stepping away during his college years. But he was pulled back in after spending years in QA circles for both THQ and Activision, mostly spending time helping to push forward the Guitar Hero series at its peak. Ozzie has become a big fan of platformers, puzzle games, shooters, and RPGs, just to name a few genres, but he’s also a huge sucker for anything with a good, compelling narrative behind it. Because what are video games if you can't enjoy a good story with a fresh Cherry Coke?\nOzzie Mejia posted a new article, Shacknews Best PS5 Game of 2026 - Grand Theft Auto 6",
-   "pub": ""
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE13NDV0Qy1aZDJyQXdoaGx3SnFHME9nRGlqSmU2Ym1wbWM3NFVLVWJ2MFdGajcyWjd1QW1icHg1a0l1NjlLSExMa1NKa0xKNzNRZThnYjlWN2dxSXppLUJQRFV0RQ?oc=5",
-   "s": "cwibc.co.id",
-   "d": "2026-12-29T14:49:37+00:00",
-   "lang": "en",
-   "t": "GTA 6 Leak Reveals Two Hidden Graphics Settings",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORDFidVV6NkVrRzNfaHBIdWN5X0ZlZUpWRjZEaElGcUZOZk9rYXhWR0N6dDk0bHl4UzJhQmIxTjVoODJRUGdLbDVGeWVQbGx4QmNFV282Mks1TENBNWVwUDhZYmIxVUQwV0JDMU5iQWx0N1U5V2tReFgzM0FMcFNVcllOTm1PamliOWc3ZDJSdk1rNjBULUg5TUpsVE9rbm9H?oc=5",
@@ -223,8 +90,12 @@
    "s": "Mac4Ever",
    "d": "2026-12-29T14:44:00+00:00",
    "lang": "fr",
-   "t": "GTA 6 : pourquoi des médecins urgentistes demandent à Rockstar d'intervenir ?",
-   "erreur": "429 : passage suivant"
+   "t": "GTA 6 : pourquoi des médecins urgentistes demandent à Rockstar d'intervenir ?",
+   "u": "https://www.mac4ever.com/gaming/199867-gta-6-pourquoi-des-medecins-urgentistes-demandent-a-rockstar-d-intervenir",
+   "img": "https://img-api.mac4ever.com/1200/0/781e98bd88_gta-6-se-devoile-enfin-27-minutes-de-gameplay-sur-netflix.webp",
+   "chapeau": "Les urgentistes américains ont un gros reproche à faire à GTA 6 : le jeu met en scène des violences contre des soignants et des patients dans un…",
+   "txt": "",
+   "pub": "2026-12-29T15:44:00+01:00"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPWU1BMUZsdE1uLVpfZWJHS0RibENPM25IQmZwWkdhY1VkNjlTeUhJaWV6eTZlUk5La3pQZl93QjJyOUNlV1k2MkR4V3JCWmlRQXl3ZndmWG1Ia2JsbWJkM2pDVWU4Z2lNSHVDaV9MTUtTWHdzS09ucGtVOHZzZ0xhZlQ4ckM3a2JDMmJuSjl4bjZZejdFRUw0SExZMHMwZ1g1c2EtUENDSTBTbGhGNDdKQWNETTVXX04yLVV2eEtzMm45RjU2YkdCejRXWlUyR1J2Q3JoQVhQbDYxWW9WaWpfdWlTVWhRSE9XZURyWkpmMG1PNVZkQmlMNXg4NHo3LVUwb1E?oc=5",
@@ -244,16 +115,7 @@
    "d": "2026-12-29T14:05:51+00:00",
    "lang": "fr",
    "t": "Acteur a accusé Rockstar Games d'avoir utilisé son apparence pour un personnage dans GTA 6",
-   "erreur": "429 : passage suivant"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9oMDRQcDVGcHU2ejNPVlZURVZkR0NlaVpMdE5LYjJ3Vmw3emxEYzRRV2NNVHJfSE9FcTAyRWFZZmpmZ0lPeDgybUdkY0VHMERrR3lGeDBEZXBQaWhwUmJJQlRab0F4RzcwVVdaMENYZUI1WG44Wlc4OVNhaWU?oc=5",
-   "s": "VICE",
-   "d": "2026-12-29T13:35:41+00:00",
-   "lang": "en",
-   "t": "GTA 6 Update Leak Reveals Two New Graphics Settings and Features",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNenAxWEtxN0xUNUFldDJQUktidnJUT0hlWFFFT2RWTVhKN212TWN3bWVlRG0xVklpY1RNdTJySlhMWmVjQXliQU5vTFE4d0c4LUtHTkkxZ3BOYkNHUUhidlRNdDhJQUlhNzI1ajIyeXZMdktjQzdLS0wtVWRTWk5aR29XZkluNHRZc2NQdGh6d0dTZDJKRzk3dTRYcw?oc=5",
@@ -297,28 +159,7 @@
    "d": "2026-12-29T12:09:11+00:00",
    "lang": "fr",
    "t": "GTA 6, L'Odyssée... Les immanquables de 2026",
-   "erreur": "429 : passage suivant"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5RaTVLNXVENWoyM05qblc3cm52WWJMOWkwaFUwQWJjbHdFUlJIUjVBeTFJMmluTnZ5YldQOGJvVmR5czRIY3JRR2RRRUZOVU9BYzhGcEctOFZZYUxXMjZERkJB?oc=5",
-   "s": "pro-gamer.fr",
-   "d": "2026-12-29T12:08:04+00:00",
-   "lang": "fr",
-   "t": "GTA 6 : Rockstar attaqué en justice pour Boobie Ike",
-   "u": "https://pro-gamer.fr/gta-6-proces-acteur-boobie-ike/",
-   "img": "https://pro-gamer.fr/wp-content/uploads/2026/12/gta-6-boobie-ike-rockstar-fr.webp",
-   "chapeau": "George Anthony Richardson poursuit Rockstar Games et Take-Two à New York : il affirme que son visage a servi pour Boobie Ike dans GTA 6 sans son accord.",
-   "txt": "Un peu plus d’un mois après le lancement de Grand Theft Auto VI le 19 novembre 2026, Rockstar Games et sa maison mère Take-Two Interactive se retrouvent visés par une plainte devant la justice new-yorkaise. Le 22 décembre 2026, le comédien George Anthony Richardson a saisi la Cour suprême du comté de New York en accusant le studio d’avoir utilisé ses traits du visage et son apparence physique pour créer le personnage de Boobie Ike sans son autorisation.\nContrairement à d’autres recours intentés par le passé contre la licence, le plaignant a bel et bien travaillé en studio pour Rockstar. Son dossier met directement en cause le périmètre de ses contrats syndicaux, les séances de capture de mouvement et le crédit finalement attribué au générique du jeu.\nSelon les pièces déposées au tribunal, George Anthony Richardson a signé deux contrats d’interprète principal ( principal performer ) avec Take 2 Productions, le 6 juin 2022 puis le 3 février 2023, dans le cadre de l’accord syndical SAG-AFTRA Interactive Media Agreement . Il reconnaît avoir été intégralement rémunéré pour ses prestations de voix et de capture de mouvement.\nL’acteur précise toutefois que, lors de ses séances en studio, il portait un équipement de capture et recevait des consignes pour orienter son visage et sa tête sous différents angles face aux caméras. Il soutient que Rockstar Games a dépassé le cadre de ces accords en réutilisant son visage, sa morphologie et sa gestuelle pour façonner Boobie Ike , ainsi que plusieurs visuels promotionnels officiels.\nDans la campagne de GTA 6 , Boobie Ike n’est pas un figurant anonyme. Propriétaire du club Jack of Hearts à Vice City et partenaire de Dre’Quan Priest au sein du label Only Raw Records , il occupe une place importante dans le Chapitre 3 de l’histoire autour de Jason et Lucia.\nC’est précisément ce décalage entre la visibilité du personnage et les crédits officiels qui a déclenché le litige. Alors que le générique final attribue le rôle de Boobie Ike au comédien Mike Forbs, le nom de George Anthony Richardson n’apparaît que dans la section collective « The Local Population ».\nAprès avoir reconnu ce qu’il estime être ses traits dans la communication de Rockstar, l’acteur indique avoir contacté le directeur de casting par courriel en juin 2026. D’après la plainte, la production lui aurait répondu par écrit que son visage n’avait jamais été scanné, qu’il n’avait servi de référence visuelle pour aucun personnage et que « seule sa voix » figurait dans le jeu final.\nCe nouveau front judiciaire s’ouvre alors que le blockbuster enchaîne déjà les débats autour de son rythme de progression, comme nous le détaillions dans notre bilan de GTA 6 un mois après sa sortie .\nPour ceux qui souhaitent découvrir Vice City et ses personnages sur console au meilleur tarif, notre comparateur de prix dédié à GTA 6 recense également les offres du moment ci-dessous.\nReprésenté par lui-même ( pro se ) devant la cour, George Anthony Richardson réclame un procès devant jury ainsi que des dommages et intérêts dont le montant n’a pas été chiffré publiquement dans l’acte initial. Sa plainte vise conjointement Rockstar Games, Take-Two Interactive et Take 2 Productions sur quatre fondements juridiques :\nDifficile de ne pas penser au précédent de 2014 autour de GTA V , lorsque l’actrice Lindsay Lohan avait poursuivi Take-Two devant la justice new-yorkaise. Le 29 mars 2018, la Cour d’appel de New York avait débouté l’actrice en jugeant l’avatar satirique trop générique, mais elle avait posé une jurisprudence capitale : un personnage numérique de jeu vidéo peut bel et bien constituer un « portrait » protégé par la loi.\nLa différence de taille dans l’affaire Boobie Ike tient au lien contractuel réel entre les deux parties. Contrairement à Lindsay Lohan, Richardson a franchi la porte des studios de capture de Rockstar, ce qui placera les contrats SAG-AFTRA, les enregistrements bruts et les échanges écrits de juin 2026 au centre des débats. À ce stade, ni Rockstar Games ni Take-Two Interactive n’ont commenté publiquement cette action en justice.\nUn procès contre Rockstar dès qu’un GTA cartonne, on connaît la musique depuis vingt ans. La différence ici, c’est que le plaignant n’est pas une célébrité qui cherche un coup de projecteur de l’extérieur : il a signé deux contrats SAG-AFTRA avec Take 2 Productions et porté la combinaison de capture en studio.\nSe défendre seul face à l’armada juridique de Take-Two relève du parcours du combattant, surtout ",
-   "pub": "2026-12-29T12:05:11+00:00"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNGE0SE5GamFCeHA1U2tBY0tGamhQYS02MGlZNThNTTRSQURFdENzUzdVVlgtY0N3RjJQa1NYZFFzYmY0cVU2WEItRUF6MHkzaUNQSlVCYThsVG1fVU01SEs0SFcxNGtES0IzODZPQ05QREJQZkZKOC0tNk5HdV83WHJqdUNXd3plTXNRQ1l1cnJQTHNYWHc?oc=5",
-   "s": "GAMINGbible",
-   "d": "2026-12-29T10:00:02+00:00",
-   "lang": "en",
-   "t": "New GTA 6 update leaks ahead of time and addresses most-hated feature",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1CcTZSWERJX3FiWkdrbjRadGFISnY0RE1QNlc3aWRwMlp2a3VKVC04bWxoRi0xOFNWOXpDc2NHUVhKc0dJZTJMdmpCN3pqNkd5NE1mMUw1Zw?oc=5",
@@ -334,75 +175,16 @@
    "cyberleek": true
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxS0RLajNRVnlnLURsby1ESlFiN2pOaVFzSXNKVXNSZ2R4MWh3N2RGalNkeTNKYkVHLW1vSkd6VTg5X0g3NEhLMjlGbGVaTnZQV291VWJ4cGw2S1gtVDBZXy1RUThRcGdjM3lBQW1YUURyc3pCa0xLSGlLQWZlVTA?oc=5",
-   "s": "FandomWire",
-   "d": "2026-12-27T20:24:23+00:00",
-   "lang": "en",
-   "t": "GTA 6: Latest Leak Suggests Marketplace Feature Reserved for Online",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzWEtIZXVoak5IaWwzZ1BScHFhcEVpVXJwSlAtSFhzVVh2dGlZbnZTemptbHhkVkpDN2pEUDRncXRBUWgtRzZ2NWRsQjVVT1VvSTl3N3ZBdW5aMEtZWnpyZ1JCNDQ1LTVyZWFfXzh4M0F3NFNkZlE?oc=5",
-   "s": "shattered.io",
-   "d": "2026-12-27T00:55:15+00:00",
-   "lang": "en",
-   "t": "GTA 6 Anti-Leak Blueprint: 3 Rules, 90 Videos [2026]",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wVDJxTVFJQ3F2dDFYbHdzekw3ZG9Fa1UyakZJUmE4eDU5aFVOSlBLRktsUWs5UDBIckhOeFZIS1QwTHc1cDlKSlNaWml4RFUwQ3JrTEhyMmZoUjNkRm5BS3I5VEpBRE41M0VZWHN4eEp0LUJVdGo4Z3h3Nmx0QkE?oc=5",
-   "s": "International Business Times UK",
-   "d": "2026-12-25T13:28:10+00:00",
-   "lang": "en",
-   "t": "GTA 6 Leak Reveals Hundreds of Vehicle Entries That May Point to Online or DLC Plans",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUcXY1LVZvQzkyRDlobGhUR0hlaGVDYjZ3S0g3SFBzMV9VanhxWjl6WHBzc3RydEk3YVdoUTJjcFlSSVVZcFF0c1Q5SkN2aDNrZFBZZ0JDVGFhMUVGRUtkVXlVVmo?oc=5",
-   "s": "Bleap",
-   "d": "2026-12-25T09:03:00+00:00",
-   "lang": "en",
-   "t": "CyberLeek Price Today, Historical Data & Market Cap",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNGlETEk5WnN3aExsaDlMdzNMbHNFVFNMb3pOZll2bldQYkRKNnhHaU15RG9RYm1UaUExeEhsUThzdWJkT2RBcWpyT2xGb1hRMzVrVUR3UFdvanoyMnZjNTdSS2F3ZjNqM2dnV1Z5RV81OHBxY2ttak1pcXdNQjJhcVJtY0V0enlKMnA0ZmdNY3dMUGcxaXJrc0x3N1NpZw?oc=5",
    "s": "Begeek",
    "d": "2026-12-23T13:00:23+00:00",
    "lang": "fr",
-   "t": "GTA Online 2 : le rêve du crossplay entre PlayStation et Xbox s’éloigne",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9scWk2NTV5TUZvdk5QbDdFYWZDVGoxSW92WGhjYWpsVTlZemp1WkFRYkxLRWREbzhkd2tHbk9GbUl4Q2hWTkZ6QWxDTFM1NE9HUE5LWkx1QWFsekpFaVBkbnFtd1J2RkZQcVE?oc=5",
-   "s": "ScreenRant",
-   "d": "2026-12-23T11:00:20+00:00",
-   "lang": "en",
-   "t": "GTA 6 Leaked Story Expansion Sounds Too Good To Be True",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYlJRbFVWRlA1UTF2Y2RDY0M2MEkwWXVoQ0hIcU5kdkw1b0tCTGlSemcycXREN2J2MzFtMkpqQVJyVjFDcl9HdzdpSGlOdHZkaTQyaHczTHZ0bzZ1WTJTbmVETE1YZFpvOGhnQ2txTGRCT0VIVVZkR3JTTkcyY0I0dWdB?oc=5",
-   "s": "Yahoo Tech",
-   "d": "2026-12-22T23:35:35+00:00",
-   "lang": "en",
-   "t": "GTA 6 Leak Points to Over 500 Missing Songs",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWHNfMHUtODdldDBJYjlUR3FSRjZielJKQWZ5S3E5SGFnYWgzaVpEcDhEMmZOa3psaUpoOF9ybjViTkRFVzY5bkxDekc3UXJBeHBraWg1c29pXzlZVlFmeEZ3cmVqVktUUEJnRmVEYU5QczdvUUJEUWxGNjJpRXlSNkFCN2tLNk5JNUE?oc=5",
-   "s": "ComicBook.com",
-   "d": "2026-12-22T19:04:09+00:00",
-   "lang": "en",
-   "t": "GTA 6 Leak Reveals Over 500 Cut Songs From Game",
-   "erreur": "429 : passage suivant",
+   "t": "GTA Online 2 : le rêve du crossplay entre PlayStation et Xbox s",
+   "u": "https://www.begeek.fr/gta-online-2-le-reve-du-crossplay-entre-playstation-et-xbox-seloigne-444549",
+   "img": "https://www.begeek.fr/wp-content/uploads/2026/11/gta-online.webp",
+   "chapeau": "Un dataminer bien connu de la scène Rockstar balaie la récente fuite sur GTA 6 Online. Crossplay, Gold Bars, sessions à 32 joueurs, rien ne tient.",
+   "txt": "Un dataminer bien connu de la scène Rockstar balaie la récente fuite sur GTA 6 Online. Crossplay, Gold Bars, sessions à 32 joueurs, rien ne tient.\nLe rêve du crossplay sur GTA Online 2 a pris un sale coup. Alors que pas mal de fans s’étaient chauffés sur une fuite évoquant des parties partagées entre PlayStation et Xbox , plus une monnaie premium baptisée Gold Bars, le dataminer Tex2 estime que tout ça ne vaut pas grand-chose. Et sur ce genre de dossier, ce n’est pas le premier venu.\nTout part d’un message publié le 20 décembre 2026 sur Reddit par un utilisateur nommé Roro . Il affirmait avoir déniché dans la version Xbox de GTA 6 des infos sur son futur mode multijoueur .\nForcément, la machine s’est emballée. Dès qu’on parle du online de Rockstar Games , surtout sur un jeu pareil, ça part très vite. Sauf que l’excitation ne transforme pas des bouts de fichiers en annonce officielle. Et c’est précisément là que Tex2 est intervenu.\nConnu pour ses trouvailles autour de Rockstar Games via les GTA Forums , Tex2 a rejeté l’idée qu’un vrai datamine confirmait ces fonctions. D’après lui, il n’existe aucun fichier de configuration qui valide les éléments avancés par le post d’origine.\nMême chose pour la monétisation. Les mentions supposées de Shark Cards et de Gold Bars ne confirment rien, selon lui. Bon, ce n’est pas parce qu’un système premium n’existera pas, mais cette fuite-là ne le prouve pas. Nuance importante.\nPour le crossplay, les noms repérés comme CrossNetworkFriend ou MatchmakingService ont aussi été surinterprétés. Tex2 explique qu’il s’agit de composants standards du kit de développement de Microsoft , le Xbox Game Development Kit . En gros, leur présence n’indique pas que Rockstar Games prépare des sessions communes entre consoles.\nGTA 6 : les braquages demandent bien plus que de sortir son arme GTA 6 : voici comment voler un avion de chasse et semer le chaos GTA 6 : ce luxueux penthouse cache un message bien plus profond Les autres indices tombent aussi Il y avait aussi cette histoire de parties à 32 joueurs. Là encore, Tex2 pense qu’on regarde surtout des restes de Red Dead Redemption 2 , pas une fonctionnalité verrouillée pour GTA Online 2 .\nRésultat ? Ce qui passait pour une grosse découverte ressemble plutôt à une confusion entre vieux matériaux de développement et vraies features en chantier. Ce n’est pas rare dans ce type de fouille, et ça fait souvent plus de bruit que ça ne mérite.\nDu coup, le plus solide aujourd’hui tient en une phrase, Rockstar Games n’a toujours rien révélé officiellement sur GTA Online 2 . Le studio aurait même plutôt bien verrouillé son jeu. Modèles de personnages, animations, scripts, icônes de carte, rien n’aurait fuité de manière concrète sur le contenu en ligne.\nOui, le crossplay reste possible. Oui, une monnaie supplémentaire ou une formule d’abonnement pourraient exister plus tard. Mais cette fuite précise ne sert pas de preuve, dans aucun sens. Pour l’instant, il vaut mieux garder la tête froide. Sur GTA 6 , le fantasme va beaucoup plus vite que les faits.\nRédacteur sur Begeek.fr depuis 2014, passionné par les jeux vidéo, les séries TV et le cinéma.\nUne erreur dans cet article ? Nous apportons le plus grand soin à chaque article et nous appuyons sur des sources fiables. Personne n'est à l'abri d'une erreur : si vous en repérez une, signalez-la , nous la corrigerons au plus vite.",
+   "pub": "2026-12-23T14:00:23+01:00",
    "cyberleek": true
   },
   {
@@ -411,7 +193,11 @@
    "d": "2026-12-22T18:45:01+00:00",
    "lang": "fr",
    "t": "GTA 6 Online : du crossplay Xbox et PS5, mais aussi un abonnement payant dès le premier jour",
-   "erreur": "429 : passage suivant",
+   "u": "https://www.generation-nt.com/actualites/gta-6-online-fichiers-xbox-ps5-abonnement-2086511",
+   "img": "https://img.generation-nt.com/gta-6-online-report-ete-2027_04B002A301735284.webp",
+   "chapeau": "Plus d'un mois après la sortie solo de GTA 6, des fichiers Xbox évoquent un mode en ligne entre PS5 et Xbox, avec casinos et achats intégrés. Les parieurs n'accordent toutefois que 28 % de chances à u",
+   "txt": "Lire sur mobile Plus d'un mois après la sortie solo de GTA 6, des fichiers Xbox évoquent un mode en ligne entre PS5 et Xbox, avec casinos et achats intégrés. Les parieurs n'accordent toutefois que 28 % de chances à une arrivée avant juillet 2027. En 2013, GTA Online avait suivi de seulement 14 jours la sortie de la campagne de GTA 5. Cette fois, Rockstar garde le silence sur le multijoueur de Grand Theft Auto VI, pourtant disponible depuis le 19 novembre 2026 sur PS5 et Xbox Series X|S, mais une fuite issue de la version Xbox relance les spéculations.\nRockstar Games n'a encore annoncé ni nom officiel ni calendrier. Sur Polymarket, la probabilité d'une sortie avant fin mars 2027 plafonne à 11 %, et chute à 1 % seulement d'ici la fin décembre 2026.\nNew GTA 6 Online leak claims the Xbox Series game files contain: - Cross-play flags that may point to PlayStation 5 and Xbox support, with a possible friends-only option - Gold Bars, Shark Card references, subscription data and casino slot-machine configs - References to 25… pic.twitter.com/evZwQ52Nck\nLa cote pour une sortie avant le 30 juin 2027 plafonne à 28 %, tandis que certaines indiscrétions évoquent plutôt l'été 2027. La conférence financière de Take-Two prévue début février 2027 reste le prochain rendez-vous susceptible d'éclaircir le calendrier.\nDans le fichier data.rpf de Grand Theft Auto VI , le dataminer Roro a repéré quatre identifiants dédiés aux sessions cross-play entre consoles. Une option permettrait même de réserver ces parties entre consoles à ses seuls amis .\nLes fichiers mentionnent aussi douze missions coopératives mêlant récompenses et vagues d'ennemis. On y trouve enfin des traces d'un mode spectateur, d'outils anti-triche, d'un système de modération des joueurs et de l'intégration des services Xbox Gaming de Microsoft.\nTout ce qui traîne dans les fichiers d'un jeu vidéo n'arrive pas forcément dans la version finale. Tex2, autre spécialiste reconnu du datamining, conteste d'ailleurs une large part de cette fuite.\nSelon lui, plusieurs balises pourraient simplement provenir des outils standards de Microsoft, sans prouver que Rockstar abandonne son architecture peer-to-peer. Certains éléments liés aux casinos ressembleraient aussi à des restes d'anciens projets du studio.\nLes données dénichées évoquent un abonnement proche de GTA+ disponible dès le premier jour, avec bonus et voitures exclusives. Sur GTA 5, une telle formule n'était arrivée qu'après plus de huit ans .\nLes Shark Cards feraient leur retour, accompagnées de lingots d'or inspirés de Red Dead Online pour acheter armes et tenues. Les deux casinos encore fermés de Leonida ouvriraient leurs portes avec des machines à sous, et un système de paris serait prévu sur des modes comme Sumo.\nNon, Strauss Zelnick, PDG de Take-Two, a confirmé son maintien, avec des événements déjà prévus jusqu'en janvier 2027.\nAucune information ne le confirme à ce stade, que ce soit pour la date de sortie ou pour un éventuel cross-play avec les consoles.\nNon, seule une ouverture au grand public est prise en compte. Les tests privés, accès anticipés restreints et fuites restent exclus.",
+   "pub": "2026-12-22T19:45:01+01:00",
    "cyberleek": true
   },
   {
@@ -420,7 +206,7 @@
    "d": "2026-12-22T11:03:09+00:00",
    "lang": "fr",
    "t": "GTA 6 Online : ne vous emballez pas, cette énorme fuite sur le multijoueur n’est pas fiable",
-   "erreur": "429 : passage suivant",
+   "erreur": "HTTP Error 403: Forbidden",
    "cyberleek": true
   },
   {
@@ -429,7 +215,7 @@
    "d": "2026-12-21T16:07:00+00:00",
    "lang": "fr",
    "t": "Une importante fuite concernant GTA 6 Online s'est avérée fausse.",
-   "erreur": "429 : passage suivant",
+   "erreur": "HTTP Error 403: Forbidden",
    "cyberleek": true
   },
   {
@@ -438,7 +224,11 @@
    "d": "2026-12-21T13:30:43+00:00",
    "lang": "fr",
    "t": "GTA 6 Online : une énorme fuite dévoile de nouvelles fonctionnalités, dont certaines très attendues par les joueurs",
-   "erreur": "429 : passage suivant",
+   "u": "https://www.lacremedugaming.fr/jeux/gta/gta-6/gta-6-online-une-enorme-fuite-devoile-de-nouvelles-fonctionnalites-dont-certaines-tres-attendues-par-les-joueurs-238859.html",
+   "img": "https://sf.lacremedugaming.fr/wp-content/uploads/creme-gaming/2026/12/gta-6-online-une-enorme-fuite-devoile-de-nouvelles-fonctionnalites-dont-certaines-tres-attendues-par-les-joueurs-1200x660.jpg",
+   "chapeau": "À peine sorti en solo, GTA 6 voit un datamine Xbox relancer le fantasme d’un GTA 6 Online bourré de crossplay, missions coop et casinos. Mais entre fuite Reddit et silence de Rockstar, que faut-il vraiment attendre de ces Gold Bars et de ce mode en ligne ?",
+   "txt": "À peine sorti en solo, GTA 6 voit un datamine Xbox relancer le fantasme d’un GTA 6 Online bourré de crossplay, missions coop et casinos. Mais entre fuite Reddit et silence de Rockstar, que faut-il vraiment attendre de ces Gold Bars et de ce mode en ligne ?\nSorti le 19 novembre 2026 sur PS5 et Xbox Series X|S , GTA 6 n’existe pour l’instant qu’en solo, dans l’Etat de Leonida aux côtés de Jason et Lucia. Pourtant, un énorme datamine de la version Xbox fait déjà fantasmer la communauté sur un futur GTA 6 Online , avec des infos qui circulent partout sur Reddit et X.\nSelon un dataminer connu sous le pseudo Roro, repris notamment par Indy100, les fichiers contiendraient des paramètres de matchmaking, des modes de jeu, des activités, une économie complète et même des outils de modération. Au menu aussi : crossplay console, nouvelle monnaie premium Gold Bars, casinos, missions coop et un abonnement façon GTA+ .\nLe datamine proviendrait des fichiers de la version Xbox Series et a été publié sur le subreddit GamingLeaksAndRumours. D’après le résumé relayé par Indy100, on y trouve des configs pour le « matchmaking, game modes, activities, economy and moderation ». Autrement dit, tout ce que l’on attend d’une vraie infrastructure multijoueur appuyée sur les services en ligne de Microsoft.\nAutre élément marquant : des drapeaux « cross-network » laissent penser à un crossplay entre PS5 et Xbox Series X|S , même si certains développeurs rappellent que ces chaînes peuvent être génériques dans le SDK Xbox. Les fichiers citent aussi douze missions coop déjà scriptées, des listes de modes PvP et PvE, ainsi qu’un véritable mode spectateur distinct d’une simple killcam.\nSi ce crossplay se confirme, GTA 6 Online ferait d’entrée ce que GTA Online n’a jamais offert en treize ans : unifier les joueurs consoles. Sessions plus remplies, matchmaking plus rapide, crew d’amis mélangés PS5 et Xbox, le confort serait immédiat. Les douze missions coop et les activités PvE dessineraient en plus un endgame moins dépendant du pur affrontement.\nLes casinos de Leonida et les paris entre joueurs alimentent toutefois un débat plus sensible. La fuite évoque une nouvelle monnaie premium « Gold Bars », distincte à la fois de l’argent in game classique et des Shark Cards. Couplée à un abonnement façon GTA+ , on se dirige vers une triple monétisation qui pourrait peser lourd sur le portefeuille des joueurs les plus investis.\nContrairement à GTA 5 et à Red Dead Redemption 2 , dont les modes en ligne sont arrivés quelques semaines après la sortie, Rockstar Games n’a toujours rien annoncé pour GTA 6 Online . Selon un article de Kotaku , plusieurs sources internes parlent d’une fenêtre allant vers l’été 2027, voire au delà.\nAutre rappel utile : un datamine reste une photo brute d’un projet en mouvement. Certains fichiers peuvent être hérités de versions de test ou changer de fonction en cours de route. Tant que Rockstar ne détaillera pas officiellement son multijoueur, toutes ces informations sur GTA 6 Online restent donc au stade de rumeur, crédible pour certains mais rumeur tout de même.",
+   "pub": "2026-12-21T13:30:43+00:00",
    "cyberleek": true
   },
   {
@@ -447,7 +237,7 @@
    "d": "2026-12-21T13:29:50+00:00",
    "lang": "fr",
    "t": "GTA 6 Online : crossplay PS5-Xbox et Gold Bars en fuite",
-   "erreur": "429 : passage suivant",
+   "erreur": "HTTP Error 403: Forbidden",
    "cyberleek": true
   },
   {
@@ -456,7 +246,11 @@
    "d": "2026-12-21T08:00:42+00:00",
    "lang": "fr",
    "t": "GTA 6 PC : une nouvelle fuite révèle une fenêtre de sortie bien plus proche que prévu",
-   "erreur": "429 : passage suivant",
+   "u": "https://www.lacremedugaming.fr/jeux/gta/gta-6/gta-6-pc-une-nouvelle-fuite-revele-une-fenetre-de-sortie-bien-plus-proche-que-prevu-238860.html",
+   "img": "https://sf.lacremedugaming.fr/wp-content/uploads/creme-gaming/2026/12/gta-6-pc-une-nouvelle-fuite-revele-une-fenetre-de-sortie-bien-plus-proche-que-prevu-1200x660.jpg",
+   "chapeau": "Entre rapports, DMCA et fuite DualSense, la date de sortie GTA 6 PC se précise en coulisses début 2027. Mais ces signaux disent-ils vraiment tout aux joueurs ?",
+   "txt": "Entre rapports, DMCA et fuite DualSense, la date de sortie GTA 6 PC se précise en coulisses début 2027. Mais ces signaux disent-ils vraiment tout aux joueurs ?\nLa date de sortie GTA 6 PC se précise en coulisses. Une nouvelle fuite autour d’une campagne marketing de la manette DualSense de la PS5 laisse penser que Grand Theft Auto VI pourrait débarquer sur PC dès le premier trimestre 2027, soit seulement quelques mois après la version consoles.\nOfficiellement, Rockstar Games ne parle toujours que de la sortie du 19 novembre 2026 sur PS5 et Xbox Series X|S , sans un mot sur un port PC. Mais entre un rapport de GamesBeat , un DMCA de Take-Two Interactive sur GitHub et maintenant cette fuite DualSense, la fenêtre de sortie GTA 6 sur PC semble se rapprocher sérieusement.\nL’information vient de James Jarvis , ex rédacteur de GamesRadar, dans le podcast GTA VI O’Clock . Selon ses sources, Sony Interactive Entertainment préparerait une grosse campagne marketing pour promouvoir la manette DualSense auprès des joueurs PC en février ou mars 2027. Une séquence qui colle parfaitement avec les rumeurs « GTA 6 PC 2027 ».\nPourquoi les fans font immédiatement le lien avec GTA 6 ? Sony dispose d’ un partenariat marketing avec Rockstar autour du jeu, déjà illustré par des éditions limitées de DualSense aux couleurs de Grand Theft Auto VI . Les animateurs du podcast estiment donc logique que Sony pousse la DualSense PS5 sur PC pile au moment où GTA 6 arriverait sur cette plateforme.\nImportant toutefois : les sources citées par Jarvis ne mentionnent jamais directement la date de sortie GTA 6 PC . Il s’agit d’une corrélation de calendrier, pas d’une confirmation. Même son de cloche du côté de GamesBeat , qui rapportait déjà que Rockstar visait une sortie PC avant fin mars 2027, sans engagement public du studio.\nSi cette fenêtre Q1 2027 GTA 6 PC se vérifie, le délai serait extrêmement court pour un jeu Rockstar. GTA V avait mis environ 19 mois à passer des consoles au PC, Red Dead Redemption 2 près de 12 mois. Pour GTA 6 , on parlerait de 3 à 4 mois seulement entre la sortie PS5 et Xbox Series X|S et l’arrivée sur Steam ou le Rockstar Games Launcher, un écart 3 à 6 fois plus réduit.\nPour les joueurs PC en France, cela change totalement la stratégie d’achat. Plutôt que de craquer tout de suite pour une PS5 ou une Xbox uniquement pour explorer Leonida , attendre la version PC début 2027 devient un scénario crédible. D’autant que Strauss Zelnick , patron de Take-Two, rappelle régulièrement que le PC pèse de plus en plus lourd dans la stratégie de l’éditeur, même si les consoles restent prioritaires au lancement.\nAutre signal fort : une demande de retrait DMCA envoyée le 3 décembre 2026 par Take-Two à GitHub contre des ports PC non autorisés de GTA 6 évoque explicitement une version PC avant sa « sortie commerciale » par l’éditeur. C’est une reconnaissance implicite de l’existence du port, sans fixer de date.\nÀ ce stade, les rumeurs GTA 6 PC convergent vers une fenêtre de sortie GTA 6 sur PC située entre janvier et mars 2027, potentiellement synchronisée avec une campagne « DualSense PC ». Mais aucune confirmation officielle GTA 6 PC n’a été donnée, aucune précommande GTA 6 sur PC n’est ouverte et aucun store, que ce soit Steam ou le Rockstar Games Launcher, n’affiche de fiche produit.\nLes joueurs devront donc rester prudents : Q1 2027 ressemble à un objectif interne crédible plutôt qu’à une promesse gravée dans le marbre. Ce qui semble acquis, en revanche, c’est que ce GTA 6 PC early 2027 serait bien plus proche que prévu des versions consoles, marquant une vraie évolution dans la stratégie PC de Rockstar.",
+   "pub": "2026-12-21T08:00:42+00:00",
    "cyberleek": true
   },
   {
@@ -464,8 +258,12 @@
    "s": "Dexerto.fr",
    "d": "2026-12-21T08:00:00+00:00",
    "lang": "fr",
-   "t": "Un insider démonte un leak sur GTA 6 Online : Rockstar a tout “caché”",
-   "erreur": "429 : passage suivant",
+   "t": "Un insider démonte un leak sur GTA 6 Online : Rockstar a tout “caché” - Dexerto",
+   "u": "https://www.dexerto.fr/gta/insider-demonte-leak-gta-6-online-rockstar-a-tout-cache-1667620/",
+   "img": "https://www.dexerto.fr/cdn-image/wp-content/uploads/2026/12/04/gta-6-bus-raul.jpg",
+   "chapeau": "Un prétendu leak sur GTA 6 Online, qui annonçait du crossplay et des lingots d’or, a été démenti par un insider de Rockstar Games.",
+   "txt": "GTA Un insider démonte un leak sur GTA 6 Online : Rockstar a tout “caché” par Connor Bennett Publié : 21 déc. 2026, 09:58 Sauvegarder pour plus tard Sauvegarder pour plus tard Ajouter comme source préférée sur Google Suivre sur Google News Un prétendu leak sur GTA 6 Online, qui annonçait du crossplay et des lingots d’or comme monnaie premium, a été démenti par un insider de Rockstar Games.\nPlus d’un mois après la sortie de Grand Theft Auto 6, on ne sait toujours pas quand le mode Online du jeu sera lancé . Selon certaines sources, Rockstar viserait l’été, tandis que d’autres évoquent un lancement début 2027.\nLe 20 décembre, un nouveau “leak” prétendait dévoiler quelques détails sur ce que préparent les développeurs. Publié par Roro sur le subreddit Gaming Leaks and Rumors, il évoquait notamment un crossplay entre Xbox et PlayStation, ainsi qu’une monnaie premium sous forme de lingots d’or, comme dans Red Dead Redemption 2.\nIl annonçait aussi un système anti-triche plus solide dès le lancement et un palier supplémentaire pour l’abonnement GTA+.\n[By Roro] GTA VI ONLINE — Complete datamine from the Xbox Series game files by u/AnthMosk in GamingLeaksAndRumours Tex2 démonte le leak de Roro Il n’a pas fallu bien longtemps pour que l’insider Tex2 démente ces affirmations sur le site GTA Forums.\n“C’est du grand n’importe quoi. Il n’y a aucun fichier de configuration, aucune carte Requin et aucun lingot d’or. Les références à “CrossNetworkFriend”, “MatchmakingService” et “XStoreQueryConsumableBalanceRemainingAsync” font toutes partie du GDK de Xbox et ne confirment rien” , a déclaré Tex.\n“R* a bien su cacher tout ce qui concerne le mode Online. Les modèles de personnages, les animations, les icônes de la carte et les scripts, par exemple. Il reste quelques vestiges de RDR2 qui suggèrent 32 joueurs, mais ce ne sont rien d’autre que des vestiges. Pas une confirmation.”\nComme évoqué plus haut, nous restons encore largement dans le flou concernant le mode Online de GTA 6 . En août, Jason Schreier, de Bloomberg, affirmait que Take-Two et Rockstar n’avaient “aucun projet” d’en dévoiler les détails dans un avenir proche.\nGTA 6 Online : fenêtre de sortie, crossplay, modes de jeu, fuites et plus\nGTA 6 Online ne sortirait pas avant l’été 2027 et pourrait encore être repoussé\nRockstar pensait que GTA Online allait se planter, GTA 6 ne fera pas la même erreur\nLe patron de Take-Two, Strauss Zelnick, a reconnu que l’éditeur était prêt à faire vivre la version actuelle de GTA Online aussi longtemps que les joueurs voudraient y rester. Beaucoup ont pourtant déjà fait leurs adieux à Los Santos le 18 novembre.\nZelnick a toutefois déclaré qu’ils ne faisaient “encore qu’effleurer la surface, tant en matière de taille de l’audience que de monétisation de cette audience” . Le nouveau multijoueur pourrait donc proposer davantage de microtransactions.",
+   "pub": "2026-12-21T09:58:40.000Z",
    "cyberleek": true
   },
   {
@@ -474,7 +272,11 @@
    "d": "2026-12-20T23:12:04+00:00",
    "lang": "fr",
    "t": "Les joueurs PS5 et Xbox enfin réunis ? Une fuite de GTA 6 Online évoque le crossplay",
-   "erreur": "429 : passage suivant",
+   "u": "https://pausehardware.com/gta-6-online-crossplay-ps5-xbox/",
+   "img": "https://pausehardware.com/wp-content/uploads/2026/12/featured_7185.jpg",
+   "chapeau": "GTA 6 Online pourrait réunir PS5 et Xbox : un datamining non vérifié évoque le crossplay, 12 missions coopératives et le retour des Shark Cards et de GTA+.",
+   "txt": "Partager un même salon multijoueur malgré des consoles concurrentes : la frontière que Rockstar a toujours maintenue pourrait enfin tomber. Une analyse présumée de fichiers suggère ce rapprochement, mais personne n’a encore vérifié ses résultats de manière indépendante.\nPublié par un utilisateur nommé Roro sur r/GamingLeaksAndRumours , ce datamining porterait sur la version Xbox Series diffusée par Cyberleek. Les éléments rapportés évoquent du crossplay entre PS5 et Xbox , avec une éventuelle option réservant ces échanges aux amis. Une première pour Rockstar si cette fonctionnalité se concrétise : GTA Online n’a jamais permis aux joueurs de ces deux écosystèmes de partager leurs salons.\nLes fichiers feraient également référence à 25 services Microsoft Xbox Gaming Services dans l’infrastructure multijoueur. S’y ajouteraient 12 configurations de missions coopératives, comprenant des objectifs, des paramètres d’apparition des ennemis et des récompenses.\nRockstar n’a toutefois encore rien communiqué sur ce volet en ligne. L’origine des fichiers et l’absence de vérification indépendante imposent de traiter ces informations comme des indices présumés, pas comme une liste de fonctionnalités acquises.\nLa monétisation occupe aussi une place importante dans les éléments rapportés. Les Shark Cards seraient de retour, tandis que des références aux Gold Bars, la monnaie premium de Red Dead Online, apparaîtraient également. Des données liées à un abonnement pourraient signaler une formule de type GTA+ dès le lancement, sans que leur présence suffise à confirmer cette offre.\nLe même relevé mentionne un mode spectateur, des paris entre joueurs, la détection d’exploits et un suivi de la réputation des participants. Là encore, aucune de ces fonctions n’a été officialisée par Rockstar.\nLe calendrier reste tout aussi incertain. La précédente rumeur situait l’arrivée du multijoueur au plus tôt à l’été 2027 . La date de sortie de la version PC officielle demeure inconnue ; la source place Online encore après celle-ci, tandis que des portages amateurs circulent déjà sans attendre Rockstar.\nSi le crossplay se confirme, son intérêt sera très concret pour les groupes d’amis répartis entre les deux consoles. La portée exacte de cette ouverture dépendra néanmoins de l’éventuelle restriction aux amis : permettre de rejoindre quelques contacts ne revient pas à réunir l’ensemble des joueurs dans un matchmaking commun.",
+   "pub": "2026-12-21T00:12:04+01:00",
    "cyberleek": true
   },
   {
@@ -483,7 +285,11 @@
    "d": "2026-12-20T23:04:00+00:00",
    "lang": "fr",
    "t": "Une fuite sur GTA 6 Online révèle du crossplay entre PS5 et Xbox, des jeux d’argent et un abonnement dès la sortie",
-   "erreur": "429 : passage suivant",
+   "u": "https://www.notebookcheck.biz/Une-fuite-sur-GTA-6-Online-revele-du-crossplay-entre-PS5-et-Xbox-des-jeux-d-argent-et-un-abonnement-des-la-sortie.1484749.0.html",
+   "img": "https://www.notebookcheck.biz/fileadmin/Notebooks/News/_nc5/GTA6OnlineBannerNewest.jpg",
+   "chapeau": "La version Xbox recèle des indices sur l’inévitable mode en ligne de GTA 6. Une personne qui a fouillé les fichiers du jeu y a trouvé du code laissant présager la possibilité de jouer avec les joueurs sur PS5 dès le lancement. En plus des jeux d’argent au casino, une monnaie virtuelle supplémentaire et un abonnement pourraient stimuler les ventes de Take-Two et de Rockstar.",
+   "txt": "Un rapport récent laisse entendre que GTA 6 Online pourrait ne pas sortir avant l’été 2027 au plus tôt . Cependant, le dataminer Roro a déniché des détails sur le mode multijoueur dans la version Xbox . Parmi les principales découvertes figurent la possibilité de jouer avec les utilisateurs de PS5 , des jeux d’argent et une monétisation poussée.\nRockstar peut décider de retirer ou de reporter certaines fonctionnalités. La fuite porte néanmoins sur le fichier d’archive data.rpf, qui renferme une mine de données. Parmi les découvertes les plus intéressantes figurent quatre identifiants réseau qui font référence à des sessions multiplateformes. Contrairement à ce qui se passe dans GTA 5 , les joueurs sur des consoles concurrentes pourraient s’affronter en PvP, jouer en PvE et jouer en coopération dès le lancement.\nLes développeurs ont déjà préparé des missions conçues pour le multijoueur dans GTA 6 Online . Roro a repéré 12 tâches en coopération qui font référence à des points d’apparition d’ennemis et à des points de passage. Sans surprise, les joueurs peuvent s’attendre à recevoir des récompenses en remplissant les objectifs.\nRockstar a changé l’infrastructure sur laquelle reposera le mode. Plutôt que de s’appuyer sur un réseau pair à pair propriétaire, le jeu semble utiliser les Xbox Gaming Services de Microsoft. Cela pourrait permettre le jeu multiplateforme, puisque de nombreuses fonctionnalités sont compatibles avec plusieurs plateformes.\nPlus controversé encore, le prochain GTA Online pourrait proposer dès son lancement plusieurs moyens de générer des revenus supplémentaires. Roro s’attend au retour des Shark Cards, mais les informations extraites des fichiers du jeu évoquent aussi des lingots d’or (un nom peut-être provisoire). Dans Red Dead Online , l’or est une monnaie premium qui permet d’acheter des armes et des objets cosmétiques sans avoir à enchaîner les missions. Les joueurs pourraient utiliser de l’argent réel pour faire le plein de lingots.\nLa carte de Leonida abrite deux casinos fermés qui devraient bientôt ouvrir leurs portes aux joueurs. Les fichiers Xbox laissent d’ailleurs entrevoir des machines à sous qui seront probablement disponibles dans ces établissements. Les casinos pourraient verser leurs gains aux joueurs chanceux sous forme de ces mêmes lingots d’or. En outre, un système de paris permettrait aux participants de mettre leurs compétences à l’épreuve dans des activités JcJ comme Sumo.\nEnfin, les abonnements GTA+ n’ont été lancés que plus de huit ans après la sortie de GTA 5 . Pour la suite, un abonnement payant similaire semble prévu dès la sortie de GTA 6 Online . Parmi les avantages possibles figurent de la monnaie en jeu supplémentaire, des voitures exclusives ou des objets cosmétiques.\nOn ne sait toujours pas si un portage sur PC sortira en même temps que le mode multijoueur et permettra de jouer avec les utilisateurs d’autres plateformes. D’autres fans préféreraient voir arriver en premier le DLC solo dont parlent les rumeurs.",
+   "pub": "",
    "cyberleek": true
   },
   {
@@ -492,7 +298,11 @@
    "d": "2026-12-20T17:44:49+00:00",
    "lang": "fr",
    "t": "GTA 6 Online : crossplay, lingots d'or et failles du leak",
-   "erreur": "429 : passage suivant",
+   "u": "https://pro-gamer.fr/gta-6-online-leak-crossplay-lingots-or/",
+   "img": "https://pro-gamer.fr/wp-content/uploads/2026/12/gta-6-online-leak-crossplay-lingots-or-fr.webp",
+   "chapeau": "Un datamine viral de GTA 6 Online évoque crossplay PS5-Xbox, lingots d'or et 12 missions coop. Analyse des fichiers packs.rpf, du GDK Xbox et des doutes.",
+   "txt": "Un mois tout juste après le lancement solo de Grand Theft Auto VI sur PS5 et Xbox Series X|S, un prétendu datamine des fichiers Xbox agite les forums Reddit ce 20 décembre 2026. Crossplay entre consoles, lingots d’or façon Red Dead Online et 12 missions coopératives dès le départ : la liste fait saliver, mais un passage rapide par la documentation technique de Microsoft calme vite l’emballement.\nRockstar Games n’a encore livré aucune feuille de route officielle pour le volet multijoueur, que les derniers échos industriels placent plutôt à l’horizon de l’été 2027 pour GTA 6 Online . Entre vrais résidus d’archives et interprétations très rapides, il convient de trier ce qui repose sur du concret de ce qui sent le montage opportuniste.\nLes informations qui circulent aujourd’hui sur Reddit (notamment sur r/GamingLeaksAndRumours et r/GTA6unmoderated) proviennent d’une analyse communautaire attribuée à une version Xbox Series de GTA 6 . Les auteurs du partage assurent avoir isolé plusieurs blocs de configuration liés à l’infrastructure multijoueur, à l’économie et aux modes de jeu.\nSur le papier, le tableau dessine une refonte complète par rapport au vieux GTA Online de 2013. Quatre chantiers majeurs ressortent des extraits publiés en ligne :\nUn point technique mérite davantage d’attention que les promesses de lingots d’or : le dump mentionne un basculement hors de l’architecture peer-to-peer (P2P) historique de Rockstar vers les services Xbox Gaming Services de Microsoft. Sur l’ancien GTA Online , le modèle P2P a longtemps exposé l’adresse IP des joueurs dans chaque session publique, facilitant les déconnexions forcées, les attaques DDoS et les abus de moddeurs.\nMigrer le matchmaking et l’anti-triche vers une couche serveur mieux encadrée changerait radicalement la stabilité des lobbies et la protection des joueurs consoles comme streamers. Tant que Rockstar n’a pas confirmé la disparition totale du P2P sur ses futurs serveurs, sécuriser sa connexion réseau reste le premier réflexe à garder en tête sur les jeux en ligne très exposés.\nProtéger sa connexion gaming avec NordVPN (Lien partenaire) →\nC’est ici que le vernis technique du leak commence à se fissurer. En vérifiant les quatre chaînes brandies comme preuve du crossplay PS5-Xbox dans la documentation officielle du Microsoft Game Development Kit (GDK) , on s’aperçoit qu’il ne s’agit pas de code spécifique à Rockstar Games.\nCommunicateDuringCrossNetworkPlay correspond en réalité à une constante standard de l’énumération XblPrivacySetting (valeur 30) des API Xbox Services. De la même façon, CrossNetworkUserMustBeFriend appartient à l’énumération système XblPermissionDenyReason (valeur 12), définie dans les en-têtes réseau standards du GDK pour gérer les règles de confidentialité Xbox Live.\nAutrement dit, compiler un jeu avec les bibliothèques réseau Xbox actuelles fait apparaître ces symboles dans les binaires sans que le studio ait forcément activé le crossplay. Historiquement, Rockstar a toujours cloisonné les écosystèmes PlayStation et Xbox sur GTA Online comme sur Red Dead Online .\nLe reste de la fuite a déjà essuyé plusieurs démentis au sein même des fils Reddit qui l’ont popularisée. L’entrée #314 de data.rpf , présentée au départ comme la pièce maîtresse contenant toute la configuration multijoueur, a depuis été corrigée par d’autres fouilleurs : elle renverrait en réalité à un fichier PSO de châssis de véhicule.\nDe nombreux utilisateurs pointent aussi une formulation suspecte autour des « Gold Bars », jugeant que ce copier-coller de la monnaie de Red Dead Online ressemble davantage à une extrapolation ou à un texte partiellement généré par IA qu’à une vraie capture de fichiers vérifiables. Aucune preuve reproductible d’extraction complète n’accompagne pour l’instant ces affirmations.\nSi vous comptez surtout profiter de la campagne solo de Vice City et Leonida en attendant les annonces officielles sur le multijoueur, notre fiche dédiée pour acheter GTA 6 au meilleur prix suit les tarifs consoles en temps réel.\nCôté code, j’ai souri dès que j’ai vu CommunicateDuringCrossNetworkPlay brandi comme un scoop exclusif de Rockstar. Quand on compile un jeu sur Xbox Series avec le GDK de Microsoft, ces énumérations de confidentialité traînent dans les en-têtes réseau par défaut, même sur des titres qui ne verront jamais une seule partie crossplay de leur vie.\nJe serais pourtant la première ravie si Rockstar cassait enfin le mur entre PS5 et Xbox Series pour réunir nos esco",
+   "pub": "2026-12-20T17:44:49+00:00",
    "cyberleek": true
   },
   {
@@ -500,8 +310,12 @@
    "s": "Brief IA",
    "d": "2026-12-19T10:07:11+00:00",
    "lang": "fr",
-   "t": "GTA VI : des fans adaptent sur PC une fuite avec l’IA",
-   "erreur": "429 : passage suivant",
+   "t": "GTA VI : des fans adaptent sur PC une fuite avec l’IA | Brief IA",
+   "u": "https://www.briefia.fr/article/gta-vi-des-fans-adaptent-sur-pc-une-fuite-avec-l-ia",
+   "img": "https://uknohvstpdmdzjugegft.supabase.co/storage/v1/object/public/article-images/articles/gta-vi-des-fans-adaptent-sur-pc-une-fuite-avec-l-ia.jpg",
+   "chapeau": "Des amateurs ont adapté sur PC une version de développement Xbox de GTA VI avec des outils d’IA. GitHub a publié le 15 décembre des avis de retrait de…",
+   "txt": "Tout Modèles & LLM Outils IA Recherche Business Régulation IA Créative Code & Dev Cas d'usage GTA VI : des fans adaptent sur PC une fuite avec l’IA Brief IA Tom Levy · 19 décembre 2026 · 5 min Des amateurs ont adapté sur PC une version de développement Xbox de GTA VI avec des outils d’IA, permettant à certains joueurs d'accéder à Vice City avant la sortie officielle. Take-Two a émis des avis de retrait le 15 décembre, mais Doug Creutz, analyste chez TD Cowen, estime que ces adaptations n'affecteront pas le calendrier de sortie officielle prévu pour 2027 et que leur impact sur les ventes sera insignifiant.\nSauvegarder Partager En bref 1 Des amateurs ont adapté sur PC une version de développement Xbox de GTA VI avec des outils d’IA. 2 GitHub a publié le 15 décembre des avis de retrait de Take-Two visant notamment LARP et Foxhound. 3 Doug Creutz, chez TD Cowen, envisage une sortie PC officielle en 2027. Pourquoi c'est important : ces adaptations donnent à certains joueurs PC accès à Vice City sans attendre la sortie officielle, mais leur installation demeure techniquement contraignante. Des amateurs ont fait fonctionner sur PC une version de développement Xbox de GTA VI ayant fuité, avec l’aide d’outils de programmation par IA, après la sortie sur consoles du 19 novembre. Rockstar Games n’a fixé aucune date pour une édition PC officielle. Take-Two réclame le retrait de plusieurs adaptations, dont les analystes anticipent un effet limité sur les ventes.\nDoug Creutz, analyste chez TD Cowen, envisage une commercialisation PC en 2027 et doute que les adaptations amateurs aient modifié ce calendrier. Il juge leur effet probable sur les ventes officielles « insignifiant ». Avec Narinder Kapur, analyste senior chez Niko Partners, il estime notamment que les joueurs souhaitant rejoindre le multijoueur de Rockstar auraient toujours besoin d’une copie officielle.\nPour Doug Creutz, les acheteurs rechercheront aussi les correctifs et les mises à jour du produit officiel. L’analyste estime que le jeu en ligne a apporté près de la moitié des recettes cumulées de GTA V ; pour GTA VI, il prévoit que les dépenses récurrentes en ligne finiront par constituer la majorité des revenus. Rockstar revendique déjà 3,79 milliards de dollars de ventes au détail pour la première journée sur consoles.\nL’échelonnement des sorties donne aussi à Rockstar l’occasion de vendre deux fois le jeu à certains propriétaires de PC et de console, souligne Doug Creutz. Précipiter l’édition PC pourrait, selon lui, leur offrir une expérience moins satisfaisante.\nDeux semaines après le lancement, une partie sur PC montrait déjà un joueur parcourant Vice City, prenant une mission de vol puis visitant un club de plage. Sur le rivage, il affrontait ensuite les forces de police, avec hélicoptères, équipes SWAT et explosions. Cette adaptation tournait légèrement sous 30 images par seconde, près des performances sur consoles, sur une machine équipée d’une Nvidia GeForce RTX 4070 Super, d’un AMD Ryzen 7 7800X3D et de 32 Go de RAM.\nCes accès anticipés à Vice City ne constituent pas nécessairement une installation à la portée du grand public. Le créateur du site de suivi PortWatch, connu sous le pseudonyme 4lwayz, explique agréger les mesures de centaines de testeurs : les résultats diffèrent suivant l’adaptation et la configuration. Narinder Kapur prévoit donc une adoption limitée, même si les performances rejoignent celles des consoles, à cause des manipulations requises. Sur les 13 marchés d’Asie, du Moyen-Orient et d’Afrique du Nord suivis par Niko Partners, le cabinet évalue pourtant le public PC à environ 595 millions de joueurs, contre 100 millions sur consoles.\nLes cas d’usage qui marchent vraiment, décryptés chaque soir en 5 min. Gratuit.\nInclus dès l’inscription : notre sélection des meilleurs guides et comparatifs IA.\nPour 4lwayz, ces projets relèvent de la passion et répondent au refus d’acheter une console pour un jeu unique. En 2011, Gabe Newell, cofondateur de Valve, développeur et plateforme de jeux, associait déjà généralement le piratage aux difficultés d’accès, de commodité et de localisation, plutôt qu’au seul prix. Rockstar avait commercialisé Grand Theft Auto V sur PC en avril 2015, environ 19 mois après les consoles ; Narinder Kapur rappelle un décalage d’environ un an pour Red Dead Redemption 2. GTA VI n’est, lui, disponible officiellement que sur PlayStation et Xbox.\nLe développeur Java a affiché sur X, le 26 novembre, un tableau de bord faisant éta",
+   "pub": "2026-12-19T10:07:11.645+00:00",
    "cyberleek": true
   },
   {
@@ -518,66 +332,16 @@
    "cyberleek": true
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRUl1TFBaQWZaU3p0am5fbHk4c2NOX2lKaEhXd05jRlF0cTMwc01BbXA5a2F2UmkyR2tfWEhDYUlFeUllM1RSSzNLQVRQd3BPQmNtUm4yWTFRdVg0eFVqOXp2UUFhckpjcVhpVTVfajI3c2E0Z1pxWU1ZbVdmY0tfMFYtQkpyaXc1TUVzaHJkTXE?oc=5",
-   "s": "shattered.io",
-   "d": "2026-12-15T08:00:00+00:00",
-   "lang": "en",
-   "t": "GTA 6 Liberty City DLC: 0 Announced, 192 GB Leak",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPQURYQkFTMXRraWk3VVJ4MGRZUVpIdlRxdk4yakJ3QUFRSnhBMGdXOUZUNVVtTjg4Y3ZaaGlPZFFwYTBleHk3RWlUZmxHTkFoWFdmaVBGODhvcnRlUy1vWU9ub01pMFN3OGltdmRQdEFqa2ZjcW9NSFNlTy1lNDhmWldPZ0cya3JmXzBzNnRuT3lQNkFnWDM3bjFtMnBhSm8tMm1mZ1NLeC0xSTRuVHREUC1jdXItZW85TVZpRjBXSkpnWmhqZ3BxbXhsZ3A2MnF1bVpiUEZEeGxzblZiYmJfRGhFUDNiX1U1NWdvSnZEbnc4QUd0OWcyNDMybU8?oc=5",
    "s": "La Crème Du Gaming",
    "d": "2026-12-15T08:00:00+00:00",
    "lang": "fr",
    "t": "GTA 6 Online : une nouvelle fuite évoque sa date de sortie, et les joueurs risquent de devoir patienter longtemps",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBKci03eEhFMlFfaTJSZjZFelZFYXBSUG8zWjNjaTY3aXprcGpNVFFhUzZZYlVoNm9aeXZlTkZNdFo5QkNlUlM1SS1yUHVEZ3BRWUN0dGE1SnRwREkzREZiV1d3?oc=5",
-   "s": "Bleap",
-   "d": "2026-12-14T11:59:14+00:00",
-   "lang": "en",
-   "t": "1 CYBERLEEK to ETH - CyberLeek to Ethereum Live Exchange Rate",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZXlXcG5UNDdTcVVGd1NpSGNYTm51ajg4b2J6U1otUXV5dHhZYVZ5bGVMM1l2YzRlelNGODU1RGQ5UkF6WEp3U2RPV0pQdHZxODBJSmpjVEh1VzFqNEpEXzY1SzcxVkxzNW5NNGY4d2l3NndpTlB2THNma096cjFHQ3VWVzVOek5wZ2haVU8tZnk2Zw?oc=5",
-   "s": "shattered.io",
-   "d": "2026-12-12T08:00:00+00:00",
-   "lang": "en",
-   "t": "GTA 6 Leak Recap: 90 Videos, 1 Statement",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUEg2SXV3TnA0cnZIcHk1cUZWS1lZclJHYVFpVVh2cmhEb282bnFNVlRVT1hxc2Fqck1ZbjkyaHRRT0lQaDB0VkMyejJabkdOMnItdVhpRjg3LTFOYnhRV2F1eEU2R2prdFA5TEVhN1EzVnFTVVpCZGR0Z2VFejY3ZFVyZ2NJOEVwMUFIbEVoemhVRGl6dmJ1V0VBV2hoRlZLMUE?oc=5",
-   "s": "pandasecurity.com",
-   "d": "2026-12-11T08:00:00+00:00",
-   "lang": "en",
-   "t": "British hackers face prison for GTA 6 data breach and crypto thefts",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNWm5DWEdmdTZZbzlxREJ3bmd6VkV2YXVaeWJRRlVNQ2ZselRXampPaXBDOXVJdEJTenhxLXdGS3R2ejJmTXdNSkZHS1FqcHVkYjFwbTBlNUswYXNRQ2ozZzRPUmZSSEFXSTJFSndhbzVjbXEwNklUVFRIazdoZzh3Y2psWko5eVFIQXhuZF9Kc3VqbkptWDNETTR3eG05Z0JCbmFKX1VBQ05oR09nTnVkcU96WFFHUEthdTdtaDNfVUNOUzJFQ1VpNnhwdTdkQTBjVW9ZZXRCMVhCcGVqSTFFc1ljMkhSckkybmtfaC1BN2F2ZWNxbnNtdHlIaTJZamFTMG84X1d3QQ?oc=5",
-   "s": "TechRadar",
-   "d": "2026-12-11T08:00:00+00:00",
-   "lang": "en",
-   "t": "GTA 6 Online rumor suggests it won't arrive for 6 months or more — here's why I think that's right, and why there's a better chance of single-player expansions coming first",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hVjhGUE5zYm5GM1B4WHZvd3lLMFhKTE5fcGphVF9ISU5keFkxRk5HcTBXUHV5ZTctd2hjbHphc3JFbnNORVZ4RzlYQnhla2dNWURpN3ZFR2Q0cmVyenNSbUg5OXhfM01URmlldg?oc=5",
-   "s": "Bitsight",
-   "d": "2026-12-10T08:00:00+00:00",
-   "lang": "en",
-   "t": "Grand Theft Torrent: First Days of the GTA 6 Leak",
-   "erreur": "429 : passage suivant",
+   "u": "https://www.lacremedugaming.fr/jeux/gta/gta-6/gta-6-online-une-nouvelle-fuite-evoque-sa-date-de-sortie-et-les-joueurs-risquent-de-devoir-patienter-longtemps-238017.html",
+   "img": "https://www.lacremedugaming.fr/wp-content/uploads/creme-gaming/2026/12/gta-6-online-une-nouvelle-fuite-evoque-sa-date-de-sortie-et-les-joueurs-risquent-de-devoir-patienter-longtemps-1200x660.jpg",
+   "chapeau": "Sorti en solo le 19 novembre 2026, GTA 6 laisse encore les joueurs dans le flou sur son multijoueur. Une nouvelle fuite évoque une GTA 6 Online date de sortie bien plus tardive que prévu, au grand dam des fans.",
+   "txt": "Sorti en solo le 19 novembre 2026, GTA 6 laisse encore les joueurs dans le flou sur son multijoueur. Une nouvelle fuite évoque une GTA 6 Online date de sortie bien plus tardive que prévu, au grand dam des fans.\nGTA 6 Online ne serait pas pour tout de suite : selon un nouveau rapport, le futur multijoueur de Grand Theft Auto VI n’arriverait pas avant l’été 2027, voire plus tard. De quoi doucher les espoirs de ceux qui misaient sur un lancement rapide après la sortie solo de GTA 6 , le 19 novembre 2026 sur PS5 et Xbox Series X|S.\nPour l’instant, Rockstar Games ne propose qu’un jeu entièrement solo et reste muet sur tout mode en ligne. Mais entre l’enquête de Kotaku , des datamines PS5 et des analystes, l’image se précise autour de la « GTA 6 Online date de sortie » : on fait le point sur ce qui paraît solide, ce qui relève de la rumeur et ce que cela change pour les joueurs.\nSelon Kotaku , des sources indiquent que le multijoueur de Grand Theft Auto VI ne serait pas prévu avant l’été 2027, avec un objectif initial situé environ six mois après la sortie console, possiblement sous forme de bêta. Des médias français spécialisés reprennent cette fenêtre comme scénario optimiste. De leur côté, plusieurs analystes visent un temps fort GTA 6 autour du premier trimestre 2027, en couplant version PC et online. Mais des dates ultra précises ou un GTA 6 Online vendu séparément 39,99 $ (environ 40 €) restent des rumeurs : à ce jour, Rockstar Games et Take-Two Interactive n’ont officialisé ni nom, ni fenêtre, ni prix.\nCette attente serait inédite pour Rockstar Games . En 2013, GTA Online avait été lancé seulement deux semaines après GTA V , avec à la clé serveurs saturés et progressions perdues. Miser cette fois sur au moins six à sept mois pour GTA 6 Online laisse le temps de préparer l’infrastructure et de soigner le lancement.\nLes fichiers PS5 de GTA 6 contiennent déjà des chaînes comme « joinSession » ou « launchMultiplayerActivity », signe que le multijoueur est prévu techniquement, même s’il reste désactivé. Des documents judiciaires évoquent un minimum de 32 joueurs par session, et plusieurs études de marché tablaient déjà sur un gros pic GTA 6 Online et PC en 2027.\nCe flou alimente déjà des dérives. De faux installateurs « GTA 6 PC » ou « GTA 6 Online bêta » circulent, truffés de malwares et de voleurs de mots de passe selon plusieurs sociétés de cybersécurité. Sur PC, certains moddeurs expérimentent aussi des prototypes multijoueur à partir d’anciennes versions de développement Xbox : ces builds restent illégaux, instables, visés par des retraits DMCA de Take-Two Interactive et ne préjugent en rien de la sortie officielle.\nPour les joueurs, la règle est simple : ne faire confiance qu’aux annonces de Rockstar Games et ignorer toute « bêta » ou date miracle non relayée sur le Rockstar Newswire ou les stores officiels. En attendant, le solo de GTA 6 permet d’apprivoiser Leonida, tandis que l’actuel GTA Online et l’abonnement GTA+ offert un mois avec certaines précommandes restent le hub multijoueur officiel. Tant que Rockstar Games ne donnera pas une vraie date de sortie pour GTA 6 Online , l’été 2027 restera au mieux un horizon, pas une certitude.",
+   "pub": "2026-12-15T05:00:50+00:00",
    "cyberleek": true
   },
   {
@@ -585,26 +349,25 @@
    "s": "Frandroid",
    "d": "2026-12-10T08:00:00+00:00",
    "lang": "fr",
-   "t": "GTA 6 piraté : pour la première fois, le jeu tourne vraiment sur un PC grand public",
-   "erreur": "429 : passage suivant",
+   "t": "GTA 6 piraté : pour la première fois, le jeu tourne vraiment sur un PC grand public — Frandroid",
+   "u": "https://www.frandroid.com/produits-android/console/3359419_gta-6-pirate-pour-la-premiere-fois-le-jeu-tourne-vraiment-sur-un-pc-grand-public",
+   "img": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/frandroid-logo-gta-vi-sur-e-crans-gaming-frandroid.png?resize=1600,900&key=11916319",
+   "chapeau": "LARP (CNF Build), une couche de compatibilité qui adapte le code Xbox à Windows, est passée en version stable 1.3.0 le 7 décembre. Elle fait tourner la version Xbox piratée de GTA 6 sur PC avec moins de 9 Go de RAM, contre environ 23 Go pour Darner.",
+   "txt": "Depuis la fuite de l’exécutable Xbox de GTA 6, fin novembre, les portages pirates butaient tous sur la mémoire . Sur la console, le processeur et la puce graphique partagent une seule réserve, alors qu’un PC en a deux, comme nous l’expliquions dans notre récit des dix premiers jours .\nLARP, aussi appelé CNF Build, contourne cet obstacle. Sa version stable 1.3.0 est sortie ce mercredi 9 décembre. Pour la première fois depuis la fuite, GTA 6 devient réellement jouable sur un PC de joueur classique , alors que les portages précédents réclamaient une machine hors norme pour une fluidité à peine acceptable. Avec la version 1.3, le jeu est même jouable sur Linux (via Proton).\nLe code du projet est publié sur GitHub sous licence libre GPL. Il ne contient aucun fichier du jeu, que chacun doit fournir lui-même. Cependant cela ne devrait pas empêcher Take Two de faire supprimer le dépôt assez rapidement .\nCôté mémoire, les relevés de la communauté donnent entre 8,6 et 8,9 Go de mémoire vive consommée, contre environ 23 Go à la même période pour Darner, une autre couche de compatibilité concurrente. D’autres ont mesurés jusqu’à 12 Go de VRAM utilisée, sur des scènes plus gourmandes du jeu.\nPour autant, toutes les sources vont dans le même sens : un PC avec 16 Go de RAM peut tenter sa chance, sous Windows comme sous Linux.\nToutes les cartes graphiques ne sont pas compatibles. Il faut une GeForce RTX 20 ou plus récente, ou une Radeon RX 6000 ou plus récente : les GeForce GTX 10 et 16 ne gèrent pas le Shader Model 6.6 qu’exige la couche de compatibilité.\nDans les relevés publiés par des joueurs, une RTX 5070 affiche 40 à 55 images par seconde en 1440p , avec le DLSS en mode Qualité. Une RTX 5090 tient entre 41 et 50 images par seconde en 4K avec le ray tracing, avant génération d’images.\nSur Reddit , un joueur équipé d’une RTX 5090 et d’un Ryzen 7 9800X3D a verrouillé la version 1.2 à 30 images par seconde dans le centre de Vice City, avec environ 12 Go de mémoire vidéo. Même les 0,1 % d’images les plus lentes restent à ce niveau. Il double ensuite la cadence avec la génération d’images, qui ajoute des images artificielles entre les vraies. Sans verrouillage, il obtient 45 à 50 images par seconde.\nCette nouvelle version a beau être la meilleure à ce jour, elle n’est pas parfaite. Certains joueurs relèvent encore des saccades régulières et des retours fréquents au bureau.\nSurtout, le procédé reste illégal, puisqu’il repose sur des fichiers console extraits sans autorisation. Take-Two a déjà fait retirer près de 14 000 dépôts GitHub depuis le 24 novembre par des demandes de retrait pour atteinte au droit d’auteur, sans arrêter la course .\nAttention, l’exécutable proposé n’est pas signé. De nombreux faux sites de téléchargement proposent des versions vérolées du projet Rockstar n’a toujours pas annoncé de date pour la version PC officielle.\nAbonnez-vous à la newsletter Watt Else de Numerama et Survoltés ! Vous y retrouverez nos actus, tests et dossiers sur la mobilité électrique.\nPour nous soutenir gratuitement, dites simplement à Google d’ ajouter Frandroid à vos sources préférées en cliquant ici .\nNvidia GeForce RTX 5070 Fiche technique 7/10 Lire le test Infomax 649 € 649,00 € 649 € 649,00 € Meilleur prix Voir l'offre Voir Cdiscount 1 018 , 49 € 1 018,49 € 1 018 , 49 € 1 018,49 € Voir l'offre Voir Fnac 1 019 , 99 € 1 019,99 € 1 019 , 99 € 1 019,99 € Voir l'offre Voir Voir plus d’offres à partir de 649 € 649,00 € Les meilleurs GPU Toutes les cartes graphiques Nvidia Signaler une erreur dans le texte Sources : Larpcnf , GitHub , Reddit Partager\nChef de rubrique actualités. Passionné de hardware PC et de jeux vidéo depuis l'enfance, j'ai aussi testé tous les systèmes de smartphone (Windows Phone était le meilleur).\nCe contenu est bloqué car vous n'avez pas accepté les cookies et autres traceurs. Ce contenu est fourni par Disqus. Pour pouvoir le visualiser, vous devez accepter l'usage étant opéré par Disqus avec vos données qui pourront être utilisées pour les finalités suivantes : vous permettre de visualiser et de partager des contenus avec des médias sociaux, favoriser le développement et l'amélioration des produits d'Humanoid et de ses partenaires, vous afficher des publicités personnalisées par rapport à votre profil et activité, vous définir un profil publicitaire personnalisé, mesurer la performance des publicités et du contenu de ce site et mesurer l'audience de ce site (en savoir plus)\nEn cliquant sur « J’accepte tout », vous ",
+   "pub": "2026-12-10T07:46:16+00:00",
    "cyberleek": true
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNTRvR3VJbmJJUFNpOTQ1d1FRVGhOa3N2ekZEcER0ejRrbE1xVTJCakZFaHQ3TjFQVEhwR3BIUDdIWGYxeFVsWGpMRzBOelQ0UDVhQXAyUGd6ZkN4dDYycVJBemkxRTY3cklHT0x6Y3VIbmhsd1JuNDNkNEJCNW1XS1hVWUxaUmNsUXczOXZwaFM0TTZfZ2JMSjdSNFJSck0?oc=5",
-   "s": "EGW.News",
-   "d": "2026-12-07T08:00:00+00:00",
+   "gn": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRVNBeWNVUEREaTNQenpncTMtbmd0YVZLR2FpZDk3czRRNHY5cVlpZU9aaWJYRFZGSHl3OUNnakRSWmh3VmlqV2ExcDFrWkpBMlp0YzBtbVVIeFVBOWJyR2FHVWFlRmVTQjU4cEpkc2UzOFE4U0VzOEI1WkROMnRJdXFCUEM4NlZtSkh3U2ZobkpIM0dlRVFqaUFxUkwxeHUwT3h1YVJySUEzOWo0UGdBUlBLS3dNNE05TlpjMU5GVmJWRFg5dVhjcThnVQ?oc=5",
+   "s": "La Crème Du Gaming",
+   "d": "2026-12-06T08:00:00+00:00",
    "lang": "fr",
-   "t": "Des fans recréent la carte de GTA 6, y compris les zones supprimées, d'après la fuite de 2022",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4ydmpITXZtb2hsYjMxZ3lha0s0WlJ3YUhkc1JmeG1wSC0ySzJLSmZnVTR0b2xvM3NOUmYxdFM1S3M1aVdyWVdBUmtKTnBIMS1OU3JRQlFBdEJyNkRRdllrWC0yaXpOWGFKVGtjc3I4dXhORjZOMDRN?oc=5",
-   "s": "Make Tech Easier",
-   "d": "2026-11-26T08:00:00+00:00",
-   "lang": "en",
-   "t": "Cyberleek released the missing executable for its leaked 209GB GTA 6 Xbox build, and an open source project says the game now boots on Windows but runs at about 1 frame per second in the world, not playable",
-   "erreur": "429 : passage suivant",
+   "t": "GTA 6 Online : une fonctionnalité majeure fuite et impressionne les joueurs",
+   "u": "https://www.lacremedugaming.fr/jeux/gta/gta-6/gta-6-online-une-fonctionnalite-majeure-fuite-et-impressionne-les-joueurs-237129.html",
+   "img": "https://sf.lacremedugaming.fr/wp-content/uploads/creme-gaming/2026/12/gta-6-online-une-fonctionnalite-majeure-fuite-et-impressionne-les-joueurs-1200x660.jpg",
+   "chapeau": "Une fuite GTA 6 Online révèle un dispatch de police capable de cibler les avatars jusque dans les moindres détails physiques. Entre build PC non officielle et rêves de poursuites plus immersives, que prépare vraiment Rockstar Games ?",
+   "txt": "Une fuite GTA 6 Online révèle un dispatch de police capable de cibler les avatars jusque dans les moindres détails physiques. Entre build PC non officielle et rêves de poursuites plus immersives, que prépare vraiment Rockstar Games ?\nDepuis la sortie de GTA 6 le 19 novembre 2026 sur PS5 et Xbox Series , les joueurs explorent Leonida en solo en attendant patiemment GTA 6 Online . Une nouvelle fuite venue d’une build PC non officielle fait déjà parler : la police y décrit à la radio l’apparence précise du joueur, comme si le dispatch avait été pensé pour des avatars entièrement personnalisables.\nPartagée le 3 décembre 2026 sur X par l’utilisateur ivygaminggta6 , cette séquence issue du projet Darner fork a immédiatement été interprétée comme une fonctionnalité cachée de GTA 6 Online . Rockstar Games n’a toujours pas annoncé son multijoueur ni la version PC, ce qui rend chaque fuite GTA 6 Online encore plus scrutée. Voici ce que montre réellement la vidéo et ce que cela pourrait changer pour les poursuites dans Vice City.\nPoussée par la communauté, la build modifiée fait tourner la version console de Grand Theft Auto VI sur PC et permet de remplacer Jason ou Lucia par d’autres modèles. Dans la séquence virale, le joueur choisit une femme au teint foncé, commet un crime à Leonida, puis déclenche une alerte. À la radio, le dispatcher décrit une « black female » aux « long black hair », soit une « femme noire aux longs cheveux noirs », parfaitement conforme au personnage affiché à l’écran.\nCe type de description n’apparaît jamais dans la campagne classique, où le casting jouable est limité à Jason et Lucia. La communauté en déduit que ces lignes audio ont été pensées pour le futur GTA 6 Online , dans lequel chaque avatar pourra combiner visage, couleur de peau, coiffure et tenue. Le simple fait que ces callouts soient déjà intégrés au code du jeu renforce l’idée d’une fonctionnalité prête à l’emploi, simplement désactivée dans le solo.\nSur GTA Online , la radio de la police se contente le plus souvent de répéter quelques lignes génériques, quel que soit votre skin. Dans GTA 6 , Rockstar Games a déjà installé un nouveau système de « Heat » , qui ne se base plus seulement sur les étoiles de recherche, mais aussi sur votre apparence, votre véhicule et la présence éventuelle de votre partenaire. Concrètement, le jeu « retient » à quoi vous ressemblez et ajuste la traque en conséquence.\nLa fuite GTA 6 Online suggère que le dispatch audio est directement branché sur ces données, capable de résumer en temps réel votre profil pour toutes les unités de Leonida. Pour les joueurs, cela promet des poursuites plus lisibles et plus intenses, où l’on sent réellement la police identifier un suspect précis plutôt qu’un simple point sur la mini-carte.\nPour l’instant, seul constat : ces lignes de dispatch sont bien présentes dans la version finale de GTA 6 éditée par Take-Two Interactive . Rien ne garantit toutefois qu’elles seront utilisées telles quelles dans GTA 6 Online , ni même au lancement du mode.",
+   "pub": "2026-12-06T14:30:43+00:00",
    "cyberleek": true
   },
   {
@@ -626,7 +389,7 @@
    "d": "2026-11-25T08:00:00+00:00",
    "lang": "fr",
    "t": "GTA 6 sur PC : la version pirate baisse les voiles",
-   "erreur": "429 : passage suivant",
+   "erreur": "HTTP Error 403: Forbidden",
    "cyberleek": true
   },
   {
@@ -660,8 +423,12 @@
    "s": "La Crème Du Gaming",
    "d": "2026-11-24T08:00:00+00:00",
    "lang": "fr",
-   "t": "Cyberleek passe à l'acte et publie l'intégralité de GTA 6 sur Xbox et veut désormais le faire tourner sur PC",
-   "erreur": "429 : passage suivant",
+   "t": "Cyberleek passe à l",
+   "u": "https://www.lacremedugaming.fr/jeux/gta/gta-6/cyberleek-passe-a-lacte-et-publie-lintegralite-de-gta-6-sur-xbox-et-veut-desormais-le-faire-tourner-sur-pc-235742.html",
+   "img": "https://sf.lacremedugaming.fr/wp-content/uploads/creme-gaming/2026/11/cyberleek-passe-a-lacte-et-publie-lintegralite-de-gta-6-sur-xbox-et-veut-desormais-le-faire-tourner-sur-pc-1200x660.png",
+   "chapeau": "Le 23 novembre 2026, le collectif CyberLeek publie une build Xbox massive de GTA 6, malgré l’absence de version PC officielle. Entre promesse de portage sauvage et explosion des arnaques, l’affaire prend une tournure inquiétante.",
+   "txt": "Le 23 novembre 2026, le collectif CyberLeek publie une build Xbox massive de GTA 6, malgré l’absence de version PC officielle. Entre promesse de portage sauvage et explosion des arnaques, l’affaire prend une tournure inquiétante.\nDepuis la sortie officielle de Grand Theft Auto VI le 19 novembre 2026 sur PS5 et Xbox Series X/S, alors qu’aucune version PC n’a été annoncée, les regards des joueurs PC se tournent vers un seul nom : CyberLeek . Le collectif de hackers a mis à exécution sa menace en diffusant en ligne une build de développement complète de GTA 6 pour Xbox, présentée comme la version « XBOX BUILD 1.0.2.1 (NOV 2026) » d’environ 209 Go.\nDans un premier temps, il manquait pourtant la pièce maîtresse : le fichier exécutable, indispensable pour lancer le jeu, même sur environnement de test Xbox. Après plusieurs jours de chantage autour du memecoin $CYBERLEEK , avec des paliers annoncés à 30 millions de dollars (environ 28 millions d’euros), puis 15 et enfin 6 millions de dollars, CyberLeek a finalement publié l’exécutable Xbox le 23 novembre. De quoi relancer une question explosive : cette fuite suffit elle à rendre GTA 6 jouable sur PC à court terme ?\nDans un message relayé par PC Gamer, le groupe fanfaronne : « C’est fait. CL est en possession du build actuel de GTA 6, qui est maintenant publié via torrent ». Les captures de dossiers montrent plus de 200 Go de fichiers Xbox, avec menus de debug et ressources dignes d’une version quasiment finale. Sur le papier, il s’agit bien de la même branche que celle sortie sur Xbox Series X/S le 19 novembre. Rappel essentiel : ce partage reste une infraction pénale en cours, qui ne change rien au fait que seule l’édition console est aujourd’hui légale.\nCyberLeek insiste cependant sur la nature du fichier : « C’est une build Xbox, pas une build PC. La communauté l’émulera en moins d’une semaine, au delà de 30 fps ». Le collectif affirme que, si ce portage sauvage échoue, il tentera d’obtenir une version PS5 comme plan B. En parallèle, Take-Two Interactive a lancé une traque juridique avec demandes de communication de données à plusieurs services en ligne, sans commentaire public de la part de Rockstar Games .\nSur le plan technique, l’idée paraît séduisante : la Xbox Series X/S partage une architecture processeur x86 64 proche d’un PC de jeu moderne. Des projets open source, comme le projet GitHub Leonida, chargent déjà le code de la build Xbox et traduisent les 26 503 shaders graphiques RDNA 2 en SPIR V pour tenter un rendu via l’API Vulkan. Depuis la sortie de l’exécutable, certains moddeurs affirment avoir réussi à faire démarrer un menu avec du son sous Windows, mais aucun gameplay jouable et stable n’a été vérifié publiquement.\nLe vrai verrou reste l’absence d’émulateur Xbox Series X/S mûr et la complexité de reproduire l’environnement complet de la console : système, pilotes, gestion de la mémoire vidéo, protections. En clair, même avec un build authentique de GTA 6, transformer cette version Xbox en portage PC utilisable demande des années de travail communautaire, pas quelques jours.\nAutour de cette fuite GTA 6 CyberLeek, un écosystème d’arnaques s’organise. Des torrents présentés comme « GTA 6 PC » se sont révélés quasi vides, avec un malware caché, tandis que des kits de scam se vendent environ 200 dollars, soit près de 185 euros, sur le dark web. Des chercheurs en sécurité ont identifié au moins 121 noms de domaine utilisant « CyberLeek » ou « GTAVI.exe », dont un exécutable détecté comme malveillant par une majorité d’antivirus.\nOfficiellement, GTA 6 ne tourne que sur PS5 et Xbox Series X/S, et Rockstar n’a pas annoncé de version PC. Au vu de l’historique du studio, un portage PC légal arrivera probablement plus tard, comme pour GTA 5 ou Red Dead Redemption 2 . D’ici là, entre risque juridique et menaces de malware, la build Xbox de CyberLeek reste surtout un signal d’alarme pour l’industrie et pour les joueurs.",
+   "pub": "2026-11-24T08:00:55+00:00",
    "cyberleek": true
   },
   {
@@ -670,8 +437,143 @@
    "d": "2026-11-24T08:00:00+00:00",
    "lang": "fr",
    "t": "Cyberleek publie le .exe de la version Xbox de GTA 6, augmentant les chances de voir un portage jouable sur PC",
-   "erreur": "429 : passage suivant",
+   "u": "https://www.notebookcheck.biz/Cyberleek-publie-le-exe-de-la-version-Xbox-de-GTA-6-augmentant-les-chances-de-voir-un-portage-jouable-sur-PC.1458292.0.html",
+   "img": "https://www.notebookcheck.biz/fileadmin/Notebooks/News/_nc5/GTA6PCBannerNewest.jpg",
+   "chapeau": "La date de sortie du portage PC de GTA 6 étant encore inconnue, une version Xbox ayant fuité pourrait aider à patienter. Cyberleek a désormais diffusé un fichier exécutable qui pourrait permettre de jouer. Plusieurs groupes ont tenté d’adapter la version console pour qu’elle se lance sur des ordinateurs de bureau et des portables sous Windows.",
+   "txt": "Le sulfureux Cyberleek a diffusé une version Xbox de GTA 6 de 209 Go le 19 novembre, mais il y manquait un fichier essentiel. Il a désormais publié l’exécutable en avance sur le calendrier prévu et donné des nouvelles d’un projet secret. C’est une bonne nouvelle pour les groupes qui travaillent à l’adaptation de cette version en un portage jouable sur PC .\nPour débloquer une publication anticipée , Cyberleek avait demandé à ses partisans de faire grimper la capitalisation de son memecoin à 15 millions de dollars. L’objectif fixé pour cette cryptomonnaie a ensuite été ramené à 6 millions de dollars. Quoi qu’il en soit, il avait promis de diffuser le fichier .exe une fois passée l’échéance du 23 novembre. Juste avant la fin du compte à rebours, le fichier a commencé à apparaître sur des sites de piratage .\nCyberleek avait prédit que la version Xbox de GTA 6 déboucherait en moins d’une semaine sur une version capable de démarrer sur PC. Parmi les pistes figurait un émulateur , bien qu’aucune application n’émule actuellement la console. Des projets sur GitHub comme Leonida ont également tenté de modifier les fichiers pour permettre au jeu de tourner nativement sous Windows. Le processeur de la Series X repose sur l’architecture bien connue x86-64, mais de nombreux obstacles subsistent.\nMalheureusement, pour les utilisateurs de Steam qui soutiennent aussi le piratage, l’exécutable ne permet pas de jouer immédiatement. Les hackers doivent encore résoudre des problèmes comme la conversion des shaders et la gestion de la mémoire. Les développeurs peuvent néanmoins étudier le fichier dans l’espoir de créer des couches de compatibilité pour Windows.\nCyberleek a joint à l’exécutable .exe de la version Xbox un fichier texte dans lequel le groupe réaffirme ses intentions. Il explique que les précédentes fuites de séquences de jeu ne révélaient rien de l’intrigue pour ne pas gâcher l’expérience des joueurs. Le groupe vise plutôt Take-Two Interactive et Rockstar , qui ont repoussé la date de sortie du portage PC de GTA 6 .\nLes fonds collectés en cryptomonnaie seraient destinés à financer un projet « pour les joueurs ». Si les détails sont rares, le projet est présenté comme plus important que n’importe quelle fuite concernant Grand Theft Auto .\nMalgré une note moyenne de 99 sur Metacritic , qui égale le record, le projet de Rockstar a subi une vague de notes négatives . La note des utilisateurs tourne autour de 5,7/10 après plus de 100 000 évaluations. Si la plupart des notes de 0 sont peut-être injustifiées, les limites de performances reviennent souvent dans les critiques. Pour Cyberleek, le plafond de 30 images par seconde pourrait donner à une éventuelle version PC de GTA 6 un avantage de taille.",
+   "pub": "",
    "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOOExVallTczdoNUFnZ0xJcHdQb3N0dlhSa1BSeWZJdGZJb3RVZ3Nva2tpdzhoQzI5WEZVaUtRUmtlNk0xb0VkM19xbXRmOUNob2ZydFlfdVhlMFF5cl93WmRkWDMwMVdvNWM5Y1RiWXdZbTJIT1hHcVloalFPbXFDaVlOTFdQa2xOZEF2SXFhWGtCNVhDelRZMDV5Q2dlQml4QUVvcmlVTDUyekNTTU1OTGVPRERPWC1OUnl2a29nOERDZ19ueDNjNEt5T081eWVnN3hnd3JwUFpoVXpk?oc=5",
+   "s": "IGN France",
+   "d": "2026-11-23T08:00:00+00:00",
+   "lang": "fr",
+   "t": "Le leaker GTA 6, Cyberleek, publie un fichier .exe qui correspondrait à un projet de recompilation natif du jeu sur PC, réalisé à partir d'une version Xbox",
+   "u": "https://fr.ign.com/grand-theft-auto-6/94205/le-leaker-gta-6-cyberleek-publie-un-fichier-exe-qui-correspondrait-a-un-projet-de-recompilation-nati",
+   "img": "https://sm.ign.com/t/ign_fr/news/g/gta-6-leak/gta-6-leaker-cyberleek-reportedly-releases-exe-file-for-xbox_gpzb.1200.jpg",
+   "chapeau": "Le leaker persiste et signe : il ne s'agit pas d'une arnaque crypto.",
+   "txt": "Après les menaces, les actes. Cyberleek a, semble-t-il, tenu sa promesse en publiant le fichier exécutable d’un build Xbox de GTA 6 — un leak qui fait craindre l’émergence prochaine d’un portage non officiel du jeu sur PC . Le célèbre hacker avait juré de diffuser le fichier « .exe » de cette version quasi-complète de GTA 6 sur Xbox , indépendamment du fait que son memecoin Cyberleek atteigne ou non son objectif de capitalisation boursière. Il l'a donc fait et le fichier est désormais en libre circulation sur Internet, et certains membres de la communauté homebrew ont déjà commencé à l’examiner de près.",
+   "pub": "2026-11-23T18:06:28+00:00",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYkVnMnhaQzFwZy1PLUhZQ2pwV0ZoTFZVeEM0dlpBSktZd3FTWVgyUzlYeHE0VlFzUFBUUmpHNnZvVzhic0ZqWUJ4VmJ0NEl2ZmZVZEhQV2FEVXVoMDZpQkJQS3FwdTBGbE03TXYwWE5sd2lMRWYtU25xcTl3MkRNNUd6Y0JOVzFtVW5pUndvdEdZVUtWRGd2RnJQZ1V0bkVmZHZsWWQzQmJLdzNkVnhDX2xB?oc=5",
+   "s": "Always For Keyboard",
+   "d": "2026-11-23T08:00:00+00:00",
+   "lang": "fr",
+   "t": "Cyberleek publie enfin l'exécutable de GTA VI qui pourrait accélérer son arrivée sur PC - Always For Keyboard",
+   "u": "https://www.alwaysforkeyboard.com/cyberleek-publie-enfin-lexecutable-gta-qui-pourrait-accelerer-son-arrivee-sur/",
+   "img": "https://www.alwaysforkeyboard.com/wp-content/uploads/2026/11/gta_6_16-scaled.jpg",
+   "chapeau": "Cyberleek publie l'exécutable Xbox de GTA 6. Project Leonida peut désormais avancer vers une recompilation PC, mais le jeu reste encore injouable.",
+   "txt": "Après avoir diffusé une imposante archive de fichiers Xbox de GTA VI sans fournir le moyen de lancer le jeu, Cyberleek a finalement publié l’exécutable manquant ce 23 novembre. Une étape importante pour les développeurs amateurs qui tentent de faire fonctionner le titre de Rockstar sur PC grâce à la recompilation native ; mais malgré les premiers progrès annoncés, une version jouable reste encore à construire.\nÀ lire aussi — notre suivi des informations sur la version PC de GTA VI .\nPour rappel, Cyberleek avait mis en circulation le 19 novembre une archive d’environ 209 Go, présentée comme une version Xbox Series X|S du jeu, identifiée sous le numéro 1.0.2.1 et datée de novembre 2026. Elle contenait notamment des ressources graphiques, des textures, des modèles et des fichiers audio, mais pas l’exécutable principal indispensable au démarrage. Le leaker avait promis de publier ce dernier le 23 novembre, tout en conditionnant une éventuelle diffusion anticipée à la capitalisation de sa cryptomonnaie.\nCette fois, le fichier a bien été mis en ligne, accompagné de clés de contrôle SHA-256 censées permettre d’en vérifier l’intégrité ; son authenticité n’a toutefois pas encore été confirmée de manière indépendante. Cyberleek précise par ailleurs qu’il ne faut pas tenter de l’exécuter directement sous Windows : il est destiné aux équipes travaillant sur des outils de recompilation et d’émulation, ce qui nécessitera encore un peu de travail supplémentaires, mais rien d’insurmontable mais les moddeurs.\nParmi les initiatives concernées, Project Leonida cherche à transformer la version Xbox en une version PC native. La recompilation statique consiste à adapter le code du jeu et les composants propres à l’environnement Xbox pour qu’ils puissent fonctionner sous Windows. Le projet avait déjà préparé une partie importante du travail, notamment la traduction des shaders graphiques vers Vulkan.\nLa publication de l’exécutable a rapidement permis de progresser : quelques heures après sa diffusion, les développeurs de Leonida indiquaient que le jeu approchait du démarrage, malgré un écran noir et des coupures audio. Ce résultat reste très éloigné d’une version pleinement fonctionnelle, mais marque un premier pas concret.\nCyberleek avait assuré que la communauté pourrait faire tourner le jeu à plus de 30 images par seconde en une semaine, au grand dam de la philosophie de Rockstar . Cette prédiction reste à prendre avec prudence : démarrer le jeu ne signifie pas pouvoir y jouer dans de bonnes conditions. Rockstar, de son côté, n’a toujours pas annoncé de date pour une éventuelle version PC officielle.",
+   "pub": "2026-11-23T18:56:02+00:00",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWG9wdDM4ZUZtc3MxSDlSRzhLdWZlek15elJiVng3U0J1b0ZHRDNvWFZRZ0VaMXNybEN4cWhUblJIcC1CeEEyazFxR25UeVhOaDB6eF9pTWFSbTVfNG5KUkc3M1dkVVBIeHgxTzRUblpoQm8yUmtzZjRaek05NXBPeXJiOFZXeVpGZHROOV96eUl6SjdmLUxTLWplQUVsUFpD?oc=5",
+   "s": "KultureGeek",
+   "d": "2026-11-23T08:00:00+00:00",
+   "lang": "fr",
+   "t": "GTA 6 sur PC : Cyberleek partage l'exécutable, le portage Leonida progresse",
+   "u": "https://kulturegeek.fr/news-364654/gta-6-pc-cyberleek-partage-lexecutable-portage-leonida-progresse",
+   "img": "https://cdn.kulturegeek.fr/wp-content/uploads/2025/05/GTA-6-Lucia-Caminos-et-Jason-Duval.jpg",
+   "chapeau": "Après avoir partagé l'intégralité de la version Xbox de Grand Theft Auto VI (GTA 6), le groupe de hackers Cyberleek propose aujourd'hui l'ultime fichier :",
+   "txt": "Sony détaille un peu plus la rétrocompatibilité sur sa PlayStation 5. Il sera possible de jouer à la grande majorité des jeux PlayStation 4 sur la PS5, mais tous ne seront pas compatibles.\nAprès avoir partagé l’intégralité de la version Xbox de Grand Theft Auto VI ( GTA 6 ) , le groupe de hackers Cyberleek propose aujourd’hui l’ultime fichier : le fichier exécutable. Cela va permettre au projet Leonida de porter le jeu de manière officieuse sur PC.\nLe fichier .exe est disponible. Toujours gratuit. Un cadeau de Noël avant l’heure de la part de CL. Le flambeau est désormais transmis aux projets open source de recompilation et d’émulation. Avant de faire confiance à un fichier, vérifiez-le. Voici les seuls et uniques hachages authentiques.\nZIP SHA-256 : 7545a2f7fb4b399cf8850987f087ed9a4d8499ddb6d6c2d642fd60c27f569730\nEXE SHA-256 : e95020b2fa4a721db3df59fdecf75621730ac559d8835252f6c3b658d5a08993\nChaque version a toujours été gratuite et le restera. Si ce projet vous tient à cœur, soutenez-le. Chaque don est un vote en faveur de la poursuite de cette initiative. CL suit la direction indiquée par les votes. La cryptomonnaie n’est ici qu’un outil : il n’existe aucun autre moyen de transférer des fonds de manière anonyme. Vous trouverez l’histoire complète dans le fichier README.txt contenu dans l’archive ZIP. Pas de propriété du jeu, pas de paix.\nComme dit précédemment, il s’agit ici de la version Xbox et non de la version PC. Il ne suffit pas de télécharger le jeu et de lancer le fichier .exe pour jouer à GTA 6 sur PC. Tout un travail d’adaptation doit avoir lieu. Et il se trouve que c’est déjà en cours.\nLe projet Leonida sur GitHub a pour but de recompiler la version Xbox de GTA 6 pour la faire tourner sur PC sans passer par un émulateur. Les développeurs du projet ne se cachent pas d’utiliser Claude, l’intelligence artificielle d’Anthropic, pour arriver au but qu’ils désirent. Ils ont déjà progressé comme ils le dévoilent sur leur Discord puisqu’ils ont été en mesure de lancer le jeu… mais tombent sur un écran noir. Ce n’est que le début, il reste encore énormément de travail. Mais il y a déjà eu beaucoup de progrès en coulisses ces derniers jours.\nIl se trouve que les Xbox Series X/S et les PC utilisent la même architecture, à savoir des processeurs x86-64. Cela va donc faciliter la tâche. Malgré tout, le jeu de Rockstar Games se repose sur des éléments spécifiques aux consoles de Microsoft et les auteurs du projet Leonida vont donc devoir réussir à les adapter sur PC avec l’aide de Claude.\nPour rappel, Rockstar Games a annoncé que Grand Theft Auto VI a représenté 3,79 milliards de dollars de ventes lors de sa première journée. Il y a eu 32,5 millions de précommandes.\nMerci de nous avoir signalé l'erreur, nous allons corriger cela rapidement.\nConsultant SEO et Content Marketing en freelance le jour et écrit ici la nuit.\nSony a modifié la politique de confidentialité de PlayStation pour s’autoriser à utiliser les informations personnelles des joueurs dans le...\nLe projet de film consacré à Lando Calrissian n’aurait pas dit son dernier mot. Selon l’informateur Daniel Richtman, Lucasfilm envisagerait...\nLa succession de cyberattaques visant des banques et des acteurs financiers français inquiète désormais les autorités chargées de surveiller la...\nSamsung Display prépare une nouveauté particulièrement spectaculaire pour le CES 2027 de Las Vegas. Le constructeur sud-coréen vient en effet...\nDepuis plus de trente ans, DOOM représente un terrain d’expérimentation privilégié pour les passionnés d’informatique. Le YouTubeur Tony...\nRestez informé des dernières actualités * Seulement pour être notifié des nouveaux articles",
+   "pub": "2026-11-23T19:06:28+00:00",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMihwJBVV95cUxObS1EemlMYm1FNGhocVlNNlY2ZG9Cd09sQlpaU1hkWUN6V0NyQUNQZEo5b1JOcm4tV2R6UUxWZXRXRVZrZ3MwZV9ZLWdLeDd2eUVTX1N0UF9HWGo0NEtneEQ0ZDcxLVFvcHJldkZaZGNIZWRPQ1BVUUl5Nl9xXzZoTjVNVHY2VGpmYUdxRDRTV3RNSTlrMmxwRWJUclNGNlZEY0dTNVFqOEt6OXFSbTBwdVFSd0VfTGZzZ0o3di1ud2VBUmlOWjBoZlRsdmNNRElRb05SdXVFRFhQOG5BaEtvc0h2eGtGb19RY0tIeFpnZVUwaFBOMEItYWtjTlBzQkUtUDNOMzAwUQ?oc=5",
+   "s": "Notebookcheck.fr",
+   "d": "2026-11-23T08:00:00+00:00",
+   "lang": "fr",
+   "t": "La version Xbox de GTA 6 qui a fuité via Cyberleek peut-elle être portée sur PC ? Trois projets GitHub s’y essaient, sans l’exécutable",
+   "u": "https://www.notebookcheck.biz/La-version-Xbox-de-GTA-6-qui-a-fuite-via-Cyberleek-peut-elle-etre-portee-sur-PC-Trois-projets-GitHub-s-y-essaient-sans-l-executable.1457365.0.html",
+   "img": "https://www.notebookcheck.biz/fileadmin/Notebooks/News/_nc5/Jason-and-Lucia-robbing-a-bank-vault-in-GTA-6-Image-Source-Rockstar-Games.jpg.jpeg",
+   "chapeau": "Trois projets sur GitHub cherchent à savoir si une version non vérifiée de Grand Theft Auto VI pour Xbox Series X|S, attribuée à l’auteur de fuites Cyberleek, pourrait servir de base à un portage non officiel sur PC. Aucun n’a réussi à lancer le jeu sans l’exécutable principal, et des problèmes de compatibilité graphique restent à résoudre : même si Cyberleek publiait le fichier le 23 novembre comme promis, rien ne garantirait que le jeu tourne assez bien pour être jouable.",
+   "txt": "Un paquet de 209 Go que Cyberleek, à l’origine de la fuite, présente comme la version Xbox Series X|S de Grand Theft Auto VI circule sur les réseaux torrent depuis la sortie du jeu le 19 novembre. Des développeurs de la communauté l’étudient déjà dans l’espoir de réaliser un portage non officiel sur PC, mais aucun de leurs projets n’a réussi à lancer le jeu, car l’exécutable principal est le seul fichier que Cyberleek n’a pas diffusé.\nDans une déclaration relayée par PC Gamer , Cyberleek présente ces fichiers comme la version 1.0.2.1 d’une compilation de novembre 2026. Cyberleek affirme que l’exécutable sera diffusé quoi qu’il arrive le lundi 23 novembre, ou immédiatement si son memecoin CYBERLEEK atteint une capitalisation de 15 millions de dollars. Ce seuil représente la moitié de l’objectif de 30 millions de dollars que le jeton n’a pas atteint en octobre. Selon PC Gamer, qui cite le site de Cyberleek, sa capitalisation avoisinait 1,83 million de dollars au moment de la publication de la déclaration. Cyberleek a également fait une prédiction pleine d’assurance :\n\"Cette communauté aura réussi à émuler le jeu en moins d’une semaine, et il tournera à bien plus de 30 images par seconde.\"\nRien de tout cela n’a fait l’objet d’une vérification indépendante, et Rockstar n’a pas authentifié les fichiers. L’équipe d’un projet de portage indique que Windows a détecté des incohérences dans les empreintes de signature de 12 DLL du paquet, un écart qu’elle ne sait pas encore expliquer. Il s’est également avéré que de fausses versions précédemment diffusées sous le nom de Cyberleek contenaient des logiciels malveillants .\nLa Xbox Series X|S utilise un processeur AMD Zen 2 doté du même jeu d’instructions x86-64 qu’un PC. C’est pourquoi le projet GitHub Leonida peut charger le code du jeu destiné au processeur et l’exécuter nativement au lieu de le traduire, tout en réimplémentant le logiciel système de la console. Les projets pour Xbox 360 comme Liberty Recompiled, qui porte la version console de GTA IV sur PC, doivent d’abord convertir le code PowerPC de la console en C++.\nLa partie graphique pose un problème bien plus difficile que le code destiné au processeur. Leonida affirme avoir traduit les 26 503 shaders RDNA 2 du jeu en SPIR-V, le format utilisé par Vulkan, et tous passent la validation SPIR-V. Son fichier README précise toutefois que cette validation vérifie la structure du code, et non les résultats qu’il produit.\nIl y a aussi un bémol pour les possesseurs de cartes Nvidia. Au total, 21 545 shaders sont des programmes wave64 conçus pour les groupes de 64 threads d’AMD, alors que les GPU de Nvidia et d’Intel exécutent les threads par groupes de 32. Leonida émule les groupes de 64 threads sur ces cartes. D’après l’équipe, cette émulation est exacte pour les shaders de calcul et de maillage, mais reste approximative pour certaines opérations des shaders de sommets, de pixels et de géométrie.\nXbox2Windows , qui présente GTA VI comme \"le cas d’étude à l’origine du projet\", traduit plutôt certaines portions du code x64 en C++ et les shaders dans le format DXIL utilisé par DirectX 12. Son fichier README est sans détour : \"L’exécutable principal ne figurait pas parmi les fichiers examinés.\" À ce jour, l’équipe indique avoir compilé 851 des 12 101 shaders de pixels du jeu et obtenu des résultats conformes à ceux des tests contrôlés.\nAnyXboxX , un prototype d’émulateur Xbox Series X, peut exécuter le code directement sur le processeur hôte ou, en mode isolé, dans l’émulateur de processeur Unicorn. Son inventaire du paquet a recensé 103 des 104 fichiers attendus : seul l’exécutable principal manque. Jusqu’ici, ses travaux sur les shaders portent sur une bibliothèque Microsoft de lancer de rayons livrée avec le jeu, et non sur les shaders du jeu lui-même. Les notes de recherche du projet, qui citent les conclusions d’une autre équipe, ajoutent que les shaders de maillage du jeu ne contiennent pas les signatures racines, ces tables qui associent les shaders à leurs ressources, et que celles-ci se trouvent dans l’exécutable manquant.\nSi Cyberleek tient parole lundi, ces projets auront enfin un exécutable sur lequel travailler. Reste que parvenir à lancer le jeu et le faire tourner à une fréquence d’images jouable sont deux étapes distinctes. La promesse d’un jeu \"émulé en moins d’une semaine\" va bien au-delà de tout ce que les équipes ont publié à ce jour, et aucune ne prétend pour l’instant que le jeu passe le cap du démarrage. Les",
+   "pub": "",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR3FJel9PSGZ5Uk9ZZ09WX3VBcHhRUVZLVV8tZXNUM3ByNFFFMnVUQUlwdC1xTjVCM25sRWl4TFdYMjJUc18wbXg1bzhTOUJpOFJEUVk5bzI5a2pKTW1zRlZoRHJoal80bl84Ylg4dDF5cWZQbHVhMml0bXkwOEg0cUl0aTRYMkVKSS1VNDRfRl9DcHJjS19iWVRUcnZDWVpEdjdacTNWYzZDTlNEdDFQWWlGOA?oc=5",
+   "s": "Xboxygen",
+   "d": "2026-11-23T08:00:00+00:00",
+   "lang": "fr",
+   "t": "GTA 6 : après les 209 Go de fichiers, Cyberleek aurait diffusé l’exécutable Xbox",
+   "erreur": "HTTP Error 403: Forbidden",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMickFVX3lxTE9rYVVCRHRMbkl2NDRpTE9MdTFUc0VGd1RxeHpuc3RaTWQxQVppTFg4TEZnNGI3UlRhOFUxWHg4U2ZFRjJBRFJfVDJScGNSRG5YX3dYR0hwQkN5aWZrSGo5UWxCRVhSMjMyVjhkSWJFeElfQQ?oc=5",
+   "s": "IT-Connect",
+   "d": "2026-11-23T08:00:00+00:00",
+   "lang": "fr",
+   "t": "GTA 6 sur PC : le projet Leonida s'attaque à la fuite Xbox",
+   "u": "https://www.it-connect.fr/gta-6-pc-leonida-fuite-xbox-cyberleek/",
+   "img": "https://www.it-connect.fr/wp-content-itc/uploads/2026/11/gta-6-pc-leonida-fuite-xbox-cyberleek-1.png",
+   "chapeau": "Le projet open source Leonida veut faire tourner sous Windows la version Xbox de GTA 6 diffusée par Cyberleek. Mais le jeu ne démarre pas encore.",
+   "txt": "23/11/2026 Florian BURNEL 0 commentaire Cybersécurité , Gaming , Open Source GTA 6 sur PC, quelques jours seulement après sa sortie sur consoles ? C'est l'objectif du projet open source Leonida, qui veut faire tourner nativement sous Windows la version Xbox du jeu, celle que le hacker Cyberleek affirme diffuser. Il manque toutefois une pièce essentielle : l'exécutable principal, que Cyberleek promet de publier ce lundi. Voici ce que l'on sait.\nIl y a quelques jours, GTA 6 est sorti sur PS5 et Xbox X/S. Le jour même, Cyberleek a ajouté sur son site un lien intitulé XBOX BUILD 1.0.2.1 (NOV 2026) , en affirmant diffuser par torrent la version Xbox complète du jeu. Environ 209 Go de fichiers ont été mis en circulation, soit à peu près le poids du jeu sur console (jusqu'à 212 Go, comme je l'expliquais dans mon article sur le préchargement de GTA 6 ).\nEn réalité, il manque un fichier : l'exécutable principal, volontairement retenu par Cyberleek. Rockstar ne s'est pas exprimé sur cette fuite à l'heure où j'écris ces lignes. Par contre, vx-underground , a inspecté le torrent et affirme qu'il contient bien de vrais fichiers de GTA 6.\nPour rappel, Cyberleek n'en est pas à son coup d'essai. Depuis le mois d'août 2026, ce hacker publie des extraits de gameplay de GTA 6, dont certains affichent un QR code et des messages promotionnels pour CYBERLEEK, un memecoin (une cryptomonnaie lancée sur un effet de mode) créé sur la blockchain Solana. Fin août, après un pic à environ 23 millions de dollars de capitalisation, le cours s'est effondré, et Cyberleek aurait empoché au passage environ 250 000 dollars de frais de transaction.\nPour jouer à un jeu console sur PC, on pense d'abord à un émulateur. Sauf qu'aucun émulateur n'est capable de faire tourner les jeux Xbox Series X/S. Les développeurs passent donc par la recompilation statique : plutôt que de simuler la console pendant la partie, le jeu est adapté une fois pour toutes à Windows.\nCe qu'il faut bien comprendre, c'est que la Xbox et un PC partagent la même architecture de processeur (x86-64). Le gros du travail consiste donc à recréer les services système de la console, comme la gestion de la mémoire ou des manettes. Pour l'affichage, les shaders de la Xbox (les petits programmes exécutés par le GPU pour calculer l'image) sont convertis en SPIR-V, le format utilisé par Vulkan.\nC'est l'approche de Leonida, le projet le plus en vue, qui tire son nom de l'État fictif où se déroule GTA 6. ItsNotRexed, le développeur à l'origine de Hookshot (un portage PC non officiel du remake de Zelda: Ocarina of Time sorti sur Switch 2), l'a publié sur GitHub le 20 novembre 2026. Plus de 17 000 étoiles plus tard, ça avance très bien : les 26 503 shaders du jeu ont été extraits et traduits. La plupart des textures, les banques audio et une partie des modèles 3D peuvent aussi être exportés. Rien que ça.\n\"Début de projet. Le jeu ne démarre pas encore.\" , prévient toutefois le README. La couche qui convertit les appels Direct3D 12 de la Xbox vers Vulkan est encore en chantier, et elle n'affiche rien pour le moment.\nCôté prérequis, l'auteur prévient que son dépôt ne fournit ni le jeu, ni l'exécutable, ni les clés, et aucune protection n'est contournée. Cela veut dire que chacun doit apporter sa propre copie de la version 1.0.2.1, avec des fichiers déjà lisibles. Le problème, c'est que les fichiers d'un jeu acheté sur la console sont chiffrés, alors que la version diffusée par Cyberleek est présentée comme déchiffrée. Et cette version 1.0.2.1 est précisément celle de la fuite...\nPourquoi ce fichier est-il si important ? Parce que c'est lui qui contient le code du jeu, celui que Leonida doit charger et faire tourner sous Windows. Pour l'instant, son chargeur n'a été testé qu'avec un exécutable de substitution, et le travail sur le démarrage du jeu ne pourra commencer qu'avec le vrai.\nCyberleek affirme qu'il le publiera ce lundi 23 novembre 2026 quoi qu'il arrive, ou plus tôt si son memecoin atteint 15 millions de dollars de capitalisation. On en est loin : PC Gamer relevait une capitalisation d'environ 1,83 million de dollars le jour de la fuite, et ce lundi matin, le fichier n'avait pas encore été publié. Le hacker, lui, se montre très confiant : \"Cette communauté l'aura émulé en moins d'une semaine, et il tournera bien au-delà de 30 fps.\"\nQuoi qu'il en soit, ce fameux exécutable ne réglera pas tout : Leonida devra encore terminer la conversion de Direct3D 12 vers Vulkan avant d'afficher la moindre image",
+   "pub": "2026-11-23T09:23:56+00:00",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOVcyY185MER1N3Y5LXlHdVBkUTJON3I4U21PQ0dPdlpNcUR5d2tQM1BlakV2S190REN3UWM1QTBGUlFYVDNac3BZVkxKVzFJQ2JrZjVFRjRSQ3dzMjV2ZDRaZVUzbnpkMm0wTmRvcHZMVUk1dE84NGozWWg1T0lEdWhBSlBBVThvbTU0a3A0X0NBdVlaenZxUE5JQzlueHNSZWlxZ2p5RS1hSWdqYk03aWk3cUE5a1RKZmlzRjhrcE5JYndVUHhZOQ?oc=5",
+   "s": "GameGPU",
+   "d": "2026-11-23T08:00:00+00:00",
+   "lang": "fr",
+   "t": "CyberLeek a publié le fichier exécutable de GTA 6 pour Xbox, version 1.0.2.1, avec trois heures d'avance sur le calendrier prévu.",
+   "erreur": "HTTP Error 403: Forbidden",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://www.rockstargames.com/newswire/article/39akk424a9oo53",
+   "s": "Rockstar Newswire",
+   "d": "",
+   "lang": "en",
+   "t": "Grand Theft Auto VI Now Available - Rockstar Games",
+   "u": "https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available",
+   "img": "https://media-rockstargames-com.akamaized.net/tina-uploads/posts/39akk424a9oo53/e470e29da13848abd31dfd8ea0e95a0eeffd0511.jpg",
+   "chapeau": "Today we are proud to announce that Grand Theft Auto VI is now available worldwide for PlayStation 5 and XBOX Series X|S.",
+   "txt": "",
+   "pub": ""
+  },
+  {
+   "gn": "https://www.rockstargames.com/newswire/article/178oa87k22o9k5",
+   "s": "Rockstar Newswire",
+   "d": "",
+   "lang": "en",
+   "t": "Grand Theft Auto VI: Original Score by Justice Out Now - Rockstar Games",
+   "u": "https://www.rockstargames.com/newswire/article/178oa87k22o9k5/grand-theft-auto-vi-original-score-by-justice-out-now",
+   "img": "https://media-rockstargames-com.akamaized.net/tina-uploads/posts/178oa87k22o9k5/1a2e7a3766844c14ad5619d33e3bb74963f55b9c.jpg",
+   "chapeau": "The Grand Theft Auto VI: Original Score album, composed by Justice and featuring 51 total tracks, is now available to stream and download across all major music streaming services.",
+   "txt": "",
+   "pub": ""
+  },
+  {
+   "gn": "https://www.rockstargames.com/newswire/article/759127o57o8148",
+   "s": "Rockstar Newswire",
+   "d": "",
+   "lang": "en",
+   "t": "Shop New Additions to the Grand Theft Auto VI Collection at the Rockstar Store - Rockstar Games",
+   "u": "https://www.rockstargames.com/newswire/article/759127o57o8148/shop-new-additions-to-the-grand-theft-auto-vi-collection-at-the-rockst",
+   "img": "https://media-rockstargames-com.akamaized.net/tina-uploads/posts/759127o57o8148/ff3f395346e625831c7d95e9b0d63874da3dd64e.jpg",
+   "chapeau": "The official Grand Theft Auto VI Collection at the Rockstar Store has been updated with a haul of new apparel and collectibles inspired by Grand Theft Auto VI.",
+   "txt": "",
+   "pub": ""
+  },
+  {
+   "gn": "https://www.rockstargames.com/newswire/article/178ok8411a55o5",
+   "s": "Rockstar Newswire",
+   "d": "",
+   "lang": "en",
+   "t": "Grand Theft Auto VI: The Album (Deluxe Edition) - Rockstar Games",
+   "u": "https://www.rockstargames.com/newswire/article/178ok8411a55o5/grand-theft-auto-vi-the-album-deluxe-edition",
+   "img": "https://media-rockstargames-com.akamaized.net/tina-uploads/posts/178ok8411a55o5/e8d6109a3cb7685931b9a96621354d73239b271c.jpg",
+   "chapeau": "Now available on all major music streaming services, Grand Theft Auto VI: The Album (Deluxe Edition) features 23 bonus tracks from Grand Theft Auto VI, including contributions from The Dare, Slayyyter, Denzel Curry, HEALTH, Power Trip, Real Dimez x...",
+   "txt": "",
+   "pub": ""
   }
  ]
 }
