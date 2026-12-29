@@ -1,8 +1,42 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-29T16:13:00+01:00",
+  "updated_at": "2026-12-29T18:13:06+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
+    {
+      "id": "rockstar-gta-vi-now-available-2026-11-20",
+      "title": "GTA 6 : le jeu est désormais disponible sur PS5 et Xbox Series X|S",
+      "summary": "Rockstar annonce que Grand Theft Auto VI est disponible dans le monde entier sur PlayStation 5 et Xbox Series X|S.",
+      "url": "https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available",
+      "platform": "Rockstar",
+      "author": "Rockstar Games",
+      "status": "Officiel",
+      "published_at": "2026-11-20",
+      "checked_at": "2026-12-29T18:13:06+01:00",
+      "evidence": "Newswire officiel Rockstar « Grand Theft Auto VI Now Available ». La page ne donne pas de date lisible ; 2026-11-20 est la date de première présence de cette annonce dans data/presse.json (historique git). Aucun chiffre de popularité utilisé.",
+      "visual": "DISPONIBLE",
+      "image": "https://media-rockstargames-com.akamaized.net/tina-uploads/posts/39akk424a9oo53/e470e29da13848abd31dfd8ea0e95a0eeffd0511.jpg",
+      "image_alt": "Visuel officiel Rockstar de l’annonce de disponibilité de Grand Theft Auto VI",
+      "image_credit": "Rockstar Games",
+      "cta": "Lire le Newswire Rockstar"
+    },
+    {
+      "id": "rockstar-gta-vi-the-album-deluxe-2026-11-23",
+      "title": "GTA 6 : The Album (Deluxe Edition) disponible en streaming",
+      "summary": "Rockstar annonce l’édition Deluxe de Grand Theft Auto VI: The Album, avec 23 pistes bonus issues du jeu, dont des contributions de The Dare, Slayyyter, Denzel Curry, HEALTH, Power Trip et Real Dimez.",
+      "url": "https://www.rockstargames.com/newswire/article/178ok8411a55o5/grand-theft-auto-vi-the-album-deluxe-edition",
+      "platform": "Rockstar",
+      "author": "Rockstar Games",
+      "status": "Officiel",
+      "published_at": "2026-11-23",
+      "checked_at": "2026-12-29T18:13:06+01:00",
+      "evidence": "Newswire officiel Rockstar « Grand Theft Auto VI: The Album (Deluxe Edition) ». La page ne donne pas de date lisible ; 2026-11-23 est la date de première présence de cette annonce dans data/presse.json (historique git).",
+      "visual": "THE ALBUM",
+      "image": "https://media-rockstargames-com.akamaized.net/tina-uploads/posts/178ok8411a55o5/e8d6109a3cb7685931b9a96621354d73239b271c.jpg",
+      "image_alt": "Visuel officiel Rockstar de Grand Theft Auto VI: The Album (Deluxe Edition)",
+      "image_credit": "Rockstar Games",
+      "cta": "Lire le Newswire Rockstar"
+    },
     {
       "id": "youtube-travis-scott-burn-this-shit-down-video-2026-12-23",
       "title": "GTA 6 : Travis Scott dévoile le clip de « Burn This Shit Down »",
@@ -11118,6 +11152,11 @@
       "at": "2026-12-29T16:13:00+01:00",
       "label": "Veille GTA 6",
       "summary": "Passage (Haiku, clé API). data/x_alertes.json : posts=[] (maj 2026-12-05, figé depuis 24 jours, relais X inactif), aucune matière X nouvelle. data/presse.json (70 articles, maj 2026-12-29 14:58 UTC) : aucun lien x.com, instagram, tiktok, youtube ni rockstargames.com non consigné ; les titres récents sur un acteur qui poursuit Rockstar relèvent d Actus, pas d une publication sociale. Aucun sujet retenu."
+    },
+    {
+      "at": "2026-12-29T18:13:06+01:00",
+      "label": "Veille GTA 6",
+      "summary": "Passage (Haiku, clé API). data/x_alertes.json : posts=[] (maj 2026-12-05, figé), aucune matière X nouvelle. data/presse.json (maj 2026-12-29 17:01 UTC) : 3 communiqués Rockstar non consignés ; 2 retenus (disponibilité du jeu du 2026-11-20, The Album Deluxe du 2026-11-23), la boutique (2026-12-04, merch) écartée. 2 sujets ajoutés."
     }
   ],
   "coverage": {
