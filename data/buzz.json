@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-29T14:12:31+01:00",
+  "updated_at": "2026-12-29T16:13:00+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -11113,6 +11113,11 @@
       "at": "2026-12-29T14:12:31+01:00",
       "label": "Veille GTA 6",
       "summary": "Passage (Haiku, clé API). data/x_alertes.json : posts=[] (maj 2026-12-05, toujours figé), aucune matière X nouvelle. data/presse.json (70 articles, maj 2026-12-29 12:56) : aucun lien x.com, instagram, tiktok, youtube ni rockstargames.com non consigné. Aucun sujet retenu."
+    },
+    {
+      "at": "2026-12-29T16:13:00+01:00",
+      "label": "Veille GTA 6",
+      "summary": "Passage (Haiku, clé API). data/x_alertes.json : posts=[] (maj 2026-12-05, figé depuis 24 jours, relais X inactif), aucune matière X nouvelle. data/presse.json (70 articles, maj 2026-12-29 14:58 UTC) : aucun lien x.com, instagram, tiktok, youtube ni rockstargames.com non consigné ; les titres récents sur un acteur qui poursuit Rockstar relèvent d Actus, pas d une publication sociale. Aucun sujet retenu."
     }
   ],
   "coverage": {
