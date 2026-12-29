@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-29T18:13:06+01:00",
+  "updated_at": "2026-12-29T20:12:49+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -11157,6 +11157,11 @@
       "at": "2026-12-29T18:13:06+01:00",
       "label": "Veille GTA 6",
       "summary": "Passage (Haiku, clé API). data/x_alertes.json : posts=[] (maj 2026-12-05, figé), aucune matière X nouvelle. data/presse.json (maj 2026-12-29 17:01 UTC) : 3 communiqués Rockstar non consignés ; 2 retenus (disponibilité du jeu du 2026-11-20, The Album Deluxe du 2026-11-23), la boutique (2026-12-04, merch) écartée. 2 sujets ajoutés."
+    },
+    {
+      "at": "2026-12-29T20:12:49+01:00",
+      "label": "Veille GTA 6",
+      "summary": "Passage (Haiku, clé API). data/x_alertes.json figé (maj 2026-12-05, posts vides) : aucune matière X. data/presse.json (maj 2026-12-29 19:04 UTC) : aucun communiqué Rockstar neuf ; 10 articles de presse récents (acteur qui attaque Rockstar, urgentistes, 350 véhicules, etc.) ne sont pas des publications sociales, donc non retenus. Sujets ajoutés : 0."
     }
   ],
   "coverage": {
