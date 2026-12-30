@@ -1,6 +1,14 @@
 {
- "maj": "2026-12-30T13:28:25+00:00",
+ "maj": "2026-12-30T13:48:41+00:00",
  "articles": [
+  {
+   "gn": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9XWDlnN0VXVk5EVmc3eWlETHhzanI0MzZrOERyZzM3VnBjVWxkZktFMGlIVm9rNEhUOHJJbkhZWnJEOEp4MlhVVXVZN0dGdTZBdzRJTGh2Uk5rM242S0VzcFpacWQzTnVQZS0zS1ppaTZUQUxYNmc?oc=5",
+   "s": "VICE",
+   "d": "2026-12-30T13:43:02+00:00",
+   "lang": "en",
+   "t": "GTA 6 Stock 305 – All Exclusive Clothing and How to Unlock the Store",
+   "erreur": "429 : passage suivant"
+  },
   {
    "gn": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE42OHdRUXBkOWpZU3pWSmlDdTNVeWtMdHNKUDVnRWZxYXBvZnU3c3RtRHlwYmU5d1lXTGF5U3RSNGpuSlVMd3ZWTVgzakhTNHBlMVJKdkFVYUllNmN0bGc?oc=5",
    "s": "Digital Boom",
@@ -67,7 +75,7 @@
    "d": "2026-12-30T12:43:08+00:00",
    "lang": "fr",
    "t": "Digital Foundry estime que Rockstar devrait sortir GTA 6 sur PC plus tôt.",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "HTTP Error 429: Too Many Requests"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ2JmSTh3WVVYTnppalFBT2pfbVg3aW1MTDlTdWRNWElhdHRjb1JFRlRacS1KV0NXMDZNclZocnRVWkJlQWtUOVppTUk4WkdkLWtSV1d1cEEwQWU1clRNaXVKTHl1N1QxS0xQZzR6dkMtaG1tR0F2eGx2cnBFVmE3cFd0MUxvbWxjZzg0S0VLRHZodFcySGVCNQ?oc=5",
@@ -130,14 +138,6 @@
    "pub": "2026-12-30T12:20:11.174Z"
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJeTg1TzR5eUE0eVZCNThQUXJhVlBidm1NQ1pxNk1Tc3Y2VUs1WHBIbTVuQ1BoOGpyRjBoaTNWQk5Wcm9QNWhXTFJtN0xrbUFZaERFQlNSN0V5ZEtHYmY4NDZvRUVFNzBHdnJTQzh3?oc=5",
-   "s": "Digital Boom",
-   "d": "2026-12-30T12:18:07+00:00",
-   "lang": "en",
-   "t": "GTA 6 100 Percent Completion Checklist: What Counts",
-   "erreur": "<urlopen error _ssl.c:1112: The handshake operation timed out>"
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRTZkVVNWRDVZeW5UUWdaa2xndEp4eC1DelNIOEtpQ1NXcTlwMnZqa2IyT3Q2SXladDh4SWNXWTAxbDloUEtpazJ5cUc0TXA5LWJqbXFNdm1UOEZUOU1jbl9fb3p1bVRUUVo1cWFaSGlpa3plbkU3aXNURlVUNUp4LWUydUNyUE55Vm1Db2w4bUUtUjNFZzFNT0VpN3h6ZlJmS09yT0pPNU9SMUpsdEdPbzczbzFIeWVCM3lB?oc=5",
    "s": "The Tab",
    "d": "2026-12-30T12:06:28+00:00",
@@ -155,7 +155,7 @@
    "d": "2026-12-30T12:04:45+00:00",
    "lang": "en",
    "t": "Report: GTA 6 Made Over $200 Million During Christmas Week With 65 Million Copies Sold",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTWY5SlVXcGZiTElSWkxSQk0yS3U4RkxDaEhDVVBqRUlBajN0OUpQZDFCWFpEZTNrV25tbVRNTEVSbzBiUmgxblBLOWtHNzdQT0YyOUx6cWlEOHZwRkRIZ0NnSVNWZF8wMEFQX3lvZTF5VC1WSmdGT1ZzWUZCV3dxTThEamduVGVTQXhPTQ?oc=5",
@@ -194,16 +194,12 @@
    "pub": "2026-12-30T11:46:30+00:00"
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE16aUd0LTFHOUp5a0U4R3AzTFd1U0hzV21sLTV5UWVZNGxJMXlkbjUxSk1wSUdfdklLZnJPS0dHSjA3ekhOMHdwQXZMZlhlaExkb3pLdFF3MV91UmE2bThz?oc=5",
-   "s": "Digital Boom",
-   "d": "2026-12-30T11:40:10+00:00",
+   "gn": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaGJlSmdmQ0Nxa3BXZEljbHROLTJ1dko4b2lvdjdic2ZqVU1MR3lic25CcDdvdUhXT2pZSmNqdWg4YnBvYVJEUWw2b0o1dkZldVV2eEJnTE0tVjJ3dEVEZHFmb01GLUZfeVczUjZoYXFoWm92cVdDa2hLQ0hrUlo3NWhKOFVDamtMcGx2RWVOMzJWbldNTmhsOQ?oc=5",
+   "s": "Pure Xbox",
+   "d": "2026-12-30T11:31:00+00:00",
    "lang": "en",
-   "t": "GTA 6 Bank Vaults: All 8 Locations and How Much Each Holds",
-   "u": "https://adigitalboom.com/guides/gta-6-bank-vaults/",
-   "img": "https://adigitalboom.com/wp-content/uploads/2026/12/vault-door-wheel-handle-and-dials.jpg",
-   "chapeau": "Where to find the eight big bank vaults in GTA 6, how much each one reportedly holds, how to get the door open, and how to get away and sell the marked bills.",
-   "txt": "The two richest bank vaults in GTA 6 hold up to $205,000 each, guides say, and both are Lombanks: one Downtown, one in Ocean Beach. You can’t force the door in free roam. A guard from a Gruppe 6 security van has to open it, so wait for the van.\nAll eight open to you near the end of Chapter 4, once you finish an optional mission, That’s Where the Money Is. We name missions below, but give away no story.\nGTABase and The Click list the same amounts, which may change with a patch. They’re the value of the marked bills, The Click says, not what you’re paid for them. Even so, GTABase says no other way to make money in GTA 6 beats them for the time they take, late in the game.\nThe order is our own, and we haven’t played the game. Number 1 is the only bank not rated high security, so practice there. After that, go by the money. The van decides, though: if one turns up at another big bank first, take that one.\nThe first five also cover the Maximum Withdrawal trophy, which The Click says takes five vaults.\nTo find them, open the in-game map: the Robberies tab marks the banks . In Ocean Beach, match the take on the marker, not the name on the sign.\nAfter that mission, you can call Yasmani, who sets it up, and pay $10,000 for word of a van that’s about to visit a bank. No tips yet? Finish his two Payday Loans jobs first, The Click says. Waiting at a big bank costs nothing, but takes longer.\nPick your exit before the van arrives. If you follow a van, keep some distance. In the Chapter 4 mission, the driver notices you if you get close. When the guard carries the delivery in, go straight after him: you have only a short time to reach the vault, The Click says.\nDeal with security, take the vault cash, then shoot the small boxes inside if you still have room. If a bag is full, hand it to your partner.\nGoing for 100 percent? The Click says to empty the cash drawer and the safe as well, or the bank won’t count as done.\nBreak the police’s line of sight, then change clothes and switch vehicles , because they remember both. Losing the stars isn’t the end of it: if you’re spotted in the area marked on your map, they come back, so get out of it.\nOnly then drive to Yasmani in Little Cuba. He pays a high rate for marked bills , and Tyrone in La Perle a medium one, Beebom says. Yasmani pays on the spot . Get caught on the way and you’ll probably lose the bags .\nThen put the cash in the bank and save again. For smaller hauls with no van to wait for, try the GTA 6 safes with a fixed code .\nThe big vaults stay open after the credits , FIFPlay says, so you don’t have to clear all eight before the finale. All eight count toward 100 percent, along with 14 small banks. Here’s what else you can do once the story ends .\nThe Extended Look from August 2026. Video: Rockstar Games on YouTube.\nAbout the author Dalia Khirfan Dalia Khirfan is a digital marketing strategist and SEO specialist based in Amman, Jordan, and Digital Marketing Lead at SOS Children's Villages Jordan.",
-   "pub": "2026-12-30T14:40:10+03:00"
+   "t": "GTA 6 Quietly Makes It Easier To Ruin Your Relationship",
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNN29vS2lQSzV6bURkNTg4UlpxbmJZbjV0TkJhQmMzWUFjdFBPMGN2NGM0R2JMVXJ4UmU1VS1GdjZ6WlZERXVfdGZxNmJEd0t5NWR6Wmk4MjVLb0g3dUIya3EzUlhTTWgwZU9QbDB1MUhJUmJaa3ZNMTJCMUptQ3FJeGpXOTVsVDN5WXc?oc=5",
@@ -223,7 +219,7 @@
    "d": "2026-12-30T11:03:53+00:00",
    "lang": "fr",
    "t": "GTA 6 : Rockstar avait bien envisagé un endgame plus traditionnel, voici pourquoi il y a renoncé",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQjdidFVWSTJPZDFnem03anJWUHZ0SzRRTlVsTWZFVzJxanNrT196S1ZDbmxoanNkZm5MZG15OWhWT3pUQk5nRWFhV2IwN3F0Y0xIZ3VvczNBb1B6QkdQSzlsaTMxeEVBa0ZtUnlna0pOVHRLWm9YdFk1OHVWbnZVZ3g3M3FmaVJDVm9uRkt6d3Zhel9jMWh6R00wOGJzX0Fo?oc=5",
@@ -303,7 +299,7 @@
    "d": "2026-12-30T10:32:22+00:00",
    "lang": "fr",
    "t": "GTA 6 : Rockstar aurait rendu la relation entre Jason et Lucia bien plus fragile, et ça agace les joueurs",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5uWU0ycDNKRkxsODJqYzVBYTJUWTVwZDA3aXh6QTdEMUZHSE56b2paYVVpYy1pWVJ6R1p0MXo0d29NejRTa2RCVWdaeXZMdXJYbWpYOElKTC1GR2ZaMVU5cVEtX3VJRUZqZFp2MXZkaUdPYmc?oc=5",
@@ -441,7 +437,7 @@
    "d": "2026-12-25T09:03:00+00:00",
    "lang": "en",
    "t": "CyberLeek Price Today, Historical Data & Market Cap",
-   "erreur": "HTTP Error 429: Too Many Requests",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -571,6 +567,15 @@
    "cyberleek": true
   },
   {
+   "gn": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNV3JxckhVcHJUSW5nSGotOXdHWWpKTlhUVDNzeUh0cURnRGhBMFhtV2pIZm1qZl9PVjFPUnQ0U2VPaU51Ql9JMlhkaDAtMXJMOHdhUjdEUV9BeEhiZTFMT3BVLXhUZjdjRmlqakhlMDVRMUpqTDlnbWdCWTBCLU02OFc1S0RKQURyQWgwSnVSRV9TblBjTzNBM2Q0U0FpUk9lRTFScF9IX0UwZkpJd1lpX2VNQ09ZQTRIMG9vVHZiME5iSC1MZGpNa3pMSGk?oc=5",
+   "s": "Notebookcheck",
+   "d": "2026-12-20T08:00:00+00:00",
+   "lang": "en",
+   "t": "GTA 6 Online leak includes PS5 Xbox crossplay, gambling, and subscription on release date",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
    "gn": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWWVkYXJoYW9NTEVCM1U3WlhWVnNyVEhZUVJybnJiekZ0STVMMnR1NlB3aXNKRGJOR3o3SUF2RmJYVG80UHZQUGhOcjNORXFZdzkwSzJtOUZPOTBlMUJhWjU0NXdFNXZrZWVQLWVDaF9WREtVdEtjNU0wNlNKMkhDYTFiRWJxcV9lX3c?oc=5",
    "s": "Brief IA",
    "d": "2026-12-19T10:07:11+00:00",
@@ -611,29 +616,20 @@
    "cyberleek": true
   },
   {
+   "gn": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYXJhY2ZvZ0g3YkUwMFpkYkxaaFBvZThrc1VOczJ5ZU00LWJqUmpiWmdpeXRyTlpkOEx4M213aFRVZENFT2RUUUx2azB5SlIyXzU0ekQ4aTM5a0trRkJuUEhuV1R4dHhJWlF2R3N4LVN2a0l4bU9nX2pzSDVsS21fY29YcE5kdDVuRFRZVkgtaWtKSFBMR1F5azlR?oc=5",
+   "s": "Notebookcheck",
+   "d": "2026-12-13T08:00:00+00:00",
+   "lang": "en",
+   "t": "Fans finish GTA 6 on PC using a leaked Xbox build",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
    "gn": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZXlXcG5UNDdTcVVGd1NpSGNYTm51ajg4b2J6U1otUXV5dHhZYVZ5bGVMM1l2YzRlelNGODU1RGQ5UkF6WEp3U2RPV0pQdHZxODBJSmpjVEh1VzFqNEpEXzY1SzcxVkxzNW5NNGY4d2l3NndpTlB2THNma096cjFHQ3VWVzVOek5wZ2haVU8tZnk2Zw?oc=5",
    "s": "shattered.io",
    "d": "2026-12-12T08:00:00+00:00",
    "lang": "en",
    "t": "GTA 6 Leak Recap: 90 Videos, 1 Statement",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUEg2SXV3TnA0cnZIcHk1cUZWS1lZclJHYVFpVVh2cmhEb282bnFNVlRVT1hxc2Fqck1ZbjkyaHRRT0lQaDB0VkMyejJabkdOMnItdVhpRjg3LTFOYnhRV2F1eEU2R2prdFA5TEVhN1EzVnFTVVpCZGR0Z2VFejY3ZFVyZ2NJOEVwMUFIbEVoemhVRGl6dmJ1V0VBV2hoRlZLMUE?oc=5",
-   "s": "pandasecurity.com",
-   "d": "2026-12-11T08:00:00+00:00",
-   "lang": "en",
-   "t": "British hackers face prison for GTA 6 data breach and crypto thefts",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNWm5DWEdmdTZZbzlxREJ3bmd6VkV2YXVaeWJRRlVNQ2ZselRXampPaXBDOXVJdEJTenhxLXdGS3R2ejJmTXdNSkZHS1FqcHVkYjFwbTBlNUswYXNRQ2ozZzRPUmZSSEFXSTJFSndhbzVjbXEwNklUVFRIazdoZzh3Y2psWko5eVFIQXhuZF9Kc3VqbkptWDNETTR3eG05Z0JCbmFKX1VBQ05oR09nTnVkcU96WFFHUEthdTdtaDNfVUNOUzJFQ1VpNnhwdTdkQTBjVW9ZZXRCMVhCcGVqSTFFc1ljMkhSckkybmtfaC1BN2F2ZWNxbnNtdHlIaTJZamFTMG84X1d3QQ?oc=5",
-   "s": "TechRadar",
-   "d": "2026-12-11T08:00:00+00:00",
-   "lang": "en",
-   "t": "GTA 6 Online rumor suggests it won't arrive for 6 months or more — here's why I think that's right, and why there's a better chance of single-player expansions coming first",
    "erreur": "429 : passage suivant",
    "cyberleek": true
   },
@@ -674,7 +670,7 @@
    "d": "2026-11-25T08:00:00+00:00",
    "lang": "fr",
    "t": "GTA 6 sur PC : la version pirate baisse les voiles",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
