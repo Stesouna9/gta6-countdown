@@ -1,6 +1,14 @@
 {
- "maj": "2026-12-30T02:36:53+00:00",
+ "maj": "2026-12-30T02:57:07+00:00",
  "articles": [
+  {
+   "gn": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52b3lNRkpYMmVoZUIxd095dmRyWUk5c3ZWNjBFclRpc1J4R2tXa2ZubVdiMWxESnVBVVZLLTBqSy0xNW4tVGVzMHlQb0JqUzlPZlhpQlFvZ2dVNnp3a2hHMU1jeXBPV3NpMEZCblpEN2U2cEl0?oc=5",
+   "s": "GTA BOOM",
+   "d": "2026-12-30T02:50:10+00:00",
+   "lang": "en",
+   "t": "GTA 6’s Silver Dogfight FCR Is in Garage 2 at the VCIA Flight School",
+   "erreur": "429 : passage suivant"
+  },
   {
    "gn": "https://news.google.com/rss/articles/CBMid0FVX3lxTE80TG1zZ1I0cExwM3lMdjlubGhxZlQ3QmFIQnFOQ0ZHanNDUHUweUpZT1ZrRW9OaEZLTldCQ250MmZxX1A0QUs3VkhxcHczNzcxeWI0eFFleXNPTmJfVkVRaG1mWkNIa1V1TjY2TjhubmVYQnhBWkE4?oc=5",
    "s": "ScreenRant",
@@ -79,7 +87,7 @@
    "d": "2026-12-29T23:00:42+00:00",
    "lang": "en",
    "t": "The 15 Best Gaming Surprises In 2026",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMickFVX3lxTFBEZkw5V3dtbFg5RWNmOVNWaXRzWHJSMWduWjRXMl9aTjNqMmd2MWRrUmtaN2JRRTBseVlUUnZSSDBDSFBnZlpXUzBleFJ6bU00ZHNaMkZvLVBCNzBlbC1nXzA3OFVlWjBtcFljOTV1ZnR6QQ?oc=5",
@@ -123,7 +131,7 @@
    "d": "2026-12-29T22:00:32+00:00",
    "lang": "en",
    "t": "YouTuber Any Austin Responds To Criticism For Vibe-Coding App Used In GTA 6 Video",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUjVWMHp0ZnFraHVWWlRIMksxNFZ2Zl9sUFVJM3AxQVhEOHpiNjRkcXBkdEdMb0hma2g5SHBkS0hrNm9HVHlfUUplcl9ZV3JlOVo0NjEwd2RTd0NMSDB5eUV6Z2tFYmhfejFMRUlWdVdaS0pVOW5vOHNRSnVmcm5JbUt3WHZUQUw5eWNiWXp6MDE2Q21WamRfUDBjcXlQOXlfeWhtMUx6dThoQQ?oc=5",
@@ -143,7 +151,7 @@
    "d": "2026-12-29T20:57:15+00:00",
    "lang": "en",
    "t": "GTA 6: How to Get John Wick Car & Outfit",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNUndPaUQ1RXZ2ZWU2Snc5dVVLZ1NObm45aldNbHNraHhFd2Z3Zi1zQkJfMFRGS2NZODktY0ZnVXV5MzZyRWExY2FZa2hQZkdueW0tbkFvM3llbHJtQXZiMkNJSXJMY3RKNjJ2WUNJQnNobHNCS1J3ZEFGamgzQ3k2T3RxU3BsM2tNMTVoYjltdEJPTFBvM3M5Yk1qQ3RMZGhTMEVVNVFaOGZvejVVNlAwank0X24wYXdTSXZRYzNsOGlrQ2hPQnNKS29sRDFCQWlIWDJ3Y3dRYVpWUlRxSlViV3F2VkEwMG5pXzZYWHlPU1RNN1V5U0FHUDNKdDZRWHpScFpPQUY4ajBpcEoxTlZTcHJLdGdpbVA3X3ZHcmYzU2pmd1pkeFNLazd0UU1UcnQtOEsyd1hmbXJMY1kwbHVnSzJyMA?oc=5",
@@ -151,7 +159,7 @@
    "d": "2026-12-29T20:57:03+00:00",
    "lang": "fr",
    "t": "Enfin moins chère depuis la sortie de GTA 6, la PS5 Pro 2 TO se vend par tonnes sur Amazon ce mercredi 30 décembre avant le Nouvel An",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "HTTP Error 429: Too Many Requests"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWGhZUVpnbzk5NzVBRU9EVl9aUDNWRmsyLUk5M2RXU3N4ZDJyMHZVQWI5YVhsai04dUhfQWtmbnRhcFNJSXZ2ZGh6YmJQUjFELTV4TjBNZVRKc0tOb0ZxbUNGWXNCLTZRMXZELWtjMWtFWWJRd3FvX2lHMThJUzI4U3VITXFTWFZqLUNN?oc=5",
@@ -211,18 +219,6 @@
    "pub": ""
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAxM3VIWWNNcEw1UnN2Yk5OWUtxOTV2dGtqbmRZLVFtUEJzd0k0VVhTVG9xRmlwaDlTYUN5SFhCQUtPWmg2cnRLdEVNTldBNEZ4Q3pzNFJUb1hESE80YkRhTk81TlFveW5ZQ2ZhZ0kzdkM4UURTci12V1VB?oc=5",
-   "s": "ComicBook.com",
-   "d": "2026-12-29T20:00:00+00:00",
-   "lang": "en",
-   "t": "5 GTA 6 Features Rockstar Still Needs to Fix After the Game's Latest Update",
-   "u": "https://comicbook.com/gaming/list/gta-6-update-features-need-improved/",
-   "img": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/GTA-6-Jason-and-Lucia-with-fashionable-clothing.jpg?resize=2000,1125",
-   "chapeau": "A list of common problems in Grand Theft Auto 6 that fans want to see fixed in future updates for the game.",
-   "txt": "Grand Theft Auto 6 has just been recently updated with patch 1.003.001, a stability-focused patch that helped with overall game performance. Still, the highly played game is far from perfect, with numerous glitches still present alongside some bugs and general design flaws that players have been complaining about since its launch in November. It seems that Rockstar is dedicated to ironing out the GTA 6 experience over time, but these highly criticized problems still exist in the game after the recent patch and should probably be the studio’s next focus when it comes to fixes.\nOne of the biggest complaints from the community remains NPC driving behavior. Nothing is worse than getting one of the best cars in the game absolutely demolished by an idiot NPC driver. Even iff you tend to follow traffic rules, chances are it’s going to happen to you, as players report NPCs constantly trying to move around stationary player vehicles even at red lights. Stupid drivers exist in the real world, but not nearly at the rate they appear in GTA 6 .\nOne Reddit post highlights this problem perfectly , with the poster stating, “Almost every single time you try to follow traffic laws around a stop sign, red light, railway crossing or tollbooth, you get NPC cars trying to cut through, scratching up your entire vehicle.”\nThis problem feels especially frustrating since it feels like something Rockstar ignored because they expect you to be driving recklessly. While this is definitely part of the fun of GTA 6 , there are also plenty of areas where the game sort of discourages you from doing so, unless you want to scratch up your ride. Regardless, this is a problem you’ll still be faced with thanks to Leonida’s terrible drivers.\nJason and Lucia’s relationship is one of the most interesting parts of GTA 6 ‘s story. Players are fascinated by the way their dialogue and interactions change based on how you treat your in-game partner while playing their other half, and many feel inspired by their on-screen romance and tend to want to keep the meter maxed out. However, even if you do everything right, the fast decay rate of the relationship meter can lead to you spending an unreasonable amount of time chasing Jason or Lucia’s approval, or feeling as if the extravagant lengths you went to please your partner-in-life-and-crime weren’t worth the effort.\nEven worse, it can make the couple feel unhealthily co-dependent. Beyond the intentional amount Rockstar wants to communicate in the story. As one Redditor pointed out : “I love Jason & Lucia together, but sometimes I want a day for them to just do their own thing out in the world. I will lose at least one level after just 24 in-game hours of them being apart. Sometimes it feels like it happens even faster than that.”\nOne of GTA 6 ‘s most hated features is also one of its most basic , with players lamenting every time they’re forced to withdraw or deposit money into one of the game’s many ATM machines. What should be one of the most simple interactions in the game is made tedious by long, scrolling screens that have players navigate through specific amounts of money, a problem that likely has never existed in any real ATM ever.\nThe worst part about this issue is that it could easily be solved by allowing players to simply input a custom amount of money by prompting the game to open the console’s keyboard app. If this breaks immersion for Rockstar too much, they could also simply include an interactable keyboard element in the ATM itself, something every ATM in the United States already has.\nIn previous GTA games, you could be as much of a victim of a crime as you could be the perpetrator. In GTA 4 ‘s Liberty City, if you get attacked on the street, the police will actually arrest the NPC responsible. In GTA 5 , this dynamic arrest system was swapped out for a more lethal “shoot first” response from officers, but it still led to some justice being done on the player’s behalf. In GTA 6 , though, this feature is missing, with players getting a wanted level even if the NPCs perpetrated the crime.\nOne Reddit post highlights this problem as “such an odd step back from GTA V ,” going on to say “I genuinely don’t understand why they’ve chosen to make it (seemingly) impossible for NPCs to get a wanted level outside of scripted events.”\nTry as you might, you can’t sleep without returning to Jason and Lucia’s safehouse, designated by which chapter of the game you’re currently in. This can become a particularly fru",
-   "pub": "2026-12-29T20:00:00+00:00"
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ3dxY2otaTRQSGNXSDdMRm5XdWJ5TWo5ZEpFZTVBd212dE5DQ1IzNUdMcm54aXEtSjQyTjA0UFBJZXVVczlGMU9GWjNZejNkeGxWVVBQVFYtUkQwWm16UWJaNGN4WFJPVVpHaEhrVFBaU1hGVnQ4UWJjVi1DNlBGQnFpTDMtWUxqa2h0RXNHX0EzcmdGLXltQ01TYkc?oc=5",
    "s": "www.fpsnews.net",
    "d": "2026-12-29T19:14:47+00:00",
@@ -240,7 +236,7 @@
    "d": "2026-12-29T19:04:29+00:00",
    "lang": "fr",
    "t": "Les ventes de GTA 6 ont dépassé les 65 millions d'exemplaires",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORDFidVV6NkVrRzNfaHBIdWN5X0ZlZUpWRjZEaElGcUZOZk9rYXhWR0N6dDk0bHl4UzJhQmIxTjVoODJRUGdLbDVGeWVQbGx4QmNFV282Mks1TENBNWVwUDhZYmIxVUQwV0JDMU5iQWx0N1U5V2tReFgzM0FMcFNVcllOTm1PamliOWc3ZDJSdk1rNjBULUg5TUpsVE9rbm9H?oc=5",
@@ -260,7 +256,7 @@
    "d": "2026-12-29T17:45:10+00:00",
    "lang": "fr",
    "t": "GTA 6 : en 6 ans, cet acteur n'a pris qu'un seul selfie… Rockstar l'a forcé à le supprimer en 5 minutes",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNYXQyUVVmZkc3aktoT2FOY1JHU2NzdlB2aDFtV3dBb1pGVk9nN2l4MnJEbEQybGRZWVZ4NGNCQ0t6TFZ3SVU0RHpOcmpvcVpTc1EtOHkxczRaLTdrUzJwYS1ubm9YQTFhQTVLOTNWQUpfSW1pNk1heXU0ZVB3YzVmNGVQOHNMZXl6LVFsSVZhbUdyQjNFNzZNaDhVQ2tSai1RWS1zZkF2V1VqbnlRT3lKVFdFeGg2T2wxcjZaRk90ZnZhSGw1Mk9GQms5VTV0OFFxT2dvZTZOX1I2ZXh2WURRVUh3NlpUakkwdUtPMTR3?oc=5",
@@ -268,20 +264,7 @@
    "d": "2026-12-29T17:30:56+00:00",
    "lang": "fr",
    "t": "GTA 6 : la nouvelle mise à jour fuite et s’attaque enfin à l’une des fonctionnalités les plus détestées",
-   "u": "https://www.lacremedugaming.fr/jeux/gta/gta-6/gta-6-la-nouvelle-mise-a-jour-fuite-et-sattaque-enfin-a-lune-des-fonctionnalites-les-plus-detestees-239907.html",
-   "img": "https://sf.lacremedugaming.fr/wp-content/uploads/creme-gaming/2026/12/gta-6-la-nouvelle-mise-a-jour-fuite-et-sattaque-enfin-a-lune-des-fonctionnalites-les-plus-detestees-1200x660.jpg",
-   "chapeau": "Depuis novembre 2026, le vignettage agressif de GTA 6 gâche les panoramas de Leonida sur PS5 et Xbox. Une option cachée, repérée dans le dernier patch, pourrait enfin tout changer.",
-   "txt": "Depuis novembre 2026, le vignettage agressif de GTA 6 gâche les panoramas de Leonida sur PS5 et Xbox. Une option cachée, repérée dans le dernier patch, pourrait enfin tout changer.\nDepuis la sortie de Grand Theft Auto VI en novembre 2026, une plainte revient en boucle chez les joueurs PS5 et Xbox Series X|S : ce fichu filtre de vignettage qui assombrit le haut et les bords de l’écran. Dans Leonida et Vice City , en plein soleil, certains parlent d’un voile gris qui gâche les couleurs et fatigue les yeux.\nBonne nouvelle, une fuite pointe une issue concrète. Le dataminer Tex2 a repéré dans les fichiers du patch 1.003.001 (8 décembre 2026) une option graphique cachée baptisée « Reduce Vignetting » , déjà intégrée au code. Dans la foulée, le designer UI Nima ( @nima02l ) a montré la fonction en action, laissant espérer que la prochaine mise à jour de GTA 6 s’attaque enfin à l’une des fonctionnalités les plus détestées du jeu.\nLe vignettage, ce sont ces bords d’écran plus sombres censés donner un rendu plus “ciné”. Avant le lancement, Michael Kane , vice‑président “Dynamic Art” chez Rockstar Games , avait présenté l’effet comme un choix artistique, en admettant qu’un bug le rendait parfois « plus forte que prévu » dans certaines scènes. Les théories des joueurs sur un lien avec la fatigue du personnage ou les lunettes de soleil ont été vite démenties : il s’agit avant tout d’un filtre esthétique.\nDans un post du 26 décembre, Tex2 révèle l’existence d’une option cachée « Reduce Vignetting » dans la base de données du jeu. Sa description officielle précise qu’elle « softens camera vignetting effects applied to the screen ». Autrement dit, le réglage adoucit l’effet au lieu de le supprimer totalement. L’option est déjà présente dans le build actuel sur PlayStation 5 (PS5) et Xbox Series X|S , mais masquée dans les menus. Les flags internes montrent que Rockstar Games peut l’activer côté serveur, sans forcer un nouveau téléchargement.\nLa vidéo leakée par @nima02l montre clairement l’impact de la future option. À pied dans les rues de Vice City, le vignettage devient presque invisible : les bords se clarifient et le ciel de Leonida retrouve sa luminosité naturelle. En voiture ou en hélico, un léger assombrissement subsiste, mais l’effet est bien plus discret qu’actuellement.\nNima explique sur X : « [Rockstar] wanted to make the game feel as cinematic as possible but later decided to add it due to complaints. » Un joueur lui répond : « Looks good, still annoying the option wasn’t there on release. » Le message est clair : le studio n’avait pas prévu de laisser le choix, la communauté a forcé la main. Pour les possesseurs d’OLED et les longues sessions nocturnes, cette atténuation promet déjà un gros gain de confort visuel.\nPour l’instant, Rockstar Games reste silencieux. Aucune note de patch ne mentionne « Reduce Vignetting » et la fenêtre évoquée par la presse, autour de janvier 2027, reste spéculative. Techniquement, puisqu’il s’agit d’un paramètre activable côté serveur, le studio peut le déployer du jour au lendemain en faisant simplement apparaître le réglage dans le menu Graphismes .\nEn attendant, impossible de désactiver totalement le filtre sur console, mais quelques réglages peuvent le rendre moins agressif :\nCes astuces ne remplacent pas la future option, mais elles aident déjà à calmer le gta 6 filtre vignette . Que GTA 6 accueille enfin « Reduce Vignetting » montre surtout que Rockstar Games commence à écouter sérieusement les critiques sur le confort visuel. Reste à voir si d’autres filtres discutés par la communauté suivront le même chemin dans les prochaines mises à jour.",
-   "pub": "2026-12-29T17:30:56+00:00"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNYXQyUVVmZkc3aktoT2FOY1JHU2NzdlB2aDFtV3dBb1pGVk9nN2l4MnJEbEQybGRZWVZ4NGNCQ0t6TFZ3SVU0RHpOcmpvcVpTc1EtOHkxczRaLTdrUzJwYS1ubm9YQTFhQTVLOTNWQUpfSW1pNk1heXU0ZVB3YzVmNGVQOHNMZXl6LVFsSVZhbUdyQjNFNzZNaDhVQ2tSai1RWS1zZkF2V1VqbnlRT3lKVFdFeGg2T2wxcjZaRk90ZnZhSGw1Mk9GQms5VTV0OFFxT2dvZTZOX1I2ZXh2WURRVUh3NlpUakkwdUtPMTR3?oc=5",
-   "s": "La Crème Du Gaming",
-   "d": "2026-12-29T17:30:56+00:00",
-   "lang": "fr",
-   "t": "GTA 6 : la nouvelle mise à jour fuite et s’attaque enfin à l’une des fonctionnalités les plus détestées",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNDctREpERDFLdDN4ZmNiSDBhV05fdHQ2WGNKc2tHQ09EYnhWVDdBZHoxUEo0U0RWVXNPUDJrVUNlSllZa0RGaEl3Q29EUXpBWHAtcE9BM3NiVWh0cTZYVmVhejVLSkF3QzNMcFFHSXNyd0xYMUtBTDlqUDkzcUhXWEdxUkdIQVE?oc=5",
@@ -310,7 +293,7 @@
    "d": "2026-12-29T16:32:06+00:00",
    "lang": "fr",
    "t": "GTA 6, des urgentistes demandent à Rockstar de retirer la violence à l'hôpital",
-   "erreur": "HTTP Error 520: <none>"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQLTNETy1NVzJTOWRvOFBmQnFQTWcwWUNSVWRRdkhJYlpGUUQzS0hObFNCa09TN3VLdWhpdWVGeFE3dGpsV0h4ak0zallXWVJtM29ZZU92TkJRWVRFX2xmaFl0RmZ0RDg5bnBrWkZmdU1zSERtNkxYajFOQ0RoZGx4T0VXdERPUFF3a194MWR1bEhrTHlaN2JnQ1lJaXpCWFVLVUNMVnM4c2ktREdTRHl3cFg4UEVmVk5rc1haM3NsQXBVNHdFQS1iSGNlNGVVVTRwT0E?oc=5",
@@ -318,7 +301,7 @@
    "d": "2026-12-29T16:30:09+00:00",
    "lang": "fr",
    "t": "Fresques 1010 GTA 6 : Où les trouver pour obtenir la Cheetah et le garage gratuit du chapitre 3",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOZHpjSmR1VHRFTzlsZk9oY0xLZEx1WmhOMnZ6bGhYdDctaVVreHZOS3E3UjlPZDlHU2pHUDhjMDlfZElqazU2dGxZY1BoQU5nbnFOZGRRbWwtTDg2b24xTVJEZGpUdmtMR0haY0xsUDR1bHR3RzdYRnZtTWQwWUw1cUQyOGhNSTlFZm8zSm1DdkNJLU4tbF9fcEN6ZVMtaWZic1MzWEptNXVuTWx1WGY3eERJSmZlT1VNWDJ4X3RsMnVxVERDcTRveWZfYi1UeW9uWGxrVzZxWXM1RDlYbklsbnFpVTgyUTFhdG1CQVUzOExQb01xeVN5dlg4bHA2ZG5CWHF0Q21oTTRDWnRFSGIxVG5UWlFYQjZ1dEd1bFFxOTFxMm9oWDlF0gGsAkFVX3lxTFBxTS1lejRIejlVUzhmU0sxaXFzaHN1X0JTUGMyc3ZyZUlZNnFIZGMyQzEtdzVkTWQzSFBiemxyWFNJcXB3WWhTZG9DUmVFaWZDcnpzQVRpLWpYNV9ZRWZleWZ0OU1VdENpZy1aN2xZRmktcnhtZ3c3Zk5VU1BBQTBPMEgzWWdiZmc0NzJfU1JKTmVDNVJRM2g0X2VIVXJuU3liRWhUdXVjaElEY2RtMlI2ZFhuTktHOUR2Qm40TlhhZ3FaNmxtb1RiUjE0dkxrUzhaeS1FYUlwNTBvdGZvOTlGdkd2RG5nanRnNFhTdWdMSWxybDU5VTJCQXdMLWFDTXQ3M1Z6NC15dFhMNThVaWx0dC1CUm9RY25vam5lYV9Nb2s4bDc5MTNjZTFYVw?oc=5",
@@ -368,7 +351,7 @@
    "d": "2026-12-29T14:51:00+00:00",
    "lang": "fr",
    "t": "De la franchise Pay 'n' Spray aux ateliers spécialisés, la riche offre de garages du jeu GTA VI",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9oMDRQcDVGcHU2ejNPVlZURVZkR0NlaVpMdE5LYjJ3Vmw3emxEYzRRV2NNVHJfSE9FcTAyRWFZZmpmZ0lPeDgybUdkY0VHMERrR3lGeDBEZXBQaWhwUmJJQlRab0F4RzcwVVdaMENYZUI1WG44Wlc4OVNhaWU?oc=5",
@@ -403,7 +386,16 @@
    "d": "2026-12-27T15:36:54+00:00",
    "lang": "en",
    "t": "CyberLeek Price: CYBERLEEK/USD Live Price Chart, Market Cap & News Today",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1CcTZSWERJX3FiWkdrbjRadGFISnY0RE1QNlc3aWRwMlp2a3VKVC04bWxoRi0xOFNWOXpDc2NHUVhKc0dJZTJMdmpCN3pqNkd5NE1mMUw1Zw?oc=5",
+   "s": "Coingecko",
+   "d": "2026-12-27T13:49:53+00:00",
+   "lang": "fr",
+   "t": "Cours CyberLeek (CYBERLEEK/USD): Graphique & Actualités",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -421,7 +413,7 @@
    "d": "2026-12-25T09:03:00+00:00",
    "lang": "en",
    "t": "CyberLeek Price Today, Historical Data & Market Cap",
-   "erreur": "HTTP Error 429: Too Many Requests",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -663,7 +655,7 @@
    "d": "2026-11-25T08:00:00+00:00",
    "lang": "fr",
    "t": "GTA 6 sur PC : la version pirate baisse les voiles",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
