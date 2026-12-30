@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30T17:35:43+00:00",
+ "maj": "2026-12-30T17:55:59+00:00",
  "articles": [
   {
    "gn": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNHFLbkRrMWtzMmxoODlwZG0tYm4xbHVqM3AzdzNUNlV2aklCbUZKelJQemhKemV2REdrVE1KWWtqUW8yZ1FYbzZMZjd4dFRYZzFzQW1FcHBMSWtlZ24yb3NfUk45b3p1b3JHY180eVR4U3hoZGpCWjB1N0xseFBELXhhRE00UjM4ZFdBazNGV1dnSXE4Zk9heUJxVzVLdHBhMWl3ZjBn?oc=5",
@@ -7,7 +7,7 @@
    "d": "2026-12-30T17:20:03+00:00",
    "lang": "en",
    "t": "GTA 6 Secretly Tweaked Its Relationship System, Making It More Complicated",
-   "erreur": "<urlopen error [SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1129)>"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQ1pyQW5aMC1KQ1V5cldZNGREMU5JWUhOMVdURzdtakpDZ2hiWDk5TWxnWlNDamMzRXhmdEY3c0w5cjFHcEdVMzdVd0x6WXVNQ0ZBelZ6Yk90S0txVGk3N1JDZDQtTkpObjBVc0dELW1SZFlVMGF0S1BtUVQxREs5NVZwUjl3LThDMFM2UGMxMEc5N21tV2xUTmxfRXg4TzVIb0N6UFlWdTFnMldmNDJEMTRUVHk5SlZiM1hIc2phd2Y?oc=5",
@@ -39,7 +39,7 @@
    "d": "2026-12-30T17:03:40+00:00",
    "lang": "fr",
    "t": "GTA 6 : où trouver les 36 cartes The Legend Of Ratface ?",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "HTTP Error 429: Too Many Requests"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE05aHFPUUVUQzRDajhCcGdUNHVNRzBmUm1nb3JTbWFTSE5vU0NfQVFNZzJUQ004MFBVaHZ0ZjZJbWJBNDg2b2lheWRMcHNpUFdqcGNsbFNVS3pXa29jZDhQZQ?oc=5",
@@ -66,6 +66,22 @@
    "pub": "2026-12-30T18:00:00+01:00"
   },
   {
+   "gn": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcjZ2eGV0TGNDbTdmS28tUS02RlBfaFo4QlBkS042N2ZyTWhOQ1MwVFRZdTRvUXZCTkNWY0ZWR1lxbXJ4anBjb0FMNFVKUjZOUXFkUEhMVlpBMkVfUGEyNEp6OHFXb3lSajI1NjVSZUtkOXNkX2JsbC01NG9TVXZnY05UTWZSUQ?oc=5",
+   "s": "Yahoo Tech",
+   "d": "2026-12-30T17:00:00+00:00",
+   "lang": "en",
+   "t": "GTA 6 Gets the Pregnancy Test Treatment in This Bizarre Gaming Experiment",
+   "erreur": "429 : passage suivant"
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMDE0anNReEpwMFFVa0lKcnFqdGt5clNEZ1VmTXRLMkxpN3ZhdGtrekVGR2lTRkUzSkFZNi1SUGxFWkJBMVFOOEJzRl9DZjJLZ3c1eTdaNHhOdlN0Nzk3RUV2SzVzdnhhb01JRG1tSWlOV2RiTWxqSk5LLWZDeXhjWU10RVh4SV80eDMtaW92Ukpwb1lLUkQ4?oc=5",
+   "s": "EGW.News",
+   "d": "2026-12-30T16:56:41+00:00",
+   "lang": "fr",
+   "t": "GTA 6 est déjà devenu le troisième jeu de tous les temps en termes de prix «Jeu de l'année»",
+   "erreur": "429 : passage suivant"
+  },
+  {
    "gn": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTV9Cc3FDYTMwLW1fNEQ1WHpHN1pEUUphVjNGcDJfaXdBNGpQaHg1SkdIcjE5R0Y3bFdJakM0ZHBUQ0ZhcTBZY0w5ZlgzSWpleFg1VUJOeVdad29ib0xsd1JoWE9YM1hHM2pUUXNUNzhraUdKUm1OTWRVNXVKeElzTkxmWktrNmM?oc=5",
    "s": "IGN",
    "d": "2026-12-30T16:52:22+00:00",
@@ -83,7 +99,7 @@
    "d": "2026-12-30T16:51:02+00:00",
    "lang": "en",
    "t": "GTA 6 Money Glitch Is Back, And It Runs On Hot Dogs And Boats",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBOTjFlaEtBTFQyMG1fbVJrZ2psUndqSjkxUnRrWkNvODl2TUhwUWRIeGpLeXBJZndaNTNxTTA3N3ZEUkJZN3Z3VjI1My1VMEZ4MWpuTzFZNUFNckd2UkFScWI1dklObndQZXI3OGxXQVdCTGR6V2pz?oc=5",
@@ -139,7 +155,7 @@
    "d": "2026-12-30T16:41:44+00:00",
    "lang": "fr",
    "t": "Chronique Hall of Game : Non merci pas de GTA 6 j'ai un JEU NES à faire en 2026",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeV9mbjVQTEVoR1B3bVFFM2V3d1dLd3JCNWJMMzM3TTFoeS1yckk5MW1OSFp5ZXZNTlpqb3hPUTNIeXBWUWNlM0gwS1JubU12cUNVRWdNekpFRVFzeUR0MGhXa3BBVk9Ub2tYbnVmYVNZNC1VT25xM3lfX2N3RnAzSFNzWkhwMDdaY21EQnloQ2xkTldHcmZZUVJISloxMnowc0Q5TEpzelljSzUxVHk0VEttWlZWSXViMGQtWWVRNkZabnVsWWJyaE90Q2t6SExQMVVXREM2VWRweXJE?oc=5",
@@ -159,7 +175,7 @@
    "d": "2026-12-30T16:37:58+00:00",
    "lang": "fr",
    "t": "Chronique Edito : GTA 6 qui reconstruit un village entier... Le pompier est émouvant",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNejRkNmJ4NE9NU2hLQkkxazJCUzY1eFdwQmdaZGtKcEpTM0pKdFVpY1Z2cnNzN3VTRkhQTE1jaktXR09ZMGtQWjYyRy1EbEdPT0ExdDZLZkt4V0xseUhtbDZlT3RUXzVGQ0J1YXFJRnU0UkJQWjYyY1FfZ2Y4V2JsSDZmYnBmSkZMak1PZnVWeEVUZlVESFh5bkZkSWs1bUp3eThmcEhzcnA?oc=5",
@@ -191,7 +207,7 @@
    "d": "2026-12-30T16:36:00+00:00",
    "lang": "fr",
    "t": "Les 10 meilleurs jeux de cette année ne sont pas du tout ceux auxquels vous pensez",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSVJ2c0JFMlJCU29qTHVTT2Z3T2Q1WGI1SlNJMWdrVDgtNVZ6S0pZdHJFLTN5T1I4STdlOU5XR0dfeUU0SUp6djRwUzhsOEZ4SnExUGE0bEZfWERlOU1Td1Nkem8zUDNWS2xndkp0b3BLd3ZKNTA5Xzkwei1EZE0yWTl6Sk9PdkhlSXdJOUtRX1BxUnV6eHV3dlBxWmlKOVNpMW5QdnpNY0FBQmhaQ2VULV9n?oc=5",
@@ -199,19 +215,15 @@
    "d": "2026-12-30T16:31:31+00:00",
    "lang": "fr",
    "t": "Chronique Journal GTA : Le online de GTA 6 va vous demander de faire des efforts",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNGdMcTZucXlzTXVzZ3ltOFI4ZVNWZkNiNGdFazRwVWhTRHlqcGdUb3ctWHBfZmNQVlBoc3RVek5PcDlqTEJQcldOUHhaT25YemRRVTk3bUJwaVowcG5vdDVjbnhqdGJFeHNlTFBxYWtEd1NEaGRpVzhlcTZRc19WVm5VZ2pONmU0SFRudy1JOHdVSmlGUVZnaHFEYk1TZlVoeEQ2RGZ2aw?oc=5",
-   "s": "The Independent",
-   "d": "2026-12-30T16:26:00+00:00",
+   "gn": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQN0JqSENadDlNQVN2akxjTERORnFvN0NtUEdnNzROb3JIUjBVTjR2U1AxY0tHLVpqT3hVVmYweXJZZ0swazVtNFlWVWY4cWVidjI3dkNpaDBSVTFWX1FxQ0Y4WlJYTmtfNmQzODByQXNMM3p4RkhncHJTdlhnWUZSdzdEZ2FQUmRZOXdCOVBFSExDdWM3a2JndnB2cW80MUZyS2M0?oc=5",
+   "s": "Newswav",
+   "d": "2026-12-30T16:26:58+00:00",
    "lang": "en",
    "t": "Secret GTA 6 relationship system change discovered in update",
-   "u": "https://www.independent.co.uk/bulletin/lifestyle/gta-6-update-relationship-system-rockstar-b3110257.html",
-   "img": "https://static.independent.co.uk/2026/11/26/10/35/Jason_and_Lucia_20.jpg?trim=0,90,0,510&width=1200&height=800&crop=1200:800",
-   "chapeau": "",
-   "txt": "Please refresh the page or navigate to another page on the site to be automatically logged in Please refresh your browser to be logged in\nWant to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today.\nPlease refresh the page or navigate to another page on the site to be automatically logged in Please refresh your browser to be logged in",
-   "pub": "2026-12-30T16:26:58.000Z"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOenlCRktHTmR2cDhRdWtheGtXdFRvMUt0V2w4YzJPZTVWb2w4VF95LUN4cVpyRVdfNWdTVktDazhPSmQ1SFAyNVNhUVJTeEs2TzhVXzdXN2UzZzVDZ3k3Zld1NFZOMmNtREFpLWRrT3BTMkQ1Q1h1TzdrUjJtd3VVU0I5b2pOcnNFMlVPNGY2X04zSXVNZ1V2UDRYLXNQbHlxVVdyWF9wNDBRbC1wQmNxTU5hWUxlNS00Z2ttaWNyUEM0U1hNZEVRdTFmQkMxd3B1?oc=5",
@@ -219,7 +231,7 @@
    "d": "2026-12-30T16:25:14+00:00",
    "lang": "fr",
    "t": "Un test d'une semaine sur 10 ports de GTA 6 sur une GeForce RTX 5060 Ti 8 Go a révélé le pire résultat de 2.1 FPS à 1 % de faible qualité.",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBZZC1rbGFQT0hscUR0ZWJJak95NXdCdUxjX2Ytakp2ZU1ja1daR2NQS1NrWFNScFZuYmxaY3dSZ25oNDV3dUFzWG5XUkkwNFkxSEM1UmpGN1lqd0lCTm5NUHY3M2tUbVh3N2xmZm0tSDNyRVNz?oc=5",
@@ -282,36 +294,12 @@
    "pub": "2026-12-30T16:09:20.722+00:00"
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYUlLTXNwRkVSZC04cWNUWTduZ1dwM2tHQnlKazdrOEN6aW1lSWhXcF9lQ25wUUJRMENnbDRRZTJvZ3FkY3l0Y2xJMGx4RDlBVk9INWRkeVRjdXRPTGFTdzVPV3dJUW1qUDhlcFRsaFNNNHI5QUJHQjNydW5ySW1MV1FR?oc=5",
-   "s": "space4games",
-   "d": "2026-12-30T16:08:08+00:00",
-   "lang": "en",
-   "t": "GTA 6 actor sues Rockstar, claiming it used his face for Boobie Ike",
-   "u": "https://space4games.com/en/games-en/gta-6-boobie-ike-actor-rockstar-lawsuit/",
-   "img": "https://space4games.com/wp-content/uploads/Screenshot-GTA_6-2026-11-23-17-05-00-e1798631577477-edited.webp",
-   "chapeau": "George Anthony Richardson says Rockstar used his face for Boobie Ike in GTA 6. The studio’s casting director told him only his voice was in the game.",
-   "txt": "",
-   "pub": "2026-12-30T16:03:25+00:00"
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbkxyTktJRHh4eXNzSFVBRGJYZlYzMmxKbm9JRkNub00zMUFTYTNCVUdvN0tpWFN3TGE3M0paRHVhVFRRdExaSThZTnBwTGZyTDBPZXFXaU5ub2M4dFdOdUdGMW1va2d5VUZoaklSaVU1S0xpUUJvQUxnQW9rcHJpOVFSVDJ5bzIzX2NDZDRwQ2NYakpI?oc=5",
    "s": "Journal du Geek",
    "d": "2026-12-30T16:03:18+00:00",
    "lang": "fr",
    "t": "GTA 6 : où trouver les 36 cartes du club Nine1Nine ?",
-   "erreur": "HTTP Error 403: Forbidden"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVERwRjNxcHRtUG1GbVRmWXk4Wk1WTjlodG4tRnRrQ0FYd2JvckVJNms4TzNtZ0NSbTdwQy0wVk9oc2RxRkgySnhadG9Qc1d0dklGQ2Npc0t0LUZXT0dYVUZVa21ySlFoTlJQWEtva3p2WC1BbXNfdV9nSDl6aERuQ2w3a3pQQnZTM1B0Yy00Z2xwNDcxa09VQzZqWmVqREVSUVVHLTlkaWV3bEpKay1lRm9QQ21yWWc?oc=5",
-   "s": "RTBF",
-   "d": "2026-12-30T16:00:00+00:00",
-   "lang": "fr",
-   "t": "GTA 6 : des médecins interpellent 'Rockstar' sur les violences envers les soignants - RTBF Actus",
-   "u": "https://www.rtbf.be/article/gta-6-des-medecins-interpellent-rockstar-sur-les-violences-envers-les-soignants-11835715",
-   "img": "https://static-content.rtbf.be/article/image/1920x1080/0/8/1/676dbf4c6a846cc7ee1f607ea8ed0a46.jpg",
-   "chapeau": "Les hôpitaux devraient-ils être des zones protégées dans GTA 6 ? C’est ce que réclame le 'Collège américain des...",
-   "txt": "",
-   "pub": ""
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTHllcFZ2eG1nTWlrSUc4N0R3T3JZNF9JQmpXeWZ6YW9hTDlQdmxNZV85bGlMLVIxOVRSOXozcUN5R1M4UzJkOGFqMlFWYkVmaWFyZGRmcmI2b1NFa2lrODJlVUNZdXk0Yjl0SUJZd3VfMkpra2ZtSnlOZG53RFB2R1JiWWdtME8zMm9HUlRsSXBwSkJvaC1iekhiYl91SmtLTTlhNVlfVERRWnlmS2NCTk81emRFdzF1aWZDcWRn?oc=5",
@@ -457,7 +445,7 @@
    "d": "2026-12-25T09:03:00+00:00",
    "lang": "en",
    "t": "CyberLeek Price Today, Historical Data & Market Cap",
-   "erreur": "HTTP Error 429: Too Many Requests",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -533,15 +521,6 @@
    "cyberleek": true
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOXE5RERmdmEyc0ppc3E2cS1kOERCeTZYZ1RjZ1UwaVB0cDFEcVBQMFlINHM0TVJNSWtfMHNzaXp4VWtxTUxsc2RIZlBiX3pWWldOZG5kMjNsN000Q250dFdGZ3ZWVnl4YjlRMHZKMlBpaUdtdDBCQzBUdHZ0Y0Y0QVczNzJtUQ?oc=5",
-   "s": "games.gg",
-   "d": "2026-12-21T13:29:50+00:00",
-   "lang": "fr",
-   "t": "GTA 6 Online : crossplay PS5-Xbox et Gold Bars en fuite",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPM0otcE1GbURwTUdZRVVLbmd6ZzFNSnAtVzUycjkyb3lNMDJBZlYyYzVOc25nb0JCcFRnQUhtR3lpMnF1akNZdnFOTkVrTklVb3Y0ZWVpeDltU2FQNG5mTl9kSXBWYmtVRXFxd25MQzhDWXNNd3RNRHdtRmYyZEdBR25pS193RGdRdVRKMEhvT0dzNTFTRE43czAxU2Z6TXFxV2JkZ0I2eEJCUks3TmhObWtsZnBnQnlwTlJhUkVxd2ZwanNHRFpBNGo4d2xGaTZ0NmVDTXk2YmY?oc=5",
    "s": "La Crème Du Gaming",
    "d": "2026-12-21T08:00:42+00:00",
@@ -556,6 +535,15 @@
    "d": "2026-12-21T08:00:00+00:00",
    "lang": "fr",
    "t": "Un insider démonte un leak sur GTA 6 Online : Rockstar a tout “caché”",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOXE5RERmdmEyc0ppc3E2cS1kOERCeTZYZ1RjZ1UwaVB0cDFEcVBQMFlINHM0TVJNSWtfMHNzaXp4VWtxTUxsc2RIZlBiX3pWWldOZG5kMjNsN000Q250dFdGZ3ZWVnl4YjlRMHZKMlBpaUdtdDBCQzBUdHZ0Y0Y0QVczNzJtUQ?oc=5",
+   "s": "games.gg",
+   "d": "2026-12-21T08:00:00+00:00",
+   "lang": "fr",
+   "t": "GTA 6 Online : crossplay PS5-Xbox et Gold Bars en fuite",
    "erreur": "429 : passage suivant",
    "cyberleek": true
   },
@@ -667,7 +655,7 @@
    "d": "2026-11-25T08:00:00+00:00",
    "lang": "fr",
    "t": "GTA 6 sur PC : la version pirate baisse les voiles",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
