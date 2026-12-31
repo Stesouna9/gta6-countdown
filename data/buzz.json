@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-31T10:12:26+01:00",
+  "updated_at": "2026-12-31T12:12:30+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -11227,6 +11227,11 @@
       "at": "2026-12-31T10:12:26+01:00",
       "label": "Veille GTA 6",
       "summary": "Passage (Haiku, clé API). data/x_alertes.json toujours vide (0 post, maj 2026-12-05) : aucune matière X. data/presse.json (maj 2026-12-31 08:52 UTC) : articles de presse seuls, aucune publication sociale avec url ni vues : rien retenu."
+    },
+    {
+      "at": "2026-12-31T12:12:30+01:00",
+      "label": "Veille GTA 6",
+      "summary": "Passage (Haiku, clé API). data/x_alertes.json toujours vide (0 post, maj 2026-12-05) : aucune matière X. data/presse.json (maj 2026-12-31 10:54 UTC) : articles de presse seuls (Eurogamer, IGN, Brief IA, shattered.io), aucune publication sociale avec url ni vues : rien retenu."
     }
   ],
   "coverage": {
