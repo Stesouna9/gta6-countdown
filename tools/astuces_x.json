@@ -1,28 +1,7 @@
 {
- "regle": "Gabriel 10/11 : une astuce du matin doit donner envie de l'ENREGISTRER (carte de Leonida : 99 491 vues, 292 enregistrements, 391 likes, 22 reposts ; c'est la sauvegarde qui fait pousser par X). Critères : actu fraîche, public large, idée à laquelle personne ne pense, prix concrets vérifiés avec source, « Non sponsorisé », angle français. Pistes : gratuit ou officiel et comment en profiter ; économies sur console, jeu ou SSD ; à préparer avant le 19 (stockage, préchargement, heure exacte).",
- "astuces": [
-  {
-   "id": "ps5-stockage-usb-2-to-103-62",
-   "post": "💾 PS5 pleine ? Gare tes jeux terminés sur un disque USB au lieu de les retélécharger : un Seagate Expansion 2 To est à 103,62 € chez E.Leclerc. Détail des prix en réponse 👇 Non sponsorisé. #GTA6",
-   "reponse": "Repères relevés le 30/12 sur e.leclerc et playstation.com :\n• Seagate Expansion STKM2000400 2 To : 103,62 €\n• USB 5 Gbit/s minimum, de 250 Go à 8 To\n• Un jeu PS5 peut y être stocké, pas lancé : recopie-le sur la console pour jouer\nSource : playstation.com/fr-fr/support/hardware/ps5-extended-storage",
-   "sources": [
-    "https://www.e.leclerc/recherche?q=disque+dur+externe+xbox+series",
-    "https://www.playstation.com/fr-fr/support/hardware/ps5-extended-storage/"
-   ],
-   "image": "2026-12-29-taille-gta6-ps5-xbox-212-go",
-   "releve": "2026-12-30",
-   "valable_jusqu_au": "2027-01-02"
-  },
-  {
-   "id": "xbox-disque-externe-seagate-8-to-leclerc-462-91",
-   "post": "💾 Ta Xbox Series manque de place ? Le disque externe Seagate Game Drive Hub 8 To pour Xbox est à 527,23 € chez E.Leclerc aujourd'hui. Détail des prix en réponse 👇 Non sponsorisé. #GTA6",
-   "reponse": "Repères relevés le 30/12 sur e.leclerc (recherche « disque dur externe xbox series ») :\n• Seagate Game Drive Hub for Xbox, 8 To : 527,23 €\nAvant d'acheter, vérifie sur le support Xbox quels jeux tournent depuis un disque externe.\nSource : e.leclerc/recherche?q=disque+dur+externe+xbox+series",
-   "sources": [
-    "https://www.e.leclerc/recherche?q=disque+dur+externe+xbox+series"
-   ],
-   "image": "2026-12-18-sony-fiabilite-ps5-gta6-consoles-hs",
-   "releve": "2026-12-30",
-   "valable_jusqu_au": "2027-01-02"
-  }
- ]
+  "regle": "Gabriel 10/11 : une astuce du matin doit donner envie de l'ENREGISTRER (carte de Leonida : 99 491 vues, 292 enregistrements, 391 likes, 22 reposts ; c'est la sauvegarde qui fait pousser par X). Critères : actu fraîche, public large, idée à laquelle personne ne pense, prix concrets vérifiés avec source, « Non sponsorisé », angle français. Pistes : gratuit ou officiel et comment en profiter ; économies sur console, jeu ou SSD ; à préparer avant le 19 (stockage, préchargement, heure exacte).",
+  "astuces": [
+    {"id": "ps5-stockage-usb-2-to-103-62", "post": "💾 PS5 pleine ? Gare tes jeux terminés sur un disque USB au lieu de les retélécharger : un Seagate Expansion 2 To est à 103,62 € chez E.Leclerc. Détail des prix en réponse 👇 Non sponsorisé. #GTA6", "reponse": "Repères relevés le 31/12 sur e.leclerc et playstation.com :\n• Seagate Expansion STKM2000400 2 To : 103,62 €\n• USB 5 Gbit/s minimum, de 250 Go à 8 To\n• Un jeu PS5 peut y être stocké, pas lancé : recopie-le sur la console pour jouer\nSource : e.leclerc (recherche disque dur externe) ; playstation.com/fr-fr/support/hardware/ps5-extended-storage", "sources": ["https://www.e.leclerc/recherche?q=disque+dur+externe+xbox+series", "https://www.playstation.com/fr-fr/support/hardware/ps5-extended-storage/"], "image": "2026-12-29-taille-gta6-ps5-xbox-212-go", "releve": "2026-12-31", "valable_jusqu_au": "2027-01-02"},
+    {"id": "xbox-disque-externe-seagate-8-to-leclerc-462-91", "post": "💾 Ta Xbox Series manque de place ? Le disque externe Seagate Game Drive Hub 8 To pour Xbox est à 520,92 € chez E.Leclerc aujourd'hui. Détail des prix en réponse 👇 Non sponsorisé. #GTA6", "reponse": "Repères relevés le 31/12 sur e.leclerc (recherche « disque dur externe xbox series ») :\n• Seagate Game Drive Hub for Xbox, 8 To : 520,92 €\nSource : e.leclerc/recherche?q=disque+dur+externe+xbox+series", "sources": ["https://www.e.leclerc/recherche?q=disque+dur+externe+xbox+series"], "image": "2026-11-04-ssd-ps5-faut-il-pour-gta6-212-go-stockage", "releve": "2026-12-31", "valable_jusqu_au": "2027-01-02"}
+  ]
 }
