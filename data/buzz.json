@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2026-12-31T18:40:45+01:00",
+  "updated_at": "2026-12-31T20:13:00+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -11247,6 +11247,11 @@
       "at": "2026-12-31T18:40:45+01:00",
       "label": "Passage Haiku (clé API) — aucun sujet retenu",
       "summary": "data/x_alertes.json toujours vide (posts: [], maj 2026-12-05T16:02 UTC) : aucune publication X à vérifier. data/presse.json (maj 2026-12-31T17:25 UTC) sans lien vers un post X, Instagram, TikTok ou YouTube : rien à corroborer. Aucun sujet ajouté."
+    },
+    {
+      "at": "2026-12-31T20:13:00+01:00",
+      "label": "Passage Haiku (clé API) — aucun sujet retenu",
+      "summary": "data/x_alertes.json toujours vide (posts: [], maj 2026-12-05T16:02 UTC) : aucune publication X à vérifier. data/presse.json (maj 2026-12-31T18:53 UTC) : aucun lien X, Instagram, TikTok ou YouTube à corroborer. Aucun sujet ajouté."
     }
   ],
   "coverage": {
