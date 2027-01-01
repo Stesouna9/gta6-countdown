@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-01T18:25:51+00:00",
+ "maj": "2027-01-01T18:46:23+00:00",
  "articles": [
   {
    "gn": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTGpKcWtqQzlqV3dJR0ktaGhvUDk0NEFpMm5MMF9HLXQ2RU40bmJKWUJXUVM0eU5VcXo2YWlPWUNjaWZWYXJqVDlsYS1hZWVvZzdtekNhTXdSWkxvanBqRW1XcHpXVEROR01EckRkbG1ySFdMUUZrSHJVWFBsN3o1OHR0N09hbDQ5OWNVT2RKVVlKMElxY0xUWUhWWlJ5THNHR0Y1WTFTV2VYSmM4cFBVYUtSNmdlRXBZUE5CMw?oc=5",
@@ -55,7 +55,7 @@
    "d": "2027-01-01T17:07:41+00:00",
    "lang": "fr",
    "t": "Insider Gaming a nommé GTA 6 le meilleur jeu de 2026",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "HTTP Error 429: Too Many Requests"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pSEFRSk5FUGVVWE9qazQxMzVqN0ZnSUlBU28xUUVhRVAwYTFEYVVqQ0hOWlZfQkk5LWY5MC1JeVF1ODZZMEZTVUM0MkxqX1JJVjJ0NzNiTVFRTG9Zam4xeVJlTERpY2VFNWpScGMyQ2tRSVhxa2dr?oc=5",
@@ -267,7 +267,7 @@
    "d": "2027-01-01T15:00:09+00:00",
    "lang": "fr",
    "t": "Empreintes grasses, cernes sous les yeux, déformations : les détails les plus fous découverts par les joueurs dans GTA 6",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbTRkTzhKWGpkUnJqS25vQnNSd1pQWHZGSTVKdWo4WXh4N054WUhIdFpsMktDS2xXdHctR1hYUFNnUm5uYzVyQzhLb0hJdzA2UjBrOXpRNFg5Tldhek1fbjFVdWRSd0VZZ0xFTzhSdG43ZXNLVXFmSTZGZjBIX0Zqb2F5a1JEZWl5RnZONzZMNGF3WHlEdHgtTlFZUkFRZEE?oc=5",
@@ -360,7 +360,7 @@
    "d": "2027-01-01T12:11:11+00:00",
    "lang": "fr",
    "t": "Un mois après la sortie de GTA 6, pourquoi Jason, Lucia et le Chapitre 4 divisent les joueurs",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObjhXbUhQV0R5R2FjdW5NemZXMmViXzBiZTJIUzBnMlAxemJMQzBaNlE1RmFlT2hId2pQY0ZDWmpBSExIdkxCU2NjV2Y3WmdRQXk5UWMwS2pMeU4wLXZCeEVKWFBYYjBQa3FtbVhuMDFsT2huaWZwMVZoZGhGRnVCdUowTHBQZw?oc=5",
@@ -530,7 +530,7 @@
    "d": "2026-12-25T09:03:00+00:00",
    "lang": "en",
    "t": "CyberLeek Price Today, Historical Data & Market Cap",
-   "erreur": "HTTP Error 429: Too Many Requests",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -704,7 +704,7 @@
    "d": "2026-11-25T08:00:00+00:00",
    "lang": "fr",
    "t": "GTA 6 sur PC : la version pirate baisse les voiles",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
