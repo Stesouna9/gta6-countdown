@@ -1,6 +1,14 @@
 {
- "maj": "2027-01-01T17:44:34+00:00",
+ "maj": "2027-01-01T18:05:17+00:00",
  "articles": [
+  {
+   "gn": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1jMkNmbXVCNmZObW1DMjRYTFNYeGxYSWZxLTRSUTlLNExhTjBBYlRNY1pJY19xTGxLXzhwX29JT1JZMFMzdTk3SXBJdHBWN0VvY0dJTVlDV3AxZ09fb1lZY2FlX3d4WXU2cWFvcERSTEFTOVhjVGxPRDRrb0VETnM?oc=5",
+   "s": "Kingofgeek",
+   "d": "2027-01-01T17:54:03+00:00",
+   "lang": "fr",
+   "t": "DLC de GTA 6 : Raymond et la carte relancent les espoirs d’une extension solo",
+   "erreur": "HTTP Error 429: Too Many Requests"
+  },
   {
    "gn": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA4ejIzV2JDbHJpQjNsYjRTS0hnak1WWk9ROFFBYktwNlFtZENCVV9GaTV0dmtFT3MwVEpKSFRKWEFoN1RYa1d6eFRad3Fjdi13VGVweUJSQmVQczE2MEVselBIOWxaUDljSlNnQm5CZFFLQkZDQl9v?oc=5",
    "s": "Yahoo Tech",
@@ -15,7 +23,7 @@
    "d": "2027-01-01T17:08:16+00:00",
    "lang": "fr",
    "t": "GTA 6 sur PC a été entièrement recompilé par un développeur, et on comprend mieux pourquoi Rockstar prend son temps",
-   "erreur": "HTTP Error 429: Too Many Requests"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNM2l3czRfZnhHd3pPaElyRHBCM2RTUjRTTDFLWXRFQzlmdG40NjFvWFhLTmpVSmg5ZHVXLWdQdDQ2WDF0eTg5V2tuYmJzWmt6UXdUZ3p6NGlBck12RERLa2Jlc1FlYUdYc00xSDdMR3dQR3Bual9TTnJWdEJvcTRKR1VUQVpGSkNIVHFfd01jem5XWVFl?oc=5",
@@ -274,19 +282,6 @@
    "pub": "2027-01-01T15:18:30+01:00"
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPVGVpZC1TVjZkbDRlR3NNTVJtdjUtZVJSb2JvUkFTZEZzMG1zYzFZOU9jYUg3cUxhdWpzUGVKUkZGdUNDN2FjSURFV3R0RGJTeERoeDdrYjhXQ0ktN1pBYnpxa2Y5di12b016a0wyOThqdWJtaGdPYUc0NXd3ZmlEcHJiSHFlNXVyYnZ1Wk1ieXpCNGE5Rjd5YkVpS2h5Qm9PUVg5WkM3aUdTU0hkTGU3cllRajB5dm1MOTgxZjQ1TGVGUXZfMHowWGVYd0ZWTktsa2Zmbl9PdVBNWlRsNnI4M0NPR1lhamo4VGJWWGNqZzM2S3ZRUU1ONjlqVWZJUHdYd3lF?oc=5",
-   "s": "PC Gamer",
-   "d": "2027-01-01T14:00:00+00:00",
-   "lang": "en",
-   "t": "Does gaming finally have its own D.B. Cooper? After 4 months and numerous brazen leaks, Cyberleek remains anonymous and at large",
-   "u": "https://www.pcgamer.com/games/grand-theft-auto/does-gaming-finally-have-its-own-d-b-cooper-after-4-months-and-numerous-brazen-leaks-cyberleek-remains-anonymous-and-at-large/",
-   "img": "https://cdn.mos.cms.futurecdn.net/r3WBJp34y49n9WpsEZ3CnZ-1920-80.jpg",
-   "chapeau": "I didn",
-   "txt": "(Image credit: DB Cooper: Getty Images ((Original Caption) The FBI released 11/27, this artist's drawing of \"D. B. Cooper,\" the suspected skyjacker, who parachuted from a Northwest Airlines 727 jet after collecting $200,000 ransom in Seattle), Cyberleek: Cyberleek (fair use)) {alert('Link copied')}).catch(err => {console.error('Failed to copy: ', err)})\" data-platform=\"copy_link\" data-action=\"\" class=\"font-ui-heading py-2 text-sm text-neutral-700 hover:bg-neutral-100 transition-colors no-underline block cursor-pointer border-0 bg-transparent w-full text-left normal-case\" aria-label=\"Copy link\" role=\"menuitem\" data-analytics-id=\"article-social\" analytics-label=\"utility-bar-social-share-copy-link\" analytics-name=\"utility-bar-secondary\" data-mrf-recirculation=\"article-social\"> Copy link Facebook X Reddit Pinterest Flipboard Email Share this article 0 Join the conversation Follow us Add us as a preferred source on Google Newsletter Subscribe to our newsletter On August 18, a full three months before the console release of Grand Theft Auto 6 , two video clips that looked very much like GTA 6 appeared online , along with what were purportedly screenshots of the game's full map. Their authenticity was uncertain but they sure looked real, and they kicked off what ultimately became possibly the biggest and most brazen videogame leak of all time. And somehow, the person or people behind it—Cyberleek—still hasn't been caught.\nThe hunt for Cyberleek began almost immediately, and at the time I was confident that it wouldn't take long to track down the perpetrator. Take-Two Interactive has massive resources at its fingertips and is not shy about using them, and there was never any doubt that companies like Discord and Microsoft would cooperate with DMCA subpoena requests.\nCyberleek, meanwhile, almost seemed to be daring Take-Two to catch them: Not only did the leaks continue, revealing that they likely had a recent build of the game—surely that would limit the number of potential suspects—but they posted a manifesto on their website and even began selling a crypto token. By any measure, it was the opposite of keeping a low profile.\nThe fun seemed to end, as we all knew it would, on August 27: The cash was withdrawn , Cyberleek went to ground, Take-Two turned up the heat , and we all waited for the inevitable. Which did not happen.\nInstead, Cyberleek came roaring back in October with a 25-minute video that, among other things, gave us a good long look at Jason's dong. That was followed by a threat to upload a GTA 6 build with \"full story mode,\" which was eventually walked back—slightly—with a compromise offer : Cyberleek promised not to reveal the game's ending as long as Take-Two left them alone.\nThat offer had an expiration—November 19, the GTA 6 console release date—and on that day Cyberleek dropped what they claimed was a near-complete build of the Xbox version of the game. It came alongside a fresh crypto pump—because of course —and a promise to release the executable on November 23.\nThat promise was kept , giving AI-powered recompilations of GTA 6 on PC a big shot in the arm, and suddenly Take-Two had a new headache: Chasing them down, too.\nKeep up to date with the most important stories and the best deals, as picked by the PC Gamer team.\nWhich, assuming there's no spectacular breakthrough while we're all off on holiday break, brings us to now, and the most truly stunning part of the whole thing: Cyberleek is still at large .\nLook, I know these things are a process, and they take time. But Take-Two, as I said, does not mess around. This is a massive, powerful international company that has, more than once, sent private investigators to the homes of modders to lean on them.\nThe context of GTA 6 matters too. We're not talking about breaking the street date of WWE 2K25 here: Grand Theft Auto 6 is the biggest videogame of all time, a generational product with unprecedented marketing spend—Take-Two basically rented the state of Florida for it—that brought in $3.79 billion in \"day one retail sales.\"\nThat is an absolutely staggering amount of money, and Cyberleek committed the cardinal sin of fucking with it. Not to any meaningful extent, maybe, but that doesn't change the bottom-line fact that happened. And as long as they're running around free and anonymous, it's a standing embarrassment for Take-Two, which has seemed utterly impotent in the face of Cyberleek's bold shenanigans.\nAnd while Take-Two is no doubt thrilled that GTA 6 ",
-   "pub": "2027-01-01T14:00:00Z",
-   "cyberleek": true
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxONS1KR19laTBqNENmM0o4XzBRN0hhZk1admo4aGdOckRDM25HSWpaQnBUald2OXdPaXB6TGtKZVFQVWxEMktxWjdScVJnOFVQbERBN0NMX3hkd2d2eURNMHFfZTM3cDVhMkJfVUJ1M2l6bkxwNGswdmFza0pDRjVyLUhhZEc2V2pwcGlrbk9mU2ZnUnlUeWJDN0VPSmNsSVFlem9ZeFc1Vm1GTTYyMXF0VUFncG0xWlh6LWpJN2E0aXJ2MWJXRjMtUVA0djNlQ19BcWppTTUxNU4wenMxUlRaTw?oc=5",
    "s": "Sortir à Paris",
    "d": "2027-01-01T13:54:04+00:00",
@@ -329,18 +324,6 @@
    "lang": "fr",
    "t": "Un mois après la sortie de GTA 6, pourquoi Jason, Lucia et le Chapitre 4 divisent les joueurs",
    "erreur": "429 : passage suivant"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRUhpUHJiUXJteS11VVRLVnYxYlpwZ2FxQ3pVdjMtR3pueEgzLXVFd1hPdlFPUU4wN2ZfZWEtMEI5X05DWE0tT0N1eUVjaTc0SmdYUFAwX3YxajlUczI4MnFkUmJTdGtiZUZkazJJSG1PMm92Y2pvSEVZbmFJb3FvdXc4OTQyRHVsMEZzLWtQaG96V0RXTU1iNU00YlFhaDhCeXktcFNFcXlnTXBxZzZLRFRTZWpYNDNpRUhlR3FsSWg?oc=5",
-   "s": "GameGPU",
-   "d": "2027-01-01T12:04:49+00:00",
-   "lang": "fr",
-   "t": "La communauté a reconnu Crimson Desert Le principal rival de GTA 6 pour le titre de Jeu de l",
-   "u": "https://fr.gamegpu.com/news/igry/soobshchestvo-priznalo-crimson-desert-glavnym-sopernikom-gta-6-v-borbe-za-zvanie-igry-goda",
-   "img": "https://gamegpu.com/images/1_2027/NEWS/Q1/Jan/01/screen_1217_gpu.webp",
-   "chapeau": "Les joueurs nommés Crimson Desert un vrai jeu de 2026, sans compter GTA 6, et j",
-   "txt": "RU ▾ RU ▾ 7 La communauté a reconnu Crimson Desert Le principal rival de GTA 6 pour le titre de Jeu de l'année Maxime Lichkovaxa JEUX Janvier 01 2027 Vues: 565 Les utilisateurs des réseaux sociaux et des forums de jeux vidéo ont dénoncé cette action. Crimson Desert Le GTA 6 de Pearl Abyss est un véritable jeu de 2026, au cas où GTA 6 ne sortirait pas. Les joueurs considèrent l'immensité du monde ouvert du continent de Pywel et la richesse de son contenu comme la plus grande révélation de l'année, éclipsée par le lancement très médiatisé de Rockstar Games. Malgré des critiques mitigées de la presse spécialisée à sa sortie, les utilisateurs de Steam ont plébiscité le jeu, avec un taux d'approbation de 87 % basé sur près de 70 000 avis.\nPrincipaux avantages Crimson Desert Les joueurs apprécient le système de combat dynamique, la liberté d'exploration et l'optimisation technique de la version PC. Le jeu offre des centaines d'heures de quêtes annexes, de secrets et de batailles, tandis que son moteur graphique garantit une grande distance d'affichage et une fréquence d'images stable sur les cartes graphiques modernes, sans nécessiter de suréchantillonnage. Les mises à jour gratuites et l'extension d'automne, sortie le 30 octobre 2026, ont encore accru sa popularité. Cette extension a ajouté des batailles navales, l'exploration sous-marine, de nouveaux mechs et un système de construction de bases enrichi.\nLe succès commercial a confirmé le vif intérêt du public pour le projet Pearl Abyss. La sortie Crimson Desert Le jeu est sorti le 19 mars 2026 sur PC, PlayStation 5, Xbox Series X/S et macOS, et s'est vendu à plus de 2 millions d'exemplaires en 24 heures, dépassant les 6 millions en moins de trois mois. À la fin de l'année, ce jeu d'action a remporté le prix du Jeu PC de l'année aux Golden Joystick Awards et celui du Meilleur soutien communautaire aux Game Awards. Les développeurs prévoient de sortir une version pour Nintendo Switch 2 au premier semestre 2027.\nПоказать комментарии 0 Обсудить в 𝕏 JEUX Un passionné a overclocké Grand Theft Auto VI sur un ordinateur portable GeForce RTX 4060 à 75 FPS avec ray tracing. 01-01-27 JEUX Maxim Lichkovaxa 65 La communauté a reconnu Crimson Desert Le principal rival de GTA 6 pour le titre de Jeu de l'année 01-01-27 JEUX Maxim Lichkovaxa 553 Neuf jeux Resident Evil et leurs extensions ont vu leur prix baisser de 86 % sur Steam avant le Nouvel An. 01-01-27 JEUX Maxim Lichkovaxa 661 GTA 6 Online pourrait bénéficier d'un équivalent officiel de FiveM, appelé SixM, avec une plateforme d'échange. 01-01-27 JEUX Maxim Lichkovaxa 505 Cintra et Kovir, dans The Witcher 4, créeront un contraste climatique marqué grâce au moteur du jeu. Unreal Engine 5 01-01-27 JEUX Maxim Lichkovaxa 180 Les auteurs de Tequila 1.2 ont réduit la taille du cache de textures EngineHook pour GTA 6 de 190 Go à 32 Go et l'ont remplacé. Path Tracing 01-01-27 JEUX Maxim Lichkovaxa 1 461 Le ray tracing Afterglow modifie radicalement les ombres et les reflets dans les rues de Fallout 4. 01-01-27 JEUX Maxim Lichkovaxa 485 L'extension HDR ReShade libère tout le potentiel du moteur 4A dans Metro Exodus sur un écran OLED. 01-01-27 JEUX Maxim Lichkovaxa 1 390 De nouvelles captures d'écran comparent la version originale de NieR Automata et la version modifiée. Path Tracing 01-01-27 JEUX Maxim Lichkovaxa 1 032 Le remake amateur de Skyblivion a achevé des années de développement et a reçu une date de sortie. 01-01-27 JEUX Maxim Lichkovaxa 579 Resident Evil Requiem Il a rapporté 558 millions de dollars et n'a été devancé que par GTA VI et EA Sports FC 27. 01-01-27 JEUX Maxim Lichkovaxa 463 La mise à jour Vertex v4.0.2 protège les cartes graphiques AMD Radeon Les cartes graphiques RX 5000-9000 plantent sur la version PC de GTA VI. 01-01-27 JEUX Maxim Lichkovaxa 1 069 Le système de mise à l'échelle Apex SR a perdu face à NVIDIA DLSS 4.5 jusqu'à 10 FPS sur la carte graphique GeForce RTX 4060. 01-01-27 JEUX Maxim Lichkovaxa 704 Les joueurs ont trouvé une alternative à PengVIn pour faire tourner GTA 6 sur Windows avec 53 FPS en 1440p 01-01-27 JEUX Maxim Lichkovaxa 3 699 Un utilisateur de Reddit a comparé l'image sans et avec NVIDIA DLSS 5 dans un portage amateur de Grand Theft Auto VI. 01-01-27 JEUX Maxim Lichkovaxa 915 Afficher plus (10) tour ÉQUIPEMENT Un employé sous-traitant de SK Hynix a volé et vendu des modules de RAM d'une valeur de 128 000 $. 01-01-27 ÉQUIPEMENT Maxim Lichkovaxa 86 GeForce RTX 5060 Ti 16 Go et Radeon RX La 6800 ",
-   "pub": "2027-01-01T14:04:49+02:00"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObjhXbUhQV0R5R2FjdW5NemZXMmViXzBiZTJIUzBnMlAxemJMQzBaNlE1RmFlT2hId2pQY0ZDWmpBSExIdkxCU2NjV2Y3WmdRQXk5UWMwS2pMeU4wLXZCeEVKWFBYYjBQa3FtbVhuMDFsT2huaWZwMVZoZGhGRnVCdUowTHBQZw?oc=5",
@@ -505,15 +488,6 @@
    "cyberleek": true
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUcXY1LVZvQzkyRDlobGhUR0hlaGVDYjZ3S0g3SFBzMV9VanhxWjl6WHBzc3RydEk3YVdoUTJjcFlSSVVZcFF0c1Q5SkN2aDNrZFBZZ0JDVGFhMUVGRUtkVXlVVmo?oc=5",
-   "s": "Bleap",
-   "d": "2026-12-25T09:03:00+00:00",
-   "lang": "en",
-   "t": "CyberLeek Price Today, Historical Data & Market Cap",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNGlETEk5WnN3aExsaDlMdzNMbHNFVFNMb3pOZll2bldQYkRKNnhHaU15RG9RYm1UaUExeEhsUThzdWJkT2RBcWpyT2xGb1hRMzVrVUR3UFdvanoyMnZjNTdSS2F3ZjNqM2dnV1Z5RV81OHBxY2ttak1pcXdNQjJhcVJtY0V0enlKMnA0ZmdNY3dMUGcxaXJrc0x3N1NpZw?oc=5",
    "s": "Begeek",
    "d": "2026-12-23T13:00:23+00:00",
@@ -586,15 +560,6 @@
    "cyberleek": true
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOXE5RERmdmEyc0ppc3E2cS1kOERCeTZYZ1RjZ1UwaVB0cDFEcVBQMFlINHM0TVJNSWtfMHNzaXp4VWtxTUxsc2RIZlBiX3pWWldOZG5kMjNsN000Q250dFdGZ3ZWVnl4YjlRMHZKMlBpaUdtdDBCQzBUdHZ0Y0Y0QVczNzJtUQ?oc=5",
-   "s": "games.gg",
-   "d": "2026-12-21T08:00:00+00:00",
-   "lang": "fr",
-   "t": "GTA 6 Online : crossplay PS5-Xbox et Gold Bars en fuite",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMiakFVX3lxTE83dzllOXFQM1l1b2hkWWFYcENSak5SWWtTcThaMGIzd1ZmSDhZcDJTSHJ3eTZ3VXpRTWV6VnY1cGUzNG5waG9yZ0RhYUd1MXJhamYyLU1ua0FNeURKRFctUW5BeTVJSUt5bFE?oc=5",
    "s": "Pause Hardware",
    "d": "2026-12-20T23:12:04+00:00",
@@ -613,11 +578,11 @@
    "cyberleek": true
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWWVkYXJoYW9NTEVCM1U3WlhWVnNyVEhZUVJybnJiekZ0STVMMnR1NlB3aXNKRGJOR3o3SUF2RmJYVG80UHZQUGhOcjNORXFZdzkwSzJtOUZPOTBlMUJhWjU0NXdFNXZrZWVQLWVDaF9WREtVdEtjNU0wNlNKMkhDYTFiRWJxcV9lX3c?oc=5",
-   "s": "Brief IA",
-   "d": "2026-12-19T10:07:11+00:00",
+   "gn": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNSXdTTTd1cTB4NzVWSjItWTdJUjRwblI0ZkFlSEZEZlZ2YmhpZVpLb0hMOFA3bGI0YlJNWFNrTEswOUI0WHVySUJuN29aU0VaUE1QcWxoZnk5NTgyaXFMa1VETURscFhLbVp5WXBRT1hyVDlqNmlSTlZZRlA1S2JqSnExc3Z0U0hLdDhRZ1J0ZXNHN1NjM2NPZVpvbnZnemNITWhSQllveTRPb1VJdWlZd3Q2MC1mY1owY0NQb0xHUWRnWlZiTHpudWNPNUxoRXoxQzZwMlNhZzhLdWZMR19EWWtXN2NtbEpObk05OUlKclhPS0E?oc=5",
+   "s": "La Crème Du Gaming",
+   "d": "2026-12-17T08:00:00+00:00",
    "lang": "fr",
-   "t": "GTA VI : des fans adaptent sur PC une fuite avec l’IA",
+   "t": "GTA 6 : un joueur découvre une astuce improbable pour échapper à la police avec cinq étoiles de recherche",
    "erreur": "429 : passage suivant",
    "cyberleek": true
   },
@@ -635,6 +600,15 @@
    "cyberleek": true
   },
   {
+   "gn": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPQURYQkFTMXRraWk3VVJ4MGRZUVpIdlRxdk4yakJ3QUFRSnhBMGdXOUZUNVVtTjg4Y3ZaaGlPZFFwYTBleHk3RWlUZmxHTkFoWFdmaVBGODhvcnRlUy1vWU9ub01pMFN3OGltdmRQdEFqa2ZjcW9NSFNlTy1lNDhmWldPZ0cya3JmXzBzNnRuT3lQNkFnWDM3bjFtMnBhSm8tMm1mZ1NLeC0xSTRuVHREUC1jdXItZW85TVZpRjBXSkpnWmhqZ3BxbXhsZ3A2MnF1bVpiUEZEeGxzblZiYmJfRGhFUDNiX1U1NWdvSnZEbnc4QUd0OWcyNDMybU8?oc=5",
+   "s": "La Crème Du Gaming",
+   "d": "2026-12-15T08:00:00+00:00",
+   "lang": "fr",
+   "t": "GTA 6 Online : une nouvelle fuite évoque sa date de sortie, et les joueurs risquent de devoir patienter longtemps",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
    "gn": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSFQ2M3N1dkdPWE1rZEgtNi1xcktnOGcydHVvX3QxUXdBZzhIVVNST2tBSEhkQXdOSlFBU1BCWkFxeFUxU3VUVWJhQ1FGX1Y4bTcyTy1uUGh4ZTRCTWVpcF9CYU96S21ZZ3AtS2ZjM1N0cnJuSHZIWUNQWDRFdVRGY0RHTWhJQnZnVlRBRVV6RmpNc2tqRDNoT2treC1PUUY5eUJQVE5zOWhONUItWnU5eEtPdm9WdXlvX0VqR0lRQmk4Qk1hRnhpOERSbkVySUJzRURFTDNjQTZBdE5Lam9Yc3VLbmw?oc=5",
    "s": "La Crème Du Gaming",
    "d": "2026-12-14T08:00:00+00:00",
@@ -645,24 +619,6 @@
    "chapeau": "Un joueur affirme avoir déjà bouclé la campagne de GTA 6 sur PC grâce à une build Xbox leakée par CyberLeek, moins d’un mois après la sortie console. Entre prouesse technique, ports communautaires LarpCity et Vodka et menaces juridiques, que révèle vraiment cette run spectaculaire ?",
    "txt": "Un joueur affirme avoir déjà bouclé la campagne de GTA 6 sur PC grâce à une build Xbox leakée par CyberLeek, moins d’un mois après la sortie console. Entre prouesse technique, ports communautaires LarpCity et Vodka et menaces juridiques, que révèle vraiment cette run spectaculaire ?\nMoins d’un mois après la sortie de GTA 6 sur PS5 et Xbox Series X|S , un joueur affirme avoir terminé l’intégralité de la campagne solo sur PC grâce à un portage non officiel. Une prouesse rendue possible par une build Xbox de développement de près de 209 Go, apparue après une fuite massive signée CyberLeek .\nAlors que Rockstar Games n’a jamais annoncé de version Windows de Grand Theft Auto VI , cette run intégrale relance la question : à quoi ressemble vraiment ce GTA 6 sur PC officieux , et qu’est-ce que cela change pour les joueurs qui attendent une sortie officielle\nD’après un post relayé par Notebookcheck, un joueur a mené à terme la campagne de GTA 6 sur un PC équipé d’une RTX 5060 , d’un Ryzen 5 8400F et de 32 Go de RAM DDR5. Le jeu tient entre 25 et 40 fps avec la « frame generation » activée, une fonction qui insère des images calculées par le GPU pour lisser l’animation.\nLa run s’est déroulée principalement sur la build communautaire LarpCity , avant un passage à 84 % de progression sur une build plus récente baptisée Vodka , jugée plus fluide sur les PC milieu de gamme et compatible avec les sauvegardes existantes. Ces ports s’appuient sur une build Xbox Series X|S que CyberLeek a complétée le 23 novembre avec l’exécutable 1.0.2.1, permettant des projets comme Leonida .\nSur la config du joueur, les performances restent correctes mais loin d’un port natif : 25 à 40 fps, des saccades régulières, des chutes de frame rate et des artefacts d’ombres fréquents. Sur des machines plus modestes, comme l’ Asus ROG Ally X , les témoignages évoquent plutôt 20 fps. On parle donc d’une expérience brute, parfois instable, réservée aux plus motivés.\nTechniquement, il ne s’agit pas d’une simple émulation mais d’ un portage par recompilation : le code de la build Xbox est adapté pour Windows, avec réécriture de certaines couches système et des shaders. Résultat, ces versions de GTA 6 sur PC restent expérimentales, difficiles à installer, souvent partagées dans des cercles privés et non destinées au grand public.\nCôté légal, le message de Take-Two Interactive est clair. L’éditeur a fait retirer 3 007 dépôts GitHub liés à ces ports PC le 24 novembre, puis environ 7 800 supplémentaires début décembre via des notifications DMCA. En France, l’ARCOM surveille déjà de près les torrents « GTA 6 PC », qui cumulent risque juridique et menace de malwares capables de voler mots de passe ou crypter un disque dur.\nPour l’instant, Rockstar Games n’a communiqué aucune date de sortie PC. Un rapport de GamesBeat évoque un objectif interne au premier trimestre 2027, jamais confirmé officiellement. Historiquement, les versions PC de GTA V ou Red Dead Redemption 2 sont arrivées bien après les consoles. En attendant, la seule manière légale de jouer sur écran PC reste d’utiliser le Remote Play depuis une PS5 ou une Xbox, en possédant le jeu. La run accomplie sur un port non officiel prouve que GTA 6 peut déjà tourner sur PC, mais pour 99 % des joueurs, il reste encore un titre exclusivement console.",
    "pub": "2026-12-14T09:00:54+00:00",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hVjhGUE5zYm5GM1B4WHZvd3lLMFhKTE5fcGphVF9ISU5keFkxRk5HcTBXUHV5ZTctd2hjbHphc3JFbnNORVZ4RzlYQnhla2dNWURpN3ZFR2Q0cmVyenNSbUg5OXhfM01URmlldg?oc=5",
-   "s": "Bitsight",
-   "d": "2026-12-10T08:00:00+00:00",
-   "lang": "en",
-   "t": "Grand Theft Torrent: First Days of the GTA 6 Leak",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4ydmpITXZtb2hsYjMxZ3lha0s0WlJ3YUhkc1JmeG1wSC0ySzJLSmZnVTR0b2xvM3NOUmYxdFM1S3M1aVdyWVdBUmtKTnBIMS1OU3JRQlFBdEJyNkRRdllrWC0yaXpOWGFKVGtjc3I4dXhORjZOMDRN?oc=5",
-   "s": "Make Tech Easier",
-   "d": "2026-11-26T08:00:00+00:00",
-   "lang": "en",
-   "t": "Cyberleek released the missing executable for its leaked 209GB GTA 6 Xbox build, and an open source project says the game now boots on Windows but runs at about 1 frame per second in the world, not playable",
-   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -711,6 +667,42 @@
    "chapeau": "Le 23 novembre 2026, le collectif CyberLeek publie une build Xbox massive de GTA 6, malgré l’absence de version PC officielle. Entre promesse de portage sauvage et explosion des arnaques, l’affaire prend une tournure inquiétante.",
    "txt": "Le 23 novembre 2026, le collectif CyberLeek publie une build Xbox massive de GTA 6, malgré l’absence de version PC officielle. Entre promesse de portage sauvage et explosion des arnaques, l’affaire prend une tournure inquiétante.\nDepuis la sortie officielle de Grand Theft Auto VI le 19 novembre 2026 sur PS5 et Xbox Series X/S, alors qu’aucune version PC n’a été annoncée, les regards des joueurs PC se tournent vers un seul nom : CyberLeek . Le collectif de hackers a mis à exécution sa menace en diffusant en ligne une build de développement complète de GTA 6 pour Xbox, présentée comme la version « XBOX BUILD 1.0.2.1 (NOV 2026) » d’environ 209 Go.\nDans un premier temps, il manquait pourtant la pièce maîtresse : le fichier exécutable, indispensable pour lancer le jeu, même sur environnement de test Xbox. Après plusieurs jours de chantage autour du memecoin $CYBERLEEK , avec des paliers annoncés à 30 millions de dollars (environ 28 millions d’euros), puis 15 et enfin 6 millions de dollars, CyberLeek a finalement publié l’exécutable Xbox le 23 novembre. De quoi relancer une question explosive : cette fuite suffit elle à rendre GTA 6 jouable sur PC à court terme ?\nDans un message relayé par PC Gamer, le groupe fanfaronne : « C’est fait. CL est en possession du build actuel de GTA 6, qui est maintenant publié via torrent ». Les captures de dossiers montrent plus de 200 Go de fichiers Xbox, avec menus de debug et ressources dignes d’une version quasiment finale. Sur le papier, il s’agit bien de la même branche que celle sortie sur Xbox Series X/S le 19 novembre. Rappel essentiel : ce partage reste une infraction pénale en cours, qui ne change rien au fait que seule l’édition console est aujourd’hui légale.\nCyberLeek insiste cependant sur la nature du fichier : « C’est une build Xbox, pas une build PC. La communauté l’émulera en moins d’une semaine, au delà de 30 fps ». Le collectif affirme que, si ce portage sauvage échoue, il tentera d’obtenir une version PS5 comme plan B. En parallèle, Take-Two Interactive a lancé une traque juridique avec demandes de communication de données à plusieurs services en ligne, sans commentaire public de la part de Rockstar Games .\nSur le plan technique, l’idée paraît séduisante : la Xbox Series X/S partage une architecture processeur x86 64 proche d’un PC de jeu moderne. Des projets open source, comme le projet GitHub Leonida, chargent déjà le code de la build Xbox et traduisent les 26 503 shaders graphiques RDNA 2 en SPIR V pour tenter un rendu via l’API Vulkan. Depuis la sortie de l’exécutable, certains moddeurs affirment avoir réussi à faire démarrer un menu avec du son sous Windows, mais aucun gameplay jouable et stable n’a été vérifié publiquement.\nLe vrai verrou reste l’absence d’émulateur Xbox Series X/S mûr et la complexité de reproduire l’environnement complet de la console : système, pilotes, gestion de la mémoire vidéo, protections. En clair, même avec un build authentique de GTA 6, transformer cette version Xbox en portage PC utilisable demande des années de travail communautaire, pas quelques jours.\nAutour de cette fuite GTA 6 CyberLeek, un écosystème d’arnaques s’organise. Des torrents présentés comme « GTA 6 PC » se sont révélés quasi vides, avec un malware caché, tandis que des kits de scam se vendent environ 200 dollars, soit près de 185 euros, sur le dark web. Des chercheurs en sécurité ont identifié au moins 121 noms de domaine utilisant « CyberLeek » ou « GTAVI.exe », dont un exécutable détecté comme malveillant par une majorité d’antivirus.\nOfficiellement, GTA 6 ne tourne que sur PS5 et Xbox Series X/S, et Rockstar n’a pas annoncé de version PC. Au vu de l’historique du studio, un portage PC légal arrivera probablement plus tard, comme pour GTA 5 ou Red Dead Redemption 2 . D’ici là, entre risque juridique et menaces de malware, la build Xbox de CyberLeek reste surtout un signal d’alarme pour l’industrie et pour les joueurs.",
    "pub": "2026-11-24T08:00:55+00:00",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9UTGZtaXNYU1gzNDhoanJMb2hNSFFjaC1RcndrNEd1NUlDXzd5UUtlNmtKTVhXN2wyOEsyRkFuVTVrS2h6NEpfS0lXVWI0YVFkX3d1ektpRWlEckpEN3BsZG90dlJEd1oxcHFFTDBLVmg1TFBWY0ZMNjV0UQ?oc=5",
+   "s": "overclocking.com",
+   "d": "2026-11-24T08:00:00+00:00",
+   "lang": "fr",
+   "t": "GTA VI : Cyberleek distribue l’exécutable du jeu !",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVXNpV1YwSjJIX0xBMjVQLVY1R0lEYzh1bTYxbnBRVjVlaHZhVE1CT3ZGbHNlQTBoMDgyOEZaRHo0Ni1fMXJpeFNZMjlibjFjVjllM29jUXV6WTBBNGJadkJGcExsaTJURDV6WnlZbHhVMzZCb09WRmpyM1Uwd05NTW1nMkJJQkp0UUdLd2hiQ1ZJajNNcHZRMnJaQl8waG4yaFp6N0VjRnhMMjMyWWtTTUptdlZScGd3UUtsN1hEV3lhdmwwamFwZmJpczJ0TXVjNFJxUzJqODRYNThKTXRjWTh4M0JDcGtK?oc=5",
+   "s": "Notebookcheck.fr",
+   "d": "2026-11-24T08:00:00+00:00",
+   "lang": "fr",
+   "t": "Cyberleek publie le .exe de la version Xbox de GTA 6, augmentant les chances de voir un portage jouable sur PC",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOOExVallTczdoNUFnZ0xJcHdQb3N0dlhSa1BSeWZJdGZJb3RVZ3Nva2tpdzhoQzI5WEZVaUtRUmtlNk0xb0VkM19xbXRmOUNob2ZydFlfdVhlMFF5cl93WmRkWDMwMVdvNWM5Y1RiWXdZbTJIT1hHcVloalFPbXFDaVlOTFdQa2xOZEF2SXFhWGtCNVhDelRZMDV5Q2dlQml4QUVvcmlVTDUyekNTTU1OTGVPRERPWC1OUnl2a29nOERDZ19ueDNjNEt5T081eWVnN3hnd3JwUFpoVXpk?oc=5",
+   "s": "IGN France",
+   "d": "2026-11-23T08:00:00+00:00",
+   "lang": "fr",
+   "t": "Le leaker GTA 6, Cyberleek, publie un fichier .exe qui correspondrait à un projet de recompilation natif du jeu sur PC, réalisé à partir d'une version Xbox",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWG9wdDM4ZUZtc3MxSDlSRzhLdWZlek15elJiVng3U0J1b0ZHRDNvWFZRZ0VaMXNybEN4cWhUblJIcC1CeEEyazFxR25UeVhOaDB6eF9pTWFSbTVfNG5KUkc3M1dkVVBIeHgxTzRUblpoQm8yUmtzZjRaek05NXBPeXJiOFZXeVpGZHROOV96eUl6SjdmLUxTLWplQUVsUFpD?oc=5",
+   "s": "KultureGeek",
+   "d": "2026-11-23T08:00:00+00:00",
+   "lang": "fr",
+   "t": "GTA 6 sur PC : Cyberleek partage l’exécutable, le portage Leonida progresse",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   }
  ]
