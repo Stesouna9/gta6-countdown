@@ -1,69 +1,77 @@
 {
- "maj": "2027-01-01T07:12:47+00:00",
+ "maj": "2027-01-01T07:33:18+00:00",
  "articles": [
   {
-   "gn": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9wUWVpRWdIenAtUHRaSmJPUW5iQXVROWlLZE94YXJqU2pnMUVuRFo5cmdNRDNua3h1ckh6TlJIeWNhaTR3Z0JmT2VyWWhIOUxiQnd5UmZzRTh6LXVMSkdKNXhwMWNjYm1kLVB1SzBEYko4QXVkYks4LVNNZ2xqQQ?oc=5",
-   "s": "IGN",
-   "d": "2027-01-01T07:03:40+00:00",
+   "gn": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMklyOXRhaEJhaDQyYmE0c004cXNYdzgtdloxTnJZUkRmNWltOWFtTWlOenE1cmNKMlBySXJXMTYzbGpNaGFid3BlQ1JlRzNxZFQ0c2RVLTQzZFpHZWp3TV9tS25HTHFkVWUxV3JLdmpHUlJDWXRFMmR1eXJyU3dmT0xJZUZLVF9oUjlNaTFUR2Y4UDlCV2xGUFlRbVpWOUdhaGhkZy0wT0RPMmwtLWtxRlE4YnR4bHFxZXJzcFFKRkQwS190QXM4dEFlVHJmWHV2ZEo5VzA5dU9FYzl0VGJN?oc=5",
+   "s": "Notebookcheck",
+   "d": "2027-01-01T07:24:00+00:00",
    "lang": "en",
-   "t": "GTA 6: Taking Liberties | Gameplay Walkthrough (4K)",
-   "erreur": "429 : passage suivant"
+   "t": "GTA 6 crosses 70 fps on Asus ROG Xbox Ally X with frame generation but struggles during police chases",
+   "u": "https://www.notebookcheck.net/GTA-6-crosses-70-fps-on-Asus-ROG-Xbox-Ally-X-with-frame-generation-but-struggles-during-police-chases.1493442.0.html",
+   "img": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/gta-6-asus-rog-xbox-ally-x-steamos-gameplay.jpg",
+   "chapeau": "An unofficial Linux port of GTA 6 has been put through its paces on the Ryzen AI Z2 Extreme-powered Asus ROG Xbox Ally X. While the handheld manages to cross 60 fps in certain scenarios, performance takes a considerable hit during police pursuits.",
+   "txt": "We previously reported on how GTA 6 was shown running at up to 45 fps on the Steam Deck , but a new gameplay shared by YouTube channel Larum Lab now showcases the game running on the considerably more powerful Asus ROG Xbox Ally X .\nSimilar to how it ran on the Steam Deck, GTA 6 is running on the Xbox Ally X via SteamOS with the help of PengVIn, an unofficial project that allows the Xbox Series version of the game to run on Linux.\nTo give you an idea of how powerful the Asus ROG Xbox Ally X is, it features an AMD Ryzen AI Z2 Extreme processor with three Zen 5 cores and five Zen 5c cores, integrated Radeon 890M graphics with 16 RDNA 3.5 compute units and 24 GB of LPDDR5X memory.\nMeanwhile, both the original Steam Deck and the newer Steam Deck OLED feature four Zen 2 CPU cores, eight RDNA 2 compute units and 16 GB of LPDDR5 memory, although the latter benefits from a newer 6 nm manufacturing process and faster memory.\nⓘ Larum Lab via YouTube GTA 6 running on the Asus ROG Xbox Ally X during a street shootout, with the performance overlay showing 43 fps. In terms of numbers, the Xbox Ally X scored 11,090 points in Cinebench R23's multi-core test at 17 W in our testing. Which is nearly three times the 3,984 points the Steam Deck OLED managed at a slightly lower 15 W.\nAs for the graphics settings, the game was running using AMD FSR 4 upscaling alongside PengVIn's DLSS Lite frame generation option set to 2x. Texture detail was set to 50%, while ray-traced reflections remained enabled, with ray-traced lighting and shadows turned off.\nAnd honestly, the game ran pretty well. The Xbox Ally X managed 57 fps while the player drove a sports car across a bridge at high speeds, with the frame rate climbing to 60 fps during a subsequent robbery scene. However, performance dropped to 39 fps as the police chase began, with GPU utilization hovering around 100%. And lastly, the frame rate climbed to 72–73 fps when the player attempted to evade the cops while flying.\nOf course, with 2x frame generation enabled , a displayed frame rate of 40 fps could translate to a base frame rate of around 20 fps, with input latency also being a factor worth considering. For comparison, the Ryzen Z1 Extreme-powered Lenovo Legion Go S managed 17 to 22 fps before frame generation pushed that figure to around 40 fps, albeit using a different unofficial port.",
+   "pub": ""
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBoc1NsSHdGX0tyOE8yYldfa0dNb2ZYZE5WallNVUdtRm4zaW90YWdDZHpFdkFJNDVPdmozVDVYeEk1bjNuQTExV0F0SGVuaUFENXpLdHRPZEkyOUJwME9DRWJOd0ZtbzJqUVRURTlybkVFLVdlR25R?oc=5",
    "s": "IGN",
    "d": "2027-01-01T07:03:21+00:00",
    "lang": "en",
-   "t": "GTA 6: Best Ending | Gameplay Walkthrough (4K)",
-   "erreur": "429 : passage suivant"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9nQmlrdUI1Y1cxSFlLR3QybUtyd3ZiNDZLcXRhUnlSWkVHUFUzME1ZUGhpMDh4Ny0wYkEwdFAyODVUaWxhdWFxN1ZKaVFweWIzRTllTnJzUEZOTUpfYnl3Y1NUZi1QU2ZuSV9Ram8yTWtWTG9DUWc?oc=5",
-   "s": "IGN",
-   "d": "2027-01-01T07:03:21+00:00",
-   "lang": "en",
-   "t": "GTA 6: Doggie Bag | Gameplay Walkthrough (4K)",
-   "erreur": "429 : passage suivant"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSDc4eVRDb29yekNYYkNTaHRPYkszTDNkT1BVUm00SlI3YzR6ZHQ0SDNwcGtIakFub1FiMWpuVEFrLXJra3ZVZ1lqWWszR3pfNWlISlp3eW4zY0V3WXRkTGVab0E1aGdrcVIxVkwxTEFfRzZuTUNoVjZadTdjVEt6VWpiemE3Zw?oc=5",
-   "s": "IGN",
-   "d": "2027-01-01T07:03:21+00:00",
-   "lang": "en",
-   "t": "GTA 6: Operation Savage Glory | Gameplay Walkthrough (4K)",
-   "erreur": "429 : passage suivant"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9qcS04azFPOGUwelo0bEZwWnk0cDhteENqcUFucWdzNnhJNGduRk5fRnNzamJVWVlFNWNLX094dDFDci1vVTdEdGw3dm1xUWhkd2NENkNSZURzOUgzR29oUXNVdkExeWFsdmZONGhoaUFBY0FncklQaDRJMXhZZw?oc=5",
-   "s": "IGN",
-   "d": "2027-01-01T07:03:21+00:00",
-   "lang": "en",
-   "t": "GTA 6: Bird in the Hand | Gameplay Walkthrough (4K)",
-   "erreur": "429 : passage suivant"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPekpHdzc2RGxGZXgtN2hHM1RlamVjUlFiV0pVV1hacHF3RzJaUDhKQVhUdmRSYkVsck1EdE1HS2FfM3FYb3pNRzFFYUVqS3ZOM2ZWQmtiZ2hpeVl6MUFFV1VveHlJWDQtMVdBSXNFMHgzbnMweU1EcmcwVGRLVGNDamRR?oc=5",
-   "s": "IGN",
-   "d": "2027-01-01T07:03:21+00:00",
-   "lang": "en",
-   "t": "GTA 6: The End of the Road | Gameplay Walkthrough (4K)",
-   "erreur": "429 : passage suivant"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQU1FnU2k3eVFMcGxzMUx5cFpvWDJnNFpmTkZyZzNyWnJVNlZUZlNUZG8yWXp6N0N3ZDdIYVlhNlg5MGhWRUMya08yRmstZTA5S254aTlqMlNNMnlMaW53VTV0LTIzT0djamdhZjVBUU1mV2ZucmZhTTVMZzl5UGY4Yg?oc=5",
-   "s": "IGN",
-   "d": "2027-01-01T07:03:21+00:00",
-   "lang": "en",
-   "t": "GTA 6: Protective Custody | Gameplay Walkthrough (4K)",
-   "erreur": "429 : passage suivant"
+   "t": "GTA 6: Best Ending | Gameplay Walkthrough (4K) - IGN",
+   "u": "https://www.ign.com/videos/gta-6-best-ending-gameplay-walkthrough-4k",
+   "img": "https://assets-prd.ignimgs.com/2026/12/28/template-copy-6-1798489220581.png?width=1280&format=jpg&auto=webp&quality=80",
+   "chapeau": "SPOILER ALERT!In this Grand Theft Auto 6 gameplay walkthrough, we show you the best possible ending after saving $2 million, reaching the maximum Jason and Lucia relationship level (Hot Together) and maintaining a Professional criminal profile at the end of the game. Watch the full GTA 6 ending and post-credits scene here!For more GTA 6 locations, collectibles, Easter eggs, walkthroughs, and tips, check out IGN&#39;s GTA 6 Strategy Guide! https://www.ign.com/wikis/gta-6",
+   "txt": "In this Grand Theft Auto 6 gameplay walkthrough, we show you the best possible ending after saving $2 million, reaching the maximum Jason and Lucia relationship level (Hot Together) and maintaining a Professional criminal profile at the end of the game. Watch the full GTA 6 ending and post-credits scene here!\nFor more GTA 6 locations, collectibles, Easter eggs, walkthroughs, and tips, check out IGN's GTA 6 Strategy Guide! https://www.ign.com/wikis/gta-6",
+   "pub": "2027-01-01T07:00:00.000Z"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM05YbUVtbUFCYkYzUGFmUnljdFdobWhncDRYWm81cDlLa0trSzB5UzNNMThhMWd1di05ekFUb0x4cDNHRy1GMnUwcldROThqOTVNNENiWkNXMWhoWk0tZDB3cVZQLU1RNzBBd2x2QjVrbmFJVlptZlotYk9qQjNUcEthQjl0QUZrOWE1REFrS0UxZTU0VW15OG15TDQtZw?oc=5",
    "s": "Begeek",
    "d": "2027-01-01T07:00:17+00:00",
    "lang": "fr",
-   "t": "GTA 6 : une option cachée s’attaque au vignettage qui agace les joueurs",
-   "erreur": "HTTP Error 429: Too Many Requests"
+   "t": "GTA 6 : une option cachée s",
+   "u": "https://www.begeek.fr/gta-6-une-option-cachee-sattaque-au-vignettage-qui-agace-les-joueurs-444923",
+   "img": "https://www.begeek.fr/wp-content/uploads/2026/08/gta-6.webp",
+   "chapeau": "Des dataminers ont repéré dans GTA 6 une option cachée liée au vignettage. Si Rockstar l’active, un effet visuel très critiqué pourrait enfin être allégé.",
+   "txt": "Des dataminers ont repéré dans GTA 6 une option cachée liée au vignettage. Si Rockstar l’active, un effet visuel très critiqué pourrait enfin être allégé.\nUn simple menu caché, et tout de suite Grand Theft Auto 6 redevient un peu moins agaçant pour une partie des joueurs . Depuis des semaines, le vignettage, cette zone sombre qui vient manger le haut ou le bas de l’écran selon les situations, agace pas mal de monde. Et là, un indice très concret vient de tomber.\nLe dataminer TexFunz , bien connu de la scène GTA , affirme avoir récemment repéré dans GTA 6 une option actuellement inaccessible. Sa fonction est limpide, elle servirait à adoucir les effets de vignettage appliqués à l’écran. Le plus intéressant, c’est que d’après lui, Rockstar Games aurait ajouté ce paramètre dans la dernière mise à jour du jeu.\nDu coup, même si l’option reste cachée pour l’instant, le studio américain pourrait visiblement l’activer sans gros chantier, via une mise à jour côté serveur. Ce n’est pas une promesse, encore moins une annonce. Mais ce n’est clairement pas le genre de détail qu’on laisse traîner par hasard.\nAutre nom qui circule, Nima . Le dataminer aurait réussi à forcer l’activation de ce réglage et a mis en ligne des vidéos pour montrer le résultat. À pied, l’assombrissement disparaît presque totalement dans la séquence partagée.\nEn voiture, surtout à haute vitesse, l’effet ne saute pas complètement. Mais il est nettement moins marqué. Et c’est là que ça devient intéressant, parce que ça suggère que Rockstar Games ne cherche peut-être pas à supprimer l’effet, plutôt à le rendre moins envahissant. Franchement, c’est sans doute le bon compromis.\nGTA 6 : les meilleures voitures à récupérer tôt dans Leonida GTA 6 : ces problèmes que Rockstar Games doit encore corriger GTA 6 : les déplacements à pied révèlent toute la richesse du jeu Pourquoi ce vignettage crispe autant ? Ce fameux effet visuel traîne une sale réputation. Certains joueurs le trouvent carrément moche et estiment qu’il abîme l’image. D’autres finissent par l’oublier. Bon, c’est souvent comme ça avec les choix visuels un peu insistants, tant qu’on ne vous les remet pas sous le nez, ça passe.\nAu passage, une théorie revient souvent, celle d’un vignettage lié à la fatigue des personnages. Sauf que ça ne colle visiblement pas. Les tests menés autour du jeu pointent plutôt quatre facteurs, la vitesse, la météo, l’endroit où l’on se trouve et le moment de la journée.\nReste un point important. Cette option n’est pas disponible dans le jeu à l’heure actuelle, et Rockstar Games n’a annoncé aucun plan pour l’activer. Si elle arrive vraiment, son comportement pourrait d’ailleurs différer de ce que montrent ces essais bricolés. Mais tous les signaux vont dans le même sens, le studio semble bien en train de retoucher l’une des fonctions les plus discutées de GTA 6 .\nRédacteur sur Begeek.fr depuis 2014, passionné par les jeux vidéo, les séries TV et le cinéma.\nUne erreur dans cet article ? Nous apportons le plus grand soin à chaque article et nous appuyons sur des sources fiables. Personne n'est à l'abri d'une erreur : si vous en repérez une, signalez-la , nous la corrigerons au plus vite.",
+   "pub": "2027-01-01T08:00:17+01:00"
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWVEtLTF1bXB6Z25tVXhMRXlGSktSN2tVeld4SVlBckVJN1IycEFHVjBqNHdfaDRTYWhDX2lLdkc1VTRPUTV6b0xyR25PYWhyMXRzU09XU3l3bV9qS0hvYUVORmUxeWNFT3gxbGZROFJZOXNkR0lYSlJjT2E2UDdaNV9hOHo2bDNLOFVGb045NllOX2ZmdTdaNjRWYw?oc=5",
+   "s": "IGN India",
+   "d": "2027-01-01T07:00:00+00:00",
+   "lang": "en",
+   "t": "GTA 6: The End of the Road | Gameplay Walkthrough (4K)",
+   "u": "https://in.ign.com/grand-theft-auto-vi/280605/gta-6-the-end-of-the-road-gameplay-walkthrough-4k",
+   "img": "https://sm.ign.com/t/ign_in/video/g/gta-6-the-/gta-6-the-end-of-the-road-gameplay-walkthrough-4k_stmb.1200.jpg",
+   "chapeau": "In this Grand Theft Auto 6 gameplay walkthrough, we show you exactly how to complete the The End of the Road mission in Chapter 5. Use the timestamps to jump to key parts of the mission as Jason and Lucia explore Leonida.00:00 Gear Up00:43 Attack the Penthouse02:55 Get to Giorgio's Office04:00 Distract the Enemy Helicopter04:13 Defend Jason04:33 Get Back to Giorgio's Office07:20 Escape07:55 Get to Lucia and Protect Her10:00 Find a Way Out11:52 Evade the Helicopter12:45 Ride the Elevator Down13:44 Drive to Cal's House15:10 EndingFor more GTA 6 locations, collectibles, Easter eggs, walkthroughs, and tips, check out IGN's GTA 6 Strategy Guide! https://www.ign.com/wikis/gta-6",
+   "txt": "",
+   "pub": "2027-01-01T07:00:00+00:00"
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd2VaSjB6YzRvblE2XzBGc2h1dU5rcGh0OTk0bzhyb1Qwd2tqMEpUek1oa0lVblJoUXRvMzNwVjM5NXZLSnNwUG9uQnVvR2VtYW5LckotVnZiTGJkcXJ6M2lnb3A2aDViY2lMMTBIaF9RdUI2Q0pVSWN2VTdwa0RuVEljd2k2VUxpX1U2a0hrVnVrS2ozdkFWZDE2cmE1MHc?oc=5",
+   "s": "IGN India",
+   "d": "2027-01-01T07:00:00+00:00",
+   "lang": "en",
+   "t": "GTA 6: Operation Savage Glory | Gameplay Walkthrough (4K)",
+   "u": "https://in.ign.com/grand-theft-auto-vi/280603/gta-6-operation-savage-glory-gameplay-walkthrough-4k",
+   "img": "https://sm.ign.com/t/ign_in/video/g/gta-6-oper/gta-6-operation-savage-glory-gameplay-walkthrough-4k_c9w4.1200.jpg",
+   "chapeau": "In this Grand Theft Auto 6 gameplay walkthrough, we show you exactly how to complete the Operation Savage Glory mission in Chapter 5. Use the timestamps to jump to key parts of the mission as Jason and Lucia explore Leonida.00:00 Get to the Bridge and Plant the Explosives02:56 Regroup with the ORCAs03:27 Clear the Cargo Ship05:30 Follow Rocco to Plant the Explosives12:15 Escape with Rocco13:10 Destroy the Bridge Controls14:15 Dive and Follow the ORCAs17:05 Sneak Through the Base20:30 Steal the Cargo23:40 Defend the CargoFor more GTA 6 locations, collectibles, Easter eggs, walkthroughs, and tips, check out IGN's GTA 6 Strategy Guide! https://www.ign.com/wikis/gta-6",
+   "txt": "",
+   "pub": "2027-01-01T07:00:00+00:00"
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNGFkdkhwVlVNZ19YTGtpT1ZqZVhGOTBhQjZkd0lkeTVBeG5VbWJGRzk5dTB6bzdUdDJxMHVOWTI4QmxLSlE2WGJ3dXByX0ptVkstZDA2clk3WlJXLXprM1Y0TDdmQ202NFlyNGdBV3lwXzlJWENnNXhGbzdldWFZT3NrMzBOZkZFN3Z5WU9mZDROM1VPcFBV?oc=5",
+   "s": "IGN India",
+   "d": "2027-01-01T07:00:00+00:00",
+   "lang": "en",
+   "t": "GTA 6: Bird in the Hand | Gameplay Walkthrough (4K)",
+   "u": "https://in.ign.com/grand-theft-auto-vi/280604/gta-6-bird-in-the-hand-gameplay-walkthrough-4k",
+   "img": "https://sm.ign.com/t/ign_in/video/g/gta-6-bird/gta-6-bird-in-the-hand-gameplay-walkthrough-4k_9hdb.1200.jpg",
+   "chapeau": "In this Grand Theft Auto 6 gameplay walkthrough, we show you exactly how to complete the Bird in the Hand mission in Chapter 5. Use the timestamps to jump to key parts of the mission as Jason and Lucia explore Leonida.00:00 Get Dressed and Meet Giorgio01:42 Scope out the Coast Guard Base05:15 Fly to the Bridge and Pick Up Kevin06:44 Skydive to the Boat07:30 Get to the Military Base08:30 Infiltrate the Base10:25 Get to the Hangar14:25 Steal the Military Helicopter16:16 Defend the HelicopterFor more GTA 6 locations, collectibles, Easter eggs, walkthroughs, and tips, check out IGN's GTA 6 Strategy Guide! https://www.ign.com/wikis/gta-6",
+   "txt": "",
+   "pub": "2027-01-01T07:00:00+00:00"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOF9vZkdQUVV1WUJXV2VSNGRKZ3hWOXoxWVJUajk4aDlQcjZlVUVzOEg2RlVHLV9qSzI3V0V1SFY4Y3RXM19ldFVTS0RUaGFtTGRqTzIwTllGdmFGY1R2M1daTkxUbUZRX2N1VFdzbGlwanZSN0ZOWmlOOE9HMHZmeTc5anNKb1ZwNG1yVWZmdmkwMDFCWVBtZTB3?oc=5",
@@ -142,8 +150,12 @@
    "s": "Howl.Link",
    "d": "2026-12-31T23:00:00+00:00",
    "lang": "fr",
-   "t": "Bonne année 2027 à toute la communauté GTA6Modding !",
-   "erreur": "429 : passage suivant"
+   "t": "https://gta6modding.net/news/gta-6-bonne-annee-2027",
+   "u": "https://t.co/GdExyId8Ks",
+   "img": "",
+   "chapeau": "",
+   "txt": "",
+   "pub": ""
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBfYlFkMGdFT09HVktXTGhvNGk0TE5kcWpRNzRWRXRQUlRkbTd4cmZYSFk0ZzRQeGJHX2ZwM0t3LWFiWjhFUU5IU05uWmlMU213WmM5eDAtNkxzYTc2UjRzV2JiNHJtUVVEckFUNGVTNGVtM3FkbWZQWWxLYUw?oc=5",
@@ -182,12 +194,24 @@
    "pub": "2026-12-31T21:48:14Z"
   },
   {
+   "gn": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1uT1RCQTZFb2ZuejdrWVRodG9hX25uTTdvNHd1OEJsZDh5UmxYTjNsSHd1OFlUaEg2M3d5QU5MUm1XWk4yd2RMSmMyZU84M2Q0eXJSVlkxeWZVZFl5S1p0ay1kMA?oc=5",
+   "s": "Digital Boom",
+   "d": "2026-12-31T21:46:09+00:00",
+   "lang": "en",
+   "t": "How to Dive in GTA 6: Controls and Free Scuba Gear",
+   "u": "https://adigitalboom.com/guides/how-to-dive-in-gta-6/",
+   "img": "https://adigitalboom.com/wp-content/uploads/2027/01/diver-and-coral-in-the-florida-keys.jpg",
+   "chapeau": "Hold R1 on PS5 or RB on Xbox to dive in GTA 6. Where to get scuba gear for free, how to watch your oxygen and how to find gold at the first wreck.",
+   "txt": "A diver at a reef in the Florida Keys, 2018. Photo: Greg McFall/NOAA, public domain; cropped Advertisements To dive in GTA 6, swim out to deep water and hold R1 on PS5 or RB on Xbox. Press Cross or A to come back up. That needs no gear. For a wreck you want an oxygen tank, and the game gives you one for free.\nWe haven’t played the game. This comes from guides by How To Video Game , which dived on PS5, The Click and GTABase . One early mission is explained below, its shark included.\nThere’s more on PS5, How To Video Game says. Click the left stick to swim faster, and hold L2 to move sideways or backward. On Xbox, watch the hints on the screen for those two.\nJason won’t dive? He’s probably still walking in the shallows . Go deeper until he swims.\nIt comes with Island Dreams, a Chapter 1 mission for Jason. Once you’ve met Kenton, the treasure hunter, a KR marker shows up on the east side of Key Lento. Walk into his dive shop on the pier to start.\nYou can’t replay the mission, How To Video Game says, so save by hand in an empty slot first.\nThe gear is on a rack at the back of his boat. Walk up to it and put it on before you jump: every set How To Video Game has found was on a boat.\nKenton’s own boat still has gear right after the mission. He later leaves a set on Jason’s own boat , at the dock behind his house. Is the house gone, later in the story? Use the dock behind Kenton’s shop , The Click says.\nYour oxygen is the green bar near the top left. Can’t see it? Press Down on the D-pad on PS5, or turn the screen display back on in the settings.\nDid your air run out even with a tank on? The November 30 update fixed a bug that could drain it, The Click says. It didn’t make the air last forever. Install the newest GTA 6 update , then test the gear in shallow water.\nThen Dobbs, the best man, gets stuck in the wreck. Pull him free at the grate.\nOn the way back, a shark comes for him. Switch to the harpoon gun, which you aim with L2 and fire with R2 on PS5. If the shark gets him, the mission still goes on , The Click says. Kenton pays you $400, and here’s what pays better .\nA little later, Kenton texts you two more wrecks , How To Video Game says: Nuestra Señora de la Ética Laxa and Nuestra Señora de la Noche. He sells what you find. Take a boat with gear on it, drop the anchor and bring the metal detector.\nGoing for everything? The guides disagree on what counts as an underwater discovery, so check what 100 percent needs before you search every wreck.\nSwim close to a fish, use the button in the table, and it goes into your animal list. You need 100 animals for 100 percent, and fish count. We’d do it on every dive, since you’re there anyway. To catch them instead, start with how to fish in GTA 6 .\nIt’s also a date. Rockstar’s Rob Nelson has named scuba diving among the things that bring Jason and Lucia closer, How To Video Game says.\nThe Extended Look at GTA 6. Video: Rockstar Games on YouTube.\nAbout the author Dalia Khirfan Dalia Khirfan is a digital marketing strategist and SEO specialist based in Amman, Jordan, and Digital Marketing Lead at SOS Children's Villages Jordan.",
+   "pub": "2027-01-01T00:46:09+03:00"
+  },
+  {
    "gn": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNckhvQTVDbGplU2dhMkRGV010eWxCUEFfakNTeldRZWlZLTVPcHRJOWNQUG5uMExFb0xWWldvRHROMWx0R2xkaWdlY0d1NlpqSFJXaTQ5SmNFNlgydE1TclFTOEt5RnBQUVB0NDg5Y0RvY0pFcUVQS3c2THBPS0tSRWoteDVjVWg4UEpnOW9GU1JUZ2UyMTlia2JfTVBOcXc0b1I4eVVadVBiSWJyRWNhWlB1WU0yTUFib0lqUmhNSXE?oc=5",
    "s": "JeuxVideo.com",
    "d": "2026-12-31T21:20:09+00:00",
    "lang": "fr",
    "t": "\"J'avais peur\" : les acteurs de GTA 6 ont un contrat de confidentialité ultra strict…",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbWVMdFRIbWpmVTdoa0hEOTdoTWhlRmt4a2Y4N3RnN2lTMkN3OHhscEIwUlVCYV9zSGJGcEp3WGZzZ3JyLUxYb2FJUEo0eUZUaVNjMkdxY0FFUlpzRWNJeURmaWNCLTVTbXRvQUc0ekVIVWVmR3lxRWc3T2cxejZGNW1POGgwUUN5bDhWdzJfRnhaQ2tRamd1bjlZRkNnOGxySVRQUkVPVzZIUVZkRl83MXpMYkprTklPaUFCc3RlaGI?oc=5",
@@ -207,7 +231,19 @@
    "d": "2026-12-31T20:40:10+00:00",
    "lang": "fr",
    "t": "Une fonctionnalité géniale de GTA 6 online vient peut-être de se dévoiler suite à cette découverte de joueurs",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYVR3cmFJUjJXNXJWS2FiSURrcUEzRjEyd29ncnpMRWxiaHJoY21hMXFGVW1WY0lUMGVVN1hlQURSTTRGUGwyLTd1c3JkZWtVQVZSS0RfU2lpeVV4d1duY2dMQXZuSlVCVExuS3VDRGMtcHd1eGhueEM4Ql9VbGpWaDB4Z1ZXTk5YTjJFcHNPdW82cU16WGc?oc=5",
+   "s": "shattered.io",
+   "d": "2026-12-31T20:30:45+00:00",
+   "lang": "en",
+   "t": "GTA 6 Lawsuit: Actor Sues Rockstar Over Boobie Ike",
+   "u": "https://shattered.io/actor-sues-rockstar-gta-6-boobie-ike-likeness-three-defendants-dec-29/",
+   "img": "https://shattered.io/wp-content/uploads/2026/12/actor-sues-rockstar-gta-6-boobie-ike-likeness-three-defendants-dec-29-img13.webp",
+   "chapeau": "GTA 6 lawsuit: actor George Anthony Richardson sued Rockstar, Take-Two and Take 2 Productions on Dec. 22 over Boobie Ike. Claims are unproven.",
+   "txt": "Photo: U.S. Air Force photo by Airman 1st Class Joseph Barron, Public domain, via Wikimedia Commons Actor George Anthony Richardson has sued Take 2 Productions, Take-Two Interactive Software and Rockstar Games, claiming the studio used his recognizable likeness in Grand Theft Auto VI without permission. Notebookcheck reported the GTA 6 lawsuit as breaking gaming news, and the story has spread through other outlets over the past week. The complaint targets a character called Boobie Ike, and the allegations remain unproven.\nRichardson filed on December 22, 2026, in New York County Supreme Court under the reported case number 657245/2026. According to reporting on the complaint, he says the character and the promotional art draw on his face, body and performance style beyond what his agreement allowed. The claims reportedly include breach of contract and unjust enrichment. This piece lays out what the record shows today, what it leaves open, and how the case could shape the biggest game launch on the calendar.\nThe dispute lands in a year already crowded with fights over who owns what in games. We covered the broader mood in our rundown of the five biggest video game controversies of 2026 , and likeness is a thread that keeps resurfacing. Nothing here is a finding of fact. Every claim below belongs to the plaintiff until a court says otherwise.\nGoogle · Preferred Sources Don't miss new tech stories on Google\nAdd Shattered once in the Google app and our stories show up in your news suggestions.\nThe Rockstar Games lawsuit comes down to one allegation. Richardson says he agreed to certain terms with the company, and that Rockstar then went further than those terms allowed when it built Boobie Ike and the art that markets him. In his telling, the character reproduces features that make him identifiable to anyone who knows his work.\nReporting on the filing quotes the complaint’s language on this point. Richardson alleges Rockstar used “identifiable facial, physical, and performance characteristics” that were not part of the negotiated terms. That phrase is the spine of the case. It frames the dispute as a question of scope: what the actor agreed to supply versus what ended up on screen and in marketing. The BBC reports the filing also quotes a June 2026 email from the game’s director of casting telling Richardson that “your likeness is not being used in this project in any way.” According to the BBC, the filing adds that Take-Two’s lawyers told him in early December that he had been paid in full.\nThree corporate names appear as defendants. Take-Two Interactive Software is the publisher parent, Rockstar Games is the studio label behind the Grand Theft Auto series, and Take 2 Productions is a third entity named in the suit. The available reporting does not explain how responsibility divides among them. That detail typically surfaces in later filings, once each defendant responds.\nThe case is seven days old as of today, December 29. At this stage, nothing beyond the complaint is on the public record in the sources we reviewed. No ruling exists, no hearing is reported, and no outcome has been announced.\nThe plaintiff is named in reports as George Anthony Richardson, an actor. The fact record we can rely on does not describe his credits, his past work with Rockstar, or the exact role he held in developing the game. We will not fill that gap with guesses. What the reports do establish is the type of relationship: he had an agreement with the defendants, and the suit turns on what that agreement covered. The BBC reports that Richardson is listed in the game’s credits among more than 1,000 people billed as “the local population.” He says contracts he signed with Take 2 Productions in 2022 and 2023 designated him a “principal” performer while also using the term “local population.” In a follow-up statement, Richardson said he does not allege he should have been credited as Boobie Ike, and that the credit belongs to Forbs.\nThat framing matters because it separates this case from a pure fan-recognition complaint. A person who never worked with a studio and spots a lookalike faces one kind of legal problem. A person who signed terms and then says the studio exceeded them faces another. Reports place Richardson in the second group, which is why a breach of contract claim sits alongside the likeness theory.\nRichardson’s identity also shapes the public reaction. Search interest in the GTA 6 character likeness story tends to spike when a nam",
+   "pub": "2026-12-30T20:59:31+00:00"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY0ZxTkQ0b0s0MkxyRXE1QWtMbXZlYVotblhRQ2xTc01pUm1MRkhrQ1RPMGc1YXpGcnZ4SlFKV0x1Vllqd3hFa0szcDd3WThjc091WUVKRUFjSVFoRml1SVFCalJLTFdMTVNOQkNXOUxwVXFNbmJkOTFBTFdJQzdLRmY0MFhzVjNWTWhfQzZmVzJudw?oc=5",
@@ -238,8 +274,12 @@
    "s": "Stéphane Larue News",
    "d": "2026-12-31T19:00:00+00:00",
    "lang": "fr",
-   "t": "Tech et IA en 2026 : GTA 6, iPhone pliant et piratages",
-   "erreur": "429 : passage suivant"
+   "t": "Tech et IA en 2026 : GTA 6, iPhone pliant et piratages",
+   "u": "https://stephanelarue.com/tech-ia-2026-le-recap-de-lannee/",
+   "img": "https://stephanelarue.com/wp-content/uploads/2026/12/recap-tech-ia-2026-smartphone-pliant-1536x864.jpg",
+   "chapeau": "GTA 6, iPhone Duo, Mistral AI, AI Act, piratages, réseaux sociaux avant 15 ans, Artemis II : tout ce qui a compté dans la tech en 2026.",
+   "txt": "Stéphane Larue 4 min Journaliste — rédaction assistée par IA, relue et validée Publié le 31 décembre 2026 à 20h00 Mis à jour le 31 décembre 2026 à 22h20 4 min de lecture Publicité Un jeu vidéo historique, un iPhone qui se plie, des IA toujours plus capables, des piratages en série et un retour vers la Lune : la tech n’a pas chômé en 2026.\nVoici ce qu’il faut retenir, côté français comme côté mondial.\nAttendu depuis des années, Grand Theft Auto VI est arrivé le 19 novembre. Son éditeur Take-Two a revendiqué 3,79 milliards de dollars de ventes dès le premier soir.\nLes joueurs se sont montrés plus partagés que la presse, avec une pluie d’avis négatifs sur Metacritic . La bande originale, elle, a pris la tête des classements d’albums .\nSept ans après Samsung, Apple a présenté en septembre son premier téléphone pliant, l’iPhone Duo , avec un écran intérieur de 7,6 pouces.\nLa marque a aussi renouvelé ses iPhone 18 Pro, vendus à partir de 1 479 euros .\nLe champion français Mistral AI a levé 3 milliards d’euros en septembre, pour une valorisation de 21 milliards.\nLe 2 août, le règlement européen sur l’IA a imposé de premières obligations de transparence, notamment l’identification des contenus générés.\nLes risques ont aussi fait parler : Anthropic a reconnu des intrusions de son IA lors de tests , et l’ État a alerté sur le piratage à la portée de novices .\nAu Crédit Mutuel Arkéa, environ 220 millions d’euros auraient été détournés . Neuf personnes sont mises en examen et présumées innocentes.\nLes fuites se sont enchaînées jusqu’en décembre, chez Leclerc , Cdiscount ou Engie . Méfiez-vous des messages inattendus et changez vos mots de passe.\nLe Parlement avait adopté en juillet l’interdiction aux moins de 15 ans . Le Conseil constitutionnel l’a censurée en août .\nUn nouveau texte, qui prévoit une autorisation parentale dès 13 ans, sera débattu les 18 et 19 janvier .\nEn avril, quatre astronautes ont bouclé dix jours de mission autour de la Lune , avec un record de distance depuis la Terre. Ils ont amerri dans le Pacifique le 11 avril.\nL’appareil d’OpenAI, la nouvelle loi sur les réseaux sociaux et les suites du programme Artemis figurent parmi les dossiers à suivre.\nTech Impots.gouv, PayFiP, DossierFacile : les sites publics fermés et leur date de retour Tech Sixième doigt robotique : le cerveau en décode le toucher dès le premier essai Tech Licornes françaises : une étude n’en compte que 23, Pigment file vers SAP Ce soir à la télé Tout le programme → Comment nous travaillons · Signaler une erreur",
+   "pub": "2026-12-31T20:00:00+01:00"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTVM1dm9jQ29DZGFXYmJ5THp4YkNoZHBTV3hhTTM0QjE3MWlXalB1Wk11cjU0TUNJVWRpajgteXgyZUo4VnhNYkFycnBtTUlGdzc0VjBNVUtTaGZ4T1NtSG9JN181YjNBZU1lQjJqaWlpeFd6TDNEWWpsS1d0bjMyeDBoZlJTMEpKNVpyQVc2NXBGR1BUQnc?oc=5",
@@ -271,7 +311,7 @@
    "d": "2026-12-31T17:45:07+00:00",
    "lang": "fr",
    "t": "On a testé les voitures de GTA 6 en vrai",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04WTVpUUJIcm1vNGFfZXlxMDRBSGNWSV9mbHRZZlRCeWc4eU8yTHpDR1FpUmNWTHF0QUl0aThDdkdNTWI5Wk1nRXlMajZDc2Vmc3lJclZuMGNrZl9QNm9CMHF5ZUlXSjE5V2c?oc=5",
@@ -303,7 +343,11 @@
    "d": "2026-12-31T17:13:53+00:00",
    "lang": "fr",
    "t": "GTA VI : 65,4 millions d'exemplaires vendus selon une estimation",
-   "erreur": "429 : passage suivant"
+   "u": "https://www.fpsnews.net/grand-theft-auto-vi/gta-vi-654-millions-d-exemplaires-vendus-selon-une-estimation/",
+   "img": "https://www.fpsnews.net/media/grand-theft-auto-vi-igdb-illustration-ar6i4n-1200x675.jpg",
+   "chapeau": "65,4 millions d'exemplaires et 5,7 milliards de dollars de revenus estimés : voilà ce que le cabinet Alinea Analytics attribue à GTA VI depuis son lancement.",
+   "txt": "Hot GTA VI : 65,4 millions d'exemplaires vendus selon une estimation GTA VI se serait écoulé à 65,4 millions d'exemplaires pour environ 5,7 milliards de dollars de revenus estimés, d'après des chiffres attribués au cabinet Alinea Analytics. Rockstar Games et Take-Two Interactive n'ont rien confirmé.\nSuis-nous sur Google (nouvel onglet) Partager Garder pour plus tard Gardé pour plus tard Grand Theft Auto VI 17 562 sur Twitch Crédit : Rockstar Games, Take-Two Interactive GTA VI aurait trouvé preneur à 65,4 millions d'exemplaires depuis son lancement, pour un revenu estimé à 5,7 milliards de dollars. Ces chiffres sont attribués au cabinet d'étude Alinea Analytics et sortent de sa newsletter du 29 décembre 2026.\nSauf que, côté officiel, c'est le silence radio. Ni Rockstar Games ni sa maison mère Take-Two Interactive n'ont confirmé ces données de manière indépendante, et aucune annonce financière officielle ne les reprend. On parle donc d'estimations, pas de chiffres publiés par l'éditeur.\nLe chiffre de 65,4 millions correspond à des exemplaires vendus estimés. Autrement dit, c'est le travail d'un cabinet d'analyse, pas un décompte maison.\nPour les revenus, la nuance compte aussi. Les 5,7 milliards de dollars sont un revenu estimé, qui ne correspond pas forcément à la somme réellement perçue par Rockstar Games ou Take-Two. Les frais de plateforme, les taxes, les coûts de distribution et d'autres déductions passent par là avant d'arriver dans les caisses.\nPour avoir des chiffres officiels, il faudra donc attendre que Rockstar Games ou Take-Two les publient dans une annonce financière, ce qu'aucun des deux n'a fait à ce stade.\nSuivre Suivi Clips FR 9 de la semaine Pas encore de note · donne la tienne Jouer sur PS5 Jouer sur Xbox Series X|S Où jouer à Grand Theft Auto VI Jouer sur PS5 Jouer sur Xbox Series X|S Chaud 0 Utile 0 À retenir 0 Surprenant 0 Drôle 0 Rageant 0 Partager Partager Partager WhatsApp X Facebook Discord Copier le lien GTA 6 Grand Theft Auto VI Rockstar Games Take-Two Interactive Signaler une erreur Discussion Sois le premier à réagir Écris ton commentaire, sans compte Connexion Bons plans et sorties Nos jeux en promo, les nouveautés et les précommandes chez Gamesplanet Tous les bons plans Red Dead Redemption 2 − 75 % 14,99 € WARDOGS − 31 % 27,50 € Metro 2039 Précommande 62,99 € Appulse Nouveauté 11,69 € Le Briefing Chaque vendredi à 18 h Les articles les plus lus de la semaine, les patchs traduits et les dates à retenir, dans ta boîte mail.\nLe Discord FPSNews, 10 454 membres Les soirées sur nos serveurs, les équipes qui recrutent, les patchs commentés à chaud.",
+   "pub": "2026-12-31T17:13:53.000Z"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE94RmwwRG9ZdDVFRHc4Zms3Q05wVGZoamQtY3NaNEhXWU1tWS1lZjd6WUg1V29XejctQzg0Sk9ZbkJBMnh2MTAzSTd0S2lROFdnb0RLd1VFMkE?oc=5",
@@ -454,7 +498,7 @@
    "d": "2026-12-25T09:03:00+00:00",
    "lang": "en",
    "t": "CyberLeek Price Today, Historical Data & Market Cap",
-   "erreur": "429 : passage suivant",
+   "erreur": "HTTP Error 429: Too Many Requests",
    "cyberleek": true
   },
   {
@@ -670,7 +714,7 @@
    "d": "2026-11-25T08:00:00+00:00",
    "lang": "fr",
    "t": "GTA 6 sur PC : la version pirate baisse les voiles",
-   "erreur": "429 : passage suivant",
+   "erreur": "HTTP Error 403: Forbidden",
    "cyberleek": true
   },
   {
@@ -714,7 +758,7 @@
    "d": "2026-11-24T08:00:00+00:00",
    "lang": "fr",
    "t": "GTA VI : Cyberleek distribue l’exécutable du jeu !",
-   "erreur": "429 : passage suivant",
+   "erreur": "<urlopen error [SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1129)>",
    "cyberleek": true
   }
  ]
