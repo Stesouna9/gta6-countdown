@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2027-01-01T14:12:17+01:00",
+  "updated_at": "2027-01-01T16:13:13+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -11282,6 +11282,11 @@
       "at": "2027-01-01T14:12:17+01:00",
       "label": "Passage Haiku (clé API) — aucun sujet retenu",
       "summary": "data/x_alertes.json toujours vide (posts: [], maj 2026-12-05T16:02 UTC) : aucun post X à vérifier. data/presse.json (maj 2027-01-01T12:59 UTC) : un seul lien réseau absent de items, une vidéo YouTube « GTA 5 Mods » (mod graphique de GTA 5, pas une publication GTA 6, sans reprise ni seuil atteint) : non retenue. Rien de neuf à publier."
+    },
+    {
+      "at": "2027-01-01T16:13:13+01:00",
+      "label": "Passage Haiku (clé API) — aucun sujet retenu",
+      "summary": "data/x_alertes.json toujours vide (posts: [], maj 2026-12-05T16:02 UTC, relevé X interrompu depuis un mois) : aucun post X à vérifier. data/presse.json (maj 2027-01-01T15:01 UTC) : seuls liens sociaux ou Rockstar absents de items : un article IGN FR sur une vidéo YouTube (Key Lento, non retenu : ni vues ni second compte relevés, pas de seuil vérifiable) et une page Rockstar Store sans date (non retenue : impossible de vérifier qu'elle est neuve). Rien de neuf à publier."
     }
   ],
   "coverage": {
