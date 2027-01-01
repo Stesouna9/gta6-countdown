@@ -1,6 +1,6 @@
 {
   "title": "Le buzz GTA6",
-  "updated_at": "2027-01-01T18:12:35+01:00",
+  "updated_at": "2027-01-01T20:12:43+01:00",
   "schedule": "Veille toutes les 2 h, de 8 h à minuit",
   "items": [
     {
@@ -11292,6 +11292,11 @@
       "at": "2027-01-01T18:12:35+01:00",
       "label": "Passage Haiku (clé API) — aucun sujet retenu",
       "summary": "data/x_alertes.json toujours vide (posts: [], maj 2026-12-05T16:02 UTC, relevé X interrompu depuis un mois) : aucun post X à vérifier. data/presse.json (maj 2027-01-01T17:03 UTC) : aucun lien X, Instagram, TikTok, YouTube ou Rockstar absent de items. Les articles de presse seuls (Hyde Island, Lucia, Crimson Desert, 65 millions de ventes…) ne sont pas des publications sociales : non retenus. Rien de neuf à publier."
+    },
+    {
+      "at": "2027-01-01T20:12:43+01:00",
+      "label": "Passage Haiku (clé API) — aucun sujet retenu",
+      "summary": "data/x_alertes.json toujours vide (posts: [], maj 2026-12-05T16:02 UTC, relevé X interrompu depuis un mois) : aucun post X à vérifier. data/presse.json (maj 2027-01-01T19:06 UTC) : aucun lien X, Instagram, TikTok, YouTube ou Rockstar, seulement des articles de presse (non retenus comme publications sociales). Rien de neuf à publier."
     }
   ],
   "coverage": {
