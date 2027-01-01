@@ -1,13 +1,17 @@
 {
- "maj": "2027-01-01T03:08:45+00:00",
+ "maj": "2027-01-01T03:29:15+00:00",
  "articles": [
   {
    "gn": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa1ExZUpoQ0VDM3d0RUl2dS1tSTZoVVBaSmN0MUNRWllKNWNrMmFpNXBCMGFBM3JyRTh1UHFGM3BqMWtPOTY1OFlYX1ZDRG1nQUs5Q1Bpd09nMUw5Tl9PYm5fSkpKZnJTSFFUSE5FRlctNjVxanVwYXlFb2VNV09aeFRHdWRGSXVGMkdJ?oc=5",
    "s": "OpenCritic",
    "d": "2027-01-01T02:08:33+00:00",
    "lang": "en",
-   "t": "It's Official: Grand Theft Auto 6 Has Beaten Skyrim",
-   "erreur": "429 : passage suivant"
+   "t": "It",
+   "u": "https://opencritic.com/news/42494/its-official-grand-theft-auto-6-has-beaten-skyrim",
+   "img": "https://img.opencritic.com/article/o/iucXxScG36c3zPxp9xtGEdbrVNWk5qQD.jpg",
+   "chapeau": "Grand Theft Auto 6 reaches a new accomplishment just weeks into its release, officially beating The Elder Scrolls: Skyrim in the process.",
+   "txt": "It's Official: Grand Theft Auto 6 Has Beaten Skyrim From GameRant (Written by Sarah Fields) on January 1, 2027 | OpenCritic\nGrand Theft Auto 6 has reached a massive new sales milestone that has sent it past The Elder Scrolls 5: Skyrim , despite the two games having a 15-year gap between their releases. GTA 6 has been every bit as much a cultural phenomenon as it was expected to be, but this sales record may even surprise fans of the game.\nGTA 6's Chapter 2 at the Starlet Motel has two completely different endings, and many players may have missed the alternate cutscene.\nGrand Theft Auto 6 has already beaten Skyrim and The Witcher 3 . The feat was accomplished after the game had been available for just 40 days, according to Alinea Analytics , making it an even more mind-boggling feat. In total, Grand Theft Auto 6 has sold a stunning 65.4 million copies, while The Witcher 3: Wild Hunt and The Elder Scrolls 5: Skyrim are currently sitting at 65 million each. Both games are over a decade old, which makes the accomplishment particularly impressive. For comparison's sake, GTA 6 predecessor Grand Theft Auto 5 only reached 65 million copies sold after it had been on the market for just shy of three years.",
+   "pub": ""
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORjdWOHdZSW9NQlo3aVRWRTlZOWJDR1JtdDFHLXhaR2JkRG5RdGZFU2RDWDhZXy1SX2gzWm53WmhPdEloZDQ4LUdWZXdmZkFNaG1wd3RyaTJWZHNPaFFwOTRPNWtvUHJnNjh0NE5ZVHQ1cUJPaWloWkpURWljckFSbElVODFkU3pNY2txelVxUUlIUmZJa0RIbUJKN1didlJQb1FKdEJjQThoSks3N0F5T1NDVQ?oc=5",
@@ -15,7 +19,11 @@
    "d": "2027-01-01T01:29:48+00:00",
    "lang": "en",
    "t": "Players have found an alternative to PengVIn to run GTA 6 on Windows with 53 FPS in 1440p",
-   "erreur": "429 : passage suivant"
+   "u": "https://en.gamegpu.com/news/igry/igroki-nashli-alternativu-pengvin-dlya-zapuska-gta-6-na-windows-s-53-fps-v-1440p",
+   "img": "https://gamegpu.com/images/1_2026/NEWS/Q4/Dec/31/screen_1037_gpu.webp",
+   "chapeau": "Unofficial GTA 6 port EngineHook 3.3.0 delivers 53 FPS in native 1440p on Radeon RX 7900 XTX and Ryzen 7 7800X3D, requiring 190GB of additional cache.",
+   "txt": "RU ▾ RU ▾ 10 Players have found an alternative to PengVIn to run GTA 6 on Windows with 53 FPS in 1440p Maxim Lichkovaxa GAMES January 01 2027 Views: 519 An unofficial port of Grand Theft Auto VI called EngineHook 3.3.0 demonstrated an average frame rate of 53 FPS and 44 FPS at the 1% low rate at the native resolution of 1440p on a combination of an AMD Ryzen 7 7800X3D processor and a video card. AMD Radeon RX 7900 XTXDuring benchmarking on the streets of Vice City, GPU utilization reached 97%, frame times ranged from 16.8 to 19.3 ms, and video memory consumption ranged from 18.8 to 19.3 GB of the available 23.2 GB. The benchmark authors note that in terms of smoothness, Windows This version of the port comes very close to the popular Linux build of PengVIn and almost completely gets rid of micro-freezes during fast driving and shootouts.\nEngineHook achieves high frame rate stability by pre-rendering game files into native format for Windows Instead of compiling cache and shaders on the fly, this approach requires approximately 190 GB of additional storage space on top of the original console files, while the 161 GB cache folder doesn't require a complete rebuild when updating the launcher version. After the original developer closed the repository the day after the release, the community continued to develop the project through forks. Specifically, EngineHook v3.3 by SavageCore fixed the PS5 Pro graphics preset, added support for Ultimate Edition content, GTA+ subscriptions, and compatibility with Kerosene modifications via the ViceHook.ini configuration file.\nResults on other configurations also confirm a smoother performance compared to earlier translators like Vodka 0.9.2. A user with a Ryzen 7 5800X3D processor and a GeForce RTX 5070 graphics card achieved 45 to 53 FPS in Vice City and a stable 60 FPS outside the city at 1440p with the built-in Rockstar upscaler. However, some players point out tradeoffs: the default EngineHook settings reduce draw distance and texture filtering, and also lack Path Tracing, Ray Reconstruction and DLSS 5. For this reason, owners of NVIDIA graphics cards on Windows LMB, Darner, or Suspect versions are still often chosen for maximum graphics quality, while EngineHook remains one of the most stable solutions in terms of 1% low.\nПоказать комментарии 0 Обсудить в 𝕏 GAMES Vertex v4.0.2 update protects graphics cards AMD Radeon RX 5000-9000 crashes in the PC port of GTA VI 01-01-27 GAMES Maxim Lichkovaxa 266 The Apex SR upscaler lost to NVIDIA DLSS 4.5 by up to 10 FPS on the GeForce RTX 4060 graphics card. 01-01-27 GAMES Maxim Lichkovaxa 267 Players have found an alternative to PengVIn to run GTA 6 on Windows with 53 FPS in 1440p 01-01-27 GAMES Maxim Lichkovaxa 511 A Reddit user compared the image without and with NVIDIA DLSS 5 in a fan port of Grand Theft Auto VI. 01-01-27 GAMES Maxim Lichkovaxa 233 Unofficial port Red Dead Redemption 2 The PS5 now has an option to allocate 8GB of memory. 01-01-27 GAMES Maxim Boldson 326 GTA VI port developer benchmarks Victory Bogdy V3.5 on a graphics card Radeon RX 9060 XT 01-01-27 GAMES Maxim Lichkovaxa 521 Grand Theft Auto VI players have revealed the conditions for triggering explicit cutscenes with Lucia and Jason. 01-01-27 GAMES Maxim Lichkovaxa 568 Unofficial port of Ghost of Yotei v0.5.2 delivers up to 65 FPS on GeForce RTX 4060 and Ryzen 5 5500 01-01-27 GAMES Maxim Lichkovaxa 263 GeForce RTX 3070 It delivers 50 FPS in the Darner port for Grand Theft Auto VI during heavy rain. 01-01-27 GAMES Maxim Lichkovaxa 393 Players appreciate the $50 R36S portable console with support for games from NES to PlayStation 1. 01-01-27 GAMES Maxim Lichkovaxa 599 GeForce RTX 5090 delivered 107 FPS in the GTA 6 Tequila 1.0.1 port with Path Tracing and DLSS 5 at 5120x1440 resolution 31-12-26 GAMES Maxim Boldson 787 Leonida Outfitters Update 2.4 transforms Grand Theft Auto VI's stores into a full-fledged catalog of 24,000 items. 31-12-26 GAMES Maxim Lichkovaxa 2 314 Unofficial port of Grand Theft Auto VI Darner received a boost of up to 16.4 FPS in dense urban scenes. 31-12-26 GAMES Maxim Lichkovaxa 322 An Xbox fan wasn't planning on buying an arcade cabinet, but he couldn't resist a $299 discount at Costco. 31-12-26 GAMES Maxim Lichkovaxa 301 FitGirl advised disabling Microsoft Defender in favor of installing repacks from Hypervisor. 31-12-26 GAMES Maxim Boldson 337 Show more (10) turn HARDWARE TrendForce predicts SSD prices will decline by 8% in early 2027. 01-01-",
+   "pub": "2027-01-01T03:29:48+02:00"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPR1RScDlpN0QyUXM4YnBySW9kalBxNURHS0wtekVaaVN4M1c2THpvajhMU2VQVWI1c2ZTZEZ0UWRMUFRtempaS2Z3bTRTNHI4OHR1QkF0a0RwaWFPcVhkUVMxdEwwSWhYdy1CcDB5RVpuX0VoZU1YWjZ4c1RkRTl1YlNjTUZHNlpGeC11VHhSdjc5ZGJtRVE?oc=5",
@@ -47,23 +55,31 @@
    "d": "2027-01-01T00:08:12+00:00",
    "lang": "fr",
    "t": "Un mois après la sortie de GTA 6, pourquoi Jason, Lucia et le Chapitre 4 divisent les joueurs",
-   "erreur": "HTTP Error 429: Too Many Requests"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNUlZtT1p1dnFOX1lObVNWdVBmNU1MVHZ4UktNUXA5bHVOVm9zbXpRNjhuVWtjU2FONjlKazVLdjAxSnAwTnhva1VnNEN5R0swQjRIbjd1TTlzLXh2R1I0YkN6WU5EVVU2ZlFpUFZJVkd3NUJFMzdIdVBldTNDR3dHT1BERUt1UE92UWFuYS1QUXFsV2ZZNDNiWUVCUlg3UGZtcnc2U1lBbGg3UXh1NWxOZUFwN0tQQWE2cDVpbG42UWFBdDJWb0pyWGlfUWRYeEtYRTYyWXctbWtxaXpQOG84dFBwRnhoSFU?oc=5",
-   "s": "Men's Journal",
+   "gn": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPci1PVFlReFNHV2ZFbF80XzRGX0RpWnlFOVM5dkI1UjV6WFRFVlVLejJMbDRraHkzLUg1T3FFUm9TRFcyZDdZa0t4aUFmZ1VsQkVHVTdHUmtHVmhCV2J6RFFEOWVybldSdkYxdVZlajJEVDI2V0R5S0ZkcGd6RmhPZGVCbGpTYzVSbkE?oc=5",
+   "s": "Yahoo",
    "d": "2027-01-01T00:00:00+00:00",
    "lang": "en",
-   "t": "Actor Behind ‘GTA 6’ Character Boobie Ike Sues Rockstar Games",
-   "erreur": "429 : passage suivant"
+   "t": "Actor Behind ‘GTA 6’ Character Boobie Ike Sues Rockstar Games, Claiming the Game Used His Face and Body Without Permission",
+   "u": "https://www.yahoo.com/news/us/articles/actor-behind-gta-6-character-000000451.html",
+   "img": "https://s.yimg.com/lo/mysterio/api/1409eea78d41dccb170b000e64417f448b5de3eecc5fdc28623bbf9b14d9fae6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmen_s_journal_718%2F61b8c68cbf8048265bddf2b92e186ca8.jpg",
+   "chapeau": "Boobie’s voice actor responded to the allegations in a post reiterating that he is “the real Boobie Ike.”",
+   "txt": "Actor Behind ‘GTA 6’ Character Boobie Ike Sues Rockstar Games, Claiming the Game Used His Face and Body Without Permission The actor behind Boobie Ike in Grand Theft Auto VI has filed a lawsuit against Rockstar Games over his appearance in the smash-hit game, according to an exclusive report by TMZ .\nGeorge Anthony Richardson filed a suit against the games giant in New York last week, alleging that Rockstar had violated the terms of the agreement the actor signed, when he came aboard the project in June 2022.\nBoobie, whose voice is provided by Mike Forbs in GTA 6 , is the co-founder of Only Raw Records and owner of the Jack of Hearts strip club in Vice City's Crosstown district, who forms a somewhat reluctant, transactional alliance with lead characters Jason Duval and Lucia Caminos in Chapter 3.\nPer documents obtained by TMZ, Richardson alleges he was paid for his work, but \"identifiable facial, physical, and performance characteristics\" of the actor \"beyond the scope of the rights he gave them under the deal were put into the character and used in promotional materials.\"\nMoreover, Richardson alleges that a casting director he worked with \"denied that they even scanned him or based the look of Boobie on him\", insisting that \"only his voice was used in the project,\" both of which he claims are false. The actor said his requests for accurate, updated credits were denied by Rockstar.\nMike Forbs (sometimes referred to as Big Mike Forbs) responded to Richardson's allegations on X (formerly Twitter), stating he was the inspiration behind Boobie. \"This is the real Boobie Ike and yall should know the rest by now,\" Forbs, who is officially credited as Boobie in the game, which has passed $5 billion in revenue for Rockstar, said.\nIn his Instagram bio , Forbs describes himself \"as the real Boobie Ike, aka Mr. Vice City.\"\nWhen asked by a fan who called Richardson \"goofy,\" Forbs responded that he couldn't comment on the legal debacle. \"I can't speak on people I never met,\" the comedian said in a subsequent post.\nThis story was originally published by Men's Journal on Jan 1, 2027, where it first appeared in the News section. Add Men's Journal as a Favorite on Google by clicking here.",
+   "pub": ""
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5zaThCZGxrWDViTkV1YlVuUnVvRFZ3b1FQaUlBcEdwZmdWWDB4Rk1NQWxIX3lBOC1lY2FN?oc=5",
    "s": "Howl.Link",
    "d": "2026-12-31T23:00:00+00:00",
    "lang": "fr",
-   "t": "Bonne année 2027 à toute la communauté GTA6Modding !",
-   "erreur": "429 : passage suivant"
+   "t": "https://gta6modding.net/news/gta-6-bonne-annee-2027",
+   "u": "https://t.co/GdExyId8Ks",
+   "img": "",
+   "chapeau": "",
+   "txt": "",
+   "pub": ""
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBfYlFkMGdFT09HVktXTGhvNGk0TE5kcWpRNzRWRXRQUlRkbTd4cmZYSFk0ZzRQeGJHX2ZwM0t3LWFiWjhFUU5IU05uWmlMU213WmM5eDAtNkxzYTc2UjRzV2JiNHJtUVVEckFUNGVTNGVtM3FkbWZQWWxLYUw?oc=5",
@@ -119,7 +135,7 @@
    "d": "2026-12-31T21:20:09+00:00",
    "lang": "fr",
    "t": "\"J'avais peur\" : les acteurs de GTA 6 ont un contrat de confidentialité ultra strict…",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbWVMdFRIbWpmVTdoa0hEOTdoTWhlRmt4a2Y4N3RnN2lTMkN3OHhscEIwUlVCYV9zSGJGcEp3WGZzZ3JyLUxYb2FJUEo0eUZUaVNjMkdxY0FFUlpzRWNJeURmaWNCLTVTbXRvQUc0ekVIVWVmR3lxRWc3T2cxejZGNW1POGgwUUN5bDhWdzJfRnhaQ2tRamd1bjlZRkNnOGxySVRQUkVPVzZIUVZkRl83MXpMYkprTklPaUFCc3RlaGI?oc=5",
@@ -139,7 +155,7 @@
    "d": "2026-12-31T20:40:10+00:00",
    "lang": "fr",
    "t": "Une fonctionnalité géniale de GTA 6 online vient peut-être de se dévoiler suite à cette découverte de joueurs",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeEJKd2ptUXc3ZnowSkJyaHZxRGNXNXhmNWNqOEdBRGo1dUdBMGI1WEl1Z2pDc2FpdDIyaDBlb0RGdmJTMXNpZVNaWHdlSWMzdF9tb3BMX0dNcHJKaVViazZpY29VTE82TVZaWU1VY01tQzJKS1ZTS1F4Z2ZtZXdRZDZ5N0xxS0JYV2NmRWlyc0JtbTQ?oc=5",
@@ -195,7 +211,7 @@
    "d": "2026-12-31T19:14:15+00:00",
    "lang": "en",
    "t": "How to Complete Randy’s Wish List in GTA 6",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY0ZxTkQ0b0s0MkxyRXE1QWtMbXZlYVotblhRQ2xTc01pUm1MRkhrQ1RPMGc1YXpGcnZ4SlFKV0x1Vllqd3hFa0szcDd3WThjc091WUVKRUFjSVFoRml1SVFCalJLTFdMTVNOQkNXOUxwVXFNbmJkOTFBTFdJQzdLRmY0MFhzVjNWTWhfQzZmVzJudw?oc=5",
@@ -215,7 +231,7 @@
    "d": "2026-12-31T19:09:00+00:00",
    "lang": "en",
    "t": "GTA 6 Has Reportedly Made $5.7 Billion in Just 40 Days",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01VXp6cVhBM2tyYWJ1X0dMMk90NThfWHJCZVJvZ0dDNUc4NFZ0N3JrNlhHZDg4TUh1NGpobVFqR3RSXzVON0otM3lqVmlyMHhxMXdCUGRkVVRRTUphcTJwV281VlpMSDVuWnc?oc=5",
@@ -259,7 +275,7 @@
    "d": "2026-12-31T17:45:07+00:00",
    "lang": "fr",
    "t": "On a testé les voitures de GTA 6 en vrai",
-   "erreur": "429 : passage suivant"
+   "erreur": "HTTP Error 403: Forbidden"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04WTVpUUJIcm1vNGFfZXlxMDRBSGNWSV9mbHRZZlRCeWc4eU8yTHpDR1FpUmNWTHF0QUl0aThDdkdNTWI5Wk1nRXlMajZDc2Vmc3lJclZuMGNrZl9QNm9CMHF5ZUlXSjE5V2c?oc=5",
@@ -303,7 +319,11 @@
    "d": "2026-12-31T16:50:00+00:00",
    "lang": "fr",
    "t": "Les fans de GTA 6 pensent que Rockstar a discrètement rendu la mécanique de relation plus difficile avec le dernier patch",
-   "erreur": "429 : passage suivant"
+   "u": "https://fr.ign.com/grand-theft-auto-6/95151/les-fans-de-gta-6-pensent-que-rockstar-a-discretement-rendu-la-mecanique-de-relation-plus-difficile",
+   "img": "https://sm.ign.com/t/ign_fr/news/g/gta-6-fans/gta-6-fans-believe-rockstar-quietly-made-it-harder-to-mainta_uzd3.1200.jpg",
+   "chapeau": "Amour vache.",
+   "txt": "L’un des comptes de fans de Rockstar les plus prolifiques a récemment passé au crible les métadonnées du jeu et estime que Rockstar a discrètement affaibli les bonus liés aux relations dans GTA 6 , rendant ainsi plus difficile le maintien d’un niveau de relation élevé entre Jason et Lucia. Cette affirmation émane de Tex2 sur les forums GTA , dans un fil de discussion créé pour permettre aux joueurs d’exprimer leurs frustrations à l’égard du jeu. « Ce qui est vraiment nul, c’est que R* a affaibli le système de relation dans l’un des derniers correctifs sans le mentionner », a déclaré Tex2. « Ils ont réduit les points que l’on gagne grâce à de nombreuses activités et ont ramené le délai de dégradation de six heures de jeu à trois. Le compte à rebours s’interrompt lorsque vous êtes chez vous, et le fait de donner de vos nouvelles le réinitialise. »",
+   "pub": "2026-12-31T16:50:00+00:00"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTVM1dm9jQ29DZGFXYmJ5THp4YkNoZHBTV3hhTTM0QjE3MWlXalB1Wk11cjU0TUNJVWRpajgteXgyZUo4VnhNYkFycnBtTUlGdzc0VjBNVUtTaGZ4T1NtSG9JN181YjNBZU1lQjJqaWlpeFd6TDNEWWpsS1d0bjMyeDBoZlJTMEpKNVpyQVc2NXBGR1BUQnc?oc=5",
@@ -466,7 +486,7 @@
    "d": "2026-12-25T09:03:00+00:00",
    "lang": "en",
    "t": "CyberLeek Price Today, Historical Data & Market Cap",
-   "erreur": "429 : passage suivant",
+   "erreur": "HTTP Error 429: Too Many Requests",
    "cyberleek": true
   },
   {
@@ -576,6 +596,15 @@
    "cyberleek": true
   },
   {
+   "gn": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPM0otcE1GbURwTUdZRVVLbmd6ZzFNSnAtVzUycjkyb3lNMDJBZlYyYzVOc25nb0JCcFRnQUhtR3lpMnF1akNZdnFOTkVrTklVb3Y0ZWVpeDltU2FQNG5mTl9kSXBWYmtVRXFxd25MQzhDWXNNd3RNRHdtRmYyZEdBR25pS193RGdRdVRKMEhvT0dzNTFTRE43czAxU2Z6TXFxV2JkZ0I2eEJCUks3TmhObWtsZnBnQnlwTlJhUkVxd2ZwanNHRFpBNGo4d2xGaTZ0NmVDTXk2YmY?oc=5",
+   "s": "La Crème Du Gaming",
+   "d": "2026-12-21T08:00:00+00:00",
+   "lang": "fr",
+   "t": "GTA 6 PC : une nouvelle fuite révèle une fenêtre de sortie bien plus proche que prévu",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
    "gn": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOXE5RERmdmEyc0ppc3E2cS1kOERCeTZYZ1RjZ1UwaVB0cDFEcVBQMFlINHM0TVJNSWtfMHNzaXp4VWtxTUxsc2RIZlBiX3pWWldOZG5kMjNsN000Q250dFdGZ3ZWVnl4YjlRMHZKMlBpaUdtdDBCQzBUdHZ0Y0Y0QVczNzJtUQ?oc=5",
    "s": "games.gg",
    "d": "2026-12-21T08:00:00+00:00",
@@ -611,15 +640,6 @@
    "cyberleek": true
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWWVkYXJoYW9NTEVCM1U3WlhWVnNyVEhZUVJybnJiekZ0STVMMnR1NlB3aXNKRGJOR3o3SUF2RmJYVG80UHZQUGhOcjNORXFZdzkwSzJtOUZPOTBlMUJhWjU0NXdFNXZrZWVQLWVDaF9WREtVdEtjNU0wNlNKMkhDYTFiRWJxcV9lX3c?oc=5",
-   "s": "Brief IA",
-   "d": "2026-12-19T10:07:11+00:00",
-   "lang": "fr",
-   "t": "GTA VI : des fans adaptent sur PC une fuite avec l’IA",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBENnJHVjBoRXR5M0g2MXlUUE8tQlBBM0lPZlBZRGs5RXhQT2VtWlNGai0xakFsMHk5dE1QdnVTTjA3bWtQSmxyeG9DT0JacmZTRzVrLXJiRGVKc0ZaTnlxdDBBYl9NUQ?oc=5",
    "s": "Bybit",
    "d": "2026-12-16T21:45:40+00:00",
@@ -630,15 +650,6 @@
    "chapeau": "Découvrez comment CyberLeek (CYBERLEEK) pourrait évoluer de 2027 à 2032 en utilisant les tendances historiques et les prévisions. Achetez, vendez et tradez sur Bybit dès aujourd’hui.",
    "txt": "Prix cible de CYBERLEEK $ 0.00 USD chargement... En savoir plus sur le CYBERLEEK Quel est le prix prévu de CYBERLEEK demain ? Quelle est la prédiction de prix de CYBERLEEK la semaine suivante ? Quel est le prix prévu de CYBERLEEK au cours des 7 jours suivants ? Le CYBERLEEK va-t-il augmenter demain ? Le CYBERLEEK va-t-il augmenter cette semaine ? Prédiction du prix de CYBERLEEK jusqu'en 2045 Prédiction du prix de CYBERLEEK en 2028 Les données de prédiction pour 2028 estiment le prix attendu de CyberLeek à environ $0,00. Historiquement, 2028 affiche une tendance positive, les traders anticipant la poursuite de la croissance de CyberLeek.\nLes données de prédiction pour 2029 estiment le prix attendu de CyberLeek à environ $0,00. Historiquement, 2029 affiche une tendance positive, les traders anticipant la poursuite de la croissance de CyberLeek.\nLes données de prédiction pour 2030 estiment le prix attendu de CyberLeek à environ $0,00. Historiquement, 2030 affiche une tendance positive, les traders anticipant la poursuite de la croissance de CyberLeek.\nLes données de prédiction pour 2035 estiment le prix attendu de CyberLeek à environ $0,00. Historiquement, 2035 affiche une tendance positive, les traders anticipant la poursuite de la croissance de CyberLeek.\nLes données de prédiction pour 2040 estiment le prix attendu de CyberLeek à environ $0,00. Historiquement, 2040 affiche une tendance positive, les traders anticipant la poursuite de la croissance de CyberLeek.\nLes données de prédiction pour 2045 estiment le prix attendu de CyberLeek à environ $0,00. Historiquement, 2045 affiche une tendance positive, les traders anticipant la poursuite de la croissance de CyberLeek.\nD'après les modèles de prédiction actuels, le CYBERLEEK devrait atteindre environ $0.00 d'ici 2030. Comparé à son prix actuel de $0.00, cela suggère un potentiel de croissance à long terme, porté par l’adoption du marché, la demande et l’expansion globale du marché crypto. Cependant, en raison de la forte volatilité du marché des cryptos, les prix réels peuvent varier en fonction des conditions macroéconomiques, de la réglementation et du sentiment du marché. 2. Quelle sera la valeur de 1 CYBERLEEK en 2030 ? 3. Combien vaudra le CYBERLEEK en 2026 ? 4. Quelle sera la valeur de CYBERLEEK en 2035 ? 5. Quel prix le CYBERLEEK devrait-il atteindre en 2040 ? 6. Combien vaudra 1 CyberLeek en 2040 ? 7. Quelle est la probabilité que le CYBERLEEK atteigne 1 million de dollars ? 8. Le CyberLeek atteindra-t-il les 150 000 $ ? 9. Le CYBERLEEK devrait-il augmenter ou baisser ? 10. Où en sera le CYBERLEEK dans 5 ans ? Clause de non-responsabilité Disclaimer: Investing in crypto-assets carries significant market risk, including extreme volatility and the potential loss of your entire capital. Bybit disclaims all liability for investment outcomes. Nothing provided herein constitutes financial advice, a recommendation, or an offer to buy, sell, or hold digital assets. Investors must independently assess their financial capacity and are encouraged to consult professional advisors. For a comprehensive overview, please review our Risk Disclosure Document and Bybit EU´s Terms of Service . Croissance annuelle prévue de CYBERLEEK Saisissez un pourcentage compris entre -100 % et +100 %.",
    "pub": "",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPQURYQkFTMXRraWk3VVJ4MGRZUVpIdlRxdk4yakJ3QUFRSnhBMGdXOUZUNVVtTjg4Y3ZaaGlPZFFwYTBleHk3RWlUZmxHTkFoWFdmaVBGODhvcnRlUy1vWU9ub01pMFN3OGltdmRQdEFqa2ZjcW9NSFNlTy1lNDhmWldPZ0cya3JmXzBzNnRuT3lQNkFnWDM3bjFtMnBhSm8tMm1mZ1NLeC0xSTRuVHREUC1jdXItZW85TVZpRjBXSkpnWmhqZ3BxbXhsZ3A2MnF1bVpiUEZEeGxzblZiYmJfRGhFUDNiX1U1NWdvSnZEbnc4QUd0OWcyNDMybU8?oc=5",
-   "s": "La Crème Du Gaming",
-   "d": "2026-12-15T08:00:00+00:00",
-   "lang": "fr",
-   "t": "GTA 6 Online : une nouvelle fuite évoque sa date de sortie, et les joueurs risquent de devoir patienter longtemps",
-   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -691,7 +702,7 @@
    "d": "2026-11-25T08:00:00+00:00",
    "lang": "fr",
    "t": "GTA 6 sur PC : la version pirate baisse les voiles",
-   "erreur": "429 : passage suivant",
+   "erreur": "HTTP Error 403: Forbidden",
    "cyberleek": true
   },
   {
@@ -727,6 +738,15 @@
    "chapeau": "Le 23 novembre 2026, le collectif CyberLeek publie une build Xbox massive de GTA 6, malgré l’absence de version PC officielle. Entre promesse de portage sauvage et explosion des arnaques, l’affaire prend une tournure inquiétante.",
    "txt": "Le 23 novembre 2026, le collectif CyberLeek publie une build Xbox massive de GTA 6, malgré l’absence de version PC officielle. Entre promesse de portage sauvage et explosion des arnaques, l’affaire prend une tournure inquiétante.\nDepuis la sortie officielle de Grand Theft Auto VI le 19 novembre 2026 sur PS5 et Xbox Series X/S, alors qu’aucune version PC n’a été annoncée, les regards des joueurs PC se tournent vers un seul nom : CyberLeek . Le collectif de hackers a mis à exécution sa menace en diffusant en ligne une build de développement complète de GTA 6 pour Xbox, présentée comme la version « XBOX BUILD 1.0.2.1 (NOV 2026) » d’environ 209 Go.\nDans un premier temps, il manquait pourtant la pièce maîtresse : le fichier exécutable, indispensable pour lancer le jeu, même sur environnement de test Xbox. Après plusieurs jours de chantage autour du memecoin $CYBERLEEK , avec des paliers annoncés à 30 millions de dollars (environ 28 millions d’euros), puis 15 et enfin 6 millions de dollars, CyberLeek a finalement publié l’exécutable Xbox le 23 novembre. De quoi relancer une question explosive : cette fuite suffit elle à rendre GTA 6 jouable sur PC à court terme ?\nDans un message relayé par PC Gamer, le groupe fanfaronne : « C’est fait. CL est en possession du build actuel de GTA 6, qui est maintenant publié via torrent ». Les captures de dossiers montrent plus de 200 Go de fichiers Xbox, avec menus de debug et ressources dignes d’une version quasiment finale. Sur le papier, il s’agit bien de la même branche que celle sortie sur Xbox Series X/S le 19 novembre. Rappel essentiel : ce partage reste une infraction pénale en cours, qui ne change rien au fait que seule l’édition console est aujourd’hui légale.\nCyberLeek insiste cependant sur la nature du fichier : « C’est une build Xbox, pas une build PC. La communauté l’émulera en moins d’une semaine, au delà de 30 fps ». Le collectif affirme que, si ce portage sauvage échoue, il tentera d’obtenir une version PS5 comme plan B. En parallèle, Take-Two Interactive a lancé une traque juridique avec demandes de communication de données à plusieurs services en ligne, sans commentaire public de la part de Rockstar Games .\nSur le plan technique, l’idée paraît séduisante : la Xbox Series X/S partage une architecture processeur x86 64 proche d’un PC de jeu moderne. Des projets open source, comme le projet GitHub Leonida, chargent déjà le code de la build Xbox et traduisent les 26 503 shaders graphiques RDNA 2 en SPIR V pour tenter un rendu via l’API Vulkan. Depuis la sortie de l’exécutable, certains moddeurs affirment avoir réussi à faire démarrer un menu avec du son sous Windows, mais aucun gameplay jouable et stable n’a été vérifié publiquement.\nLe vrai verrou reste l’absence d’émulateur Xbox Series X/S mûr et la complexité de reproduire l’environnement complet de la console : système, pilotes, gestion de la mémoire vidéo, protections. En clair, même avec un build authentique de GTA 6, transformer cette version Xbox en portage PC utilisable demande des années de travail communautaire, pas quelques jours.\nAutour de cette fuite GTA 6 CyberLeek, un écosystème d’arnaques s’organise. Des torrents présentés comme « GTA 6 PC » se sont révélés quasi vides, avec un malware caché, tandis que des kits de scam se vendent environ 200 dollars, soit près de 185 euros, sur le dark web. Des chercheurs en sécurité ont identifié au moins 121 noms de domaine utilisant « CyberLeek » ou « GTAVI.exe », dont un exécutable détecté comme malveillant par une majorité d’antivirus.\nOfficiellement, GTA 6 ne tourne que sur PS5 et Xbox Series X/S, et Rockstar n’a pas annoncé de version PC. Au vu de l’historique du studio, un portage PC légal arrivera probablement plus tard, comme pour GTA 5 ou Red Dead Redemption 2 . D’ici là, entre risque juridique et menaces de malware, la build Xbox de CyberLeek reste surtout un signal d’alarme pour l’industrie et pour les joueurs.",
    "pub": "2026-11-24T08:00:55+00:00",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9UTGZtaXNYU1gzNDhoanJMb2hNSFFjaC1RcndrNEd1NUlDXzd5UUtlNmtKTVhXN2wyOEsyRkFuVTVrS2h6NEpfS0lXVWI0YVFkX3d1ektpRWlEckpEN3BsZG90dlJEd1oxcHFFTDBLVmg1TFBWY0ZMNjV0UQ?oc=5",
+   "s": "overclocking.com",
+   "d": "2026-11-24T08:00:00+00:00",
+   "lang": "fr",
+   "t": "GTA VI : Cyberleek distribue l’exécutable du jeu !",
+   "erreur": "<urlopen error [SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1129)>",
    "cyberleek": true
   }
  ]
