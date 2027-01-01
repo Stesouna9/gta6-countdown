@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-01T04:50:47+00:00",
+ "maj": "2027-01-01T05:11:01+00:00",
  "articles": [
   {
    "gn": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOF9vZkdQUVV1WUJXV2VSNGRKZ3hWOXoxWVJUajk4aDlQcjZlVUVzOEg2RlVHLV9qSzI3V0V1SFY4Y3RXM19ldFVTS0RUaGFtTGRqTzIwTllGdmFGY1R2M1daTkxUbUZRX2N1VFdzbGlwanZSN0ZOWmlOOE9HMHZmeTc5anNKb1ZwNG1yVWZmdmkwMDFCWVBtZTB3?oc=5",
@@ -31,7 +31,7 @@
    "d": "2027-01-01T03:42:06+00:00",
    "lang": "fr",
    "t": "Un mois après la sortie de GTA 6, pourquoi Jason, Lucia et le Chapitre 4 divisent les joueurs",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "HTTP Error 429: Too Many Requests"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORjdWOHdZSW9NQlo3aVRWRTlZOWJDR1JtdDFHLXhaR2JkRG5RdGZFU2RDWDhZXy1SX2gzWm53WmhPdEloZDQ4LUdWZXdmZkFNaG1wd3RyaTJWZHNPaFFwOTRPNWtvUHJnNjh0NE5ZVHQ1cUJPaWloWkpURWljckFSbElVODFkU3pNY2txelVxUUlIUmZJa0RIbUJKN1didlJQb1FKdEJjQThoSks3N0F5T1NDVQ?oc=5",
@@ -86,12 +86,8 @@
    "s": "Howl.Link",
    "d": "2026-12-31T23:00:00+00:00",
    "lang": "fr",
-   "t": "https://gta6modding.net/news/gta-6-bonne-annee-2027",
-   "u": "https://t.co/GdExyId8Ks",
-   "img": "",
-   "chapeau": "",
-   "txt": "",
-   "pub": ""
+   "t": "Bonne année 2027 à toute la communauté GTA6Modding !",
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBfYlFkMGdFT09HVktXTGhvNGk0TE5kcWpRNzRWRXRQUlRkbTd4cmZYSFk0ZzRQeGJHX2ZwM0t3LWFiWjhFUU5IU05uWmlMU213WmM5eDAtNkxzYTc2UjRzV2JiNHJtUVVEckFUNGVTNGVtM3FkbWZQWWxLYUw?oc=5",
@@ -147,7 +143,7 @@
    "d": "2026-12-31T21:20:09+00:00",
    "lang": "fr",
    "t": "\"J'avais peur\" : les acteurs de GTA 6 ont un contrat de confidentialité ultra strict…",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbWVMdFRIbWpmVTdoa0hEOTdoTWhlRmt4a2Y4N3RnN2lTMkN3OHhscEIwUlVCYV9zSGJGcEp3WGZzZ3JyLUxYb2FJUEo0eUZUaVNjMkdxY0FFUlpzRWNJeURmaWNCLTVTbXRvQUc0ekVIVWVmR3lxRWc3T2cxejZGNW1POGgwUUN5bDhWdzJfRnhaQ2tRamd1bjlZRkNnOGxySVRQUkVPVzZIUVZkRl83MXpMYkprTklPaUFCc3RlaGI?oc=5",
@@ -167,19 +163,15 @@
    "d": "2026-12-31T20:40:10+00:00",
    "lang": "fr",
    "t": "Une fonctionnalité géniale de GTA 6 online vient peut-être de se dévoiler suite à cette découverte de joueurs",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeEJKd2ptUXc3ZnowSkJyaHZxRGNXNXhmNWNqOEdBRGo1dUdBMGI1WEl1Z2pDc2FpdDIyaDBlb0RGdmJTMXNpZVNaWHdlSWMzdF9tb3BMX0dNcHJKaVViazZpY29VTE82TVZaWU1VY01tQzJKS1ZTS1F4Z2ZtZXdRZDZ5N0xxS0JYV2NmRWlyc0JtbTQ?oc=5",
-   "s": "GAMINGbible",
-   "d": "2026-12-31T20:00:02+00:00",
+   "gn": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYVR3cmFJUjJXNXJWS2FiSURrcUEzRjEyd29ncnpMRWxiaHJoY21hMXFGVW1WY0lUMGVVN1hlQURSTTRGUGwyLTd1c3JkZWtVQVZSS0RfU2lpeVV4d1duY2dMQXZuSlVCVExuS3VDRGMtcHd1eGhueEM4Ql9VbGpWaDB4Z1ZXTk5YTjJFcHNPdW82cU16WGc?oc=5",
+   "s": "shattered.io",
+   "d": "2026-12-31T20:30:45+00:00",
    "lang": "en",
-   "t": "I spent thousands testing GTA 6’s controversial relationship update, and it wasn’t worth it",
-   "u": "https://www.gamingbible.com/news/gta-6-relationship-update-exploit-tested-638038-20261231",
-   "img": "https://resizer.ladbiblegroup.com/ogimage/v3/assets/bltbc1876152fcd9f07/bltb5324343c98e5896/6b366374d1bc0d73771f6f86/I_SPENT_THOUSANDS_TESTING_GTA_6%E2%80%99S_RELATIONSHIP_UPDATE_SO_YOU_(7).png",
-   "chapeau": "Apparently, money can't buy you love in Vice City either 💔",
-   "txt": "After 60 exploit attempts, romantic dates and thousands of dollars spent, Jason and Lucia’s relationship still wouldn’t level up.\nRockstar Games recently made some controversial changes to the relationship system in Grand Theft Auto VI , and having spent thousands of in-game dollars trying to rekindle the romance between Jason and Lucia, I can understand why some fans aren't happy.\nAs we reported, Rockstar Games has reportedly reduced the number of relationship points earned from certain activities in GTA VI , while making it easier for the relationship between its two protagonists to deteriorate.\nSo, I decided to put the recent changes to the test. From going on dates and spending thousands of dollars on clothes to robbing the same loan shop 60 times, it's fair to say that I went to some rather extreme lengths in the name of love.\nThere are four relationship levels in GTA VI , with the highest being ‘Hot Together’ (4/4), followed by ‘Crazy in Love’ (3/4).\nThere are plenty of ways to improve the relationship between Jason and Lucia, whether it's working out at the gym, going for something to eat, sharing a kiss or, in typical Grand Theft Auto fashion, committing crimes together.\nWhen performing certain activities, a little pink heart will appear on the right-hand side of the screen, indicating a positive relationship interaction.\nAccording to reliable Rockstar Games insider Tez2, not only has the number of relationship points awarded for certain activities reportedly been reduced, but the time before your relationship begins to deteriorate has been halved from six to three in-game hours.\nGoing to sleep also reportedly deducts five relationship points, while being at home pauses the timer and checking in with your partner resets it. The problem is that there's no visible counter in GTA VI that tells you exactly how many relationship points you have or how close you are to reaching the next level.\nBefore I began my experiment, Jason and Lucia were at the highest relationship level, ‘Hot Together’. I also made a manual save, just in case I regretted what I was about to do.\nThe first thing I wanted to find out was how long it would take for their relationship to drop a level by repeatedly going to sleep.\nAfter seven in-game days of sleeping without making any deliberate effort to improve their relationship, somewhat to my surprise, Jason and Lucia were still at ‘Hot Together’. It wasn't until roughly nine to 10 in-game days had passed that their relationship dropped to ‘Crazy in Love’.\nWhile this doesn't necessarily mean that you'll be able to neglect your partner for an entire in-game week without dropping a relationship level, it took longer than I expected in my playthrough.\nNow came the difficult part: getting their relationship back to where it was before.\nOne of the methods I wanted to put to the test involves robbing the Quick Buck loan shop in La Perle, Vice City.\nAs well as being a decent way to make some extra cash in GTA VI , robbing the loan shop with your partner can also trigger that little pink heart on the right-hand side of the screen.\nDuring one of my robberies, I managed to take $4,320 from the safe, as well as an additional $180 by pickpocketing the guard. Not bad for a few minutes of work.\nHowever, as tempting as it was to make some extra cash, it was the relationship notification that I was more interested in. I repeatedly tested this method, checking Jason and Lucia's relationship level along the way.\nSurely, after triggering that little pink heart dozens of times, their relationship would eventually return to ‘Hot Together’, right? Well, after testing this method 60 times in total, Jason and Lucia were still at ‘Crazy in Love’ (3/4).\nThe exploit can still trigger the pink heart notification following the recent update, but whether I was earning fewer relationship points or simply wasn't earning any from some of those attempts, I couldn't tell.\nEither way, if you're thinking of repeatedly robbing the same loan shop in the hope of quickly improving your relationship in GTA VI , you might want to save yourself the hassle. Unless, of course, you're in need of some extra cash.\nHaving had little joy with my life of crime, I decided to see if being a little more romantic would do the trick and reloaded my save to restart at ‘Crazy in Love’ to see if I could level back up to ‘Hot Together’.\nI took Jason and Lucia out for drinks, had them dance together, went for something to eat and even had Jason open ca",
-   "pub": ""
+   "t": "Actor Sues Rockstar Over GTA 6 Likeness: 3 Defendants",
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRcDRfa2JsRGpiNnIybzI2ZnhBS2d0Tl9CT1dZaEp1bDZSUGgtU0hRa2VydWQyQXhXazhJbFVsWTJ2d1pod0hfQUMtMm1aZVZFN2ZyZVk0ZjlDYWpvWjFENjhjOHFESkpkOFE?oc=5",
@@ -223,7 +215,7 @@
    "d": "2026-12-31T19:14:15+00:00",
    "lang": "en",
    "t": "How to Complete Randy’s Wish List in GTA 6",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY0ZxTkQ0b0s0MkxyRXE1QWtMbXZlYVotblhRQ2xTc01pUm1MRkhrQ1RPMGc1YXpGcnZ4SlFKV0x1Vllqd3hFa0szcDd3WThjc091WUVKRUFjSVFoRml1SVFCalJLTFdMTVNOQkNXOUxwVXFNbmJkOTFBTFdJQzdLRmY0MFhzVjNWTWhfQzZmVzJudw?oc=5",
@@ -291,7 +283,7 @@
    "d": "2026-12-31T17:45:07+00:00",
    "lang": "fr",
    "t": "On a testé les voitures de GTA 6 en vrai",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04WTVpUUJIcm1vNGFfZXlxMDRBSGNWSV9mbHRZZlRCeWc4eU8yTHpDR1FpUmNWTHF0QUl0aThDdkdNTWI5Wk1nRXlMajZDc2Vmc3lJclZuMGNrZl9QNm9CMHF5ZUlXSjE5V2c?oc=5",
@@ -490,7 +482,7 @@
    "d": "2026-12-25T09:03:00+00:00",
    "lang": "en",
    "t": "CyberLeek Price Today, Historical Data & Market Cap",
-   "erreur": "HTTP Error 429: Too Many Requests",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -706,7 +698,7 @@
    "d": "2026-11-25T08:00:00+00:00",
    "lang": "fr",
    "t": "GTA 6 sur PC : la version pirate baisse les voiles",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -750,7 +742,7 @@
    "d": "2026-11-24T08:00:00+00:00",
    "lang": "fr",
    "t": "GTA VI : Cyberleek distribue l’exécutable du jeu !",
-   "erreur": "<urlopen error [SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1129)>",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   }
  ]
