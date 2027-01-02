@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-02T13:29:40+00:00",
+ "maj": "2027-01-02T13:31:56+00:00",
  "articles": [
   {
    "gn": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWVJtdk1FM1N4RXB4REo1djNzN2hhWmZfVlNzZU40SThSUnVBUVFvTUwzMEhpWERkaGdMRDhDMGlhSmlud3RIZjFjWExaRWg2Y0owMVlXQ0dSenpuenlCUHI5UlREUDhXRFNSS2QtRWZfSTZXbmZsNjNHVEZQWEpxOQ?oc=5",
@@ -68,7 +68,7 @@
    "d": "2027-01-02T11:08:43+00:00",
    "lang": "en",
    "t": "GTA 6: How to Register & Store Giorgio’s Cars",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSE5XOERHWG9pSVM2cEhLWGl0Tk1fbk5CbVR3aW16ZWNkeWxZNDNfNXF1MVdCRHYxLW43dnZ6VDhvY0pxWFNYRkJLQkpIUGY5QzFVNk9WWlJTdVhzX2ZYNmI1b3FFVllrNkFpVFVxbTA0dWc5c1NnMFB6aDQ1RVNLZzlrakM3VHZIV1VtUnNiLWU5eXVtN1VyNDZ2TQ?oc=5",
@@ -155,6 +155,14 @@
    "pub": ""
   },
   {
+   "gn": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE93a0dzS041QkhCRkktZFRBN2tubzQ1NGQzTDlwQXlLd1dWUENmLUlRenBQNFZvVTFuOUdtM1A1b3U3QWIwM3hJZ3F0bnRrQ2UwcHhOMURQNjZKM2g1R0E?oc=5",
+   "s": "Les Voitures",
+   "d": "2027-01-02T10:45:54+00:00",
+   "lang": "fr",
+   "t": "Albany Cavalcade XL GTA 6 : le Cadillac Escalade-V du jeu",
+   "erreur": "HTTP Error 429: Too Many Requests"
+  },
+  {
    "gn": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeW54VjR3VFBtUkJyZjEzUWY0cnlkVnh5eG9BOUVmdzdGRk40NUdzc2txSXJaWERVV2NOa3pTZm9SU0pETWFEQ3J2bUdTNlBYeVcyYzhOR09RWDluTkpBYmRLemtJTjN1aGdUSVg2Q1VpLTNRZjNKVzZXSEdyZDg4czd1OUh5UXgwUFhNdA?oc=5",
    "s": "shattered.io",
    "d": "2027-01-02T10:41:15+00:00",
@@ -196,7 +204,7 @@
    "d": "2027-01-02T09:29:47+00:00",
    "lang": "en",
    "t": "GTA 6: Reports Suggest Major Update About Online Mode Will Be Announced Soon",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vV1RCRkdxVlBVS2hQNWJETmlKVDRGT05TLXNtVVpEQ1FMRlAyQmxMTUZFX2FxTWRRdEw0VnpfMlBZZVppT29vczl5MTBwYU13cFR1Z05GOWk3MTJpbkdzRjFLT3RZSmc?oc=5",
@@ -287,12 +295,8 @@
    "s": "YouTube",
    "d": "2027-01-02T08:30:24+00:00",
    "lang": "en",
-   "t": "- YouTube",
-   "u": "https://www.youtube.com/watch?si&v=YbB5nH7vBUo&feature=youtu.be",
-   "img": "",
-   "chapeau": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
-   "txt": "",
-   "pub": ""
+   "t": "GTA 6 The Hunt (No Damage)",
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbEJSWjktWjVwbGNvdDJQWUtBeHl2czBDbmZSbEZEYVlLaWxYYXdaUFJDUkhTZ1BFRUloOW5xbjExZzBFQmhhbTJfLUNHanc4S0tYaFFLTmVXc05PUk9kU3RMVktQUEMzSDhscEttT0Q0eWdxVnZwaUdXcnFVOFFDekRqbC1va0FMWmpFRg?oc=5",
@@ -323,18 +327,6 @@
    "s": "pro-gamer.fr",
    "d": "2027-01-02T07:47:41+00:00",
    "lang": "fr",
-   "t": "Guide GTA 6 Crosstown Traffic : soluce monorail et bateau",
-   "u": "https://pro-gamer.fr/gta-6-crosstown-traffic-guide/",
-   "img": "https://pro-gamer.fr/wp-content/uploads/2027/01/gta-6-crosstown-traffic-monorail-vice-city.webp",
-   "chapeau": "Soluce complète de Crosstown Traffic dans GTA 6 : départ Karim ou Raul, monorail avec Lucia, saut moto sur le bateau avec Jason et prime de 3 000 $.",
-   "txt": "Au cœur du Chapitre 3 de Grand Theft Auto VI , la mission principale Crosstown Traffic marque le moment où Jason Duval et Lucia Caminos passent à la vitesse supérieure avec l’équipe de Raul Bautista. Ce braquage en mouvement alterne sans temps mort entre les deux protagonistes, de la rivière de Vice City aux rames du monorail.\nEntre la poursuite sur le rail, le saut à moto sur un bateau en marche et l’assaut final des garde-côtes, plusieurs séquences peuvent surprendre au premier essai. Voici la marche à suivre complète pour boucler l’opération proprement et empocher la prime de 3 000 $.\nPour débloquer Crosstown Traffic dans le Chapitre 3, vous devez d’abord terminer la mission Car Service pour le compte de Raul Bautista, puis répondre à son appel téléphonique. Une fois le coup de fil passé, deux icônes apparaissent simultanément sur la carte de Vice City.\nAvant de lancer le rendez-vous, vérifiez simplement que vos munitions d’arme de poing sont remplies pour le premier accrochage sur les quais avec Jason. Le gros de l’armement lourd de fin de mission est fourni directement à bord du bateau.\nLa mission alterne six changements de personnage entre Jason et Lucia sur PlayStation 5 et Xbox Series X|S. Ce tableau résume les commandes exactes à connaître pour éviter un échec sur les séquences rapides.\nAprès les deux cinématiques d’introduction, la main passe immédiatement à Jason au guidon d’une moto sur la rive. Votre seul objectif consiste à suivre le bateau des Guardia Brothers jusqu’à son point d’amarrage sans ouvrir le feu.\nPas de chance pour Lucia : sa cible vient tout juste de grimper dans le monorail avant la fermeture des portes. Vous devez alors rejoindre la station suivante avant que le train ne reparte, puis confronter le membre du gang en chemise à ananas à l’intérieur du wagon.\nCe petit choix d’interaction sert avant tout à la mise en scène et ne change pas l’issue de la mission. Que vous mettiez la pression au préalable ou non, l’appel finit par passer et la caméra repart vers Jason.\nMalgré le coup de fil forcé, les deux hommes de main postés sur le ponton flairent le piège et ouvrent le feu dès la fin de la cinématique. Cette séquence est l’une des plus rythmées du chapitre, car elle enchaîne fusillade à pied, cascade à moto et abordage en pleine eau.\nSi vous voulez visualiser le timing exact du saut sur le tremplin en bois ainsi que l’enchaînement des transitions entre Jason et Lucia, voici le déroulé complet de la mission en 4K sur PlayStation 5.\nDès que Jason sécurise la barre du bateau, le jeu bascule une nouvelle fois du côté de Lucia . Le monorail marque un arrêt et trois renforts des Guardia Brothers montent aussitôt dans la rame pour libérer leur collègue.\nUne fois Lucia remontée à bord, Jason reste aux commandes du bateau tandis que vous assurez la défense arrière face à une poursuite musclée sur tout le chenal. Ne commencez surtout pas le combat avec votre simple pistolet : tout le matériel lourd attend juste sous vos pieds.\nUne courte cinématique sur le yacht de Raul Bautista conclut l’opération et crédite immédiatement 3 000 $ sur votre compte. Cette réussite débloque la suite directe des opérations de l’équipage dans le Chapitre 3, dont notre guide complet de la mission Credit Check pour optimiser vos braquages de Fleeca Bank et maximiser votre butin.\nRockstar n’a rien perdu de son sens du découpage quand il s’agit de faire monter la pression d’un coup. Passer du sprint absurde à vélo sous les piliers du monorail au saut à moto sur un hors-bord en pleine course, le tout sans coupure artificielle, c’est exactement ce que les joueurs attendent d’un gros braquage de milieu de campagne.\nLa paie finale de 3 000 $ fait presque sourire au regard des moyens déployés par les garde-côtes et du nombre de conteneurs balancés dans le fleuve, mais Crosstown Traffic sert surtout de rampe de lancement au vrai partenariat avec Raul Bautista. Une fois le KZ-59 récupéré sous la banquette et le coup de main pris sur les pilotes de jet-skis, la séquence file à cent à l’heure et prépare idéalement la suite du Chapitre 3.\nRetrouvez toutes les bandes-annonces, la fiche technique et les actualités dédiées à Grand Theft Auto 6 (GTA 6).\nSuivez Pro-Gamer sur Discord Recevez toutes nos actus gaming, les alertes de prix hardware et votez sur les sorties en direct avec la communauté. Rejoindre le Discord → Ajoutez Pro-Gamer à vos favoris Google Ajoutez pro-gamer.fr à vos favoris pour retrouver nos guides, tests et actus en p",
-   "pub": "2027-01-02T07:47:41+00:00"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xLTVxWU85SU5EU2c4YmNGZ3pHZGp6WGVpTVVPelBRTWEtbDlDS2NXU1NWejhCZDd1VGpDZUlyY3RNWV9CZWdTS3lFOHpmOVRaQVJZVzlVOE9maE8ydmhfTg?oc=5",
-   "s": "pro-gamer.fr",
-   "d": "2027-01-02T07:47:41+00:00",
-   "lang": "fr",
    "t": "Guide GTA 6 Crosstown Traffic : soluce complète du monorail, du bateau et de la fuite sur le fleuve",
    "erreur": "429 : passage suivant",
    "cyberleek": true
@@ -345,7 +337,7 @@
    "d": "2027-01-02T07:27:00+00:00",
    "lang": "en",
    "t": "GTA 6 PC & Online hopes surge as Take-Two CEO joins Geoff Keighley at CES 2027: What to expect",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOY2pObTRnWVZoR3Y1WTVEajBZSDBTLUMxd25UVDJFMHZXaTJ2c1h2RlZ6X0JvLWxhdmlQMmxlQkFOeUFLQUhtZ3NZbDR0U284U1BJUUN0NmFFd3FmSnhIQTR2Q2tKb25xM1cxZnkteUczdGFnbDBUWElPMnB2SXhrMHVqWVNUWUNNRXlFeHQ3dl8?oc=5",
@@ -353,7 +345,7 @@
    "d": "2027-01-02T07:24:02+00:00",
    "lang": "en",
    "t": "GTA 6: Starting From Zero Mission Walkthrough",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMTQwY3RGS01KT2Q3OVd0cFlpWEhybDlDbWE4RzlaOFFPOXZUSFN5dmJXbmdQMXVMcndqa1g4eUtXRmw0OGxUR0JFMDFkVjFESDBOcXZlSTZGbXNyLWMtWWhXY084N09EZzFxU3p5TXd1NHVCWFM3ZnlrUnZCT2ZoNWpRTl8?oc=5",
@@ -366,19 +358,6 @@
    "chapeau": "Old case gone cold! The post How to solve the Vice Squad ’86 case in GTA 6 appeared first on Destructoid.",
    "txt": "Image via Rockstar GTA 6 has no shortage of Easter eggs, and the Vice Squad '86 case is a perfect example of that. Since it's not an official quest, you'll have to solve it on your own after visiting the Vice City Police Department (VCPD).\nIn this guide, I'll help you figure out the case and reach its ending.\nFirst, head to the Vice City Police Department in Tequesta. I've marked the location in the image above. Once you're inside the station, take the stairs that go right from the police logo.\nThose stairs lead to the lobby. Look at the wall to your right, and you'll find a display with six people and a plaque. Inspect the plaque to read the following list of honorable achievements:\n\"Unit of the Year 1986: Awarded for their unwavering dedication to ensuring their city remained secure, safe, sober, and sexy.\"\n\"Operation Circuit Box: Exposed the Gonzales criminal ring operating out of the hotel in Ocean Beach and uncovered a mole in the VCPD, culminating in the infamous Shelby Hotel rooftop arrest.\"\n\"Innovative Policing: Pioneered the advancements in covert strategies, demonstrating exceptional and uncanny commitment to undercover personas and alias lifestyles.\"\n\"Operation Blizzard: Conducted an extensive five-year investigation into the missing evidence from Operation Circuit Box. The question of how the seized assets left the crime scene remains unsolved to this day.\"\n\"Record-breaking Arrest Rate: Achieved a staggering rate of arrests over the course of a decade that put away almost double-digit numbers of narcotraffickers and cartel members.\"\nThere are two important points to note from those achievements:\nOperation Circuit Box: The VCPD had a mole, and there was an arrest on the rooftop of the Shelby Hotel.\nOperation Blizzard: Seized assets and evidence were tampered with and went missing, leaving the case unsolved.\nNext, go to the Shelby Hotel in Ocean Beach. You'll notice some construction work going on, though you can ignore the workers. Head up to the rooftop, and you'll find a circuit box to interact with. Examine it to find some old product, a photograph, and $1,000.\nThe photograph shows Reggie and Don. Flip it over, and you'll find the following text:\n\"Reggie – if you're reading this, that means you're out. Enjoy that fresh air, brother! You did the time and kept your mouth shut – so here's your cut of the Gonzales bust, as promised. Come find me – you know where to look.\"\nThis basically reveals that Reggie was the mole in the VCPD. An accomplice managed to escape, and Don left a cut of the bust for Reggie. That's the $1,000 you recovered, and you can keep it for yourself. This is the closest you'll come to solving the case, but sadly, you don't find much about what happened to Don afterward.\nThe post How to solve the Vice Squad '86 case in GTA 6 appeared first on Destructoid .",
    "pub": ""
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONWp3SXdXMm55MmViWFdlcUx5SjJOREhDT01aYmZFejNjaVBpMTZqOF9ITW1BLWI3ZG8zRG5LRldtX3Nnd2tPSXBmaDBHU2RZY3BjcEV3Zms0Y0ptSTNhQ2kzcmZQaHRfcjU5LWJISlM1VW9jMmp1R1dzamhHQ2ZlS0w2YmxJbVU?oc=5",
-   "s": "OpenCritic",
-   "d": "2027-01-02T03:18:33+00:00",
-   "lang": "en",
-   "t": "GTA 6 Leaker Cyberleek Still Hasn",
-   "u": "https://opencritic.com/news/42557/gta-6-leaker-cyberleek-still-hasnt-been-caught",
-   "img": "https://img.opencritic.com/article/o/UtILEggCWrnKQEMloo2fKV3PqZDche3x.jpg",
-   "chapeau": "A notorious GTA 6 leaker called Cyberleek remains at large months after releasing in-development footage from Rockstar",
-   "txt": "GTA 6 Leaker Cyberleek Still Hasn't Been Caught From GameRant (Written by James Ratcliff) on January 2, 2027 | OpenCritic\nCyberleek, the notorious social media leaker who released Grand Theft Auto 6 gameplay footage as far back as August 18, 2026, still remained anonymous and at large as of January 1, 2027, over four months after they posted footage before the game's November launch. Although GTA 6 publisher Take-Two issued subpoenas to track them down, the identity and location of Cyberleek is still unknown as of this writing.\nGTA 6's Real Dimez questline has hidden content that players can unlock by listening to a specific in-game podcast at the right time.\nThough Cyberleek has drawn the attention of both GTA 6 fans and Take-Two for differing reasons, personal details about the self-proclaimed \"vigilante\" still remain shrouded in mystery. With 2027 now underway, PC Gamer reported that Cyberleek still has not been caught by Take-Two, Rockstar Games' parent company. Although Take-Two has issued subpoenas to find Cyberleek and have them face a slew of potential criminal charges related to the leaks, the company has kept a tight lid on its ongoing investigation. The last known leak that Cyberleek conducted was made on November 23, when the aforementioned leaker released an executable file for a leaked GTA 6 Xbox...",
-   "pub": "",
-   "cyberleek": true
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONWp3SXdXMm55MmViWFdlcUx5SjJOREhDT01aYmZFejNjaVBpMTZqOF9ITW1BLWI3ZG8zRG5LRldtX3Nnd2tPSXBmaDBHU2RZY3BjcEV3Zms0Y0ptSTNhQ2kzcmZQaHRfcjU5LWJISlM1VW9jMmp1R1dzamhHQ2ZlS0w2YmxJbVU?oc=5",
@@ -435,24 +414,6 @@
    "d": "2026-12-31T21:20:09+00:00",
    "lang": "fr",
    "t": "\"J'avais peur\" : les acteurs de GTA 6 ont un contrat de confidentialité ultra strict…",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVFVlRF83c0sycy0tY0t2ZTRpczdsZFhNQkRlaHNkbkNfMUVQWkdaWTVGZEhKa1NTT0dySjIxSXVPTmxIaFZaVUZVeHI3alFzYmxDcXRnNFNQdXRrUXZqLUUwX1dEMHVGMUZMQmVOVjhGN1NiMUNTemtLQVozNzQtQVM5d2h3cTBSdkZBWVpmdTVYdw?oc=5",
-   "s": "shattered.io",
-   "d": "2026-12-31T07:30:50+00:00",
-   "lang": "en",
-   "t": "GTA 6 Story Matches a 2023 Leak: 6 Claims, 0 Confirmed",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBHYVNXc0ZEVTVvdHNOMGwzMmN3NTlrZ0tvaEtRVzRzZlU4ckFaZ2NmazFhQUtmRXNHTUs1cDQ4azdKak91R1RYbWxLVjJUNzhjc0dyN21VMTFISFBpbXRKVEs1N3I2SjV0UXJxS3ZYQXpNSXkzeTJ2TkhuUFE?oc=5",
-   "s": "shattered.io",
-   "d": "2026-12-30T20:59:31+00:00",
-   "lang": "en",
-   "t": "Cyberleek’s 3-Part Message Ends GTA 6 Leaks [2026]",
    "erreur": "429 : passage suivant",
    "cyberleek": true
   },
@@ -556,12 +517,30 @@
    "cyberleek": true
   },
   {
+   "gn": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9oMDRQcDVGcHU2ejNPVlZURVZkR0NlaVpMdE5LYjJ3Vmw3emxEYzRRV2NNVHJfSE9FcTAyRWFZZmpmZ0lPeDgybUdkY0VHMERrR3lGeDBEZXBQaWhwUmJJQlRab0F4RzcwVVdaMENYZUI1WG44Wlc4OVNhaWU?oc=5",
+   "s": "VICE",
+   "d": "2026-12-29T13:35:41+00:00",
+   "lang": "en",
+   "t": "GTA 6 Update Leak Reveals Two New Graphics Settings and Features",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNGE0SE5GamFCeHA1U2tBY0tGamhQYS02MGlZNThNTTRSQURFdENzUzdVVlgtY0N3RjJQa1NYZFFzYmY0cVU2WEItRUF6MHkzaUNQSlVCYThsVG1fVU01SEs0SFcxNGtES0IzODZPQ05QREJQZkZKOC0tNk5HdV83WHJqdUNXd3plTXNRQ1l1cnJQTHNYWHc?oc=5",
+   "s": "GAMINGbible",
+   "d": "2026-12-29T10:00:02+00:00",
+   "lang": "en",
+   "t": "New GTA 6 update leaks ahead of time and addresses most-hated feature",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
    "gn": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUcXY1LVZvQzkyRDlobGhUR0hlaGVDYjZ3S0g3SFBzMV9VanhxWjl6WHBzc3RydEk3YVdoUTJjcFlSSVVZcFF0c1Q5SkN2aDNrZFBZZ0JDVGFhMUVGRUtkVXlVVmo?oc=5",
    "s": "Bleap",
    "d": "2026-12-25T09:03:00+00:00",
    "lang": "en",
    "t": "CyberLeek Price Today, Historical Data & Market Cap",
-   "erreur": "HTTP Error 429: Too Many Requests",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -726,7 +705,16 @@
    "d": "2026-11-25T08:00:00+00:00",
    "lang": "fr",
    "t": "GTA 6 sur PC : la version pirate baisse les voiles",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWHV0NF9DbU5VMHNKLTV3ZVVxcjQ5X2ZYcHZfQ2JrOUpqTlJ0TC1xZFVsdkpjcjdZM0F6cEY5b2NxNHplZVRVZWIwOTJhNnhUX3ZwVUxuWGR3dWdOeFJvbDFmZzJwZlZ1Y01fNDFsVS03UHZmclJvWjVSVkQ5djh1YU5tMERjUEVjZTBTa1RsQXlVdzNIMnRmaldWbW5UVTQwOUR6T1doYXJ4dEluT1NYRF9CeDJzdXdlUjhyWjNGVU42SktDamNuQWJhY2szSHZVZnNERzZUaEhtZ254?oc=5",
+   "s": "IGN France",
+   "d": "2026-11-25T08:00:00+00:00",
+   "lang": "fr",
+   "t": "Take-Two semble en plein nettoyage de portage PC de GTA 6, tandis que les vibecoders font la course à première place",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   }
  ]
