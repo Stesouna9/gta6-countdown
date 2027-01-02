@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-02T11:22:36+00:00",
+ "maj": "2027-01-02T11:43:14+00:00",
  "articles": [
   {
    "gn": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1BTkJIU3ltMl83RndJZEpFbDFKdktnX1JVdG9aVHJWWUxqZ2R0UV9iTUtkRXJsYjBqdllfajlYdEdESWdTX2tRZ25wN2JUNC1KdENYd09YSzdTb1ZiQTNDRi03alpVWDZwNExmYS1rRlc3bFE?oc=5",
@@ -7,7 +7,7 @@
    "d": "2027-01-02T11:08:43+00:00",
    "lang": "en",
    "t": "GTA 6: How to Register & Store Giorgio’s Cars",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSE5XOERHWG9pSVM2cEhLWGl0Tk1fbk5CbVR3aW16ZWNkeWxZNDNfNXF1MVdCRHYxLW43dnZ6VDhvY0pxWFNYRkJLQkpIUGY5QzFVNk9WWlJTdVhzX2ZYNmI1b3FFVllrNkFpVFVxbTA0dWc5c1NnMFB6aDQ1RVNLZzlrakM3VHZIV1VtUnNiLWU5eXVtN1VyNDZ2TQ?oc=5",
@@ -135,7 +135,7 @@
    "d": "2027-01-02T09:29:47+00:00",
    "lang": "en",
    "t": "GTA 6: Reports Suggest Major Update About Online Mode Will Be Announced Soon",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZlEtX1ktRGVNQjdZV0xTOUNabWFhR1Ryd05BaVVTZ1VMREZSX0FERktrNFBKZ0ROVDBNcUxLamhiRVJGckFNdzVUQjJLc1hWZWdlTHkxSEc4V1V0NWRfT3VMeXhaaTE5Tm5DUkxFUXZpNTg2WEpCc0I0RzdOQ1lLVXFjVGJKTXRYZWc?oc=5",
@@ -143,7 +143,7 @@
    "d": "2027-01-02T09:14:21+00:00",
    "lang": "en",
    "t": "GTA 6 map download: official HD printable map of Leonida",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vV1RCRkdxVlBVS2hQNWJETmlKVDRGT05TLXNtVVpEQ1FMRlAyQmxMTUZFX2FxTWRRdEw0VnpfMlBZZVppT29vczl5MTBwYU13cFR1Z05GOWk3MTJpbkdzRjFLT3RZSmc?oc=5",
@@ -187,7 +187,7 @@
    "d": "2027-01-02T08:56:52+00:00",
    "lang": "fr",
    "t": "GTA 6 Online : Le patron de Take-Two prendra la parole le 7 janvier, et le timing intrigue",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "HTTP Error 429: Too Many Requests"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNc2dWdUhLZHdnYVJZWXdKZ0YtbVVPU2JtaVBadldOT2lJY2ExZjZpN3NpM3BKOVFrS0h4dkRRVDBTOXpqRXRCbWVoUVVNR193eUZxNklBVkR4cUN2YzFOWXRyZUtKaHdqMEJVcXZvcF94SlZXTVplTVZVbzdvS3hvcVZ0QVFGQ19Qb0QtdE1WQVJvaDlmQlB2NnR4UksyQVNFSWdYMW9hYVpRMjVxY3IzRmxnN1lIWDloYUJlT0x6bEZPZ2pSdWcyRllwbklITXViR3c?oc=5",
@@ -243,7 +243,7 @@
    "d": "2027-01-02T08:00:02+00:00",
    "lang": "en",
    "t": "GTA 6: Bank Vault Glitch – How to Shoot Open the Vault",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wblRSaUFJU0RNeE5zMUtWblBjTnlaLVRVbFZPTUdJZEYySE5MeEJib1RTU1dTYmFsbXRTa3JLYTNzcm00bE9UN2tLbmdPSUN2V2I3aV82a3FXSE5jR0FhRUxhNEFQaTFPREZhOTdFaXZXTzcxSnY1cDVMdlVmUQ?oc=5",
@@ -262,21 +262,8 @@
    "s": "pro-gamer.fr",
    "d": "2027-01-02T07:47:41+00:00",
    "lang": "fr",
-   "t": "Guide GTA 6 Crosstown Traffic : soluce monorail et bateau",
-   "u": "https://pro-gamer.fr/gta-6-crosstown-traffic-guide/",
-   "img": "https://pro-gamer.fr/wp-content/uploads/2027/01/gta-6-crosstown-traffic-monorail-vice-city.webp",
-   "chapeau": "Soluce complète de Crosstown Traffic dans GTA 6 : départ Karim ou Raul, monorail avec Lucia, saut moto sur le bateau avec Jason et prime de 3 000 $.",
-   "txt": "Au cœur du Chapitre 3 de Grand Theft Auto VI , la mission principale Crosstown Traffic marque le moment où Jason Duval et Lucia Caminos passent à la vitesse supérieure avec l’équipe de Raul Bautista. Ce braquage en mouvement alterne sans temps mort entre les deux protagonistes, de la rivière de Vice City aux rames du monorail.\nEntre la poursuite sur le rail, le saut à moto sur un bateau en marche et l’assaut final des garde-côtes, plusieurs séquences peuvent surprendre au premier essai. Voici la marche à suivre complète pour boucler l’opération proprement et empocher la prime de 3 000 $.\nPour débloquer Crosstown Traffic dans le Chapitre 3, vous devez d’abord terminer la mission Car Service pour le compte de Raul Bautista, puis répondre à son appel téléphonique. Une fois le coup de fil passé, deux icônes apparaissent simultanément sur la carte de Vice City.\nAvant de lancer le rendez-vous, vérifiez simplement que vos munitions d’arme de poing sont remplies pour le premier accrochage sur les quais avec Jason. Le gros de l’armement lourd de fin de mission est fourni directement à bord du bateau.\nLa mission alterne six changements de personnage entre Jason et Lucia sur PlayStation 5 et Xbox Series X|S. Ce tableau résume les commandes exactes à connaître pour éviter un échec sur les séquences rapides.\nAprès les deux cinématiques d’introduction, la main passe immédiatement à Jason au guidon d’une moto sur la rive. Votre seul objectif consiste à suivre le bateau des Guardia Brothers jusqu’à son point d’amarrage sans ouvrir le feu.\nPas de chance pour Lucia : sa cible vient tout juste de grimper dans le monorail avant la fermeture des portes. Vous devez alors rejoindre la station suivante avant que le train ne reparte, puis confronter le membre du gang en chemise à ananas à l’intérieur du wagon.\nCe petit choix d’interaction sert avant tout à la mise en scène et ne change pas l’issue de la mission. Que vous mettiez la pression au préalable ou non, l’appel finit par passer et la caméra repart vers Jason.\nMalgré le coup de fil forcé, les deux hommes de main postés sur le ponton flairent le piège et ouvrent le feu dès la fin de la cinématique. Cette séquence est l’une des plus rythmées du chapitre, car elle enchaîne fusillade à pied, cascade à moto et abordage en pleine eau.\nSi vous voulez visualiser le timing exact du saut sur le tremplin en bois ainsi que l’enchaînement des transitions entre Jason et Lucia, voici le déroulé complet de la mission en 4K sur PlayStation 5.\nDès que Jason sécurise la barre du bateau, le jeu bascule une nouvelle fois du côté de Lucia . Le monorail marque un arrêt et trois renforts des Guardia Brothers montent aussitôt dans la rame pour libérer leur collègue.\nUne fois Lucia remontée à bord, Jason reste aux commandes du bateau tandis que vous assurez la défense arrière face à une poursuite musclée sur tout le chenal. Ne commencez surtout pas le combat avec votre simple pistolet : tout le matériel lourd attend juste sous vos pieds.\nUne courte cinématique sur le yacht de Raul Bautista conclut l’opération et crédite immédiatement 3 000 $ sur votre compte. Cette réussite débloque la suite directe des opérations de l’équipage dans le Chapitre 3, dont notre guide complet de la mission Credit Check pour optimiser vos braquages de Fleeca Bank et maximiser votre butin.\nRockstar n’a rien perdu de son sens du découpage quand il s’agit de faire monter la pression d’un coup. Passer du sprint absurde à vélo sous les piliers du monorail au saut à moto sur un hors-bord en pleine course, le tout sans coupure artificielle, c’est exactement ce que les joueurs attendent d’un gros braquage de milieu de campagne.\nLa paie finale de 3 000 $ fait presque sourire au regard des moyens déployés par les garde-côtes et du nombre de conteneurs balancés dans le fleuve, mais Crosstown Traffic sert surtout de rampe de lancement au vrai partenariat avec Raul Bautista. Une fois le KZ-59 récupéré sous la banquette et le coup de main pris sur les pilotes de jet-skis, la séquence file à cent à l’heure et prépare idéalement la suite du Chapitre 3.\nRetrouvez toutes les bandes-annonces, la fiche technique et les actualités dédiées à Grand Theft Auto 6 (GTA 6).\nSuivez Pro-Gamer sur Discord Recevez toutes nos actus gaming, les alertes de prix hardware et votez sur les sorties en direct avec la communauté. Rejoindre le Discord → Ajoutez Pro-Gamer à vos favoris Google Ajoutez pro-gamer.fr à vos favoris pour retrouver nos guides, tests et actus en p",
-   "pub": "2027-01-02T07:47:41+00:00"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xLTVxWU85SU5EU2c4YmNGZ3pHZGp6WGVpTVVPelBRTWEtbDlDS2NXU1NWejhCZDd1VGpDZUlyY3RNWV9CZWdTS3lFOHpmOVRaQVJZVzlVOE9maE8ydmhfTg?oc=5",
-   "s": "pro-gamer.fr",
-   "d": "2027-01-02T07:47:41+00:00",
-   "lang": "fr",
    "t": "Guide GTA 6 Crosstown Traffic : soluce complète du monorail, du bateau et de la fuite sur le fleuve",
-   "erreur": "429 : passage suivant",
-   "cyberleek": true
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOV2pSUkNqSEdNTkpUR2NoalVRSlB2cDUtZGR1aEJQM1ZKcmM3RVFVdng5Wm5Jd2ZwVFkwR1FaemhDMjVSRUZjangyeE1YcGdUVTB6dGpRR0IyWWFpbE5ENEZReDhxdE5zdHdQT3cySTc4VFltcUxnb2tnNFBRSGpqN0dqR0VfVFR0ck0xay1sR3BWU3ExY2tVQmt4eGlFRW9xRHZkMnFBV2szNUh4cXRyWEpWXzB5X3JuTHZIZS12anRadmVzbEpSWDZpeFBDSHBiVm1ZZkJkcWM3WXlLNlRRLWIyZ3BWR01fR0VFaFg0dVgtZ1h2WFYyWGdBdUY4a1VJMlHSAYcCQVVfeXFMTTQzRDlrNTg5S0k2VTc1YS1WVDZTVFZfUDJSUHk4NU5Td3pJeTdNdEpZMXNodTYtQnRHS1ZrbkQ1TUdUMXNvODNEd2ZDSHdSR0s3dTdEbV9ram9mZi0tM2FpeHA4VDVxejE0ckJmaWd6X1c2eVl6ZFhBbEU1dnQ3aE9xZ3gxLVdwSEFJMTRBc191eGFuMVhEOXc1MUZVcFRoZHpXNXFXUnMycFJFY3N5Yks0aFZNSlFLeFlaeWxkaHhjVGtZbHJaUG8wN2dmWVcwejhaYTZiR3JVM1BSdFFlSmstLTBYd2FVbTYyN2QyX2QzNmt3UTJmR2VpN3E5M0pYbWhHYlZPYVE?oc=5",
@@ -284,15 +271,7 @@
    "d": "2027-01-02T07:27:00+00:00",
    "lang": "en",
    "t": "GTA 6 PC & Online hopes surge as Take-Two CEO joins Geoff Keighley at CES 2027: What to expect",
-   "erreur": "HTTP Error 403: Forbidden"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOY2pObTRnWVZoR3Y1WTVEajBZSDBTLUMxd25UVDJFMHZXaTJ2c1h2RlZ6X0JvLWxhdmlQMmxlQkFOeUFLQUhtZ3NZbDR0U284U1BJUUN0NmFFd3FmSnhIQTR2Q2tKb25xM1cxZnkteUczdGFnbDBUWElPMnB2SXhrMHVqWVNUWUNNRXlFeHQ3dl8?oc=5",
-   "s": "KeenGamer",
-   "d": "2027-01-02T07:24:02+00:00",
-   "lang": "en",
-   "t": "GTA 6: Starting From Zero Mission Walkthrough",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMTQwY3RGS01KT2Q3OVd0cFlpWEhybDlDbWE4RzlaOFFPOXZUSFN5dmJXbmdQMXVMcndqa1g4eUtXRmw0OGxUR0JFMDFkVjFESDBOcXZlSTZGbXNyLWMtWWhXY084N09EZzFxU3p5TXd1NHVCWFM3ZnlrUnZCT2ZoNWpRTl8?oc=5",
@@ -324,7 +303,7 @@
    "d": "2027-01-02T04:23:50+00:00",
    "lang": "en",
    "t": "Take-Two CEO Joins CES 2027 Keynote Amid GTA 6 PC and Online Rumors",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZVowemt3MWhvTW53aEpkX0Jyb3Fzbk15MGtGbnJLVXBmdU9pcWN5V0VmYmpwZDJ0S3h3d1dJMFF5WVNWYWpHYi1ISFNhWlVWT3lyTDJOdEpfYTVON0dlUXZlcVJOR21oUExZVXhfYWtMbVJLVnBub0tzUk1kaW9kaA?oc=5",
@@ -337,19 +316,6 @@
    "chapeau": "A new 'Grand Theft Auto VI' theory suggests that the NPC characters throughout the game are actually trapped souls.",
    "txt": "Comment Save Share Comments Comments YouTube/Rockstar Games Key Takeaways TikTok creator DrMilk is fueling a theory that GTA 6’s NPCs are trapped human souls, pointing to odd blinking that might be Morse code and a clip that cuts off as a character asks about the government. Rockstar hasn’t commented, and while a hidden bungalow in Leonida nods to simulation theory, camera angles and animations are the likelier explanation for the eerie behavior. The latest Grand Theft Auto VI theory questions whether its NPCs are actually trapped human souls — and it’s creeping everyone out all across social media.\nThe theory seems to originate from TikTok account DrMilk, who goes around the game interacting with non-playable characters that populate Leonida and recording their creepy body movements or comments.\nIn one video posted on Dec. 26, an NPC is seen staring at the camera and uncharacteristically blinking his eyelids several times as text on screen says “Trapped souls in GTA 6. A man realizes he’s stuck inside a game. Watch his expression. Was that Morse code?\nIt’s one of several unsettling clips from the game, with DrMilk showing a female NPC doing the same thing, as well as a male NPC biting his lip and looking confused at the camera in other videos.\nIn another chilling clip, a male NPC is heard asking whether your player-controlled character (it’s unclear if Jason or Lucia is being controlled due to the camera) works for the government or not. Before he can complete his question, the audio cuts out as if the microphone has been yanked from him.\nDrMilk proposed a theory that the NPCs in GTA VI are actually trapped human souls who are beginning to realize they’re in a video game. As for why they’re trapped, speculative reasons range from them being sacrificed to Rockstar being some kind of magical company with the power to keep souls stuck inside of our consoles.\nThere’s also the chance that this is a part of a mystery that’s already in the game. Mild spoiler alert: in Belville, Leonida in GTA 6, there’s a hidden bungalow where an NPC has conspiracy boards detailing their belief that they live in a video game simulation. Could these creepy NPCs be part of a larger in-game Easter egg or future storyline?\nThe most likely reasonfor these NPC players’ behaviors may just come down to camera angles and animations. Let’s be honest — not every character can be as detailed as Jason and Lucia.\nPop Culture 'GTA VI': The Complex Review—150 Hours Total Playtime\nDo we love Mandy, or do we just love what made Chapter 1 of 'GTA VI' so special?",
    "pub": ""
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONWp3SXdXMm55MmViWFdlcUx5SjJOREhDT01aYmZFejNjaVBpMTZqOF9ITW1BLWI3ZG8zRG5LRldtX3Nnd2tPSXBmaDBHU2RZY3BjcEV3Zms0Y0ptSTNhQ2kzcmZQaHRfcjU5LWJISlM1VW9jMmp1R1dzamhHQ2ZlS0w2YmxJbVU?oc=5",
-   "s": "OpenCritic",
-   "d": "2027-01-02T03:18:33+00:00",
-   "lang": "en",
-   "t": "GTA 6 Leaker Cyberleek Still Hasn",
-   "u": "https://opencritic.com/news/42557/gta-6-leaker-cyberleek-still-hasnt-been-caught",
-   "img": "https://img.opencritic.com/article/o/UtILEggCWrnKQEMloo2fKV3PqZDche3x.jpg",
-   "chapeau": "A notorious GTA 6 leaker called Cyberleek remains at large months after releasing in-development footage from Rockstar",
-   "txt": "GTA 6 Leaker Cyberleek Still Hasn't Been Caught From GameRant (Written by James Ratcliff) on January 2, 2027 | OpenCritic\nCyberleek, the notorious social media leaker who released Grand Theft Auto 6 gameplay footage as far back as August 18, 2026, still remained anonymous and at large as of January 1, 2027, over four months after they posted footage before the game's November launch. Although GTA 6 publisher Take-Two issued subpoenas to track them down, the identity and location of Cyberleek is still unknown as of this writing.\nGTA 6's Real Dimez questline has hidden content that players can unlock by listening to a specific in-game podcast at the right time.\nThough Cyberleek has drawn the attention of both GTA 6 fans and Take-Two for differing reasons, personal details about the self-proclaimed \"vigilante\" still remain shrouded in mystery. With 2027 now underway, PC Gamer reported that Cyberleek still has not been caught by Take-Two, Rockstar Games' parent company. Although Take-Two has issued subpoenas to find Cyberleek and have them face a slew of potential criminal charges related to the leaks, the company has kept a tight lid on its ongoing investigation. The last known leak that Cyberleek conducted was made on November 23, when the aforementioned leaker released an executable file for a leaked GTA 6 Xbox...",
-   "pub": "",
-   "cyberleek": true
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONWp3SXdXMm55MmViWFdlcUx5SjJOREhDT01aYmZFejNjaVBpMTZqOF9ITW1BLWI3ZG8zRG5LRldtX3Nnd2tPSXBmaDBHU2RZY3BjcEV3Zms0Y0ptSTNhQ2kzcmZQaHRfcjU5LWJISlM1VW9jMmp1R1dzamhHQ2ZlS0w2YmxJbVU?oc=5",
@@ -532,7 +498,7 @@
    "d": "2026-12-25T09:03:00+00:00",
    "lang": "en",
    "t": "CyberLeek Price Today, Historical Data & Market Cap",
-   "erreur": "HTTP Error 429: Too Many Requests",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -697,7 +663,7 @@
    "d": "2026-11-25T08:00:00+00:00",
    "lang": "fr",
    "t": "GTA 6 sur PC : la version pirate baisse les voiles",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -711,6 +677,33 @@
    "chapeau": "Ca travaille dur.",
    "txt": "Take-Two semble s’attaquer aux nombreux portages de GTA 6 sur PC actuellement en cours de développement, suite à la publication présumée par Cyberleek d’une version Xbox non autorisée du jeu. Cette semaine, Cyberleek aurait publié le fichier exécutable de la version Xbox incomplète de GTA 6 qu’il aurait divulguée la semaine précédente, déclenchant ainsi une course au sein de la communauté des développeurs amateurs pour porter cette version sur PC. Il existe même un site web qui recense les différentes tentatives visant à recompiler, émuler ou porter sur PC la version Xbox Series qui a fait l’objet d’une fuite.",
    "pub": "2026-11-25T17:55:57+00:00",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUm5GenBUVUViVzJER0R1bk9jUE1OcEUwM1RYcGtoZ3FYaFQySk5FeEQ2NGUtLWFiUDRXclZHcm5UNVJIOUotZHVzZ1pYcXMxMDBDbEMwQ1F6TEtCbFh4c2t2REloR1JMMTZNZlIwX2FzdE16MzQ0ZXlSWW1EdDNKb0tsYm1qTVZHeUpSZ3hWOUwtcDRKR3hGS2RkbmtRaTVOalpwdDV1OXZUbkE2V0EzMnE0WHZuWjB6VlA2aDZ6bUdWbWszM0FfVVZkQjFhanhQQ3pMbXVMbzE5WlZRcHNqSlc2NHlDT2k4QVgwZ1h0Q2kyeWIydXNv?oc=5",
+   "s": "La Crème Du Gaming",
+   "d": "2026-11-24T08:00:00+00:00",
+   "lang": "fr",
+   "t": "Cyberleek passe à l'acte et publie l'intégralité de GTA 6 sur Xbox et veut désormais le faire tourner sur PC",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9UTGZtaXNYU1gzNDhoanJMb2hNSFFjaC1RcndrNEd1NUlDXzd5UUtlNmtKTVhXN2wyOEsyRkFuVTVrS2h6NEpfS0lXVWI0YVFkX3d1ektpRWlEckpEN3BsZG90dlJEd1oxcHFFTDBLVmg1TFBWY0ZMNjV0UQ?oc=5",
+   "s": "overclocking.com",
+   "d": "2026-11-24T08:00:00+00:00",
+   "lang": "fr",
+   "t": "GTA VI : Cyberleek distribue l’exécutable du jeu !",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVXNpV1YwSjJIX0xBMjVQLVY1R0lEYzh1bTYxbnBRVjVlaHZhVE1CT3ZGbHNlQTBoMDgyOEZaRHo0Ni1fMXJpeFNZMjlibjFjVjllM29jUXV6WTBBNGJadkJGcExsaTJURDV6WnlZbHhVMzZCb09WRmpyM1Uwd05NTW1nMkJJQkp0UUdLd2hiQ1ZJajNNcHZRMnJaQl8waG4yaFp6N0VjRnhMMjMyWWtTTUptdlZScGd3UUtsN1hEV3lhdmwwamFwZmJpczJ0TXVjNFJxUzJqODRYNThKTXRjWTh4M0JDcGtK?oc=5",
+   "s": "Notebookcheck.fr",
+   "d": "2026-11-24T08:00:00+00:00",
+   "lang": "fr",
+   "t": "Cyberleek publie le .exe de la version Xbox de GTA 6, augmentant les chances de voir un portage jouable sur PC",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   }
  ]
