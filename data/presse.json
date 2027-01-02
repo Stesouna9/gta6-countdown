@@ -1,13 +1,21 @@
 {
- "maj": "2027-01-02T14:12:59+00:00",
+ "maj": "2027-01-02T14:33:18+00:00",
  "articles": [
+  {
+   "gn": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYWxoUG84MUp2c19vSHVKTXBDV1ZPNlJQM3VvX0dGM0xVMDhzV0d6bXhYYnF6b3hiR1lRN0ExYWZIS0NiNGJjbTZDOGdOaWtKQjkxT2NrSzJEaXBDcjYwTmRuVEM2Z0VEVnJJcExqLUdLb1ZXdlhMTUs5aTJDNjhqcDhyZFY?oc=5",
+   "s": "www.linformatique.org",
+   "d": "2027-01-02T14:25:00+00:00",
+   "lang": "fr",
+   "t": "GTA 6 sur PC au premier trimestre 2027, rumeurs avant le CES",
+   "erreur": "HTTP Error 429: Too Many Requests"
+  },
   {
    "gn": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNT0YyNkRiYjZId09EaENSX3VtcjlYQ0N1VWFMa3l3STFwd3BHUmhnNVRlWGFYSUh6U3ViUFFsQXlFSUllaDlMc0M4TURmOGNCaWEwR2x2cVhndWtHcllPZFZpOG1KQ2R0VGdMYWQxYVFPUXpkUEpodW1VSEpjWXNNTGlBRzdPRGNwQk1EaS1HYjNPXzE3V1lQeFYzQzYya0pURTJkWXJIek1FWS1nVjdSd2FWOG53OHhaSVNIMmdmZlV1Z3RiNnQxYzZR?oc=5",
    "s": "Notebookcheck.fr",
    "d": "2027-01-02T13:33:27+00:00",
    "lang": "fr",
    "t": "Un mod pour GTA 6 permet aux joueurs de jouer à GTA 6 dans GTA 6 sur la télé de Jason",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWVJtdk1FM1N4RXB4REo1djNzN2hhWmZfVlNzZU40SThSUnVBUVFvTUwzMEhpWERkaGdMRDhDMGlhSmlud3RIZjFjWExaRWg2Y0owMVlXQ0dSenpuenlCUHI5UlREUDhXRFNSS2QtRWZfSTZXbmZsNjNHVEZQWEpxOQ?oc=5",
@@ -15,7 +23,7 @@
    "d": "2027-01-02T13:06:58+00:00",
    "lang": "en",
    "t": "Yes, you can play GTA 6 on Xbox One, but there are a few compromises",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQb2JKa2E5cFNGT05fR2d6Nlh5WDRBX1Bic3pPaGtra3h5X0ozS20td3FjcFlzSzM3bjRjdWRaQ01xc2FWRVNyVEFOREhtRnMxeWtvVG5PcTZFUy12alpoRUlSM3kyX2tUX0lNZWVHVndDNWlhQjV5dUVHeWJ5Z0RaX1dtQXVGeFZ6UVVkTG13QW1XOThCelZ0NllFb1FHcnctdXZKbXZaMFJENnExUVMwXzBLbVpkd0hnN0lYbUV3?oc=5",
@@ -72,7 +80,7 @@
    "d": "2027-01-02T11:08:43+00:00",
    "lang": "en",
    "t": "GTA 6: How to Register & Store Giorgio’s Cars",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSE5XOERHWG9pSVM2cEhLWGl0Tk1fbk5CbVR3aW16ZWNkeWxZNDNfNXF1MVdCRHYxLW43dnZ6VDhvY0pxWFNYRkJLQkpIUGY5QzFVNk9WWlJTdVhzX2ZYNmI1b3FFVllrNkFpVFVxbTA0dWc5c1NnMFB6aDQ1RVNLZzlrakM3VHZIV1VtUnNiLWU5eXVtN1VyNDZ2TQ?oc=5",
@@ -200,7 +208,7 @@
    "d": "2027-01-02T09:29:47+00:00",
    "lang": "en",
    "t": "GTA 6: Reports Suggest Major Update About Online Mode Will Be Announced Soon",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vV1RCRkdxVlBVS2hQNWJETmlKVDRGT05TLXNtVVpEQ1FMRlAyQmxMTUZFX2FxTWRRdEw0VnpfMlBZZVppT29vczl5MTBwYU13cFR1Z05GOWk3MTJpbkdzRjFLT3RZSmc?oc=5",
@@ -287,28 +295,12 @@
    "pub": ""
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTmR3RURJQ21HeVBlZVBiblhudFZqeXZCbTcxbFY0Tm11VWxUOHlwbTlPTENSSEJfSW90N2JVbnc1WGMtUW15LUJuOXNtQnF0MDhoRHRaenBBb2VsSVFnQWNjcHZJbHZTejNBWXB4Y3V2bmtjeER6cTZqRFRQRm1QelpGODcyX29CTVdhLTBOYWhScmdvZWFUNzJJcWpyREF6SW5jM1Fld2l6emZTMXIyRmYxRnN3TjRsaVFWbU9jcWhFcFNsUWQzcUotUQ?oc=5",
-   "s": "Fredzone",
-   "d": "2027-01-02T08:34:31+00:00",
-   "lang": "fr",
-   "t": "Sur GTA 6, les joueurs semblent désigner le bar de bikers comme le lieu le plus difficile à braquer du jeu !",
-   "u": "https://www.fredzone.org/sur-gta-6-les-joueurs-semblent-designer-le-bar-de-bikers-comme-le-lieu-le-plus-difficile-a-braquer-du-jeu/",
-   "img": "https://www.fredzone.org/wp-content/uploads/2027/01/GTA_6_Release-scaled.jpg",
-   "chapeau": "Les joueurs de Grand Theft Auto 6 ont identifié l’endroit le plus coriace pour un braquage réussi. Leonida regorge de repaires criminels à piller, mais un lieu pose particulièrement problème. Selon la réponse la plus populaire d’une récente discussion Reddit, le bar de bikers Thirsty Wolf figure parmi les cibles les plus difficiles à attaquer.",
-   "txt": "Les joueurs de Grand Theft Auto 6 ont identifié l’endroit le plus coriace pour un braquage réussi. Leonida regorge de repaires criminels à piller, mais un lieu pose particulièrement problème. Selon la réponse la plus populaire d’une récente discussion Reddit, le bar de bikers Thirsty Wolf figure parmi les cibles les plus difficiles à attaquer.\nLa concentration d’ennemis et de civils dans un espace restreint complique toute approche discrète. Les joueurs partagent leurs stratégies pour surmonter ce défi. D’autres lieux, comme la ferme de weed M7 ou l’Industrial Weed Grow, sont aussi cités. La diversité des approches illustre la richesse des activités criminelles proposées par le jeu.\nLe problème principal vient du nombre de personnes présentes sur les lieux. Contrairement aux grands repaires de Leonida, le Thirsty Wolf offre beaucoup moins d’espace pour manœuvrer . Les bikers hostiles sont nombreux, mais les civils compliquent encore la situation. Certains commentateurs ont noté que des clients en apparence inoffensifs peuvent être armés . De quoi rendre le nettoyage de la zone particulièrement délicat sans attirer l’attention.\nLa furtivité s’avère tout aussi problématique. Des joueurs ont décrit avoir traversé l’essentiel du lieu sans être repérés. Puis une patrouille découvre un corps et donne l’alerte . Des renforts transforment alors un braquage prometteur en fusillade chaotique. Même ceux qui finissent par nettoyer la propriété reconnaissent qu’y parvenir sans déclencher l’alarme demande une patience considérable .\nÀ LIRE AUSSI : GTA 6 : cet acteur poursuit Rockstar pour l’utilisation non autorisée de son image pour le personnage de Boobie Ike\nCertains joueurs ont trouvé des parades. Plusieurs Redditors recommandent de créer une diversion qui attire l’attention de la police. Les officiers qui répondent à l’appel dispersent les civils et éloignent les bikers de la propriété. Une fois la zone dégagée , il ne reste plus qu’à revenir récupérer le butin sans affronter tout le gang .\nD’autres suggèrent d’utiliser des positions en hauteur et des armes à silencieux. L’objectif : réduire l’opposition avant l’assaut. Certains jurent même par l’exploitation de l’environnement pour réussir une fuite propre . De quoi transformer un cauchemar en opération maîtrisée.\nÀ LIRE AUSSI : Stranger Than Heaven : des copies physiques déjà en rayon en Allemagne, et ce des semaines avant la sortie officielle du Jeu…\nLe bar de bikers n’est pas le seul lieu mentionné. L’auteur original du post a nommé l’Industrial Weed Grow . Cet entrepôt lourdement gardé doit sa difficulté au nombre d’ennemis à éliminer pour réussir un braquage discret. En revanche , il offre un butin précieux, une arme spéciale et un véhicule unique. De quoi justifier les efforts consentis.\nPlusieurs commentateurs ont aussi jugé la ferme de weed M7 étonnamment difficile. La difficulté culmine lorsqu’il s’agit d’éliminer chaque ennemi sans alerter les autorités. D’autres estiment néanmoins que la disposition des lieux rend la collecte des objets les plus importants relativement simple , à condition de savoir par où approcher.\nEn définitive , la discussion illustre la diversité des approches des joueurs de GTA 6 face aux activités criminelles. Certains veulent éliminer chaque ennemi sans être détectés. D’autres préfèrent transformer un repaire entier en champ de bataille. Quoi qu’il en soit , le bar de bikers semble avoir gagné sa réputation de lieu parmi les plus frustrants de Leonida.",
-   "pub": "2027-01-02T08:34:31+00:00"
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE82OE52QXNNOF9tRkVUSE5GNmdIY1o5c0w0b2RMT3NVZTJPMHlLbGRKZnZKOFh3eDZYS3MtNGlXOUNjaHZSZl9GZjNfT3BHZzNXX1UwbjZsVTc5RzI0?oc=5",
    "s": "YouTube",
    "d": "2027-01-02T08:30:24+00:00",
    "lang": "en",
    "t": "GTA 6 The Hunt (No Damage)",
-   "u": "https://www.youtube.com/watch?si&v=YbB5nH7vBUo&feature=youtu.be",
-   "img": "https://i.ytimg.com/vi/YbB5nH7vBUo/maxresdefault.jpg",
-   "chapeau": "A walkthrough on how to trigger The Hunt survival encounter, route to take (spawns differ) and how to defeat Caesar and The Hunter.Subscribe for more GTA 6 C...",
-   "txt": "",
-   "pub": ""
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRkRhUDRHN0RjZVpXOUVWbm5sRnhWTTJYTjB4OXFwRHR1eDZtdEdCUlJDYWp1aDJSNDFxVUFvRkk5OU93VlhFTWJLSXdVT0ZMWU9MYmRNVTMtNm5CTE1mZGJSUG9oZVY3OWU3NkNNQS1kUTJZOV9TRGU2ZmhoazJ4QjVpbTFmSXFNSnRFSGJveG5hU2dOTHZYN1B3?oc=5",
@@ -316,7 +308,7 @@
    "d": "2027-01-02T08:00:02+00:00",
    "lang": "en",
    "t": "GTA 6: Bank Vault Glitch – How to Shoot Open the Vault",
-   "erreur": "HTTP Error 403: Forbidden"
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wblRSaUFJU0RNeE5zMUtWblBjTnlaLVRVbFZPTUdJZEYySE5MeEJib1RTU1dTYmFsbXRTa3JLYTNzcm00bE9UN2tLbmdPSUN2V2I3aV82a3FXSE5jR0FhRUxhNEFQaTFPREZhOTdFaXZXTzcxSnY1cDVMdlVmUQ?oc=5",
@@ -357,20 +349,7 @@
    "d": "2027-01-02T07:27:00+00:00",
    "lang": "en",
    "t": "GTA 6 PC & Online hopes surge as Take-Two CEO joins Geoff Keighley at CES 2027: What to expect",
-   "erreur": "HTTP Error 403: Forbidden"
-  },
-  {
-   "gn": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONWp3SXdXMm55MmViWFdlcUx5SjJOREhDT01aYmZFejNjaVBpMTZqOF9ITW1BLWI3ZG8zRG5LRldtX3Nnd2tPSXBmaDBHU2RZY3BjcEV3Zms0Y0ptSTNhQ2kzcmZQaHRfcjU5LWJISlM1VW9jMmp1R1dzamhHQ2ZlS0w2YmxJbVU?oc=5",
-   "s": "OpenCritic",
-   "d": "2027-01-02T03:18:33+00:00",
-   "lang": "en",
-   "t": "GTA 6 Leaker Cyberleek Still Hasn",
-   "u": "https://opencritic.com/news/42557/gta-6-leaker-cyberleek-still-hasnt-been-caught",
-   "img": "https://img.opencritic.com/article/o/UtILEggCWrnKQEMloo2fKV3PqZDche3x.jpg",
-   "chapeau": "A notorious GTA 6 leaker called Cyberleek remains at large months after releasing in-development footage from Rockstar",
-   "txt": "GTA 6 Leaker Cyberleek Still Hasn't Been Caught From GameRant (Written by James Ratcliff) on January 2, 2027 | OpenCritic\nCyberleek, the notorious social media leaker who released Grand Theft Auto 6 gameplay footage as far back as August 18, 2026, still remained anonymous and at large as of January 1, 2027, over four months after they posted footage before the game's November launch. Although GTA 6 publisher Take-Two issued subpoenas to track them down, the identity and location of Cyberleek is still unknown as of this writing.\nGTA 6's Real Dimez questline has hidden content that players can unlock by listening to a specific in-game podcast at the right time.\nThough Cyberleek has drawn the attention of both GTA 6 fans and Take-Two for differing reasons, personal details about the self-proclaimed \"vigilante\" still remain shrouded in mystery. With 2027 now underway, PC Gamer reported that Cyberleek still has not been caught by Take-Two, Rockstar Games' parent company. Although Take-Two has issued subpoenas to find Cyberleek and have them face a slew of potential criminal charges related to the leaks, the company has kept a tight lid on its ongoing investigation. The last known leak that Cyberleek conducted was made on November 23, when the aforementioned leaker released an executable file for a leaked GTA 6 Xbox...",
-   "pub": "",
-   "cyberleek": true
+   "erreur": "429 : passage suivant"
   },
   {
    "gn": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONWp3SXdXMm55MmViWFdlcUx5SjJOREhDT01aYmZFejNjaVBpMTZqOF9ITW1BLWI3ZG8zRG5LRldtX3Nnd2tPSXBmaDBHU2RZY3BjcEV3Zms0Y0ptSTNhQ2kzcmZQaHRfcjU5LWJISlM1VW9jMmp1R1dzamhHQ2ZlS0w2YmxJbVU?oc=5",
@@ -553,7 +532,7 @@
    "d": "2026-12-25T09:03:00+00:00",
    "lang": "en",
    "t": "CyberLeek Price Today, Historical Data & Market Cap",
-   "erreur": "HTTP Error 429: Too Many Requests",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   },
   {
@@ -656,19 +635,6 @@
    "cyberleek": true
   },
   {
-   "gn": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBENnJHVjBoRXR5M0g2MXlUUE8tQlBBM0lPZlBZRGs5RXhQT2VtWlNGai0xakFsMHk5dE1QdnVTTjA3bWtQSmxyeG9DT0JacmZTRzVrLXJiRGVKc0ZaTnlxdDBBYl9NUQ?oc=5",
-   "s": "Bybit",
-   "d": "2026-12-16T21:45:40+00:00",
-   "lang": "fr",
-   "t": "Prédiction du prix de CyberLeek (CYBERLEEK) de 2027 à 2032 | Bybit",
-   "u": "https://www.bybit.com/fr-FR/price-prediction/cyberleek/",
-   "img": "/price/jpg/price_mobile.jpg",
-   "chapeau": "Découvrez comment CyberLeek (CYBERLEEK) pourrait évoluer de 2027 à 2032 en utilisant les tendances historiques et les prévisions. Achetez, vendez et tradez sur Bybit dès aujourd’hui.",
-   "txt": "Prix cible de CYBERLEEK $ 0.00 USD chargement... En savoir plus sur le CYBERLEEK Quel est le prix prévu de CYBERLEEK demain ? Quelle est la prédiction de prix de CYBERLEEK la semaine suivante ? Quel est le prix prévu de CYBERLEEK au cours des 7 jours suivants ? Le CYBERLEEK va-t-il augmenter demain ? Le CYBERLEEK va-t-il augmenter cette semaine ? Prédiction du prix de CYBERLEEK jusqu'en 2045 Prédiction du prix de CYBERLEEK en 2028 Les données de prédiction pour 2028 estiment le prix attendu de CyberLeek à environ $0,00. Historiquement, 2028 affiche une tendance positive, les traders anticipant la poursuite de la croissance de CyberLeek.\nLes données de prédiction pour 2029 estiment le prix attendu de CyberLeek à environ $0,00. Historiquement, 2029 affiche une tendance positive, les traders anticipant la poursuite de la croissance de CyberLeek.\nLes données de prédiction pour 2030 estiment le prix attendu de CyberLeek à environ $0,00. Historiquement, 2030 affiche une tendance positive, les traders anticipant la poursuite de la croissance de CyberLeek.\nLes données de prédiction pour 2035 estiment le prix attendu de CyberLeek à environ $0,00. Historiquement, 2035 affiche une tendance positive, les traders anticipant la poursuite de la croissance de CyberLeek.\nLes données de prédiction pour 2040 estiment le prix attendu de CyberLeek à environ $0,00. Historiquement, 2040 affiche une tendance positive, les traders anticipant la poursuite de la croissance de CyberLeek.\nLes données de prédiction pour 2045 estiment le prix attendu de CyberLeek à environ $0,00. Historiquement, 2045 affiche une tendance positive, les traders anticipant la poursuite de la croissance de CyberLeek.\nD'après les modèles de prédiction actuels, le CYBERLEEK devrait atteindre environ $0.00 d'ici 2030. Comparé à son prix actuel de $0.00, cela suggère un potentiel de croissance à long terme, porté par l’adoption du marché, la demande et l’expansion globale du marché crypto. Cependant, en raison de la forte volatilité du marché des cryptos, les prix réels peuvent varier en fonction des conditions macroéconomiques, de la réglementation et du sentiment du marché. 2. Quelle sera la valeur de 1 CYBERLEEK en 2030 ? 3. Combien vaudra le CYBERLEEK en 2026 ? 4. Quelle sera la valeur de CYBERLEEK en 2035 ? 5. Quel prix le CYBERLEEK devrait-il atteindre en 2040 ? 6. Combien vaudra 1 CyberLeek en 2040 ? 7. Quelle est la probabilité que le CYBERLEEK atteigne 1 million de dollars ? 8. Le CyberLeek atteindra-t-il les 150 000 $ ? 9. Le CYBERLEEK devrait-il augmenter ou baisser ? 10. Où en sera le CYBERLEEK dans 5 ans ? Clause de non-responsabilité Disclaimer: Investing in crypto-assets carries significant market risk, including extreme volatility and the potential loss of your entire capital. Bybit disclaims all liability for investment outcomes. Nothing provided herein constitutes financial advice, a recommendation, or an offer to buy, sell, or hold digital assets. Investors must independently assess their financial capacity and are encouraged to consult professional advisors. For a comprehensive overview, please review our Risk Disclosure Document and Bybit EU´s Terms of Service . Croissance annuelle prévue de CYBERLEEK Saisissez un pourcentage compris entre -100 % et +100 %.",
-   "pub": "",
-   "cyberleek": true
-  },
-  {
    "gn": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSFQ2M3N1dkdPWE1rZEgtNi1xcktnOGcydHVvX3QxUXdBZzhIVVNST2tBSEhkQXdOSlFBU1BCWkFxeFUxU3VUVWJhQ1FGX1Y4bTcyTy1uUGh4ZTRCTWVpcF9CYU96S21ZZ3AtS2ZjM1N0cnJuSHZIWUNQWDRFdVRGY0RHTWhJQnZnVlRBRVV6RmpNc2tqRDNoT2treC1PUUY5eUJQVE5zOWhONUItWnU5eEtPdm9WdXlvX0VqR0lRQmk4Qk1hRnhpOERSbkVySUJzRURFTDNjQTZBdE5Lam9Yc3VLbmw?oc=5",
    "s": "La Crème Du Gaming",
    "d": "2026-12-14T08:00:00+00:00",
@@ -718,7 +684,25 @@
    "d": "2026-11-25T08:00:00+00:00",
    "lang": "fr",
    "t": "GTA 6 sur PC : la version pirate baisse les voiles",
-   "erreur": "HTTP Error 403: Forbidden",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWHV0NF9DbU5VMHNKLTV3ZVVxcjQ5X2ZYcHZfQ2JrOUpqTlJ0TC1xZFVsdkpjcjdZM0F6cEY5b2NxNHplZVRVZWIwOTJhNnhUX3ZwVUxuWGR3dWdOeFJvbDFmZzJwZlZ1Y01fNDFsVS03UHZmclJvWjVSVkQ5djh1YU5tMERjUEVjZTBTa1RsQXlVdzNIMnRmaldWbW5UVTQwOUR6T1doYXJ4dEluT1NYRF9CeDJzdXdlUjhyWjNGVU42SktDamNuQWJhY2szSHZVZnNERzZUaEhtZ254?oc=5",
+   "s": "IGN France",
+   "d": "2026-11-25T08:00:00+00:00",
+   "lang": "fr",
+   "t": "Take-Two semble en plein nettoyage de portage PC de GTA 6, tandis que les vibecoders font la course à première place",
+   "erreur": "429 : passage suivant",
+   "cyberleek": true
+  },
+  {
+   "gn": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUm5GenBUVUViVzJER0R1bk9jUE1OcEUwM1RYcGtoZ3FYaFQySk5FeEQ2NGUtLWFiUDRXclZHcm5UNVJIOUotZHVzZ1pYcXMxMDBDbEMwQ1F6TEtCbFh4c2t2REloR1JMMTZNZlIwX2FzdE16MzQ0ZXlSWW1EdDNKb0tsYm1qTVZHeUpSZ3hWOUwtcDRKR3hGS2RkbmtRaTVOalpwdDV1OXZUbkE2V0EzMnE0WHZuWjB6VlA2aDZ6bUdWbWszM0FfVVZkQjFhanhQQ3pMbXVMbzE5WlZRcHNqSlc2NHlDT2k4QVgwZ1h0Q2kyeWIydXNv?oc=5",
+   "s": "La Crème Du Gaming",
+   "d": "2026-11-24T08:00:00+00:00",
+   "lang": "fr",
+   "t": "Cyberleek passe à l'acte et publie l'intégralité de GTA 6 sur Xbox et veut désormais le faire tourner sur PC",
+   "erreur": "429 : passage suivant",
    "cyberleek": true
   }
  ]
